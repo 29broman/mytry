@@ -15,7 +15,15 @@ sys.stdout.reconfigure(encoding='utf-8')
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 EPG_URL = 'https://www.open-epg.com/generate/yCBAAdapZF.xml'
 EXTRA_EPG_URL = 'https://raw.githubusercontent.com/apistech/project/refs/heads/main/epgs/guide.xml'
-EXTRA_CHANNELS = ['KompasTV.id@SD', 'WarnerTVAsia.us@SD', 'RCTI.id@SD', 'CNNIndonesia.id@SD']
+EXTRA_CHANNELS = [
+    'KompasTV.id@SD',
+    'WarnerTVAsia.us@SD',
+    'RCTI.id@SD',
+    'CNNIndonesia.id@SD',
+    'MetroTV.id@SD',
+    'tvOne.id@SD',
+    'tvOne@SD',
+]
 EXTRA_SET = set(EXTRA_CHANNELS)
 
 INPUT_XML = os.path.join(BASE_DIR, 'yCBAAdapZF.xml')
@@ -192,23 +200,30 @@ def merge_extra_epg(root: ET.Element):
         if p_el.get('channel') in EXTRA_SET:
             root.remove(p_el)
 
-    # Insert extra <channel> elements after existing <channel> elements
+    # Insert deduplicated extra <channel> elements after existing <channel> elements
     existing_channels = root.findall('channel')
     insert_idx = len(existing_channels)
+    seen_ch_ids = set()
     for ch_el in extra_root.findall('channel'):
-        if ch_el.get('id') in EXTRA_SET:
+        cid = ch_el.get('id')
+        if cid in EXTRA_SET and cid not in seen_ch_ids:
+            seen_ch_ids.add(cid)
             root.insert(insert_idx, ch_el)
             insert_idx += 1
 
-    # Append extra <programme> elements
+    # Append extra <programme> elements (deduplicated by channel + start + stop)
     added_progs = 0
     counts_per_ch = {ch: 0 for ch in EXTRA_CHANNELS}
+    seen_progs = set()
     for p_el in extra_root.findall('programme'):
         ch = p_el.get('channel')
         if ch in EXTRA_SET:
-            root.append(p_el)
-            added_progs += 1
-            counts_per_ch[ch] = counts_per_ch.get(ch, 0) + 1
+            key = (ch, p_el.get('start'), p_el.get('stop'))
+            if key not in seen_progs:
+                seen_progs.add(key)
+                root.append(p_el)
+                added_progs += 1
+                counts_per_ch[ch] = counts_per_ch.get(ch, 0) + 1
 
     print(f'Merged {added_progs} programmes from secondary EPG source: {counts_per_ch}')
     return added_progs
@@ -293,7 +308,7 @@ def main():
 
     print(f'Translated {translated_prog_count} programmes across {len(TARGET_CHANNELS)} channels.')
 
-    # Merge KompasTV.id@SD, WarnerTVAsia.us@SD, RCTI.id@SD, CNNIndonesia.id@SD into root
+    # Merge extra channels into root
     merge_extra_epg(root)
 
     with open(OUTPUT_ALL_XML, 'wb') as f:
@@ -336,6 +351,8 @@ def main():
         f.write(f'# Translated & Merged EPG Schedule ({len(ALL_SELECTED_CHANNELS)} Channels)\n\n')
         for ch in ALL_SELECTED_CHANNELS:
             items = progs_by_ch[ch]
+            if not items and ch == 'tvOne@SD':
+                continue
             f.write(f'## {ch} ({len(items)} programmes)\n\n')
             f.write('| Start (UTC) | Stop (UTC) | Title | Sub-title / Description |\n')
             f.write('|---|---|---|---|\n')
