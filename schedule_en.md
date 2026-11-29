@@ -1,4 +1,4 @@
-# Translated & Merged EPG Schedule (35 Channels)
+# Translated & Merged EPG Schedule (38 Channels)
 
 ## Arena PREMIUM 1.rs (0 programmes)
 
@@ -67,7 +67,7 @@
 | 2026-11-28 23:00 UTC | 2026-11-28 23:30 UTC | Norway - Netherlands (Summary) | Norway - Netherlands |
 | 2026-11-28 23:30 UTC | 2026-11-29 00:00 UTC | Finals Weekend: Wales - Japan (Recap) | Finals Weekend: Wales - Japan |
 | 2026-11-29 00:00 UTC | 2026-11-29 00:30 UTC | Finals Weekend: England - New Zealand (Recap) | Finals Weekend: England - New Zealand |
-| 2026-11-29 00:30 UTC | 2026-11-29 02:25 UTC | Halve Finale: Groot-Brittannië - Spanje |  |
+| 2026-11-29 00:30 UTC | 2026-11-29 02:25 UTC | Semi-Final: Great Britain - Spain |  |
 | 2026-11-29 02:25 UTC | 2026-11-29 04:10 UTC | Real Madrid - Deportivo Alaves |  |
 | 2026-11-29 04:10 UTC | 2026-11-29 04:15 UTC | Internazionale - Genoa |  |
 | 2026-11-29 04:15 UTC | 2026-11-29 06:00 UTC | Internazionale - Genoa |  |
@@ -77,69 +77,69 @@
 | 2026-11-29 07:10 UTC | 2026-11-29 07:40 UTC | Round Up |  |
 | 2026-11-29 07:40 UTC | 2026-11-29 08:05 UTC | Moto2And3 GP of Valencia: Qualifications (Summary) | Moto2And3 GP of Valencia: Qualifications |
 | 2026-11-29 08:05 UTC | 2026-11-29 08:35 UTC | Valencia GP: Sprint Race (Summary) | GP of Valencia: Sprint Race |
-| 2026-11-29 08:35 UTC | 2026-11-29 09:00 UTC | MotoGP | GP van Valencia: Warm Up |
+| 2026-11-29 08:35 UTC | 2026-11-29 09:00 UTC | MotoGP | GP of Valencia: Warm Up |
 | 2026-11-29 09:00 UTC | 2026-11-29 09:30 UTC | Finals Weekend: England - New Zealand (Recap) | Finals Weekend: England - New Zealand |
 | 2026-11-29 09:30 UTC | 2026-11-29 09:45 UTC | Inside the Aprilia box |  |
-| 2026-11-29 09:45 UTC | 2026-11-29 10:50 UTC | Moto3 | GP van Valencia: Race |
-| 2026-11-29 10:50 UTC | 2026-11-29 12:15 UTC | Moto2 | GP van Valencia: Race |
-| 2026-11-29 12:15 UTC | 2026-11-29 14:25 UTC | MotoGP | GP van Valencia: Race |
-| 2026-11-29 14:25 UTC | 2026-11-29 15:15 UTC | Finals Weekend: Schotland - Argentinië |  |
-| 2026-11-29 15:15 UTC | 2026-11-29 15:25 UTC | Real Madrid - Deportivo Alavés (Samenvatting) | Real Madrid - Deportivo Alaves |
-| 2026-11-29 15:25 UTC | 2026-11-29 15:45 UTC | Internazionale - Genoa (Samenvatting) | Internazionale - Genoa |
-| 2026-11-29 15:45 UTC | 2026-11-29 16:00 UTC | Ziggo Sport Momenten | Top 14 Six Nations Tries |
+| 2026-11-29 09:45 UTC | 2026-11-29 10:50 UTC | Moto3 | GP of Valencia: Race |
+| 2026-11-29 10:50 UTC | 2026-11-29 12:15 UTC | Moto2 | GP of Valencia: Race |
+| 2026-11-29 12:15 UTC | 2026-11-29 14:25 UTC | MotoGP | GP of Valencia: Race |
+| 2026-11-29 14:25 UTC | 2026-11-29 15:15 UTC | Finals Weekend: Scotland - Argentina |  |
+| 2026-11-29 15:15 UTC | 2026-11-29 15:25 UTC | Real Madrid - Deportivo Alavés (Summary) | Real Madrid - Deportivo Alaves |
+| 2026-11-29 15:25 UTC | 2026-11-29 15:45 UTC | Internazionale - Genoa (Summary) | Internazionale - Genoa |
+| 2026-11-29 15:45 UTC | 2026-11-29 16:00 UTC | Ziggo Sport Moments | Top 14 Six Nations Tries |
 | 2026-11-29 16:00 UTC | 2026-11-29 16:40 UTC | Nations Championship Studio |  |
-| 2026-11-29 16:40 UTC | 2026-11-29 18:30 UTC | Finals Weekend: Frankrijk - Zuid-Afrika |  |
+| 2026-11-29 16:40 UTC | 2026-11-29 18:30 UTC | Finals Weekend: France - South Africa |  |
 | 2026-11-29 18:30 UTC | 2026-11-29 18:45 UTC | Nations Championship Studio |  |
-| 2026-11-29 18:45 UTC | 2026-11-29 19:15 UTC | GP van Valencia: Race (Samenvatting) | GP van Valencia: Race |
+| 2026-11-29 18:45 UTC | 2026-11-29 19:15 UTC | Valencia GP: Race (Summary) | GP of Valencia: Race |
 | 2026-11-29 19:15 UTC | 2026-11-29 20:05 UTC | Ziggo Sport Race Café: After the GP |  |
-| 2026-11-29 20:05 UTC | 2026-11-29 20:25 UTC | Real Madrid - Deportivo Alavés (Samenvatting) | Real Madrid - Deportivo Alaves |
+| 2026-11-29 20:05 UTC | 2026-11-29 20:25 UTC | Real Madrid - Deportivo Alavés (Summary) | Real Madrid - Deportivo Alaves |
 | 2026-11-29 20:25 UTC | 2026-11-29 22:30 UTC | FC Porto - Sporting CP |  |
 | 2026-11-29 22:30 UTC | 2026-11-29 23:20 UTC | Ziggo Sport Race Café: After the GP |  |
-| 2026-11-29 23:20 UTC | 2026-11-29 23:50 UTC | Finals Weekend: Frankrijk - Zuid-Afrika (Samenvatting) | Finals Weekend: Frankrijk - Zuid-Afrika |
+| 2026-11-29 23:20 UTC | 2026-11-29 23:50 UTC | Finals Weekend: France - South Africa (Recap) | Finals Weekend: France - South Africa |
 | 2026-11-29 23:50 UTC | 2026-11-30 00:30 UTC | Ziggo Sport Race Café: After the GP |  |
-| 2026-11-30 00:30 UTC | 2026-11-30 02:30 UTC | Finale: Tsjechië - n.n.b. |  |
+| 2026-11-30 00:30 UTC | 2026-11-30 02:30 UTC | Final: Czech Republic - n.a. |  |
 | 2026-11-30 02:30 UTC | 2026-11-30 04:15 UTC | Deportivo de A Coruña - FC Barcelona |  |
 | 2026-11-30 04:15 UTC | 2026-11-30 04:20 UTC | FC Porto - Sporting CP |  |
 | 2026-11-30 04:20 UTC | 2026-11-30 06:00 UTC | FC Porto - Sporting CP |  |
-| 2026-11-30 06:00 UTC | 2026-11-30 06:15 UTC | Real Madrid - Deportivo Alavés (Samenvatting) | Real Madrid - Deportivo Alaves |
-| 2026-11-30 06:15 UTC | 2026-11-30 06:30 UTC | Internazionale - Genoa (Samenvatting) | Internazionale - Genoa |
-| 2026-11-30 06:30 UTC | 2026-11-30 06:45 UTC | Real Sociedad - Sevilla FC (Samenvatting) | Real Sociedad - Sevilla FC |
-| 2026-11-30 06:45 UTC | 2026-11-30 07:00 UTC | FC Porto - Sporting CP (Samenvatting) | FC Porto - Sporting CP |
+| 2026-11-30 06:00 UTC | 2026-11-30 06:15 UTC | Real Madrid - Deportivo Alavés (Summary) | Real Madrid - Deportivo Alaves |
+| 2026-11-30 06:15 UTC | 2026-11-30 06:30 UTC | Internazionale - Genoa (Summary) | Internazionale - Genoa |
+| 2026-11-30 06:30 UTC | 2026-11-30 06:45 UTC | Real Sociedad - Sevilla FC (Summary) | Real Sociedad - Sevilla FC |
+| 2026-11-30 06:45 UTC | 2026-11-30 07:00 UTC | FC Porto - Sporting CP (Summary) | FC Porto - Sporting CP |
 | 2026-11-30 07:00 UTC | 2026-11-30 07:10 UTC | Levante UD - Racing Santander (Summary) | Levante UD - Racing Santander |
-| 2026-11-30 07:10 UTC | 2026-11-30 07:20 UTC | Elche - Atlético Madrid (Samenvatting) | Elche - Atlético Madrid |
-| 2026-11-30 07:20 UTC | 2026-11-30 07:30 UTC | Torino - Lazio (Samenvatting) | Torino - Lazio |
-| 2026-11-30 07:30 UTC | 2026-11-30 07:40 UTC | Sassuolo - Napoli (Samenvatting) | Sassuolo - Napoli |
-| 2026-11-30 07:40 UTC | 2026-11-30 07:50 UTC | Como - Juventus (Samenvatting) | Como - Juventus |
-| 2026-11-30 07:50 UTC | 2026-11-30 08:00 UTC | Deportivo de A Coruña - FC Barcelona (Samenvatting) | Deportivo de A Coruña - FC Barcelona |
+| 2026-11-30 07:10 UTC | 2026-11-30 07:20 UTC | Elche - Atlético Madrid (Summary) | Elche - Atlético Madrid |
+| 2026-11-30 07:20 UTC | 2026-11-30 07:30 UTC | Torino - Lazio (Summary) | Torino - Lazio |
+| 2026-11-30 07:30 UTC | 2026-11-30 07:40 UTC | Sassuolo - Napoli (Summary) | Sassuolo - Napoli |
+| 2026-11-30 07:40 UTC | 2026-11-30 07:50 UTC | Como - Juventus (Summary) | Como - Juventus |
+| 2026-11-30 07:50 UTC | 2026-11-30 08:00 UTC | Deportivo de A Coruña - FC Barcelona (Summary) | Deportivo de A Coruña - FC Barcelona |
 | 2026-11-30 08:00 UTC | 2026-11-30 08:50 UTC | Ziggo Sport Race Café: After the GP |  |
-| 2026-11-30 08:50 UTC | 2026-11-30 09:20 UTC | GP van Valencia: Race (Samenvatting) | GP van Valencia: Race |
-| 2026-11-30 09:20 UTC | 2026-11-30 09:50 UTC | GP van Valencia: Race (Samenvatting) | GP van Valencia: Race |
-| 2026-11-30 09:50 UTC | 2026-11-30 10:20 UTC | GP van Valencia: Race (Samenvatting) | GP van Valencia: Race |
+| 2026-11-30 08:50 UTC | 2026-11-30 09:20 UTC | Valencia GP: Race (Summary) | GP of Valencia: Race |
+| 2026-11-30 09:20 UTC | 2026-11-30 09:50 UTC | Valencia GP: Race (Summary) | GP of Valencia: Race |
+| 2026-11-30 09:50 UTC | 2026-11-30 10:20 UTC | Valencia GP: Race (Summary) | GP of Valencia: Race |
 | 2026-11-30 10:20 UTC | 2026-11-30 10:50 UTC | Norway - Netherlands (Summary) | Norway - Netherlands |
-| 2026-11-30 10:50 UTC | 2026-11-30 11:15 UTC | Finals Weekend: Schotland - Argentinië (Samenvatting) | Finals Weekend: Schotland - Argentinië |
-| 2026-11-30 11:15 UTC | 2026-11-30 11:45 UTC | Finals Weekend: Frankrijk - Zuid-Afrika (Samenvatting) | Finals Weekend: Frankrijk - Zuid-Afrika |
+| 2026-11-30 10:50 UTC | 2026-11-30 11:15 UTC | Finals Weekend: Scotland - Argentina (Recap) | Finals Weekend: Scotland - Argentina |
+| 2026-11-30 11:15 UTC | 2026-11-30 11:45 UTC | Finals Weekend: France - South Africa (Recap) | Finals Weekend: France - South Africa |
 | 2026-11-30 11:45 UTC | 2026-11-30 12:35 UTC | Ziggo Sport Race Café: After the GP |  |
-| 2026-11-30 12:35 UTC | 2026-11-30 12:50 UTC | Real Madrid - Deportivo Alavés (Samenvatting) | Real Madrid - Deportivo Alaves |
-| 2026-11-30 12:50 UTC | 2026-11-30 13:05 UTC | Internazionale - Genoa (Samenvatting) | Internazionale - Genoa |
-| 2026-11-30 13:05 UTC | 2026-11-30 13:20 UTC | Real Sociedad - Sevilla FC (Samenvatting) | Real Sociedad - Sevilla FC |
-| 2026-11-30 13:20 UTC | 2026-11-30 13:35 UTC | FC Porto - Sporting CP (Samenvatting) | FC Porto - Sporting CP |
+| 2026-11-30 12:35 UTC | 2026-11-30 12:50 UTC | Real Madrid - Deportivo Alavés (Summary) | Real Madrid - Deportivo Alaves |
+| 2026-11-30 12:50 UTC | 2026-11-30 13:05 UTC | Internazionale - Genoa (Summary) | Internazionale - Genoa |
+| 2026-11-30 13:05 UTC | 2026-11-30 13:20 UTC | Real Sociedad - Sevilla FC (Summary) | Real Sociedad - Sevilla FC |
+| 2026-11-30 13:20 UTC | 2026-11-30 13:35 UTC | FC Porto - Sporting CP (Summary) | FC Porto - Sporting CP |
 | 2026-11-30 13:35 UTC | 2026-11-30 13:45 UTC | Levante UD - Racing Santander (Summary) | Levante UD - Racing Santander |
-| 2026-11-30 13:45 UTC | 2026-11-30 13:55 UTC | Elche - Atlético Madrid (Samenvatting) | Elche - Atlético Madrid |
-| 2026-11-30 13:55 UTC | 2026-11-30 14:05 UTC | Torino - Lazio (Samenvatting) | Torino - Lazio |
-| 2026-11-30 14:05 UTC | 2026-11-30 14:15 UTC | Sassuolo - Napoli (Samenvatting) | Sassuolo - Napoli |
-| 2026-11-30 14:15 UTC | 2026-11-30 14:23 UTC | Como - Juventus (Samenvatting) | Como - Juventus |
+| 2026-11-30 13:45 UTC | 2026-11-30 13:55 UTC | Elche - Atlético Madrid (Summary) | Elche - Atlético Madrid |
+| 2026-11-30 13:55 UTC | 2026-11-30 14:05 UTC | Torino - Lazio (Summary) | Torino - Lazio |
+| 2026-11-30 14:05 UTC | 2026-11-30 14:15 UTC | Sassuolo - Napoli (Summary) | Sassuolo - Napoli |
+| 2026-11-30 14:15 UTC | 2026-11-30 14:23 UTC | Como - Juventus (Summary) | Como - Juventus |
 | 2026-11-30 14:23 UTC | 2026-11-30 14:25 UTC | Ziggo Sports Top 14 | UEFA |
-| 2026-11-30 14:25 UTC | 2026-11-30 14:35 UTC | Deportivo de A Coruña - FC Barcelona (Samenvatting) | Deportivo de A Coruña - FC Barcelona |
+| 2026-11-30 14:25 UTC | 2026-11-30 14:35 UTC | Deportivo de A Coruña - FC Barcelona (Summary) | Deportivo de A Coruña - FC Barcelona |
 | 2026-11-30 14:35 UTC | 2026-11-30 15:05 UTC | UEFA Nations League Review |  |
-| 2026-11-30 15:05 UTC | 2026-11-30 15:35 UTC | GP van Valencia: Race (Samenvatting) | GP van Valencia: Race |
+| 2026-11-30 15:05 UTC | 2026-11-30 15:35 UTC | Valencia GP: Race (Summary) | GP of Valencia: Race |
 | 2026-11-30 15:35 UTC | 2026-11-30 16:25 UTC | Ziggo Sport Race Café: After the GP |  |
-| 2026-11-30 16:25 UTC | 2026-11-30 17:25 UTC | Nations Championship Hoogtepunten |  |
+| 2026-11-30 16:25 UTC | 2026-11-30 17:25 UTC | Nations Championship Highlights |  |
 | 2026-11-30 17:25 UTC | 2026-11-30 19:30 UTC | Lecce - Atalanta |  |
 | 2026-11-30 19:30 UTC | 2026-11-30 21:00 UTC | Rondo |  |
 | 2026-11-30 21:00 UTC | 2026-11-30 22:00 UTC | Ziggo Sport Race Café De Stamtafel |  |
 | 2026-11-30 22:00 UTC | 2026-11-30 23:30 UTC | Rondo |  |
 | 2026-11-30 23:30 UTC | 2026-12-01 00:30 UTC | Ziggo Sport Race Café De Stamtafel |  |
-| 2026-12-01 00:30 UTC | 2026-12-01 02:30 UTC | Finale: Tsjechië - n.n.b. |  |
+| 2026-12-01 00:30 UTC | 2026-12-01 02:30 UTC | Final: Czech Republic - n.a. |  |
 | 2026-12-01 02:30 UTC | 2026-12-01 04:15 UTC | Deportivo de A Coruña - FC Barcelona |  |
 | 2026-12-01 04:15 UTC | 2026-12-01 06:00 UTC | Como - Juventus |  |
 | 2026-12-01 06:00 UTC | 2026-12-01 07:00 UTC | Ziggo Sports Goals |  |
@@ -168,16 +168,16 @@
 | 2026-11-28 13:55 UTC | 2026-11-28 16:05 UTC | Frosinone - Parma |  |
 | 2026-11-28 16:05 UTC | 2026-11-28 16:55 UTC | Troy Parrott: Icon in Ireland, Forged in Alkmaar |  |
 | 2026-11-28 16:55 UTC | 2026-11-28 19:05 UTC | Torino - Lazio |  |
-| 2026-11-28 19:05 UTC | 2026-11-28 19:15 UTC | Ajax - FC Thun (Samenvatting) | Ajax - FC Thun |
+| 2026-11-28 19:05 UTC | 2026-11-28 19:15 UTC | Ajax - FC Thun (Summary) | Ajax - FC Thun |
 | 2026-11-28 19:15 UTC | 2026-11-28 19:25 UTC | SC Freiburg - FC Twente (Summary) | SC Freiburg - FC Twente |
-| 2026-11-28 19:25 UTC | 2026-11-28 19:40 UTC | Sparta Prague - AZ (Summary) | Sparta Praag - AZ |
+| 2026-11-28 19:25 UTC | 2026-11-28 19:40 UTC | Sparta Prague - AZ (Summary) | Sparta Prague - AZ |
 | 2026-11-28 19:40 UTC | 2026-11-28 21:45 UTC | Internazionale - Genoa |  |
 | 2026-11-28 21:45 UTC | 2026-11-28 22:55 UTC | Xabi Alonso: The Architect |  |
 | 2026-11-28 22:55 UTC | 2026-11-29 00:40 UTC | Elche - Atlético Madrid |  |
 | 2026-11-29 00:40 UTC | 2026-11-29 02:20 UTC | Internazionale - Genoa |  |
 | 2026-11-29 02:20 UTC | 2026-11-29 04:05 UTC | Real Madrid - Deportivo Alaves |  |
 | 2026-11-29 04:05 UTC | 2026-11-29 05:50 UTC | Torino - Lazio |  |
-| 2026-11-29 05:50 UTC | 2026-11-29 06:00 UTC | Elche - Atlético Madrid (Samenvatting) | Elche - Atlético Madrid |
+| 2026-11-29 05:50 UTC | 2026-11-29 06:00 UTC | Elche - Atlético Madrid (Summary) | Elche - Atlético Madrid |
 | 2026-11-29 06:00 UTC | 2026-11-29 06:25 UTC | Round Up |  |
 | 2026-11-29 06:25 UTC | 2026-11-29 07:20 UTC | UEFA Champions League Highlights |  |
 | 2026-11-29 07:20 UTC | 2026-11-29 08:20 UTC | UEFA Champions League Highlights |  |
@@ -188,58 +188,58 @@
 | 2026-11-29 11:35 UTC | 2026-11-29 12:00 UTC | UEFA Champions League Magazine |  |
 | 2026-11-29 12:00 UTC | 2026-11-29 12:55 UTC | Wes And Raf | About the new Dutch era under Xavi |
 | 2026-11-29 12:55 UTC | 2026-11-29 14:55 UTC | Valencia CF - CA Osasuna |  |
-| 2026-11-29 14:55 UTC | 2026-11-29 15:10 UTC | Elche - Atlético Madrid (Samenvatting) | Elche - Atlético Madrid |
+| 2026-11-29 14:55 UTC | 2026-11-29 15:10 UTC | Elche - Atlético Madrid (Summary) | Elche - Atlético Madrid |
 | 2026-11-29 15:10 UTC | 2026-11-29 17:15 UTC | Deportivo de A Coruña - FC Barcelona |  |
-| 2026-11-29 17:15 UTC | 2026-11-29 17:25 UTC | Torino - Lazio (Samenvatting) | Torino - Lazio |
+| 2026-11-29 17:15 UTC | 2026-11-29 17:25 UTC | Torino - Lazio (Summary) | Torino - Lazio |
 | 2026-11-29 17:25 UTC | 2026-11-29 19:30 UTC | Celta de Vigo - Villarreal CF |  |
-| 2026-11-29 19:30 UTC | 2026-11-29 19:40 UTC | Real Madrid - Deportivo Alavés (Samenvatting) | Real Madrid - Deportivo Alaves |
-| 2026-11-29 19:40 UTC | 2026-11-29 19:55 UTC | Elche - Atlético Madrid (Samenvatting) | Elche - Atlético Madrid |
-| 2026-11-29 19:55 UTC | 2026-11-29 22:00 UTC | Real Sociedad - Sevilla |  |
+| 2026-11-29 19:30 UTC | 2026-11-29 19:40 UTC | Real Madrid - Deportivo Alavés (Summary) | Real Madrid - Deportivo Alaves |
+| 2026-11-29 19:40 UTC | 2026-11-29 19:55 UTC | Elche - Atlético Madrid (Summary) | Elche - Atlético Madrid |
+| 2026-11-29 19:55 UTC | 2026-11-29 22:00 UTC | Real Sociedad - Seville |  |
 | 2026-11-29 22:00 UTC | 2026-11-29 22:45 UTC | Wes And Raf | About the new Dutch era under Xavi |
 | 2026-11-29 22:45 UTC | 2026-11-30 00:30 UTC | Deportivo de A Coruña - FC Barcelona |  |
 | 2026-11-30 00:30 UTC | 2026-11-30 02:15 UTC | Como - Juventus |  |
 | 2026-11-30 02:15 UTC | 2026-11-30 03:55 UTC | FC Porto - Sporting CP |  |
-| 2026-11-30 03:55 UTC | 2026-11-30 05:40 UTC | Real Sociedad - Sevilla |  |
+| 2026-11-30 03:55 UTC | 2026-11-30 05:40 UTC | Real Sociedad - Seville |  |
 | 2026-11-30 05:40 UTC | 2026-11-30 05:45 UTC | KICK IT WITH | Interview: Kenneth Taylor |
 | 2026-11-30 05:45 UTC | 2026-11-30 06:00 UTC | KICK IT WITH | Interview: Kenneth Taylor |
-| 2026-11-30 06:00 UTC | 2026-11-30 06:10 UTC | Real Sociedad - Sevilla FC (Samenvatting) | Real Sociedad - Sevilla FC |
-| 2026-11-30 06:10 UTC | 2026-11-30 06:25 UTC | FC Porto - Sporting CP (Samenvatting) | FC Porto - Sporting CP |
-| 2026-11-30 06:25 UTC | 2026-11-30 06:30 UTC | Sassuolo - Napoli (Samenvatting) | Sassuolo - Napoli |
-| 2026-11-30 06:30 UTC | 2026-11-30 06:40 UTC | Como - Juventus (Samenvatting) | Como - Juventus |
-| 2026-11-30 06:40 UTC | 2026-11-30 06:50 UTC | Deportivo de A Coruña - FC Barcelona (Samenvatting) | Deportivo de A Coruña - FC Barcelona |
-| 2026-11-30 06:50 UTC | 2026-11-30 07:00 UTC | Real Madrid - Deportivo Alavés (Samenvatting) | Real Madrid - Deportivo Alaves |
-| 2026-11-30 07:00 UTC | 2026-11-30 07:15 UTC | Internazionale - Genoa (Samenvatting) | Internazionale - Genoa |
+| 2026-11-30 06:00 UTC | 2026-11-30 06:10 UTC | Real Sociedad - Sevilla FC (Summary) | Real Sociedad - Sevilla FC |
+| 2026-11-30 06:10 UTC | 2026-11-30 06:25 UTC | FC Porto - Sporting CP (Summary) | FC Porto - Sporting CP |
+| 2026-11-30 06:25 UTC | 2026-11-30 06:30 UTC | Sassuolo - Napoli (Summary) | Sassuolo - Napoli |
+| 2026-11-30 06:30 UTC | 2026-11-30 06:40 UTC | Como - Juventus (Summary) | Como - Juventus |
+| 2026-11-30 06:40 UTC | 2026-11-30 06:50 UTC | Deportivo de A Coruña - FC Barcelona (Summary) | Deportivo de A Coruña - FC Barcelona |
+| 2026-11-30 06:50 UTC | 2026-11-30 07:00 UTC | Real Madrid - Deportivo Alavés (Summary) | Real Madrid - Deportivo Alaves |
+| 2026-11-30 07:00 UTC | 2026-11-30 07:15 UTC | Internazionale - Genoa (Summary) | Internazionale - Genoa |
 | 2026-11-30 07:15 UTC | 2026-11-30 07:40 UTC | UEFA Champions League Magazine |  |
-| 2026-11-30 07:40 UTC | 2026-11-30 07:45 UTC | Elche - Atlético Madrid (Samenvatting) | Elche - Atlético Madrid |
-| 2026-11-30 07:45 UTC | 2026-11-30 07:55 UTC | Torino - Lazio (Samenvatting) | Torino - Lazio |
+| 2026-11-30 07:40 UTC | 2026-11-30 07:45 UTC | Elche - Atlético Madrid (Summary) | Elche - Atlético Madrid |
+| 2026-11-30 07:45 UTC | 2026-11-30 07:55 UTC | Torino - Lazio (Summary) | Torino - Lazio |
 | 2026-11-30 07:55 UTC | 2026-11-30 08:05 UTC | Levante UD - Racing Santander (Summary) | Levante UD - Racing Santander |
-| 2026-11-30 08:05 UTC | 2026-11-30 08:15 UTC | Real Sociedad - Sevilla FC (Samenvatting) | Real Sociedad - Sevilla FC |
-| 2026-11-30 08:15 UTC | 2026-11-30 08:30 UTC | FC Porto - Sporting CP (Samenvatting) | FC Porto - Sporting CP |
-| 2026-11-30 08:30 UTC | 2026-11-30 08:35 UTC | Sassuolo - Napoli (Samenvatting) | Sassuolo - Napoli |
-| 2026-11-30 08:35 UTC | 2026-11-30 08:45 UTC | Como - Juventus (Samenvatting) | Como - Juventus |
-| 2026-11-30 08:45 UTC | 2026-11-30 08:55 UTC | Deportivo de A Coruña - FC Barcelona (Samenvatting) | Deportivo de A Coruña - FC Barcelona |
-| 2026-11-30 08:55 UTC | 2026-11-30 09:05 UTC | Real Madrid - Deportivo Alavés (Samenvatting) | Real Madrid - Deportivo Alaves |
-| 2026-11-30 09:05 UTC | 2026-11-30 09:20 UTC | Internazionale - Genoa (Samenvatting) | Internazionale - Genoa |
+| 2026-11-30 08:05 UTC | 2026-11-30 08:15 UTC | Real Sociedad - Sevilla FC (Summary) | Real Sociedad - Sevilla FC |
+| 2026-11-30 08:15 UTC | 2026-11-30 08:30 UTC | FC Porto - Sporting CP (Summary) | FC Porto - Sporting CP |
+| 2026-11-30 08:30 UTC | 2026-11-30 08:35 UTC | Sassuolo - Napoli (Summary) | Sassuolo - Napoli |
+| 2026-11-30 08:35 UTC | 2026-11-30 08:45 UTC | Como - Juventus (Summary) | Como - Juventus |
+| 2026-11-30 08:45 UTC | 2026-11-30 08:55 UTC | Deportivo de A Coruña - FC Barcelona (Summary) | Deportivo de A Coruña - FC Barcelona |
+| 2026-11-30 08:55 UTC | 2026-11-30 09:05 UTC | Real Madrid - Deportivo Alavés (Summary) | Real Madrid - Deportivo Alaves |
+| 2026-11-30 09:05 UTC | 2026-11-30 09:20 UTC | Internazionale - Genoa (Summary) | Internazionale - Genoa |
 | 2026-11-30 09:20 UTC | 2026-11-30 11:05 UTC | Real Madrid - Deportivo Alaves |  |
 | 2026-11-30 11:05 UTC | 2026-11-30 11:30 UTC | UEFA Champions League Magazine |  |
-| 2026-11-30 11:30 UTC | 2026-11-30 11:40 UTC | Real Sociedad - Sevilla FC (Samenvatting) | Real Sociedad - Sevilla FC |
-| 2026-11-30 11:40 UTC | 2026-11-30 11:55 UTC | FC Porto - Sporting CP (Samenvatting) | FC Porto - Sporting CP |
-| 2026-11-30 11:55 UTC | 2026-11-30 12:00 UTC | Sassuolo - Napoli (Samenvatting) | Sassuolo - Napoli |
-| 2026-11-30 12:00 UTC | 2026-11-30 12:10 UTC | Como - Juventus (Samenvatting) | Como - Juventus |
-| 2026-11-30 12:10 UTC | 2026-11-30 12:20 UTC | Deportivo de A Coruña - FC Barcelona (Samenvatting) | Deportivo de A Coruña - FC Barcelona |
-| 2026-11-30 12:20 UTC | 2026-11-30 12:30 UTC | Real Madrid - Deportivo Alavés (Samenvatting) | Real Madrid - Deportivo Alaves |
-| 2026-11-30 12:30 UTC | 2026-11-30 12:45 UTC | Internazionale - Genoa (Samenvatting) | Internazionale - Genoa |
-| 2026-11-30 12:45 UTC | 2026-11-30 12:50 UTC | Elche - Atlético Madrid (Samenvatting) | Elche - Atlético Madrid |
-| 2026-11-30 12:50 UTC | 2026-11-30 13:00 UTC | Torino - Lazio (Samenvatting) | Torino - Lazio |
+| 2026-11-30 11:30 UTC | 2026-11-30 11:40 UTC | Real Sociedad - Sevilla FC (Summary) | Real Sociedad - Sevilla FC |
+| 2026-11-30 11:40 UTC | 2026-11-30 11:55 UTC | FC Porto - Sporting CP (Summary) | FC Porto - Sporting CP |
+| 2026-11-30 11:55 UTC | 2026-11-30 12:00 UTC | Sassuolo - Napoli (Summary) | Sassuolo - Napoli |
+| 2026-11-30 12:00 UTC | 2026-11-30 12:10 UTC | Como - Juventus (Summary) | Como - Juventus |
+| 2026-11-30 12:10 UTC | 2026-11-30 12:20 UTC | Deportivo de A Coruña - FC Barcelona (Summary) | Deportivo de A Coruña - FC Barcelona |
+| 2026-11-30 12:20 UTC | 2026-11-30 12:30 UTC | Real Madrid - Deportivo Alavés (Summary) | Real Madrid - Deportivo Alaves |
+| 2026-11-30 12:30 UTC | 2026-11-30 12:45 UTC | Internazionale - Genoa (Summary) | Internazionale - Genoa |
+| 2026-11-30 12:45 UTC | 2026-11-30 12:50 UTC | Elche - Atlético Madrid (Summary) | Elche - Atlético Madrid |
+| 2026-11-30 12:50 UTC | 2026-11-30 13:00 UTC | Torino - Lazio (Summary) | Torino - Lazio |
 | 2026-11-30 13:00 UTC | 2026-11-30 13:10 UTC | Levante UD - Racing Santander (Summary) | Levante UD - Racing Santander |
 | 2026-11-30 13:10 UTC | 2026-11-30 14:00 UTC | Between The Poles | Jari Litmanen |
 | 2026-11-30 14:00 UTC | 2026-11-30 14:25 UTC | UEFA Champions League Magazine |  |
-| 2026-11-30 14:25 UTC | 2026-11-30 14:40 UTC | Real Sociedad - Sevilla FC (Samenvatting) | Real Sociedad - Sevilla FC |
-| 2026-11-30 14:40 UTC | 2026-11-30 14:50 UTC | FC Porto - Sporting CP (Samenvatting) | FC Porto - Sporting CP |
-| 2026-11-30 14:50 UTC | 2026-11-30 15:00 UTC | Sassuolo - Napoli (Samenvatting) | Sassuolo - Napoli |
-| 2026-11-30 15:00 UTC | 2026-11-30 15:05 UTC | Como - Juventus (Samenvatting) | Como - Juventus |
-| 2026-11-30 15:05 UTC | 2026-11-30 15:15 UTC | Deportivo de A Coruña - FC Barcelona (Samenvatting) | Deportivo de A Coruña - FC Barcelona |
-| 2026-11-30 15:15 UTC | 2026-11-30 15:25 UTC | Real Madrid - Deportivo Alavés (Samenvatting) | Real Madrid - Deportivo Alaves |
+| 2026-11-30 14:25 UTC | 2026-11-30 14:40 UTC | Real Sociedad - Sevilla FC (Summary) | Real Sociedad - Sevilla FC |
+| 2026-11-30 14:40 UTC | 2026-11-30 14:50 UTC | FC Porto - Sporting CP (Summary) | FC Porto - Sporting CP |
+| 2026-11-30 14:50 UTC | 2026-11-30 15:00 UTC | Sassuolo - Napoli (Summary) | Sassuolo - Napoli |
+| 2026-11-30 15:00 UTC | 2026-11-30 15:05 UTC | Como - Juventus (Summary) | Como - Juventus |
+| 2026-11-30 15:05 UTC | 2026-11-30 15:15 UTC | Deportivo de A Coruña - FC Barcelona (Summary) | Deportivo de A Coruña - FC Barcelona |
+| 2026-11-30 15:15 UTC | 2026-11-30 15:25 UTC | Real Madrid - Deportivo Alavés (Summary) | Real Madrid - Deportivo Alaves |
 | 2026-11-30 15:25 UTC | 2026-11-30 16:25 UTC | The final match: Ronaldo vs Messi |  |
 | 2026-11-30 16:25 UTC | 2026-11-30 17:55 UTC | Between The Poles | Final Ajax 1995 |
 | 2026-11-30 17:55 UTC | 2026-11-30 18:55 UTC | Ziggo Sports Goals |  |
@@ -295,10 +295,10 @@
 | 2026-11-29 07:05 UTC | 2026-11-29 08:05 UTC | IMSA WeatherTech SportsCar Championship Highlights | Motul Petit Le Mans |
 | 2026-11-29 08:05 UTC | 2026-11-29 09:05 UTC | IndyCar Highlights | Annual review 2026 |
 | 2026-11-29 09:05 UTC | 2026-11-29 10:00 UTC | SailGP Highlights | Dubai |
-| 2026-11-29 10:00 UTC | 2026-11-29 11:30 UTC | SailGP | Abu Dhabi: Dag 2 |
+| 2026-11-29 10:00 UTC | 2026-11-29 11:30 UTC | SailGP | Abu Dhabi: Day 2 |
 | 2026-11-29 11:30 UTC | 2026-11-29 12:30 UTC | IndyCar Highlights | Annual review 2026 |
 | 2026-11-29 12:30 UTC | 2026-11-29 13:00 UTC | The Inside Line |  |
-| 2026-11-29 13:00 UTC | 2026-11-29 15:10 UTC | Finals Weekend: Schotland - Argentinië |  |
+| 2026-11-29 13:00 UTC | 2026-11-29 15:10 UTC | Finals Weekend: Scotland - Argentina |  |
 | 2026-11-29 15:10 UTC | 2026-11-29 16:10 UTC | NASCAR Cup Series Highlights | Championship Race |
 | 2026-11-29 16:10 UTC | 2026-11-29 17:15 UTC | Ziggo Sport Race Café |  |
 | 2026-11-29 17:15 UTC | 2026-11-29 18:25 UTC | Porsche Sprint Challenge | Valencia: Club Division Race 1 |
@@ -311,23 +311,23 @@
 | 2026-11-30 00:30 UTC | 2026-11-30 01:10 UTC | Ziggo Sport Race Café: After the GP |  |
 | 2026-11-30 01:10 UTC | 2026-11-30 02:50 UTC | The Magic of the TT - 100 years of TT |  |
 | 2026-11-30 02:50 UTC | 2026-11-30 03:35 UTC | Ziggo Sport Race Café: After the GP |  |
-| 2026-11-30 03:35 UTC | 2026-11-30 05:30 UTC | MotoGP | GP van Valencia: Race |
+| 2026-11-30 03:35 UTC | 2026-11-30 05:30 UTC | MotoGP | GP of Valencia: Race |
 | 2026-11-30 05:30 UTC | 2026-11-30 05:35 UTC | Jorge Martin: From Heaven to Hell |  |
 | 2026-11-30 05:35 UTC | 2026-11-30 06:00 UTC | Jorge Martin: From Heaven to Hell |  |
 | 2026-11-30 06:00 UTC | 2026-11-30 06:55 UTC | Ziggo Sport Race Café: After the GP |  |
-| 2026-11-30 06:55 UTC | 2026-11-30 08:55 UTC | MotoGP | GP van Valencia: Race |
+| 2026-11-30 06:55 UTC | 2026-11-30 08:55 UTC | MotoGP | GP of Valencia: Race |
 | 2026-11-30 08:55 UTC | 2026-11-30 09:55 UTC | IMSA WeatherTech SportsCar Championship Highlights | Motul Petit Le Mans |
 | 2026-11-30 09:55 UTC | 2026-11-30 10:50 UTC | Ziggo Sport Race Café: After the GP |  |
 | 2026-11-30 10:50 UTC | 2026-11-30 11:50 UTC | NASCAR Cup Series Highlights | Championship Race |
 | 2026-11-30 11:50 UTC | 2026-11-30 12:20 UTC | The Inside Line |  |
 | 2026-11-30 12:20 UTC | 2026-11-30 13:15 UTC | Ziggo Sport Race Café: After the GP |  |
 | 2026-11-30 13:15 UTC | 2026-11-30 14:10 UTC | Ferrari Challenge Highlights | Barcelona-Catalunya |
-| 2026-11-30 14:10 UTC | 2026-11-30 16:10 UTC | MotoGP | GP van Valencia: Race |
+| 2026-11-30 14:10 UTC | 2026-11-30 16:10 UTC | MotoGP | GP of Valencia: Race |
 | 2026-11-30 16:10 UTC | 2026-11-30 16:40 UTC | ALL IN | F1 Standards: Why Zak Brown is demanding more from Arrow McLaren at Long Beach |
 | 2026-11-30 16:40 UTC | 2026-11-30 17:25 UTC | Ziggo Sport Race Café: After the GP |  |
 | 2026-11-30 17:25 UTC | 2026-11-30 17:55 UTC | Grand Prix Insights |  |
 | 2026-11-30 17:55 UTC | 2026-11-30 18:55 UTC | NASCAR Cup Series Highlights | Championship Race |
-| 2026-11-30 18:55 UTC | 2026-11-30 19:40 UTC | Moto4 British Cup Hoogtepunten | Donington |
+| 2026-11-30 18:55 UTC | 2026-11-30 19:40 UTC | Moto4 British Cup Highlights | Donington |
 | 2026-11-30 19:40 UTC | 2026-11-30 21:45 UTC | Cagliari - AC Milan |  |
 | 2026-11-30 21:45 UTC | 2026-11-30 22:45 UTC | IMSA WeatherTech SportsCar Championship Highlights | Motul Petit Le Mans |
 | 2026-11-30 22:45 UTC | 2026-11-30 23:35 UTC | DTM Highlights | Season Review |
@@ -357,46 +357,46 @@
 | 2026-11-28 07:30 UTC | 2026-11-28 08:30 UTC | ATP Tennis Highlights | ABN AMRO Open |
 | 2026-11-28 08:30 UTC | 2026-11-28 10:30 UTC | Semi-final: Italy - Czech Republic |  |
 | 2026-11-28 10:30 UTC | 2026-11-28 11:00 UTC | ATP Tour: This Week |  |
-| 2026-11-28 11:00 UTC | 2026-11-28 18:05 UTC | Halve Finale: Groot-Brittannië - Spanje |  |
+| 2026-11-28 11:00 UTC | 2026-11-28 18:05 UTC | Semi-Final: Great Britain - Spain |  |
 | 2026-11-28 18:05 UTC | 2026-11-28 19:35 UTC | Tennis: Nitto ATP Finals 2026 | Final |
 | 2026-11-28 19:35 UTC | 2026-11-28 21:30 UTC | Play-off, Day 2: United States - Hungary |  |
-| 2026-11-28 21:30 UTC | 2026-11-28 23:30 UTC | Halve Finale: Groot-Brittannië - Spanje |  |
+| 2026-11-28 21:30 UTC | 2026-11-28 23:30 UTC | Semi-Final: Great Britain - Spain |  |
 | 2026-11-28 23:30 UTC | 2026-11-29 00:00 UTC | ATP Tour: This Week |  |
 | 2026-11-29 00:00 UTC | 2026-11-29 01:30 UTC | Tennis: Nitto ATP Finals 2026 | Final |
 | 2026-11-29 01:30 UTC | 2026-11-29 01:55 UTC | ATP Tour: This Week |  |
 | 2026-11-29 01:55 UTC | 2026-11-29 04:00 UTC | Play-off, Day 2: United States - Hungary |  |
-| 2026-11-29 04:00 UTC | 2026-11-29 06:00 UTC | Halve Finale: Groot-Brittannië - Spanje |  |
+| 2026-11-29 04:00 UTC | 2026-11-29 06:00 UTC | Semi-Final: Great Britain - Spain |  |
 | 2026-11-29 06:00 UTC | 2026-11-29 06:30 UTC | ATP Tour: This Week |  |
-| 2026-11-29 06:30 UTC | 2026-11-29 08:30 UTC | Halve Finale: Groot-Brittannië - Spanje |  |
+| 2026-11-29 06:30 UTC | 2026-11-29 08:30 UTC | Semi-Final: Great Britain - Spain |  |
 | 2026-11-29 08:30 UTC | 2026-11-29 09:30 UTC | ATP Tennis Highlights | ABN AMRO Open |
-| 2026-11-29 09:30 UTC | 2026-11-29 11:30 UTC | Halve Finale: Groot-Brittannië - Spanje |  |
+| 2026-11-29 09:30 UTC | 2026-11-29 11:30 UTC | Semi-Final: Great Britain - Spain |  |
 | 2026-11-29 11:30 UTC | 2026-11-29 12:00 UTC | ATP Tour: This Week |  |
-| 2026-11-29 12:00 UTC | 2026-11-29 14:00 UTC | Halve Finale: Groot-Brittannië - Spanje |  |
-| 2026-11-29 14:00 UTC | 2026-11-29 21:05 UTC | Finale: Tsjechië - n.n.b. |  |
+| 2026-11-29 12:00 UTC | 2026-11-29 14:00 UTC | Semi-Final: Great Britain - Spain |  |
+| 2026-11-29 14:00 UTC | 2026-11-29 21:05 UTC | Final: Czech Republic - n.a. |  |
 | 2026-11-29 21:05 UTC | 2026-11-29 22:35 UTC | Tennis: Nitto ATP Finals 2026 | Final |
 | 2026-11-29 22:35 UTC | 2026-11-29 23:05 UTC | ATP Tour: This Week |  |
-| 2026-11-29 23:05 UTC | 2026-11-30 01:05 UTC | Finale: Tsjechië - n.n.b. |  |
+| 2026-11-29 23:05 UTC | 2026-11-30 01:05 UTC | Final: Czech Republic - n.a. |  |
 | 2026-11-30 01:05 UTC | 2026-11-30 02:00 UTC | ATP Tennis Highlights | Nitto ATP Finals |
 | 2026-11-30 02:00 UTC | 2026-11-30 03:30 UTC | Tennis: Rolex Paris Masters 2026 | Final, Men |
-| 2026-11-30 03:30 UTC | 2026-11-30 05:30 UTC | Finale: Tsjechië - n.n.b. |  |
+| 2026-11-30 03:30 UTC | 2026-11-30 05:30 UTC | Final: Czech Republic - n.a. |  |
 | 2026-11-30 05:30 UTC | 2026-11-30 06:00 UTC | ATP Tour: This Week |  |
 | 2026-11-30 06:00 UTC | 2026-11-30 07:30 UTC | Tennis: Nitto ATP Finals 2026 | Final |
 | 2026-11-30 07:30 UTC | 2026-11-30 08:00 UTC | ATP Tour: This Week |  |
-| 2026-11-30 08:00 UTC | 2026-11-30 10:00 UTC | Finale: Tsjechië - n.n.b. |  |
+| 2026-11-30 08:00 UTC | 2026-11-30 10:00 UTC | Final: Czech Republic - n.a. |  |
 | 2026-11-30 10:00 UTC | 2026-11-30 11:00 UTC | ATP Tennis Highlights | Nitto ATP Finals |
 | 2026-11-30 11:00 UTC | 2026-11-30 12:30 UTC | Tennis: Rolex Paris Masters 2026 | Final, Men |
-| 2026-11-30 12:30 UTC | 2026-11-30 14:30 UTC | Finale: Tsjechië - n.n.b. |  |
+| 2026-11-30 12:30 UTC | 2026-11-30 14:30 UTC | Final: Czech Republic - n.a. |  |
 | 2026-11-30 14:30 UTC | 2026-11-30 15:00 UTC | ATP Tour: This Week |  |
 | 2026-11-30 15:00 UTC | 2026-11-30 16:30 UTC | Tennis: Nitto ATP Finals 2026 | Final |
 | 2026-11-30 16:30 UTC | 2026-11-30 17:00 UTC | ATP Tour: This Week |  |
-| 2026-11-30 17:00 UTC | 2026-11-30 19:00 UTC | Finale: Tsjechië - n.n.b. |  |
+| 2026-11-30 17:00 UTC | 2026-11-30 19:00 UTC | Final: Czech Republic - n.a. |  |
 | 2026-11-30 19:00 UTC | 2026-11-30 20:00 UTC | ATP Tennis Highlights | Nitto ATP Finals |
 | 2026-11-30 20:00 UTC | 2026-11-30 21:30 UTC | Tennis: Rolex Paris Masters 2026 | Final, Men |
-| 2026-11-30 21:30 UTC | 2026-11-30 23:30 UTC | Finale: Tsjechië - n.n.b. |  |
+| 2026-11-30 21:30 UTC | 2026-11-30 23:30 UTC | Final: Czech Republic - n.a. |  |
 | 2026-11-30 23:30 UTC | 2026-12-01 00:00 UTC | ATP Tour: This Week |  |
 | 2026-12-01 00:00 UTC | 2026-12-01 01:00 UTC | ATP Tennis Highlights | Nitto ATP Finals |
 | 2026-12-01 01:00 UTC | 2026-12-01 02:30 UTC | Tennis: Rolex Paris Masters 2026 | Final, Men |
-| 2026-12-01 02:30 UTC | 2026-12-01 04:30 UTC | Finale: Tsjechië - n.n.b. |  |
+| 2026-12-01 02:30 UTC | 2026-12-01 04:30 UTC | Final: Czech Republic - n.a. |  |
 | 2026-12-01 04:30 UTC | 2026-12-01 06:00 UTC | Tennis: Nitto ATP Finals 2026 | Final |
 | 2026-12-01 06:00 UTC | 2026-12-01 07:30 UTC | Tennis: EFG Swiss Open Gstaad 2026 | Final, Men |
 | 2026-12-01 07:30 UTC | 2026-12-01 09:00 UTC | Tennis: ABN AMRO Open 2026 | Final, Men |
@@ -621,7 +621,7 @@
 | 2026-11-29 09:00 UTC | 2026-11-29 09:30 UTC | On The Bubble: Fighting for their Future |  |
 | 2026-11-29 09:30 UTC | 2026-11-29 11:00 UTC | LPGA Tour Highlights | CME Group Tour Championship |
 | 2026-11-29 11:00 UTC | 2026-11-29 13:00 UTC | LPGA European Tour | Andalucia Costa del Sol Open de España: Day 3 |
-| 2026-11-29 13:00 UTC | 2026-11-29 16:00 UTC | LPGA European Tour | Andalucia Costa del Sol Open de España: Dag 4 |
+| 2026-11-29 13:00 UTC | 2026-11-29 16:00 UTC | LPGA European Tour | Andalucia Costa del Sol Open de España: Day 4 |
 | 2026-11-29 16:00 UTC | 2026-11-29 17:00 UTC | Presidents Cup 2026 Official Film |  |
 | 2026-11-29 17:00 UTC | 2026-11-29 18:00 UTC | PGA Tour Highlights | The RSM Classic |
 | 2026-11-29 18:00 UTC | 2026-11-29 20:00 UTC | Boston Common Golf - New York Golf Club |  |
@@ -630,21 +630,21 @@
 | 2026-11-29 22:30 UTC | 2026-11-29 23:00 UTC | On The Bubble: Fighting for their Future |  |
 | 2026-11-29 23:00 UTC | 2026-11-30 02:00 UTC | PGA European Tour | BMW Australian PGA Championship: Day 4 |
 | 2026-11-30 02:00 UTC | 2026-11-30 04:00 UTC | Boston Common Golf - New York Golf Club |  |
-| 2026-11-30 04:00 UTC | 2026-11-30 06:00 UTC | LPGA European Tour | Andalucia Costa del Sol Open de España: Dag 4 |
+| 2026-11-30 04:00 UTC | 2026-11-30 06:00 UTC | LPGA European Tour | Andalucia Costa del Sol Open de España: Day 4 |
 | 2026-11-30 06:00 UTC | 2026-11-30 09:00 UTC | PGA European Tour | BMW Australian PGA Championship: Day 4 |
-| 2026-11-30 09:00 UTC | 2026-11-30 11:00 UTC | LPGA European Tour | Andalucia Costa del Sol Open de España: Dag 4 |
+| 2026-11-30 09:00 UTC | 2026-11-30 11:00 UTC | LPGA European Tour | Andalucia Costa del Sol Open de España: Day 4 |
 | 2026-11-30 11:00 UTC | 2026-11-30 13:00 UTC | Boston Common Golf - New York Golf Club |  |
 | 2026-11-30 13:00 UTC | 2026-11-30 15:00 UTC | Motor City Golf Club - Atlanta Drive GC |  |
-| 2026-11-30 15:00 UTC | 2026-11-30 17:00 UTC | BMW Australian PGA Championship: Dag 4 (Samenvatting) | BMW Australian PGA Championship: Day 4 |
+| 2026-11-30 15:00 UTC | 2026-11-30 17:00 UTC | BMW Australian PGA Championship: Day 4 (Recap) | BMW Australian PGA Championship: Day 4 |
 | 2026-11-30 17:00 UTC | 2026-11-30 19:00 UTC | Boston Common Golf - New York Golf Club |  |
 | 2026-11-30 19:00 UTC | 2026-11-30 21:00 UTC | Motor City Golf Club - Atlanta Drive GC |  |
 | 2026-11-30 21:00 UTC | 2026-11-30 22:00 UTC | EPGA Legends Tour Highlights | Champions UK European Senior Masters |
 | 2026-11-30 22:00 UTC | 2026-11-30 22:30 UTC | On The Bubble: Fighting for their Future |  |
 | 2026-11-30 22:30 UTC | 2026-12-01 01:30 UTC | PGA European Tour | BMW Australian PGA Championship: Day 4 |
-| 2026-12-01 01:30 UTC | 2026-12-01 03:25 UTC | LPGA European Tour | Andalucia Costa del Sol Open de España: Dag 4 |
+| 2026-12-01 01:30 UTC | 2026-12-01 03:25 UTC | LPGA European Tour | Andalucia Costa del Sol Open de España: Day 4 |
 | 2026-12-01 03:25 UTC | 2026-12-01 05:25 UTC | Boston Common Golf - New York Golf Club |  |
 | 2026-12-01 05:25 UTC | 2026-12-01 06:00 UTC | On The Bubble: Fighting for their Future |  |
-| 2026-12-01 06:00 UTC | 2026-12-01 08:00 UTC | LPGA European Tour | Andalucia Costa del Sol Open de España: Dag 4 |
+| 2026-12-01 06:00 UTC | 2026-12-01 08:00 UTC | LPGA European Tour | Andalucia Costa del Sol Open de España: Day 4 |
 | 2026-12-01 08:00 UTC | 2026-12-01 10:00 UTC | Motor City Golf Club - Atlanta Drive GC |  |
 
 ## Arenasport1.hr (55 programmes)
@@ -674,37 +674,37 @@
 | 2026-11-29 06:30 UTC | 2026-11-29 07:00 UTC | RED BULL: BTS WITH A LEGEND, documentary film |  |
 | 2026-11-29 07:00 UTC | 2026-11-29 08:30 UTC | ABA LIGA: CRVENA ZVEZDA - CIBONA, basketball |  |
 | 2026-11-29 08:30 UTC | 2026-11-29 10:00 UTC | EUROPEAN LEAGUE M: ST. RAPHAEL - NEXE, handball |  |
-| 2026-11-29 10:00 UTC | 2026-11-29 12:00 UTC | FRANCUSKA LIGA: PSG - LORIENT, nogomet |  |
-| 2026-11-29 12:00 UTC | 2026-11-29 14:05 UTC | UŽIVO: PREMIER LEAGUE: EVERTON - LIVERPOOL, nogomet |  |
-| 2026-11-29 14:05 UTC | 2026-11-29 16:00 UTC | UŽIVO: PREMIER LEAGUE: CRYSTAL PALACE - HULL, nogomet |  |
+| 2026-11-29 10:00 UTC | 2026-11-29 12:00 UTC | FRENCH LEAGUE: PSG - LORIENT, football |  |
+| 2026-11-29 12:00 UTC | 2026-11-29 14:05 UTC | LIVE: PREMIER LEAGUE: EVERTON - LIVERPOOL, football |  |
+| 2026-11-29 14:05 UTC | 2026-11-29 16:00 UTC | LIVE: PREMIER LEAGUE: CRYSTAL PALACE - HULL, football |  |
 | 2026-11-29 16:00 UTC | 2026-11-29 16:30 UTC | Red Bull: The Clip Show |  |
-| 2026-11-29 16:30 UTC | 2026-11-29 18:30 UTC | UŽIVO: PREMIER LEAGUE: ARSENAL - MANCHESTER CITY, nogomet |  |
-| 2026-11-29 18:30 UTC | 2026-11-29 19:00 UTC | Zviždaljka |  |
+| 2026-11-29 16:30 UTC | 2026-11-29 18:30 UTC | LIVE: PREMIER LEAGUE: ARSENAL - MANCHESTER CITY, football |  |
+| 2026-11-29 18:30 UTC | 2026-11-29 19:00 UTC | A whistle |  |
 | 2026-11-29 19:00 UTC | 2026-11-29 19:45 UTC | CHAMPIONS LEAGUE MAGAZINE, show |  |
-| 2026-11-29 19:45 UTC | 2026-11-29 22:00 UTC | UŽIVO: TALIJANSKA LIGA: COMO - JUVENTUS, nogomet |  |
-| 2026-11-29 22:00 UTC | 2026-11-30 00:00 UTC | UŽIVO: NHL: BOSTON - VANCOUVER, hokej na ledu |  |
+| 2026-11-29 19:45 UTC | 2026-11-29 22:00 UTC | LIVE: ITALIAN LEAGUE: COMO - JUVENTUS, football |  |
+| 2026-11-29 22:00 UTC | 2026-11-30 00:00 UTC | LIVE: NHL: BOSTON - VANCOUVER, ice hockey |  |
 | 2026-11-30 00:00 UTC | 2026-11-30 01:20 UTC | CHAMPIONS LEAGUE: SUMMARY, football |  |
-| 2026-11-30 01:20 UTC | 2026-11-30 04:00 UTC | UŽIVO: NFL: CLEVELAND - LAS VEGAS, američki nogomet |  |
-| 2026-11-30 04:00 UTC | 2026-11-30 06:00 UTC | LIGA PRVAKA: BODO GLIMT - LASK, nogomet |  |
-| 2026-11-30 06:00 UTC | 2026-11-30 06:30 UTC | Zviždaljka |  |
-| 2026-11-30 06:30 UTC | 2026-11-30 07:00 UTC | RED BULL: SKATE TALES, dokumentarni film, reality show |  |
+| 2026-11-30 01:20 UTC | 2026-11-30 04:00 UTC | LIVE: NFL: CLEVELAND - LAS VEGAS, American football |  |
+| 2026-11-30 04:00 UTC | 2026-11-30 06:00 UTC | CHAMPIONS LEAGUE: BODO GLIMT - LASK, football |  |
+| 2026-11-30 06:00 UTC | 2026-11-30 06:30 UTC | A whistle |  |
+| 2026-11-30 06:30 UTC | 2026-11-30 07:00 UTC | RED BULL: SKATE TALES, documentary, reality show |  |
 | 2026-11-30 07:00 UTC | 2026-11-30 08:30 UTC | ABA LEAGUE: PARTIZAN - DUBAI, basketball |  |
 | 2026-11-30 08:30 UTC | 2026-11-30 10:00 UTC | CHAMPIONS LEAGUE M: MAGDEBURG - SPORTING, handball |  |
-| 2026-11-30 10:00 UTC | 2026-11-30 12:00 UTC | FRANCUSKA LIGA: LYON - MONACO, nogomet |  |
-| 2026-11-30 12:00 UTC | 2026-11-30 14:00 UTC | PREMIER LEAGUE: ARSENAL - MANCHESTER CITY, nogomet |  |
-| 2026-11-30 14:00 UTC | 2026-11-30 16:00 UTC | TALIJANSKA LIGA: COMO - JUVENTUS, nogomet |  |
+| 2026-11-30 10:00 UTC | 2026-11-30 12:00 UTC | FRENCH LEAGUE: LYON - MONACO, football |  |
+| 2026-11-30 12:00 UTC | 2026-11-30 14:00 UTC | PREMIER LEAGUE: ARSENAL - MANCHESTER CITY, football |  |
+| 2026-11-30 14:00 UTC | 2026-11-30 16:00 UTC | ITALIAN LEAGUE: COMO - JUVENTUS, football |  |
 | 2026-11-30 16:00 UTC | 2026-11-30 16:30 UTC | FRENCH LEAGUE: CIRCUIT OVERVIEW |  |
 | 2026-11-30 16:30 UTC | 2026-11-30 17:00 UTC | PL STORIES, show |  |
 | 2026-11-30 17:00 UTC | 2026-11-30 18:00 UTC | ARENA SPECIAL, show, series |  |
 | 2026-11-30 18:00 UTC | 2026-11-30 19:00 UTC | ITALIAN LEAGUE: ROUND REVIEW, studio |  |
-| 2026-11-30 19:00 UTC | 2026-11-30 21:00 UTC | UŽIVO: KVALIFIKACIJE ZA SP: HRVATSKA - NIZOZEMSKA, košarka |  |
+| 2026-11-30 19:00 UTC | 2026-11-30 21:00 UTC | LIVE: QUALIFICATIONS FOR WC: CROATIA - NETHERLANDS, basketball |  |
 | 2026-11-30 21:00 UTC | 2026-11-30 22:00 UTC | PREMIER LEAGUE: ROUND REVIEW, studio |  |
-| 2026-11-30 22:00 UTC | 2026-12-01 00:00 UTC | NHL: NASHVILLE - OTTAWA, hokej na ledu |  |
+| 2026-11-30 22:00 UTC | 2026-12-01 00:00 UTC | NHL: NASHVILLE - OTTAWA, ice hockey |  |
 | 2026-12-01 00:00 UTC | 2026-12-01 01:15 UTC | CHAMPIONS LEAGUE: SUMMARY, football |  |
-| 2026-12-01 01:15 UTC | 2026-12-01 04:00 UTC | UŽIVO: NFL: TAMPA BAY - CAROLINA, američki nogomet |  |
-| 2026-12-01 04:00 UTC | 2026-12-01 06:00 UTC | LIGA PRVAKA: GALATASARAY - ASTON VILLA, nogomet |  |
+| 2026-12-01 01:15 UTC | 2026-12-01 04:00 UTC | LIVE: NFL: TAMPA BAY - CAROLINA, American football |  |
+| 2026-12-01 04:00 UTC | 2026-12-01 06:00 UTC | CHAMPIONS LEAGUE: GALATASARAY - ASTON VILLA, football |  |
 | 2026-12-01 06:00 UTC | 2026-12-01 06:30 UTC | ARENA SPECIAL, show, series |  |
-| 2026-12-01 06:30 UTC | 2026-12-01 07:00 UTC | RED BULL: SKATE TALES, dokumentarni film, reality show |  |
+| 2026-12-01 06:30 UTC | 2026-12-01 07:00 UTC | RED BULL: SKATE TALES, documentary, reality show |  |
 | 2026-12-01 07:00 UTC | 2026-12-01 08:30 UTC | ABA LIGA: CLUJ - ZADAR, basketball |  |
 
 ## Arena3Premium.ba (52 programmes)
@@ -722,7 +722,7 @@
 | 2026-11-28 16:00 UTC | 2026-11-28 16:15 UTC | LaLiga Talking Football | Interesting conversations with current and former participants of the highest Spanish football league. They talk about their experiences, opinion and unforgettable time spent in the game. |
 | 2026-11-28 16:15 UTC | 2026-11-28 18:15 UTC | Football - Spanish League: Málaga - Athletic Club | Primera or popularly La Liga is the first Spanish football league. With as many as 22 European Championship titles won, the Spanish Premier League has been considered the best European football league for years. Founded in 1929, Primera has 20 teams that try to collect the most points in the 38 rounds of the season. Real Madrid managed to do that the most times, while the second most successful team is Barcelona. In addition to the top teams, the Spanish league is also characterized by the extremely technical mentality of the game of most clubs with the aim of outplaying the opponent. |
 | 2026-11-28 18:15 UTC | 2026-11-28 18:30 UTC | LaLiga Talking Football | Interesting conversations with current and former participants of the highest Spanish football league. They talk about their experiences, opinion and unforgettable time spent in the game. |
-| 2026-11-28 18:30 UTC | 2026-11-28 20:30 UTC | Football - Spanish league: Elche - Atlético Madrid | Primera or popularly La Liga is the first Spanish football league. With as many as 22 European Championship titles won, the Spanish Premier League has been considered the best European football league for years. Founded in 1929, Primera has 20 teams that try to collect the most points in the 38 rounds of the season. Real Madrid managed to do that the most times, while the second most successful team is Barcelona. In addition to the top teams, the Spanish league is also characterized by the extremely technical mentality of the game of most clubs with the aim of outplaying the opponent. |
+| 2026-11-28 18:30 UTC | 2026-11-28 20:30 UTC | Football - Spanish League: Elche - Atlético Madrid | Primera or popularly La Liga is the first Spanish football league. With as many as 22 European Championship titles won, the Spanish Premier League has been considered the best European football league for years. Founded in 1929, Primera has 20 teams that try to collect the most points in the 38 rounds of the season. Real Madrid managed to do that the most times, while the second most successful team is Barcelona. In addition to the top teams, the Spanish league is also characterized by the extremely technical mentality of the game of most clubs with the aim of outplaying the opponent. |
 | 2026-11-28 20:30 UTC | 2026-11-28 21:00 UTC | LaLiga Talking Football | Interesting conversations with current and former participants of the highest Spanish football league. They talk about their experiences, opinion and unforgettable time spent in the game. |
 | 2026-11-28 21:00 UTC | 2026-11-28 23:00 UTC | Football - Spanish League: Real Madrid - Deportivo Alavés | Primera or popularly La Liga is the first Spanish football league. With as many as 22 European Championship titles won, the Spanish Premier League has been considered the best European football league for years. Founded in 1929, Primera has 20 teams that try to collect the most points in the 38 rounds of the season. Real Madrid managed to do that the most times, while the second most successful team is Barcelona. In addition to the top teams, the Spanish league is also characterized by the extremely technical mentality of the game of most clubs with the aim of outplaying the opponent. |
 | 2026-11-28 23:00 UTC | 2026-11-28 23:30 UTC | LaLiga Talking Football | Interesting conversations with current and former participants of the highest Spanish football league. They talk about their experiences, opinion and unforgettable time spent in the game. |
@@ -734,35 +734,35 @@
 | 2026-11-29 08:00 UTC | 2026-11-29 10:00 UTC | Football - Spanish league: Málaga - Athletic Club 28.11. | Primera or popularly La Liga is the first Spanish football league. With as many as 22 European Championship titles won, the Spanish Premier League has been considered the best European football league for years. Founded in 1929, Primera has 20 teams that try to collect the most points in the 38 rounds of the season. Real Madrid managed to do that the most times, while the second most successful team is Barcelona. In addition to the top teams, the Spanish league is also characterized by the extremely technical mentality of the game of most clubs with the aim of outplaying the opponent. |
 | 2026-11-29 10:00 UTC | 2026-11-29 12:00 UTC | Football - Spanish league: Elche - Atlético Madrid 28.11. | Primera or popularly La Liga is the first Spanish football league. With as many as 22 European Championship titles won, the Spanish Premier League has been considered the best European football league for years. Founded in 1929, Primera has 20 teams that try to collect the most points in the 38 rounds of the season. Real Madrid managed to do that the most times, while the second most successful team is Barcelona. In addition to the top teams, the Spanish league is also characterized by the extremely technical mentality of the game of most clubs with the aim of outplaying the opponent. |
 | 2026-11-29 12:00 UTC | 2026-11-29 14:00 UTC | Football - Spanish league: Real Madrid - Deportivo Alavés 28.11. | Primera or popularly La Liga is the first Spanish football league. With as many as 22 European Championship titles won, the Spanish Premier League has been considered the best European football league for years. Founded in 1929, Primera has 20 teams that try to collect the most points in the 38 rounds of the season. Real Madrid managed to do that the most times, while the second most successful team is Barcelona. In addition to the top teams, the Spanish league is also characterized by the extremely technical mentality of the game of most clubs with the aim of outplaying the opponent. |
-| 2026-11-29 14:00 UTC | 2026-11-29 16:00 UTC | Fudbal - Španska liga: Valencia - Osasuna | Primera or popularly La Liga is the first Spanish football league. With as many as 22 European Championship titles won, the Spanish Premier League has been considered the best European football league for years. Founded in 1929, Primera has 20 teams that try to collect the most points in the 38 rounds of the season. Real Madrid managed to do that the most times, while the second most successful team is Barcelona. In addition to the top teams, the Spanish league is also characterized by the extremely technical mentality of the game of most clubs with the aim of outplaying the opponent. |
+| 2026-11-29 14:00 UTC | 2026-11-29 16:00 UTC | Football - Spanish League: Valencia - Osasuna | Primera or popularly La Liga is the first Spanish football league. With as many as 22 European Championship titles won, the Spanish Premier League has been considered the best European football league for years. Founded in 1929, Primera has 20 teams that try to collect the most points in the 38 rounds of the season. Real Madrid managed to do that the most times, while the second most successful team is Barcelona. In addition to the top teams, the Spanish league is also characterized by the extremely technical mentality of the game of most clubs with the aim of outplaying the opponent. |
 | 2026-11-29 16:00 UTC | 2026-11-29 16:15 UTC | LaLiga Talking Football | Interesting conversations with current and former participants of the highest Spanish football league. They talk about their experiences, opinion and unforgettable time spent in the game. |
-| 2026-11-29 16:15 UTC | 2026-11-29 18:15 UTC | Fudbal - Španska liga: Deportivo - FC Barcelona | Primera or popularly La Liga is the first Spanish football league. With as many as 22 European Championship titles won, the Spanish Premier League has been considered the best European football league for years. Founded in 1929, Primera has 20 teams that try to collect the most points in the 38 rounds of the season. Real Madrid managed to do that the most times, while the second most successful team is Barcelona. In addition to the top teams, the Spanish league is also characterized by the extremely technical mentality of the game of most clubs with the aim of outplaying the opponent. |
+| 2026-11-29 16:15 UTC | 2026-11-29 18:15 UTC | Football - Spanish league: Deportivo - FC Barcelona | Primera or popularly La Liga is the first Spanish football league. With as many as 22 European Championship titles won, the Spanish Premier League has been considered the best European football league for years. Founded in 1929, Primera has 20 teams that try to collect the most points in the 38 rounds of the season. Real Madrid managed to do that the most times, while the second most successful team is Barcelona. In addition to the top teams, the Spanish league is also characterized by the extremely technical mentality of the game of most clubs with the aim of outplaying the opponent. |
 | 2026-11-29 18:15 UTC | 2026-11-29 18:30 UTC | LaLiga Talking Football | Interesting conversations with current and former participants of the highest Spanish football league. They talk about their experiences, opinion and unforgettable time spent in the game. |
-| 2026-11-29 18:30 UTC | 2026-11-29 20:30 UTC | Fudbal - Španska liga: Celta Vigo - Villarreal | Primera or popularly La Liga is the first Spanish football league. With as many as 22 European Championship titles won, the Spanish Premier League has been considered the best European football league for years. Founded in 1929, Primera has 20 teams that try to collect the most points in the 38 rounds of the season. Real Madrid managed to do that the most times, while the second most successful team is Barcelona. In addition to the top teams, the Spanish league is also characterized by the extremely technical mentality of the game of most clubs with the aim of outplaying the opponent. |
+| 2026-11-29 18:30 UTC | 2026-11-29 20:30 UTC | Football - Spanish league: Celta Vigo - Villarreal | Primera or popularly La Liga is the first Spanish football league. With as many as 22 European Championship titles won, the Spanish Premier League has been considered the best European football league for years. Founded in 1929, Primera has 20 teams that try to collect the most points in the 38 rounds of the season. Real Madrid managed to do that the most times, while the second most successful team is Barcelona. In addition to the top teams, the Spanish league is also characterized by the extremely technical mentality of the game of most clubs with the aim of outplaying the opponent. |
 | 2026-11-29 20:30 UTC | 2026-11-29 21:00 UTC | LaLiga Talking Football | Interesting conversations with current and former participants of the highest Spanish football league. They talk about their experiences, opinion and unforgettable time spent in the game. |
-| 2026-11-29 21:00 UTC | 2026-11-29 23:00 UTC | Fudbal - Španska liga: Real Sociedad - Sevilla | Primera or popularly La Liga is the first Spanish football league. With as many as 22 European Championship titles won, the Spanish Premier League has been considered the best European football league for years. Founded in 1929, Primera has 20 teams that try to collect the most points in the 38 rounds of the season. Real Madrid managed to do that the most times, while the second most successful team is Barcelona. In addition to the top teams, the Spanish league is also characterized by the extremely technical mentality of the game of most clubs with the aim of outplaying the opponent. |
+| 2026-11-29 21:00 UTC | 2026-11-29 23:00 UTC | Football - Spanish league: Real Sociedad - Sevilla | Primera or popularly La Liga is the first Spanish football league. With as many as 22 European Championship titles won, the Spanish Premier League has been considered the best European football league for years. Founded in 1929, Primera has 20 teams that try to collect the most points in the 38 rounds of the season. Real Madrid managed to do that the most times, while the second most successful team is Barcelona. In addition to the top teams, the Spanish league is also characterized by the extremely technical mentality of the game of most clubs with the aim of outplaying the opponent. |
 | 2026-11-29 23:00 UTC | 2026-11-29 23:30 UTC | LaLiga Talking Football | Interesting conversations with current and former participants of the highest Spanish football league. They talk about their experiences, opinion and unforgettable time spent in the game. |
 | 2026-11-29 23:30 UTC | 2026-11-30 00:00 UTC | LaLiga Talking Football | Interesting conversations with current and former participants of the highest Spanish football league. They talk about their experiences, opinion and unforgettable time spent in the game. |
-| 2026-11-30 00:00 UTC | 2026-11-30 02:00 UTC | Fudbal - Španska liga: Deportivo - FC Barcelona 29.11. | Primera or popularly La Liga is the first Spanish football league. With as many as 22 European Championship titles won, the Spanish Premier League has been considered the best European football league for years. Founded in 1929, Primera has 20 teams that try to collect the most points in the 38 rounds of the season. Real Madrid managed to do that the most times, while the second most successful team is Barcelona. In addition to the top teams, the Spanish league is also characterized by the extremely technical mentality of the game of most clubs with the aim of outplaying the opponent. |
-| 2026-11-30 02:00 UTC | 2026-11-30 04:00 UTC | Fudbal - Španska liga: Celta Vigo - Villarreal 29.11. | Primera or popularly La Liga is the first Spanish football league. With as many as 22 European Championship titles won, the Spanish Premier League has been considered the best European football league for years. Founded in 1929, Primera has 20 teams that try to collect the most points in the 38 rounds of the season. Real Madrid managed to do that the most times, while the second most successful team is Barcelona. In addition to the top teams, the Spanish league is also characterized by the extremely technical mentality of the game of most clubs with the aim of outplaying the opponent. |
-| 2026-11-30 04:00 UTC | 2026-11-30 06:00 UTC | Fudbal - Španska liga: Real Sociedad - Sevilla 29.11. | Primera or popularly La Liga is the first Spanish football league. With as many as 22 European Championship titles won, the Spanish Premier League has been considered the best European football league for years. Founded in 1929, Primera has 20 teams that try to collect the most points in the 38 rounds of the season. Real Madrid managed to do that the most times, while the second most successful team is Barcelona. In addition to the top teams, the Spanish league is also characterized by the extremely technical mentality of the game of most clubs with the aim of outplaying the opponent. |
+| 2026-11-30 00:00 UTC | 2026-11-30 02:00 UTC | Football - Spanish league: Deportivo - FC Barcelona 29.11. | Primera or popularly La Liga is the first Spanish football league. With as many as 22 European Championship titles won, the Spanish Premier League has been considered the best European football league for years. Founded in 1929, Primera has 20 teams that try to collect the most points in the 38 rounds of the season. Real Madrid managed to do that the most times, while the second most successful team is Barcelona. In addition to the top teams, the Spanish league is also characterized by the extremely technical mentality of the game of most clubs with the aim of outplaying the opponent. |
+| 2026-11-30 02:00 UTC | 2026-11-30 04:00 UTC | Football - Spanish league: Celta Vigo - Villarreal 29.11. | Primera or popularly La Liga is the first Spanish football league. With as many as 22 European Championship titles won, the Spanish Premier League has been considered the best European football league for years. Founded in 1929, Primera has 20 teams that try to collect the most points in the 38 rounds of the season. Real Madrid managed to do that the most times, while the second most successful team is Barcelona. In addition to the top teams, the Spanish league is also characterized by the extremely technical mentality of the game of most clubs with the aim of outplaying the opponent. |
+| 2026-11-30 04:00 UTC | 2026-11-30 06:00 UTC | Football - Spanish league: Real Sociedad - Sevilla 29.11. | Primera or popularly La Liga is the first Spanish football league. With as many as 22 European Championship titles won, the Spanish Premier League has been considered the best European football league for years. Founded in 1929, Primera has 20 teams that try to collect the most points in the 38 rounds of the season. Real Madrid managed to do that the most times, while the second most successful team is Barcelona. In addition to the top teams, the Spanish league is also characterized by the extremely technical mentality of the game of most clubs with the aim of outplaying the opponent. |
 | 2026-11-30 06:00 UTC | 2026-11-30 08:00 UTC | Football - Spanish league: Málaga - Athletic Club 28.11. | Primera or popularly La Liga is the first Spanish football league. With as many as 22 European Championship titles won, the Spanish Premier League has been considered the best European football league for years. Founded in 1929, Primera has 20 teams that try to collect the most points in the 38 rounds of the season. Real Madrid managed to do that the most times, while the second most successful team is Barcelona. In addition to the top teams, the Spanish league is also characterized by the extremely technical mentality of the game of most clubs with the aim of outplaying the opponent. |
 | 2026-11-30 08:00 UTC | 2026-11-30 10:00 UTC | Football - Spanish league: Elche - Atlético Madrid 28.11. | Primera or popularly La Liga is the first Spanish football league. With as many as 22 European Championship titles won, the Spanish Premier League has been considered the best European football league for years. Founded in 1929, Primera has 20 teams that try to collect the most points in the 38 rounds of the season. Real Madrid managed to do that the most times, while the second most successful team is Barcelona. In addition to the top teams, the Spanish league is also characterized by the extremely technical mentality of the game of most clubs with the aim of outplaying the opponent. |
 | 2026-11-30 10:00 UTC | 2026-11-30 12:00 UTC | Football - Spanish league: Real Madrid - Deportivo Alavés 28.11. | Primera or popularly La Liga is the first Spanish football league. With as many as 22 European Championship titles won, the Spanish Premier League has been considered the best European football league for years. Founded in 1929, Primera has 20 teams that try to collect the most points in the 38 rounds of the season. Real Madrid managed to do that the most times, while the second most successful team is Barcelona. In addition to the top teams, the Spanish league is also characterized by the extremely technical mentality of the game of most clubs with the aim of outplaying the opponent. |
-| 2026-11-30 12:00 UTC | 2026-11-30 14:00 UTC | Fudbal - Španska liga: Deportivo - FC Barcelona 29.11. | Primera or popularly La Liga is the first Spanish football league. With as many as 22 European Championship titles won, the Spanish Premier League has been considered the best European football league for years. Founded in 1929, Primera has 20 teams that try to collect the most points in the 38 rounds of the season. Real Madrid managed to do that the most times, while the second most successful team is Barcelona. In addition to the top teams, the Spanish league is also characterized by the extremely technical mentality of the game of most clubs with the aim of outplaying the opponent. |
-| 2026-11-30 14:00 UTC | 2026-11-30 16:00 UTC | Fudbal - Španska liga: Celta Vigo - Villarreal 29.11. | Primera or popularly La Liga is the first Spanish football league. With as many as 22 European Championship titles won, the Spanish Premier League has been considered the best European football league for years. Founded in 1929, Primera has 20 teams that try to collect the most points in the 38 rounds of the season. Real Madrid managed to do that the most times, while the second most successful team is Barcelona. In addition to the top teams, the Spanish league is also characterized by the extremely technical mentality of the game of most clubs with the aim of outplaying the opponent. |
-| 2026-11-30 16:00 UTC | 2026-11-30 18:00 UTC | Fudbal - Španska liga: Real Sociedad - Sevilla 29.11. | Primera or popularly La Liga is the first Spanish football league. With as many as 22 European Championship titles won, the Spanish Premier League has been considered the best European football league for years. Founded in 1929, Primera has 20 teams that try to collect the most points in the 38 rounds of the season. Real Madrid managed to do that the most times, while the second most successful team is Barcelona. In addition to the top teams, the Spanish league is also characterized by the extremely technical mentality of the game of most clubs with the aim of outplaying the opponent. |
+| 2026-11-30 12:00 UTC | 2026-11-30 14:00 UTC | Football - Spanish league: Deportivo - FC Barcelona 29.11. | Primera or popularly La Liga is the first Spanish football league. With as many as 22 European Championship titles won, the Spanish Premier League has been considered the best European football league for years. Founded in 1929, Primera has 20 teams that try to collect the most points in the 38 rounds of the season. Real Madrid managed to do that the most times, while the second most successful team is Barcelona. In addition to the top teams, the Spanish league is also characterized by the extremely technical mentality of the game of most clubs with the aim of outplaying the opponent. |
+| 2026-11-30 14:00 UTC | 2026-11-30 16:00 UTC | Football - Spanish league: Celta Vigo - Villarreal 29.11. | Primera or popularly La Liga is the first Spanish football league. With as many as 22 European Championship titles won, the Spanish Premier League has been considered the best European football league for years. Founded in 1929, Primera has 20 teams that try to collect the most points in the 38 rounds of the season. Real Madrid managed to do that the most times, while the second most successful team is Barcelona. In addition to the top teams, the Spanish league is also characterized by the extremely technical mentality of the game of most clubs with the aim of outplaying the opponent. |
+| 2026-11-30 16:00 UTC | 2026-11-30 18:00 UTC | Football - Spanish league: Real Sociedad - Sevilla 29.11. | Primera or popularly La Liga is the first Spanish football league. With as many as 22 European Championship titles won, the Spanish Premier League has been considered the best European football league for years. Founded in 1929, Primera has 20 teams that try to collect the most points in the 38 rounds of the season. Real Madrid managed to do that the most times, while the second most successful team is Barcelona. In addition to the top teams, the Spanish league is also characterized by the extremely technical mentality of the game of most clubs with the aim of outplaying the opponent. |
 | 2026-11-30 18:00 UTC | 2026-11-30 18:30 UTC | La Liga Rookies |  |
 | 2026-11-30 18:30 UTC | 2026-11-30 19:00 UTC | La Liga Rookies |  |
-| 2026-11-30 19:00 UTC | 2026-11-30 21:00 UTC | Fudbal - Turska liga: Besiktas - Galatasaray | Superliga Turske u fudbalu je najjača fudbalska liga u Turskoj. Najviše titula do sada osvojio je Fenerbahče (18 titula). Liga je osnovana 1957. godine.Liga ima 18 klubova. Igra se dvokružno, 34 kola. Prvoplasirani klub obezbjeđuje mesto u grupnoj fazi UEFA Lige šampiona, dok drugoplasirani klub igra u trećem kolu kvalifikacija za UEFA Ligu šampiona. Trećeplasirani klub igra u trećem kolu kvalifikacija za UEFA ligu Evrope, dok četvrtoplasirani klub igra u drugom kolu kvalifikacija za UEFA Ligu Evrope. Na kraju svake godine tri posljednja tima ispadaju u drugu ligu. |
-| 2026-11-30 21:00 UTC | 2026-11-30 23:00 UTC | Fudbal - Španska liga: Espanyol - Getafe | Primera or popularly La Liga is the first Spanish football league. With as many as 22 European Championship titles won, the Spanish Premier League has been considered the best European football league for years. Founded in 1929, Primera has 20 teams that try to collect the most points in the 38 rounds of the season. Real Madrid managed to do that the most times, while the second most successful team is Barcelona. In addition to the top teams, the Spanish league is also characterized by the extremely technical mentality of the game of most clubs with the aim of outplaying the opponent. |
+| 2026-11-30 19:00 UTC | 2026-11-30 21:00 UTC | Football - Turkish League: Besiktas - Galatasaray | The Turkish Super League in football is the strongest football league in Turkey. Fenerbahce has won the most titles so far (18 titles). The league was founded in 1957. The league has 18 clubs. It is played in two rounds, 34 rounds. The first-placed club secures a place in the group stage of the UEFA Champions League, while the second-placed club plays in the third qualifying round for the UEFA Champions League. The third-placed club plays in the third qualifying round for the UEFA Europa League, while the fourth-placed club plays in the second qualifying round for the UEFA Europa League. At the end of each year, the last three teams are relegated to the second league. |
+| 2026-11-30 21:00 UTC | 2026-11-30 23:00 UTC | Football - Spanish League: Espanyol - Getafe | Primera or popularly La Liga is the first Spanish football league. With as many as 22 European Championship titles won, the Spanish Premier League has been considered the best European football league for years. Founded in 1929, Primera has 20 teams that try to collect the most points in the 38 rounds of the season. Real Madrid managed to do that the most times, while the second most successful team is Barcelona. In addition to the top teams, the Spanish league is also characterized by the extremely technical mentality of the game of most clubs with the aim of outplaying the opponent. |
 | 2026-11-30 23:00 UTC | 2026-11-30 23:30 UTC | La Liga Rookies |  |
 | 2026-11-30 23:30 UTC | 2026-12-01 00:00 UTC | La Liga Rookies |  |
 | 2026-12-01 00:00 UTC | 2026-12-01 02:00 UTC | Football - Spanish league: Málaga - Athletic Club 28.11. | Primera or popularly La Liga is the first Spanish football league. With as many as 22 European Championship titles won, the Spanish Premier League has been considered the best European football league for years. Founded in 1929, Primera has 20 teams that try to collect the most points in the 38 rounds of the season. Real Madrid managed to do that the most times, while the second most successful team is Barcelona. In addition to the top teams, the Spanish league is also characterized by the extremely technical mentality of the game of most clubs with the aim of outplaying the opponent. |
 | 2026-12-01 02:00 UTC | 2026-12-01 04:00 UTC | Football - Spanish league: Elche - Atlético Madrid 28.11. | Primera or popularly La Liga is the first Spanish football league. With as many as 22 European Championship titles won, the Spanish Premier League has been considered the best European football league for years. Founded in 1929, Primera has 20 teams that try to collect the most points in the 38 rounds of the season. Real Madrid managed to do that the most times, while the second most successful team is Barcelona. In addition to the top teams, the Spanish league is also characterized by the extremely technical mentality of the game of most clubs with the aim of outplaying the opponent. |
 | 2026-12-01 04:00 UTC | 2026-12-01 06:00 UTC | Football - Spanish league: Real Madrid - Deportivo Alavés 28.11. | Primera or popularly La Liga is the first Spanish football league. With as many as 22 European Championship titles won, the Spanish Premier League has been considered the best European football league for years. Founded in 1929, Primera has 20 teams that try to collect the most points in the 38 rounds of the season. Real Madrid managed to do that the most times, while the second most successful team is Barcelona. In addition to the top teams, the Spanish league is also characterized by the extremely technical mentality of the game of most clubs with the aim of outplaying the opponent. |
-| 2026-12-01 06:00 UTC | 2026-12-01 08:00 UTC | Fudbal - Španska liga: Deportivo - FC Barcelona 29.11. | Primera or popularly La Liga is the first Spanish football league. With as many as 22 European Championship titles won, the Spanish Premier League has been considered the best European football league for years. Founded in 1929, Primera has 20 teams that try to collect the most points in the 38 rounds of the season. Real Madrid managed to do that the most times, while the second most successful team is Barcelona. In addition to the top teams, the Spanish league is also characterized by the extremely technical mentality of the game of most clubs with the aim of outplaying the opponent. |
-| 2026-12-01 08:00 UTC | 2026-12-01 10:00 UTC | Fudbal - Španska liga: Celta Vigo - Villarreal 29.11. | Primera or popularly La Liga is the first Spanish football league. With as many as 22 European Championship titles won, the Spanish Premier League has been considered the best European football league for years. Founded in 1929, Primera has 20 teams that try to collect the most points in the 38 rounds of the season. Real Madrid managed to do that the most times, while the second most successful team is Barcelona. In addition to the top teams, the Spanish league is also characterized by the extremely technical mentality of the game of most clubs with the aim of outplaying the opponent. |
+| 2026-12-01 06:00 UTC | 2026-12-01 08:00 UTC | Football - Spanish league: Deportivo - FC Barcelona 29.11. | Primera or popularly La Liga is the first Spanish football league. With as many as 22 European Championship titles won, the Spanish Premier League has been considered the best European football league for years. Founded in 1929, Primera has 20 teams that try to collect the most points in the 38 rounds of the season. Real Madrid managed to do that the most times, while the second most successful team is Barcelona. In addition to the top teams, the Spanish league is also characterized by the extremely technical mentality of the game of most clubs with the aim of outplaying the opponent. |
+| 2026-12-01 08:00 UTC | 2026-12-01 10:00 UTC | Football - Spanish league: Celta Vigo - Villarreal 29.11. | Primera or popularly La Liga is the first Spanish football league. With as many as 22 European Championship titles won, the Spanish Premier League has been considered the best European football league for years. Founded in 1929, Primera has 20 teams that try to collect the most points in the 38 rounds of the season. Real Madrid managed to do that the most times, while the second most successful team is Barcelona. In addition to the top teams, the Spanish league is also characterized by the extremely technical mentality of the game of most clubs with the aim of outplaying the opponent. |
 
 ## CanalPlusFoot.fr (68 programmes)
 
@@ -775,15 +775,15 @@
 | 2026-11-27 14:39 UTC | 2026-11-27 16:22 UTC | Paris-SG / AS Roma | Soccer. Champions League. 5th dayParis-SG / AS Roma. |
 | 2026-11-27 16:22 UTC | 2026-11-27 17:15 UTC | Weekly UEL / UECL Magazine | 5th day of the Europa League and 4th day of the ConferenceWeekly UEL League / UECL Magazine. |
 | 2026-11-27 17:15 UTC | 2026-11-27 17:40 UTC | UEFA Europa League pre-match board | Marseille / Levski SofiaPre-match table UEFA Europa League. |
-| 2026-11-27 17:40 UTC | 2026-11-27 19:44 UTC | Football: Europa League | Soccer. Europa League. 5th dayFootball: Europa League. |
+| 2026-11-27 17:40 UTC | 2026-11-27 19:44 UTC | Football: Europa League | Football. Europa League. 5th dayFootball: Europa League. |
 | 2026-11-27 19:44 UTC | 2026-11-27 20:00 UTC | UEFA Europa League pre-match board | 5th day: NEC Nijmegen - Rennes Plateau pre-match UEFA Europa League. |
 | 2026-11-27 20:00 UTC | 2026-11-27 22:01 UTC | NEC Nijmegen / Rennes | Soccer. Europa League. 5th dayNEC Nijmegen / Rennes. |
 | 2026-11-27 22:01 UTC | 2026-11-27 23:00 UTC | Marseille, the Tapie revolution | Marseille, the Tapie revolution. |
 | 2026-11-27 23:00 UTC | 2026-11-27 23:12 UTC | UEFA: What you didn't see | Paris-SG - AS RomaUEFA: What you haven't seen. |
 | 2026-11-27 23:12 UTC | 2026-11-27 23:39 UTC | Premier League Stories | Petr CechPremier League Stories. |
-| 2026-11-27 23:39 UTC | 2026-11-27 23:55 UTC | Premier League Stories | Histoires de Premier League. |
+| 2026-11-27 23:39 UTC | 2026-11-27 23:55 UTC | Premier League Stories | Premier League Stories. |
 | 2026-11-27 23:55 UTC | 2026-11-28 06:33 UTC | End of programs | End of programs. |
-| 2026-11-28 06:33 UTC | 2026-11-28 08:17 UTC | Football: Europa League | Soccer. Europa League. 5th dayFootball: Europa League. |
+| 2026-11-28 06:33 UTC | 2026-11-28 08:17 UTC | Football: Europa League | Football. Europa League. 5th dayFootball: Europa League. |
 | 2026-11-28 08:17 UTC | 2026-11-28 10:07 UTC | Football: Champions League | Football. Champions League. 5th dayFootball: Champions League. |
 | 2026-11-28 10:07 UTC | 2026-11-28 11:50 UTC | Lille / Bayern Munich | Soccer. Champions League. 5th day Lille / Bayern Munich. |
 | 2026-11-28 11:50 UTC | 2026-11-28 11:55 UTC | Split Football | The 10 best goals scored by Harry Kane in the Premier LeagueSplit Football. |
@@ -801,41 +801,41 @@
 | 2026-11-29 06:18 UTC | 2026-11-29 08:02 UTC | Nottingham Forest/Chelsea | Soccer. Premier League. Matchday 12 Nottingham Forest / Chelsea. |
 | 2026-11-29 08:02 UTC | 2026-11-29 09:47 UTC | Manchester United/Brentford | Soccer. Premier League. Matchday 12 Manchester United / Brentford. |
 | 2026-11-29 09:47 UTC | 2026-11-29 11:31 UTC | Ipswich/Aston Villa | Soccer. Premier League. Matchday 12Ipswich / Aston Villa. |
-| 2026-11-29 11:31 UTC | 2026-11-29 11:40 UTC | Split Football | A la découverte de Thierno BarryFractionné Football. |
+| 2026-11-29 11:31 UTC | 2026-11-29 11:40 UTC | Split Football | Discovering Thierno BarryFractionné Football. |
 | 2026-11-29 11:40 UTC | 2026-11-29 11:55 UTC | Match of ze Day | Match of ze Day. |
-| 2026-11-29 11:55 UTC | 2026-11-29 14:01 UTC | Everton / Liverpool | Football. Premier League. 12e journéeEverton / Liverpool. |
+| 2026-11-29 11:55 UTC | 2026-11-29 14:01 UTC | Everton/Liverpool | Soccer. Premier League. 12th dayEverton / Liverpool. |
 | 2026-11-29 14:01 UTC | 2026-11-29 14:04 UTC | Match of ze Day | Match of ze Day. |
-| 2026-11-29 14:04 UTC | 2026-11-29 16:10 UTC | Multiplex | Football. Premier League. 12e journéeMultiplex. |
-| 2026-11-29 16:10 UTC | 2026-11-29 16:30 UTC | The Match | 12e journée : Arsenal / Manchester CityThe Match. |
-| 2026-11-29 16:30 UTC | 2026-11-29 18:25 UTC | Arsenal / Manchester City | Football. Premier League. 12e journéeArsenal / Manchester City. |
-| 2026-11-29 18:25 UTC | 2026-11-29 18:28 UTC | The Match | Débrief Arsenal / Manchester CityThe Match. |
+| 2026-11-29 14:04 UTC | 2026-11-29 16:10 UTC | Multiplex | Soccer. Premier League. 12th dayMultiplex. |
+| 2026-11-29 16:10 UTC | 2026-11-29 16:30 UTC | The Match | 12th day: Arsenal / Manchester CityThe Match. |
+| 2026-11-29 16:30 UTC | 2026-11-29 18:25 UTC | Arsenal/Manchester City | Soccer. Premier League. Matchday 12Arsenal / Manchester City. |
+| 2026-11-29 18:25 UTC | 2026-11-29 18:28 UTC | The Match | Debrief Arsenal / Manchester CityThe Match. |
 | 2026-11-29 18:28 UTC | 2026-11-29 19:22 UTC | Channel Football Club | Channel Football Club. |
-| 2026-11-29 19:22 UTC | 2026-11-29 19:55 UTC | Sports interior | Intérieur sport. |
+| 2026-11-29 19:22 UTC | 2026-11-29 19:55 UTC | Sports interior | Sports interior. |
 | 2026-11-29 19:55 UTC | 2026-11-29 21:38 UTC | Marseille, the Tapie revolution | Marseille, the Tapie revolution. |
 | 2026-11-29 21:38 UTC | 2026-11-29 21:55 UTC | 05/06/2027 On the way to Madrid | 5th day: Paris-SG / AS Roma05/06/2027 On the way to Madrid. |
-| 2026-11-29 21:55 UTC | 2026-11-29 23:00 UTC | Arsenal / Manchester City | Football. Premier League. 12e journéeArsenal / Manchester City. |
+| 2026-11-29 21:55 UTC | 2026-11-29 23:00 UTC | Arsenal/Manchester City | Soccer. Premier League. Matchday 12Arsenal / Manchester City. |
 | 2026-11-29 23:39 UTC | 2026-11-30 00:30 UTC | Channel Football Club | Channel Football Club. |
 | 2026-11-30 00:30 UTC | 2026-11-30 06:19 UTC | End of programs | End of programs. |
 | 2026-11-30 06:19 UTC | 2026-11-30 07:10 UTC | Channel Football Club | Channel Football Club. |
-| 2026-11-30 07:10 UTC | 2026-11-30 08:55 UTC | Fulham / Bournemouth | Football. Premier League. 12e journéeFulham / Bournemouth. |
-| 2026-11-30 08:55 UTC | 2026-11-30 10:39 UTC | Crystal Palace / Hull City | Football. Premier League. 12e journéeCrystal Palace / Hull City. |
+| 2026-11-30 07:10 UTC | 2026-11-30 08:55 UTC | Fulham/Bournemouth | Soccer. Premier League. 12th dayFulham / Bournemouth. |
+| 2026-11-30 08:55 UTC | 2026-11-30 10:39 UTC | Crystal Palace / Hull City | Soccer. Premier League. Matchday 12Crystal Palace / Hull City. |
 | 2026-11-30 10:39 UTC | 2026-11-30 11:30 UTC | Channel Football Club | Channel Football Club. |
 | 2026-11-30 11:30 UTC | 2026-11-30 13:14 UTC | Marseille, the Tapie revolution | Marseille, the Tapie revolution. |
-| 2026-11-30 13:14 UTC | 2026-11-30 14:59 UTC | Sunderland / Tottenham | Football. Premier League. 12e journéeSunderland / Tottenham. |
-| 2026-11-30 14:59 UTC | 2026-11-30 16:45 UTC | Brighton & Hove Albion / Newcastle | Football. Premier League. 12e journéeBrighton & Hove Albion / Newcastle. |
-| 2026-11-30 16:45 UTC | 2026-11-30 18:30 UTC | Everton / Liverpool | Football. Premier League. 12e journéeEverton / Liverpool. |
-| 2026-11-30 18:30 UTC | 2026-11-30 18:49 UTC | 05/06/2027 On the way to Madrid | 5e journée : Lille - Bayern Munich05/06/2027 En route pour Madrid. |
-| 2026-11-30 18:49 UTC | 2026-11-30 19:17 UTC | Champions League Weekly | Review de la 5e journéeChampions League Weekly. |
+| 2026-11-30 13:14 UTC | 2026-11-30 14:59 UTC | Sunderland/Tottenham | Soccer. Premier League. 12th daySunderland / Tottenham. |
+| 2026-11-30 14:59 UTC | 2026-11-30 16:45 UTC | Brighton & Hove Albion/Newcastle | Soccer. Premier League. Matchday 12 Brighton & Hove Albion / Newcastle. |
+| 2026-11-30 16:45 UTC | 2026-11-30 18:30 UTC | Everton/Liverpool | Soccer. Premier League. 12th dayEverton / Liverpool. |
+| 2026-11-30 18:30 UTC | 2026-11-30 18:49 UTC | 05/06/2027 On the way to Madrid | 5th day: Lille - Bayern Munich 05/06/2027 On the way to Madrid. |
+| 2026-11-30 18:49 UTC | 2026-11-30 19:17 UTC | Champions League Weekly | Review of Day 5Champions League Weekly. |
 | 2026-11-30 19:17 UTC | 2026-11-30 19:56 UTC | Football day | Football day. |
-| 2026-11-30 19:56 UTC | 2026-11-30 21:40 UTC | Arsenal / Manchester City | Football. Premier League. 12e journéeArsenal / Manchester City. |
+| 2026-11-30 19:56 UTC | 2026-11-30 21:40 UTC | Arsenal/Manchester City | Soccer. Premier League. Matchday 12Arsenal / Manchester City. |
 | 2026-11-30 21:40 UTC | 2026-11-30 22:00 UTC | 05/06/2027 On the way to Madrid | 5th day: Paris-SG / AS Roma05/06/2027 On the way to Madrid. |
 | 2026-11-30 22:00 UTC | 2026-11-30 23:00 UTC | Late Football Club | Late Football Club. |
-| 2026-11-30 23:01 UTC | 2026-11-30 23:28 UTC | En tribunes | PSG / AS Roma avec Gilbert MontagnéEn tribunes. |
-| 2026-11-30 23:28 UTC | 2026-11-30 23:54 UTC | Champions League Weekly | Review de la 5e journéeChampions League Weekly. |
+| 2026-11-30 23:01 UTC | 2026-11-30 23:28 UTC | In the stands | PSG / AS Roma with Gilbert Montagné In the stands. |
+| 2026-11-30 23:28 UTC | 2026-11-30 23:54 UTC | Champions League Weekly | Review of Day 5Champions League Weekly. |
 | 2026-11-30 23:54 UTC | 2026-12-01 01:26 UTC | Manchester United/Brentford | Soccer. Premier League. Matchday 12 Manchester United / Brentford. |
 | 2026-12-01 01:26 UTC | 2026-12-01 06:21 UTC | End of programs | End of programs. |
-| 2026-12-01 06:21 UTC | 2026-12-01 08:04 UTC | Sunderland / Tottenham | Football. Premier League. 12e journéeSunderland / Tottenham. |
-| 2026-12-01 08:04 UTC | 2026-12-01 09:47 UTC | Brighton & Hove Albion / Newcastle | Football. Premier League. 12e journéeBrighton & Hove Albion / Newcastle. |
+| 2026-12-01 06:21 UTC | 2026-12-01 08:04 UTC | Sunderland/Tottenham | Soccer. Premier League. 12th daySunderland / Tottenham. |
+| 2026-12-01 08:04 UTC | 2026-12-01 09:47 UTC | Brighton & Hove Albion/Newcastle | Soccer. Premier League. Matchday 12 Brighton & Hove Albion / Newcastle. |
 
 ## CanalPlusLive3.fr (30 programmes)
 
@@ -858,9 +858,9 @@
 | 2026-11-29 06:00 UTC | 2026-11-29 08:00 UTC | Experience CANAL+ events live | Experience CANAL+ events live. |
 | 2026-11-29 08:00 UTC | 2026-11-29 11:00 UTC | Experience CANAL+ events live | Experience CANAL+ events live. |
 | 2026-11-29 11:00 UTC | 2026-11-29 13:00 UTC | Experience CANAL+ events live | Experience CANAL+ events live. |
-| 2026-11-29 13:00 UTC | 2026-11-29 14:00 UTC | A venir : Sunderland / Tottenham | A venir : Sunderland / Tottenham. |
-| 2026-11-29 14:00 UTC | 2026-11-29 16:00 UTC | Sunderland / Tottenham | Sunderland / Tottenham. |
-| 2026-11-29 16:00 UTC | 2026-11-29 17:00 UTC | Terminé : Sunderland / Tottenham | Terminé : Sunderland / Tottenham. |
+| 2026-11-29 13:00 UTC | 2026-11-29 14:00 UTC | Coming up: Sunderland / Tottenham | Coming up: Sunderland / Tottenham. |
+| 2026-11-29 14:00 UTC | 2026-11-29 16:00 UTC | Sunderland/Tottenham | Sunderland/Tottenham. |
+| 2026-11-29 16:00 UTC | 2026-11-29 17:00 UTC | Completed: Sunderland / Tottenham | Completed: Sunderland / Tottenham. |
 | 2026-11-29 17:00 UTC | 2026-11-29 23:00 UTC | Experience CANAL+ events live | Experience CANAL+ events live. |
 | 2026-11-29 23:00 UTC | 2026-11-30 06:00 UTC | Experience CANAL+ events live | Experience CANAL+ events live. |
 | 2026-11-30 06:00 UTC | 2026-11-30 08:00 UTC | Experience CANAL+ events live | Experience CANAL+ events live. |
@@ -916,8 +916,8 @@
 | 2026-11-29 21:15 UTC | 2026-11-29 22:57 UTC | Leeds/Coventry | Soccer. Premier League. 12th dayLeeds / Coventry. |
 | 2026-11-29 22:57 UTC | 2026-11-29 22:58 UTC | Summary Premier League | Matchday 12Summary Premier League. |
 | 2026-11-29 22:58 UTC | 2026-11-29 23:00 UTC | Ipswich/Aston Villa | Soccer. Premier League. Matchday 12Ipswich / Aston Villa. |
-| 2026-11-29 23:42 UTC | 2026-11-30 01:26 UTC | Fulham / Bournemouth | Football. Premier League. 12e journéeFulham / Bournemouth. |
-| 2026-11-30 01:26 UTC | 2026-11-30 03:08 UTC | Sunderland / Tottenham | Football. Premier League. 12e journéeSunderland / Tottenham. |
+| 2026-11-29 23:42 UTC | 2026-11-30 01:26 UTC | Fulham/Bournemouth | Soccer. Premier League. 12th dayFulham / Bournemouth. |
+| 2026-11-30 01:26 UTC | 2026-11-30 03:08 UTC | Sunderland/Tottenham | Soccer. Premier League. 12th daySunderland / Tottenham. |
 | 2026-11-30 03:08 UTC | 2026-11-30 08:00 UTC | The Premier League on Canal+ | The Premier League on Canal+. |
 | 2026-11-30 08:00 UTC | 2026-11-30 11:00 UTC | The Premier League on Canal+ | The Premier League on Canal+. |
 | 2026-11-30 11:00 UTC | 2026-11-30 16:00 UTC | The Premier League on Canal+ | The Premier League on Canal+. |
@@ -932,157 +932,157 @@
 
 | Start (UTC) | Stop (UTC) | Title | Sub-title / Description |
 |---|---|---|---|
-| 2026-11-28 00:36 UTC | 2026-11-28 01:19 UTC | On the microphone! A new voice for football | **Huitième De Finale : Multiplex (1/2)** — In 2024/2025, the new format of the UEFA Champions League, with even more matches, will be broadcast in full on CANAL+ channels. With this in mind, to strengthen its team of commentators, CANAL+ began looking for a new voice to comment on football on its channels. An exceptional recruitment process, in several stages, open for the first time to all football fans. Competitors aged 18 to 64, from all professional and social categories. |
-| 2026-11-28 01:19 UTC | 2026-11-28 01:50 UTC | On the microphone! A new voice for football | **Huitièmes De Finale : Multiplex (2/2)** — In 2024/2025, the new format of the UEFA Champions League, with even more matches, will be broadcast in full on CANAL+ channels. With this in mind, to strengthen its team of commentators, CANAL+ began looking for a new voice to comment on football on its channels. An exceptional recruitment process, in several stages, open for the first time to all football fans. Competitors aged 18 to 64, from all professional and social categories. |
-| 2026-11-28 01:50 UTC | 2026-11-28 02:25 UTC | On the microphone! A new voice for football | **Quart De Finale : La Palette** — In 2024/2025, the new format of the UEFA Champions League, with even more matches, will be broadcast in full on CANAL+ channels. With this in mind, to strengthen its team of commentators, CANAL+ began looking for a new voice to comment on football on its channels. An exceptional recruitment process, in several stages, open for the first time to all football fans. Competitors aged 18 to 64, from all professional and social categories. |
+| 2026-11-28 00:36 UTC | 2026-11-28 01:19 UTC | On the microphone! A new voice for football | **Round of 16: Multiplex (1/2)** — In 2024/2025, the new format of the UEFA Champions League, with even more matches, will be broadcast in full on CANAL+ channels. With this in mind, to strengthen its team of commentators, CANAL+ began looking for a new voice to comment on football on its channels. An exceptional recruitment process, in several stages, open for the first time to all football fans. Competitors aged 18 to 64, from all professional and social categories. |
+| 2026-11-28 01:19 UTC | 2026-11-28 01:50 UTC | On the microphone! A new voice for football | **Round of 16: Multiplex (2/2)** — In 2024/2025, the new format of the UEFA Champions League, with even more matches, will be broadcast in full on CANAL+ channels. With this in mind, to strengthen its team of commentators, CANAL+ began looking for a new voice to comment on football on its channels. An exceptional recruitment process, in several stages, open for the first time to all football fans. Competitors aged 18 to 64, from all professional and social categories. |
+| 2026-11-28 01:50 UTC | 2026-11-28 02:25 UTC | On the microphone! A new voice for football | **Quarter-Final: The Palette** — In 2024/2025, the new format of the UEFA Champions League, with even more matches, will be broadcast in full on CANAL+ channels. With this in mind, to strengthen its team of commentators, CANAL+ began looking for a new voice to comment on football on its channels. An exceptional recruitment process, in several stages, open for the first time to all football fans. Competitors aged 18 to 64, from all professional and social categories. |
 | 2026-11-28 02:25 UTC | 2026-11-28 06:32 UTC | End of programs | **Miscellaneous** — Closure of the antenna at the end of the day's broadcasts. |
-| 2026-11-28 06:32 UTC | 2026-11-28 08:16 UTC | Dax / Oyonnax | **Pro D2 12e Journée** — Rebroadcast of a match from the French second division rugby championship called Pro D2, a rugby union competition. Organized since 1924, the second division championship was amateur for a long time before obtaining professional status in 2000 and now includes sixteen clubs fighting for accession to the elite of French rugby. |
-| 2026-11-28 08:16 UTC | 2026-11-28 10:00 UTC | Provence Rugby / Montauban | **Pro D2 12e Journée** — C'est une formation Provence Rugby pleine d'ambitions qui visera la victoire ce soir face à Montauban, dans son duel à distance qui l'oppose à Oyonnax pour la suprématie en Pro D2. |
-| 2026-11-28 10:00 UTC | 2026-11-28 11:31 UTC | 1st day | **Grand Prix D'abu Dhabi** — C'est l'heure de la grande finale de la saison du Sail Grand Prix à Abu Dhabi, ultime rendez-vous de l'année, où sera attribué le titre 2026. Championne en titre, la Grande-Bretagne tentera de conserver sa couronne, mais devra faire face à une équipe australienne particulièrement compétitive tout au long de l'année, mais aussi l'Espagne ou la Nouvelle-Zélande. La France, emmenée par Quentin Delapierre, tentera de jouer sa carte au milieu des favoris. |
+| 2026-11-28 06:32 UTC | 2026-11-28 08:16 UTC | Dax / Oyonnax | **Pro D2 12th Day** — Rebroadcast of a match from the French second division rugby championship called Pro D2, a rugby union competition. Organized since 1924, the second division championship was amateur for a long time before obtaining professional status in 2000 and now includes sixteen clubs fighting for accession to the elite of French rugby. |
+| 2026-11-28 08:16 UTC | 2026-11-28 10:00 UTC | Provence Rugby / Montauban | **Pro D2 12th Day** — It is a Provence Rugby team full of ambitions which will aim for victory this evening against Montauban, in their distance duel which pits them against Oyonnax for supremacy in Pro D2. |
+| 2026-11-28 10:00 UTC | 2026-11-28 11:31 UTC | 1st day | **Abu Dhabi Grand Prix** — It's time for the grand finale of the Sail Grand Prix season in Abu Dhabi, the final meeting of the year, where the 2026 title will be awarded. Reigning champion, Great Britain will try to retain its crown, but will have to face an Australian team that is particularly competitive throughout the year, as well as Spain and New Zealand. France, led by Quentin Delapierre, will try to play its card among the favorites. |
 | 2026-11-28 11:31 UTC | 2026-11-28 11:37 UTC | Zapsport 360 | Zapsport 360 allows you to find all the significant images of recent sport, in a dynamic format: results, current competitions and spectacular sequences are there. |
-| 2026-11-28 11:37 UTC | 2026-11-28 12:34 UTC | Review | **Rally Italy Sardinia** — Qui a été sacré champion du monde à l'issue de ce Rallye de Sardaigne, manche finale du championnat après l'annulation du Rallye d'Arabie Saoudite ? |
-| 2026-11-28 12:34 UTC | 2026-11-28 14:02 UTC | Essais libres 2 | **Grand Prix Du Qatar** — Plus que deux Grands Prix à disputer dans cette saison qui a vu l'avènement du jeune Kimi Antonelli (Mercedes), qui a décroché le titre mondial pour sa deuxième saison seulement en F1. |
-| 2026-11-28 14:02 UTC | 2026-11-28 14:15 UTC | Split F1 | **Emission Du 24 Juin 2026** — Discovering surprising anecdotes and great stories linked to the world of F1, among the drivers and the teams, throughout time. |
-| 2026-11-28 14:15 UTC | 2026-11-28 15:42 UTC | Free practice 3 | **Grand Prix Du Qatar** — Dernière répétition avant les qualifications : cette ultime séance d'essais libres permet aux écuries d'affiner les réglages de leurs monoplaces, avant la séance qualificative. |
+| 2026-11-28 11:37 UTC | 2026-11-28 12:34 UTC | Review | **Rally Italy Sardinia** — Who was crowned world champion at the end of this Sardinia Rally, the final round of the championship after the cancellation of the Saudi Arabia Rally? |
+| 2026-11-28 12:34 UTC | 2026-11-28 14:02 UTC | Free practice 2 | **Qatar Grand Prix** — Only two Grands Prix left in this season which saw the advent of young Kimi Antonelli (Mercedes), who won the world title in only his second season in F1. |
+| 2026-11-28 14:02 UTC | 2026-11-28 14:15 UTC | Split F1 | **Broadcast of June 24, 2026** — Discovering surprising anecdotes and great stories linked to the world of F1, among the drivers and the teams, throughout time. |
+| 2026-11-28 14:15 UTC | 2026-11-28 15:42 UTC | Free practice 3 | **Qatar Grand Prix** — Last rehearsal before qualifying: this final free practice session allows the teams to refine the settings of their cars, before the qualifying session. |
 | 2026-11-28 15:42 UTC | 2026-11-28 15:56 UTC | Split F1 | **Broadcast From May 1, 2026** — Discovering surprising anecdotes and great stories linked to the world of F1, among the drivers and the teams, throughout time. |
 | 2026-11-28 15:56 UTC | 2026-11-28 16:05 UTC | Zapsport 360 | Zapsport 360 allows you to find all the significant images of recent sport, in a dynamic format: results, current competitions and spectacular sequences are there. |
-| 2026-11-28 16:05 UTC | 2026-11-28 17:10 UTC | La course Sprint | **Grand Prix Du Qatar** — Nikola Tsolov profitera du retrait de Rafael Camara (engagé en F1 avec Haas) pour aller chercher le titre en Formule 2. |
+| 2026-11-28 16:05 UTC | 2026-11-28 17:10 UTC | The Sprint race | **Qatar Grand Prix** — Nikola Tsolov will take advantage of the withdrawal of Rafael Camara (engaged in F1 with Haas) to seek the Formula 2 title. |
 | 2026-11-28 17:10 UTC | 2026-11-28 17:40 UTC | Formula 1: The factory of dreams | **Doc. Sports** — Formula 1® is not just a race. It’s a story that is written before the cars even hit the track. An epic story told since 2013 and the arrival of F1 on Canal+ by the Trailers service, now recognized throughout the paddock thanks to its innovative concepts and unique ideas. To the rhythm of the seasons, battles on the track and other historical exploits, delve behind the scenes of the “dream factory”. |
-| 2026-11-28 17:40 UTC | 2026-11-28 19:22 UTC | Qualifying tests | **Grand Prix Du Qatar** — C'est l'heure de la séance qualificative sur le circuit de Losail, au Qatar, à l'occasion de l'avant-dernier rendez-vous de la saison. Alors que Kimi Antonelli et son équipe Mercedes sont déjà sacrés, Max Verstappen (Red Bull) semble avoir pris une option sur la deuxième place. Cinquième à Las Vegas, Pierre Gasly (Alpine) sera-t-il à nouveau en vue au Qatar ? L'an passé, c'est l'Australien Oscar Piastri (McLaren) qui avait signé le meilleur temps en 1'19''387. |
+| 2026-11-28 17:40 UTC | 2026-11-28 19:22 UTC | Qualifying tests | **Qatar Grand Prix** — It's time for the qualifying session on the Losail circuit, in Qatar, for the penultimate meeting of the season. While Kimi Antonelli and his Mercedes team are already crowned, Max Verstappen (Red Bull) seems to have taken an option for second place. Fifth in Las Vegas, will Pierre Gasly (Alpine) be seen again in Qatar? Last year, it was Australian Oscar Piastri (McLaren) who set the best time in 1'19''387. |
 | 2026-11-28 19:22 UTC | 2026-11-28 19:55 UTC | Kimi Antonelli: The new star | **Doc. Sports** — At 20 years old, Kimi Antonelli became the youngest world champion in the history of Formula 1 in 2026, after just two seasons. A look back at the exceptional and dazzling trajectory of this Italian kid, nurtured by Mercedes, as fast as he is radiant. |
 | 2026-11-28 19:55 UTC | 2026-11-28 20:00 UTC | Zapsport 360 | Zapsport 360 allows you to find all the significant images of recent sport, in a dynamic format: results, current competitions and spectacular sequences are there. |
-| 2026-11-28 20:00 UTC | 2026-11-28 21:31 UTC | 1st day | **Grand Prix D'abu Dhabi** — C'est l'heure de la grande finale de la saison du Sail Grand Prix à Abu Dhabi, ultime rendez-vous de l'année, où sera attribué le titre 2026. Championne en titre, la Grande-Bretagne tentera de conserver sa couronne, mais devra faire face à une équipe australienne particulièrement compétitive tout au long de l'année, mais aussi l'Espagne ou la Nouvelle-Zélande. La France, emmenée par Quentin Delapierre, tentera de jouer sa carte au milieu des favoris. |
+| 2026-11-28 20:00 UTC | 2026-11-28 21:31 UTC | 1st day | **Abu Dhabi Grand Prix** — It's time for the grand finale of the Sail Grand Prix season in Abu Dhabi, the final meeting of the year, where the 2026 title will be awarded. Reigning champion, Great Britain will try to retain its crown, but will have to face an Australian team that is particularly competitive throughout the year, as well as Spain and New Zealand. France, led by Quentin Delapierre, will try to play its card among the favorites. |
 | 2026-11-28 21:31 UTC | 2026-11-28 21:42 UTC | The Zapsport 360 compilation | To discover, a compilation of striking and spectacular images extracted from sporting events concocted by specialists from the Canal+ group. |
-| 2026-11-28 21:42 UTC | 2026-11-28 23:24 UTC | Qualifying tests | **Grand Prix Du Qatar** — C'est l'heure de la séance qualificative sur le circuit de Losail, au Qatar, à l'occasion de l'avant-dernier rendez-vous de la saison. Alors que Kimi Antonelli et son équipe Mercedes sont déjà sacrés, Max Verstappen (Red Bull) semble avoir pris une option sur la deuxième place. Cinquième à Las Vegas, Pierre Gasly (Alpine) sera-t-il à nouveau en vue au Qatar ? L'an passé, c'est l'Australien Oscar Piastri (McLaren) qui avait signé le meilleur temps en 1'19''387. |
-| 2026-11-28 23:24 UTC | 2026-11-29 01:08 UTC | Lyon / Toulouse | **Top 14 10e Journée** — Leader du Top 14 après 9 journées, Toulouse se déplace sur la pelouse de Lyon, pour le compte de la 10e journée, avec des Toulousains qui sont logiquement favoris de ce duel. |
-| 2026-11-29 01:08 UTC | 2026-11-29 01:48 UTC | 24h de Boulleau | **Laure Au Maroc** — Tout au long de l'année, Laure Boulleau, consultante du Canal Football Club, se rend dans les clubs de l'Hexagone pour découvrir, de l'intérieur, ces lieux d'ordinaire préservés des caméras. On y découvre des atmosphères, des joueurs, des dirigeants, mais aussi et surtout des personnes de l'ombre, toujours passionnées, qui font aussi la vie des clubs. |
-| 2026-11-29 01:48 UTC | 2026-11-29 02:23 UTC | Baby foot, neuf mois dans la vie d'Amel Majri | **Doc. Sports** — Amel Majri est devenue la première joueuse de l'Equipe de France de football à devenir maman durant sa carrière. Un bouleversement dans sa vie, mais aussi dans le football féminin qui ne compte pas beaucoup d'exemple de ce type. Comment son club de l'Olympique Lyonnais l'a-t-il accompagnée dans ce changement ? Comment envisager un retour au plus haut niveau ? Jessica Houara, ancienne coéquipière d'Amel Majri, a suivi la footballeuse durant ces premiers mois de maman. Elle est également allée à la rencontre d'autres joueuses devenues mères durant leur carrière. |
+| 2026-11-28 21:42 UTC | 2026-11-28 23:24 UTC | Qualifying tests | **Qatar Grand Prix** — It's time for the qualifying session on the Losail circuit, in Qatar, for the penultimate meeting of the season. While Kimi Antonelli and his Mercedes team are already crowned, Max Verstappen (Red Bull) seems to have taken an option for second place. Fifth in Las Vegas, will Pierre Gasly (Alpine) be seen again in Qatar? Last year, it was Australian Oscar Piastri (McLaren) who set the best time in 1'19''387. |
+| 2026-11-28 23:24 UTC | 2026-11-29 01:08 UTC | Lyon / Toulouse | **Top 14 10th Day** — Leader of the Top 14 after 9 days, Toulouse travels to the Lyon pitch, for the 10th day, with Toulouse who are logically favorites in this duel. |
+| 2026-11-29 01:08 UTC | 2026-11-29 01:48 UTC | 24 hours of Boulleau | **Laure In Morocco** — Throughout the year, Laure Boulleau, Canal Football Club consultant, visits clubs in France to discover, from the inside, these places usually protected from cameras. We discover atmospheres, players, managers, but also and above all people behind the scenes, always passionate, who also make up the life of the clubs. |
+| 2026-11-29 01:48 UTC | 2026-11-29 02:23 UTC | Table football, nine months in the life of Amel Majri | **Doc. Sports** — Amel Majri became the first player on the French football team to become a mother during her career. An upheaval in her life, but also in women's football which does not have many examples of this type. How did her club Olympique Lyonnais support her in this change? How to envisage a return to the highest level? Jessica Houara, former teammate of Amel Majri, followed the footballer during these first months of motherhood. She also went to meet other players who became mothers during their careers. |
 | 2026-11-29 02:23 UTC | 2026-11-29 06:31 UTC | End of programs | **Miscellaneous** — Closure of the antenna at the end of the day's broadcasts. |
 | 2026-11-29 06:31 UTC | 2026-11-29 06:43 UTC | The Zapsport 360 compilation | To discover, a compilation of striking and spectacular images extracted from sporting events concocted by specialists from the Canal+ group. |
-| 2026-11-29 06:43 UTC | 2026-11-29 08:27 UTC | La Rochelle / Perpignan | **Top 14 10e Journée** — Retransmission d'un match du Top 14, championnat de France de rugby qui, chaque journée, voit s'affronter quatorze clubs professionnels. |
-| 2026-11-29 08:27 UTC | 2026-11-29 10:00 UTC | 1st day | **Grand Prix D'abu Dhabi** — C'est l'heure de la grande finale de la saison du Sail Grand Prix à Abu Dhabi, ultime rendez-vous de l'année, où sera attribué le titre 2026. Championne en titre, la Grande-Bretagne tentera de conserver sa couronne, mais devra faire face à une équipe australienne particulièrement compétitive tout au long de l'année, mais aussi l'Espagne ou la Nouvelle-Zélande. La France, emmenée par Quentin Delapierre, tentera de jouer sa carte au milieu des favoris. |
-| 2026-11-29 10:00 UTC | 2026-11-29 11:30 UTC | 2nd day | **Grand Prix D'abu Dhabi** — Le grand jour est arrivé : c'est l'heure de la grande finale de la saison entre les trois meilleures équipes du championnat. |
-| 2026-11-29 11:30 UTC | 2026-11-29 11:50 UTC | Split F1 | **Emission Du 06 Nov. 2026** — Discovering surprising anecdotes and great stories linked to the world of F1, among the drivers and the teams, throughout time. |
-| 2026-11-29 11:50 UTC | 2026-11-29 13:01 UTC | Feature Race | **Grand Prix Du Qatar** — Le Grand Prix du Qatar est une des manches du championnat du monde de Formule 2 et se dispute aux alentours de Doha sur le circuit de Losail. |
-| 2026-11-29 13:01 UTC | 2026-11-29 14:44 UTC | Bayonne / Castres | **Top 14 10e Journée** — Retransmission d'un match du Top 14, championnat de France de rugby qui, chaque journée, voit s'affronter quatorze clubs professionnels. |
-| 2026-11-29 14:44 UTC | 2026-11-29 16:26 UTC | Racing 92 / Pau | **Top 14 10e Journée** — Meilleure attaque du championnat, Pau ne vient pas en touriste sur le terrain du Racing 92, et entend bien ramener des points précieux de ce déplacement. A l'issue de la 9e journée, la Section Paloise pointait ainsi au deuxième rang à un petit point du leader toulousain. En face, le Racing 92 a connu un début de saison plus compliqué, et occupait le 11e rang, à la limite de la zone rouge. |
-| 2026-11-29 16:26 UTC | 2026-11-29 17:35 UTC | Cesta Punta: International Open | **Cesta Punta** — La troisième édition de l'Open International se déroulait du 19 au 28 octobre à l'Euskal Jaï de Biarritz, et réunissait les meilleurs joueurs de Cesta Punta. |
-| 2026-11-29 17:35 UTC | 2026-11-29 19:05 UTC | 2nd day | **Grand Prix D'abu Dhabi** — Le grand jour est arrivé : c'est l'heure de la grande finale de la saison entre les trois meilleures équipes du championnat. |
-| 2026-11-29 19:05 UTC | 2026-11-29 20:00 UTC | The grid | **Emission Du 29 Nov. 2026** — Près d'une heure avant le départ, les journalistes de la chaîne sont en place pour faire vivre de l'intérieur l'arrivée sur la grille des pilotes et de leurs monoplaces, avec interviews, analyses techniques, sujets mag et portraits. |
-| 2026-11-29 20:00 UTC | 2026-11-29 21:46 UTC | The race | **Grand Prix Du Qatar** — Place à l'avant-dernier Grand Prix de la saison sur le circuit de Losail, au Qatar, et une bataille toujours indécise pour la deuxième place du championnat derrière le champion Kimi Antonelli (Mercedes). |
-| 2026-11-29 21:46 UTC | 2026-11-29 21:57 UTC | The podium | **Emission Du 29 Nov. 2026** — The anthems, the presentation of trophies to the drivers who finished in the first three places, the traditional champagne flowing freely: the entire podium ceremony of today's Formula 1 Grand Prix to follow with the Canal+ teams! |
+| 2026-11-29 06:43 UTC | 2026-11-29 08:27 UTC | La Rochelle / Perpignan | **Top 14 10th Day** — Retransmission of a Top 14 match, the French rugby championship which, each day, sees fourteen professional clubs compete. |
+| 2026-11-29 08:27 UTC | 2026-11-29 10:00 UTC | 1st day | **Abu Dhabi Grand Prix** — It's time for the grand finale of the Sail Grand Prix season in Abu Dhabi, the final meeting of the year, where the 2026 title will be awarded. Reigning champion, Great Britain will try to retain its crown, but will have to face an Australian team that is particularly competitive throughout the year, as well as Spain and New Zealand. France, led by Quentin Delapierre, will try to play its card among the favorites. |
+| 2026-11-29 10:00 UTC | 2026-11-29 11:30 UTC | 2nd day | **Abu Dhabi Grand Prix** — The big day has arrived: it's time for the grand final of the season between the three best teams in the championship. |
+| 2026-11-29 11:30 UTC | 2026-11-29 11:50 UTC | Split F1 | **Broadcast From November 6, 2026** — Discovering surprising anecdotes and great stories linked to the world of F1, among the drivers and the teams, throughout time. |
+| 2026-11-29 11:50 UTC | 2026-11-29 13:01 UTC | Feature Race | **Qatar Grand Prix** — The Qatar Grand Prix is ​​one of the rounds of the Formula 2 world championship and takes place around Doha on the Losail circuit. |
+| 2026-11-29 13:01 UTC | 2026-11-29 14:44 UTC | Bayonne / Castres | **Top 14 10th Day** — Retransmission of a Top 14 match, the French rugby championship which, each day, sees fourteen professional clubs compete. |
+| 2026-11-29 14:44 UTC | 2026-11-29 16:26 UTC | Racing 92 / Pau | **Top 14 10th Day** — Best attack in the championship, Pau does not come as a tourist to the Racing 92 field, and intends to bring back valuable points from this trip. At the end of the 9th day, the Section Paloise was in second place, a small point behind the Toulouse leader. Opposite, Racing 92 had a more complicated start to the season, and occupied 11th place, on the edge of the red zone. |
+| 2026-11-29 16:26 UTC | 2026-11-29 17:35 UTC | Cesta Punta: International Open | **Cesta Punta** — The third edition of the International Open took place from October 19 to 28 at Euskal Jaï in Biarritz, and brought together the best players from Cesta Punta. |
+| 2026-11-29 17:35 UTC | 2026-11-29 19:05 UTC | 2nd day | **Abu Dhabi Grand Prix** — The big day has arrived: it's time for the grand final of the season between the three best teams in the championship. |
+| 2026-11-29 19:05 UTC | 2026-11-29 20:00 UTC | The grid | **Broadcast From Nov. 29, 2026** — Almost an hour before the start, the channel's journalists are in place to bring the arrival on the grid of the drivers and their cars to life from the inside, with interviews, technical analyses, mag stories and portraits. |
+| 2026-11-29 20:00 UTC | 2026-11-29 21:46 UTC | The race | **Qatar Grand Prix** — On to the penultimate Grand Prix of the season on the Losail circuit, in Qatar, and a still undecided battle for second place in the championship behind champion Kimi Antonelli (Mercedes). |
+| 2026-11-29 21:46 UTC | 2026-11-29 21:57 UTC | The podium | **Broadcast From Nov. 29, 2026** — The anthems, the presentation of trophies to the drivers who finished in the first three places, the traditional champagne flowing freely: the entire podium ceremony of today's Formula 1 Grand Prix to follow with the Canal+ teams! |
 | 2026-11-29 21:57 UTC | 2026-11-29 22:27 UTC | Formula One, the mag | **Broadcast From November 8, 2026** — “Formula One, the mag” presents Formula 1 news. Latest results, upcoming races, driver interviews, analysis of results with the channel's team of experts, everything can be discovered in “Formula One, the mag”. |
-| 2026-11-29 22:27 UTC | 2026-11-30 00:27 UTC | ASM Clermont / Toulon | **Top 14 10e Journée** — Pour clôturer cette 10e journée, Clermont reçoit Toulon. Malheureusement, le début de saison des Clermontois est loin de leurs attentes initiales. |
+| 2026-11-29 22:27 UTC | 2026-11-30 00:27 UTC | ASM Clermont / Toulon | **Top 14 10th Day** — To close this 10th day, Clermont hosts Toulon. Unfortunately, the start of the season for Clermontois is far from their initial expectations. |
 | 2026-11-30 00:27 UTC | 2026-11-30 06:21 UTC | End of programs | **Miscellaneous** — Closure of the antenna at the end of the day's broadcasts. |
-| 2026-11-30 06:21 UTC | 2026-11-30 07:53 UTC | 2nd day | **Grand Prix D'abu Dhabi** — Le grand jour est arrivé : c'est l'heure de la grande finale de la saison entre les trois meilleures équipes du championnat. |
-| 2026-11-30 07:53 UTC | 2026-11-30 09:37 UTC | Stade Français Paris / Vannes | **Top 14 10e Journée** — Sèchement battu à Toulon (43-23), le Stade Français doit rectifier le tir pour ne pas perdre le contact avec le top 6, et rester dans la course aux phases finales. |
-| 2026-11-30 09:37 UTC | 2026-11-30 11:22 UTC | Racing 92 / Pau | **Top 14 10e Journée** — Meilleure attaque du championnat, Pau ne vient pas en touriste sur le terrain du Racing 92, et entend bien ramener des points précieux de ce déplacement. A l'issue de la 9e journée, la Section Paloise pointait ainsi au deuxième rang à un petit point du leader toulousain. En face, le Racing 92 a connu un début de saison plus compliqué, et occupait le 11e rang, à la limite de la zone rouge. |
-| 2026-11-30 11:22 UTC | 2026-11-30 12:32 UTC | Canal Rugby Club - 1st edition | **Top 14 J9 : Toulouse, Toulon Et Pau Dominent, Hommage À Wilkinson** — Le Canal Rugby Club met à l'honneur le Top 14, des reportages "inside" et des interviews de personnalités du rugby afin de décrypter les enjeux et résultats de chaque journée. |
-| 2026-11-30 12:32 UTC | 2026-11-30 14:15 UTC | Lyon / Toulouse | **Top 14 10e Journée** — Leader du Top 14 après 9 journées, Toulouse se déplace sur la pelouse de Lyon, pour le compte de la 10e journée, avec des Toulousains qui sont logiquement favoris de ce duel. |
-| 2026-11-30 14:15 UTC | 2026-11-30 15:57 UTC | Agen / Béziers | **Pro D2 12e Journée** — Rebroadcast of a match from the French second division rugby championship called Pro D2, a rugby union competition. Organized since 1924, the second division championship was amateur for a long time before obtaining professional status in 2000 and now includes sixteen clubs fighting for accession to the elite of French rugby. |
-| 2026-11-30 15:57 UTC | 2026-11-30 17:40 UTC | Soyaux-Angoulême / Nice | **Pro D2 12e Journée** — Rebroadcast of a match from the French second division rugby championship called Pro D2, a rugby union competition. Organized since 1924, the second division championship was amateur for a long time before obtaining professional status in 2000 and now includes sixteen clubs fighting for accession to the elite of French rugby. |
-| 2026-11-30 17:40 UTC | 2026-11-30 19:24 UTC | La Rochelle / Perpignan | **Top 14 10e Journée** — Retransmission d'un match du Top 14, championnat de France de rugby qui, chaque journée, voit s'affronter quatorze clubs professionnels. |
-| 2026-11-30 19:24 UTC | 2026-11-30 20:00 UTC | Channel Rugby Club | **Ntamack Blessé, Retour Héroïque De Dréan Et Surprises En Top 14** — Le magazine met à l'honneur le Top 14 dont les rencontres sont proposées en exclusivité et en intégralité sur les chaînes Canal+. L'émission propose encore plus d'immersion en direct des terrains chaque week-end et plus de reportages inside et d'interviews de personnalités du rugby afin de décrypter les enjeux et résultats de chaque journée. |
-| 2026-11-30 20:00 UTC | 2026-11-30 21:41 UTC | ASM Clermont / Toulon | **Top 14 10e Journée** — Pour clôturer cette 10e journée, Clermont reçoit Toulon. Malheureusement, le début de saison des Clermontois est loin de leurs attentes initiales. |
-| 2026-11-30 21:41 UTC | 2026-11-30 21:59 UTC | Canal Rugby Club debrief | **La Rochelle Domine Bayonne, Elissalde Et Bouju Brillent En Top 14** — Le Canal Rugby Club, l'émission référence du rugby encadre le grand match en prime avec un avant match complet et un debrief. L'ensemble des statistiques ainsi que tous les résultats et toutes les réactions à chaud des joueurs et des coachs sont passés en revue dans le magazine consacré au ballon ovale et au championnat de France Top 14. |
-| 2026-11-30 21:59 UTC | 2026-11-30 23:45 UTC | The race | **Grand Prix Du Qatar** — Place à l'avant-dernier Grand Prix de la saison sur le circuit de Losail, au Qatar, et une bataille toujours indécise pour la deuxième place du championnat derrière le champion Kimi Antonelli (Mercedes). |
-| 2026-11-30 23:45 UTC | 2026-11-30 23:56 UTC | The podium | **Emission Du 29 Nov. 2026** — The anthems, the presentation of trophies to the drivers who finished in the first three places, the traditional champagne flowing freely: the entire podium ceremony of today's Formula 1 Grand Prix to follow with the Canal+ teams! |
+| 2026-11-30 06:21 UTC | 2026-11-30 07:53 UTC | 2nd day | **Abu Dhabi Grand Prix** — The big day has arrived: it's time for the grand final of the season between the three best teams in the championship. |
+| 2026-11-30 07:53 UTC | 2026-11-30 09:37 UTC | Stade Français Paris / Vannes | **Top 14 10th Day** — Badly beaten in Toulon (43-23), Stade Français must rectify their situation so as not to lose contact with the top 6, and remain in the race for the final stages. |
+| 2026-11-30 09:37 UTC | 2026-11-30 11:22 UTC | Racing 92 / Pau | **Top 14 10th Day** — Best attack in the championship, Pau does not come as a tourist to the Racing 92 field, and intends to bring back valuable points from this trip. At the end of the 9th day, the Section Paloise was in second place, a small point behind the Toulouse leader. Opposite, Racing 92 had a more complicated start to the season, and occupied 11th place, on the edge of the red zone. |
+| 2026-11-30 11:22 UTC | 2026-11-30 12:32 UTC | Canal Rugby Club - 1st edition | **Top 14 J9: Toulouse, Toulon and Pau dominate, tribute to Wilkinson** — The Canal Rugby Club highlights the Top 14, “inside” reports and interviews with rugby personalities in order to decipher the issues and results of each day. |
+| 2026-11-30 12:32 UTC | 2026-11-30 14:15 UTC | Lyon / Toulouse | **Top 14 10th Day** — Leader of the Top 14 after 9 days, Toulouse travels to the Lyon pitch, for the 10th day, with Toulouse who are logically favorites in this duel. |
+| 2026-11-30 14:15 UTC | 2026-11-30 15:57 UTC | Agen / Béziers | **Pro D2 12th Day** — Rebroadcast of a match from the French second division rugby championship called Pro D2, a rugby union competition. Organized since 1924, the second division championship was amateur for a long time before obtaining professional status in 2000 and now includes sixteen clubs fighting for accession to the elite of French rugby. |
+| 2026-11-30 15:57 UTC | 2026-11-30 17:40 UTC | Soyaux-Angoulême / Nice | **Pro D2 12th Day** — Rebroadcast of a match from the French second division rugby championship called Pro D2, a rugby union competition. Organized since 1924, the second division championship was amateur for a long time before obtaining professional status in 2000 and now includes sixteen clubs fighting for accession to the elite of French rugby. |
+| 2026-11-30 17:40 UTC | 2026-11-30 19:24 UTC | La Rochelle / Perpignan | **Top 14 10th Day** — Retransmission of a Top 14 match, the French rugby championship which, each day, sees fourteen professional clubs compete. |
+| 2026-11-30 19:24 UTC | 2026-11-30 20:00 UTC | Channel Rugby Club | **Ntamack Injured, Heroic Return Of Dréan And Surprises In Top 14** — The magazine highlights the Top 14 whose matches are offered exclusively and in full on Canal+ channels. The show offers even more live immersion from the pitch every weekend and more inside reports and interviews with rugby personalities in order to decipher the issues and results of each day. |
+| 2026-11-30 20:00 UTC | 2026-11-30 21:41 UTC | ASM Clermont / Toulon | **Top 14 10th Day** — To close this 10th day, Clermont hosts Toulon. Unfortunately, the start of the season for Clermontois is far from their initial expectations. |
+| 2026-11-30 21:41 UTC | 2026-11-30 21:59 UTC | Canal Rugby Club debrief | **La Rochelle Dominates Bayonne, Elissalde and Bouju Shine in Top 14** — Canal Rugby Club, the benchmark rugby show, frames the big match as a bonus with a complete pre-match and a debrief. All the statistics as well as all the results and all the immediate reactions from players and coaches are reviewed in the magazine dedicated to oval ball and the French Top 14 championship. |
+| 2026-11-30 21:59 UTC | 2026-11-30 23:45 UTC | The race | **Qatar Grand Prix** — On to the penultimate Grand Prix of the season on the Losail circuit, in Qatar, and a still undecided battle for second place in the championship behind champion Kimi Antonelli (Mercedes). |
+| 2026-11-30 23:45 UTC | 2026-11-30 23:56 UTC | The podium | **Broadcast From Nov. 29, 2026** — The anthems, the presentation of trophies to the drivers who finished in the first three places, the traditional champagne flowing freely: the entire podium ceremony of today's Formula 1 Grand Prix to follow with the Canal+ teams! |
 | 2026-11-30 23:56 UTC | 2026-12-01 00:25 UTC | Formula One, the mag | **Broadcast From November 8, 2026** — “Formula One, the mag” presents Formula 1 news. Latest results, upcoming races, driver interviews, analysis of results with the channel's team of experts, everything can be discovered in “Formula One, the mag”. |
-| 2026-12-01 00:25 UTC | 2026-12-01 01:23 UTC | Golf+, the mag | **Marco Penge Sacré Au Rsm Classic, Débriefing Et Preview Dp World Tour 2027** — All the golf news from the world tours: the best shots from the American and European circuits, player portraits, analyzes and results with the editorial journalists and consultants. All information from the PGA Tour, PGA Tour Champions and women's tournaments are also covered in the magazine, which also covers the latest results and rankings. |
+| 2026-12-01 00:25 UTC | 2026-12-01 01:23 UTC | Golf+, the mag | **Marco Penge Sacred At Rsm Classic, Debriefing And Preview Dp World Tour 2027** — All the golf news from the world tours: the best shots from the American and European circuits, player portraits, analyzes and results with the editorial journalists and consultants. All information from the PGA Tour, PGA Tour Champions and women's tournaments are also covered in the magazine, which also covers the latest results and rankings. |
 
 ## CanalPlusSport360.fr (89 programmes)
 
 | Start (UTC) | Stop (UTC) | Title | Sub-title / Description |
 |---|---|---|---|
-| 2026-11-28 00:23 UTC | 2026-11-28 01:44 UTC | Moto GP testing | **Grand Prix De Valence** — CANAL+ fait vivre le Championnat du monde de MotoGP™ au plus près des pilotes. Du 1er mars en Thaïlande au 22 novembre à Valence, les vingt-deux Grands Prix sont à suivre en compagnie de la Team Moto™ 2026 de CANAL+ : Antoine Arlot, Marine Clerc, Jules... |
-| 2026-11-28 01:44 UTC | 2026-11-28 03:09 UTC | Essais libres 2 | **Grand Prix Du Qatar** — Plus que deux Grands Prix à disputer dans cette saison qui a vu l'avènement du jeune Kimi Antonelli (Mercedes), qui a décroché le titre mondial pour sa deuxième saison seulement en F1. |
+| 2026-11-28 00:23 UTC | 2026-11-28 01:44 UTC | Moto GP testing | **Valencia Grand Prix** — CANAL+ brings the MotoGP™ World Championship closer to the riders. From March 1 in Thailand to November 22 in Valencia, the twenty-two Grands Prix can be followed in the company of the CANAL+ Team Moto™ 2026: Antoine Arlot, Marine Clerc, Jules... |
+| 2026-11-28 01:44 UTC | 2026-11-28 03:09 UTC | Free practice 2 | **Qatar Grand Prix** — Only two Grands Prix left in this season which saw the advent of young Kimi Antonelli (Mercedes), who won the world title in only his second season in F1. |
 | 2026-11-28 03:09 UTC | 2026-11-28 06:00 UTC | End of programs | **Miscellaneous** — Closure of the antenna at the end of the day's broadcasts. |
 | 2026-11-28 06:00 UTC | 2026-11-28 06:30 UTC | The morning | Every morning from 6 a.m. to 10 a.m., Arthur Darrouzes takes you on a complete world tour of sports news. Team or individual sports, in France or abroad, all the highlights developed and analyzed by the group's journalists and columnists! |
 | 2026-11-28 06:30 UTC | 2026-11-28 06:41 UTC | The Zapsport 360 compilation | To discover, a compilation of striking and spectacular images extracted from sporting events concocted by specialists from the Canal+ group. |
-| 2026-11-28 06:41 UTC | 2026-11-28 07:35 UTC | The highlights | **Dubai Grand Prix** — Quelles sont les trois formations qualifiées pour la grande finale d'Abu Dhabi à l'issue du Grand Prix de Dubaï ? Retour sur les moments forts de l'épreuve, avec des interviews et des analyses. |
-| 2026-11-28 07:35 UTC | 2026-11-28 08:20 UTC | Free practice 2 of Moto 3 | **Grand Prix De Valence** — Le Grand Prix de la communauté valencienne est une des manches du championnat du monde de Moto3. Cette course se dispute sur le circuit Ricardo Tormo de Valence. |
-| 2026-11-28 08:20 UTC | 2026-11-28 09:00 UTC | Free practice 2 of Moto 2 | **Grand Prix De Valence** — Le Grand Prix de la communauté valencienne est une des manches du championnat du monde de Moto 2. Cette course se dispute sur le circuit Ricardo Tormo de Valence. |
-| 2026-11-28 09:00 UTC | 2026-11-28 09:45 UTC | Moto GP free practice 2 | **Grand Prix De Valence** — CANAL+ fait vivre le Championnat du monde de MotoGP™ au plus près des pilotes. Du 1er mars en Thaïlande au 22 novembre à Valence, les vingt-deux Grands Prix sont à suivre en compagnie de la Team Moto™ 2026 de CANAL+ : Antoine Arlot, Marine Clerc, Jules... |
-| 2026-11-28 09:45 UTC | 2026-11-28 10:45 UTC | Moto GP qualifying practice 1 and 2 | **Grand Prix De Valence** — CANAL+ fait vivre le Championnat du monde de MotoGP™ au plus près des pilotes. Du 1er mars en Thaïlande au 22 novembre à Valence, les vingt-deux Grands Prix sont à suivre en compagnie de la Team Moto™ 2026 de CANAL+ : Antoine Arlot, Marine Clerc, Jules... |
-| 2026-11-28 10:45 UTC | 2026-11-28 11:13 UTC | Marc Marquez : tout sur le rouge | **Doc. Sports** — Un coup de projecteur sur Marc Márquez qui retrace son parcours en MotoGP et met en lumière la carrière et les défis du pilote espagnol au sommet du motocyclisme. |
-| 2026-11-28 11:13 UTC | 2026-11-28 11:40 UTC | Marc Marquez, la résurrection | **Doc. Sports** — Il y a un an, Marc Marquez, octuple champion du monde, songeait à la retraite. Trop de chutes, trop d’opérations et trop de souffrance. Mais en 2024, il se donne une dernière chance : il quitte l’équipe d’usine Honda pour Gresini, une écurie privée seulement dotée d’une Ducati de l’année passée. L’Espagnol veut se rassurer et se jauger. Savoir si, après deux ans sans victoire, il est encore capable de gagner. |
-| 2026-11-28 11:40 UTC | 2026-11-28 12:35 UTC | Qualifying tests 1 and 2 of Moto 3 | **Grand Prix De Valence** — Le Grand Prix de la communauté valencienne est une des manches du championnat du monde de Moto3. Cette course se dispute sur le circuit Ricardo Tormo de Valence. |
-| 2026-11-28 12:35 UTC | 2026-11-28 13:26 UTC | Qualifying practice 1 and 2 for Moto 2 | **Grand Prix De Valence** — Le Grand Prix de la communauté valencienne est une des manches du championnat du monde de Moto 2. Cette course se dispute sur le circuit Ricardo Tormo de Valence. |
-| 2026-11-28 13:26 UTC | 2026-11-28 13:55 UTC | The Motorcycle grid | **Emission Du 28 Nov. 2026** — The channel's expert journalists and consultants offer interviews and reports, as well as the grid feed just before the start of the day's Grand Prix. |
-| 2026-11-28 13:55 UTC | 2026-11-28 14:26 UTC | Sprint des Moto GP | **Grand Prix De Valence** — C'est la dernière course Sprint de la saison, avec un Marc Marquez (Ducati) qui aurait pu (dû) être sacré champion du monde au Portugal. |
+| 2026-11-28 06:41 UTC | 2026-11-28 07:35 UTC | The highlights | **Dubai Grand Prix** — Which three teams qualified for the grand final in Abu Dhabi following the Dubai Grand Prix? A look back at the highlights of the event, with interviews and analyses. |
+| 2026-11-28 07:35 UTC | 2026-11-28 08:20 UTC | Free practice 2 of Moto 3 | **Valencia Grand Prix** — The Valencian Community Grand Prix is ​​one of the rounds of the Moto3 world championship. This race takes place on the Ricardo Tormo circuit in Valencia. |
+| 2026-11-28 08:20 UTC | 2026-11-28 09:00 UTC | Free practice 2 of Moto 2 | **Valencia Grand Prix** — The Valencian Community Grand Prix is one of the rounds of the Moto 2 world championship. This race takes place on the Ricardo Tormo circuit in Valencia. |
+| 2026-11-28 09:00 UTC | 2026-11-28 09:45 UTC | Moto GP free practice 2 | **Valencia Grand Prix** — CANAL+ brings the MotoGP™ World Championship closer to the riders. From March 1 in Thailand to November 22 in Valencia, the twenty-two Grands Prix can be followed in the company of the CANAL+ Team Moto™ 2026: Antoine Arlot, Marine Clerc, Jules... |
+| 2026-11-28 09:45 UTC | 2026-11-28 10:45 UTC | Moto GP qualifying practice 1 and 2 | **Valencia Grand Prix** — CANAL+ brings the MotoGP™ World Championship closer to the riders. From March 1 in Thailand to November 22 in Valencia, the twenty-two Grands Prix can be followed in the company of the CANAL+ Team Moto™ 2026: Antoine Arlot, Marine Clerc, Jules... |
+| 2026-11-28 10:45 UTC | 2026-11-28 11:13 UTC | Marc Marquez: all about red | **Doc. Sports** — A spotlight on Marc Márquez which retraces his career in MotoGP and highlights the career and challenges of the Spanish rider at the top of motorcycling. |
+| 2026-11-28 11:13 UTC | 2026-11-28 11:40 UTC | Marc Marquez, the resurrection | **Doc. Sports** — A year ago, eight-time world champion Marc Marquez was thinking about retirement. Too many falls, too many operations and too much suffering. But in 2024, he gives himself one last chance: he leaves the Honda factory team for Gresini, a private team only equipped with a Ducati from last year. The Spaniard wants to reassure himself and gauge himself. Find out if, after two years without a victory, he is still capable of winning. |
+| 2026-11-28 11:40 UTC | 2026-11-28 12:35 UTC | Qualifying tests 1 and 2 of Moto 3 | **Valencia Grand Prix** — The Valencian Community Grand Prix is ​​one of the rounds of the Moto3 world championship. This race takes place on the Ricardo Tormo circuit in Valencia. |
+| 2026-11-28 12:35 UTC | 2026-11-28 13:26 UTC | Qualifying practice 1 and 2 for Moto 2 | **Valencia Grand Prix** — The Valencian Community Grand Prix is one of the rounds of the Moto 2 world championship. This race takes place on the Ricardo Tormo circuit in Valencia. |
+| 2026-11-28 13:26 UTC | 2026-11-28 13:55 UTC | The Motorcycle grid | **Broadcast From Nov. 28, 2026** — The channel's expert journalists and consultants offer interviews and reports, as well as the grid feed just before the start of the day's Grand Prix. |
+| 2026-11-28 13:55 UTC | 2026-11-28 14:26 UTC | Moto GP sprint | **Valencia Grand Prix** — This is the last Sprint race of the season, with Marc Marquez (Ducati) who could (should) have been crowned world champion in Portugal. |
 | 2026-11-28 14:26 UTC | 2026-11-28 14:59 UTC | Motorcycle Debrief | **Bezzecchi Triumphs In Qatar, Márquez 2nd, Fernández Heroic On The Podium** — The channel's journalists and experts analyze and decipher the last Grand Prix, with a look back in images and statistics on the defining moments of the race, and of course the first impressions of the victorious drivers. |
 | 2026-11-28 14:59 UTC | 2026-11-28 15:12 UTC | The Zapsport 360 compilation | To discover, a compilation of striking and spectacular images extracted from sporting events concocted by specialists from the Canal+ group. |
-| 2026-11-28 15:12 UTC | 2026-11-28 15:27 UTC | UEFA: What you didn't see | **4e Journée : Paris Sg As Roma** — The show takes a close look at UEFA Champions League matches, especially through the exchanges that take place between the players on the pitch. |
-| 2026-11-28 15:27 UTC | 2026-11-28 17:33 UTC | Stade Français Paris / Vannes | **Top 14 10e Journée** — Sèchement battu à Toulon (43-23), le Stade Français doit rectifier le tir pour ne pas perdre le contact avec le top 6, et rester dans la course aux phases finales. |
-| 2026-11-28 17:33 UTC | 2026-11-28 19:07 UTC | 1st day | **Grand Prix D'abu Dhabi** — C'est l'heure de la grande finale de la saison du Sail Grand Prix à Abu Dhabi, ultime rendez-vous de l'année, où sera attribué le titre 2026. Championne en titre, la Grande-Bretagne tentera de conserver sa couronne, mais devra faire face à une équipe australienne particulièrement compétitive tout au long de l'année, mais aussi l'Espagne ou la Nouvelle-Zélande. La France, emmenée par Quentin Delapierre, tentera de jouer sa carte au milieu des favoris. |
-| 2026-11-28 19:07 UTC | 2026-11-28 19:30 UTC | Motorcycle: the dinner of legends | **Doc. Sports** — Valentino Rossi reçoit des légendes du MotoGP pour un dîner exceptionnel. Spencer, Agostini et Hayden partagent souvenirs de courses, méthodes d'entraînement et anecdotes sur leurs duels légendaires. Discussions sur les pilotes actuels et l'évolution du sport. |
-| 2026-11-28 19:30 UTC | 2026-11-28 20:02 UTC | Sprint des Moto GP | **Grand Prix De Valence** — C'est la dernière course Sprint de la saison, avec un Marc Marquez (Ducati) qui aurait pu (dû) être sacré champion du monde au Portugal. |
-| 2026-11-28 20:02 UTC | 2026-11-28 21:46 UTC | Qualifying tests | **Grand Prix Du Qatar** — C'est l'heure de la séance qualificative sur le circuit de Losail, au Qatar, à l'occasion de l'avant-dernier rendez-vous de la saison. Alors que Kimi Antonelli et son équipe Mercedes sont déjà sacrés, Max Verstappen (Red Bull) semble avoir pris une option sur la deuxième place. Cinquième à Las Vegas, Pierre Gasly (Alpine) sera-t-il à nouveau en vue au Qatar ? L'an passé, c'est l'Australien Oscar Piastri (McLaren) qui avait signé le meilleur temps en 1'19''387. |
-| 2026-11-28 21:46 UTC | 2026-11-28 23:03 UTC | Trail 360 | **Trail 360 Depuis La Réunion : Hugo Deck Et Ruth Croft Triomphent À La Diagonale Des Fous** — Trail 360 revient avec des experts et des invités sur une course d'ultra trail et décrypte la préparation d'un tel événement, ainsi que des actualités sur la discipline. |
-| 2026-11-28 23:03 UTC | 2026-11-28 23:30 UTC | Extreme passions | **Le Défi Du Trail** — Que ce soit en Polynésie ou à la Réunion, cette série documentaire propose le portrait de véritables passionnés d'un sport considéré comme étant "extrême". |
+| 2026-11-28 15:12 UTC | 2026-11-28 15:27 UTC | UEFA: What you didn't see | **4th Day: Paris Sg As Roma** — The show takes a close look at UEFA Champions League matches, especially through the exchanges that take place between the players on the pitch. |
+| 2026-11-28 15:27 UTC | 2026-11-28 17:33 UTC | Stade Français Paris / Vannes | **Top 14 10th Day** — Badly beaten in Toulon (43-23), Stade Français must rectify their situation so as not to lose contact with the top 6, and remain in the race for the final stages. |
+| 2026-11-28 17:33 UTC | 2026-11-28 19:07 UTC | 1st day | **Abu Dhabi Grand Prix** — It's time for the grand finale of the Sail Grand Prix season in Abu Dhabi, the final meeting of the year, where the 2026 title will be awarded. Reigning champion, Great Britain will try to retain its crown, but will have to face an Australian team that is particularly competitive throughout the year, as well as Spain and New Zealand. France, led by Quentin Delapierre, will try to play its card among the favorites. |
+| 2026-11-28 19:07 UTC | 2026-11-28 19:30 UTC | Motorcycle: the dinner of legends | **Doc. Sports** — Valentino Rossi hosts MotoGP legends for an exceptional dinner. Spencer, Agostini and Hayden share racing memories, training methods and anecdotes from their legendary duels. Discussions about current drivers and the evolution of the sport. |
+| 2026-11-28 19:30 UTC | 2026-11-28 20:02 UTC | Moto GP sprint | **Valencia Grand Prix** — This is the last Sprint race of the season, with Marc Marquez (Ducati) who could (should) have been crowned world champion in Portugal. |
+| 2026-11-28 20:02 UTC | 2026-11-28 21:46 UTC | Qualifying tests | **Qatar Grand Prix** — It's time for the qualifying session on the Losail circuit, in Qatar, for the penultimate meeting of the season. While Kimi Antonelli and his Mercedes team are already crowned, Max Verstappen (Red Bull) seems to have taken an option for second place. Fifth in Las Vegas, will Pierre Gasly (Alpine) be seen again in Qatar? Last year, it was Australian Oscar Piastri (McLaren) who set the best time in 1'19''387. |
+| 2026-11-28 21:46 UTC | 2026-11-28 23:03 UTC | Trail 360 | **Trail 360 From Reunion: Hugo Deck and Ruth Croft Triumph at the Diagonale Des Fous** — Trail 360 returns with experts and guests to an ultra trail race and deciphers the preparation for such an event, as well as news on the discipline. |
+| 2026-11-28 23:03 UTC | 2026-11-28 23:30 UTC | Extreme passions | **The Trail Challenge** — Whether in Polynesia or Reunion, this documentary series offers the portrait of true enthusiasts of a sport considered “extreme”. |
 | 2026-11-28 23:30 UTC | 2026-11-29 00:00 UTC | Weekend Club | Frédéric Brindelle looks back on all the sporting news of the weekend for thirty minutes through images of the most notable events. |
-| 2026-11-29 00:00 UTC | 2026-11-29 00:17 UTC | 05/06/2027 On the way to Madrid | **5e Journée : Paris Sg / As Roma** — On June 5, 2027, Madrid will be the scene of the UEFA Champions League final. This finale will mark the end of the season and will be a major event for fans! |
-| 2026-11-29 00:17 UTC | 2026-11-29 00:49 UTC | Sprint des Moto GP | **Grand Prix De Valence** — C'est la dernière course Sprint de la saison, avec un Marc Marquez (Ducati) qui aurait pu (dû) être sacré champion du monde au Portugal. |
+| 2026-11-29 00:00 UTC | 2026-11-29 00:17 UTC | 05/06/2027 On the way to Madrid | **5th Day: Paris Sg / As Roma** — On June 5, 2027, Madrid will be the scene of the UEFA Champions League final. This finale will mark the end of the season and will be a major event for fans! |
+| 2026-11-29 00:17 UTC | 2026-11-29 00:49 UTC | Moto GP sprint | **Valencia Grand Prix** — This is the last Sprint race of the season, with Marc Marquez (Ducati) who could (should) have been crowned world champion in Portugal. |
 | 2026-11-29 00:49 UTC | 2026-11-29 01:22 UTC | Motorcycle Debrief | **Bezzecchi Triumphs In Qatar, Márquez 2nd, Fernández Heroic On The Podium** — The channel's journalists and experts analyze and decipher the last Grand Prix, with a look back in images and statistics on the defining moments of the race, and of course the first impressions of the victorious drivers. |
-| 2026-11-29 01:22 UTC | 2026-11-29 02:54 UTC | 1st day | **Grand Prix D'abu Dhabi** — C'est l'heure de la grande finale de la saison du Sail Grand Prix à Abu Dhabi, ultime rendez-vous de l'année, où sera attribué le titre 2026. Championne en titre, la Grande-Bretagne tentera de conserver sa couronne, mais devra faire face à une équipe australienne particulièrement compétitive tout au long de l'année, mais aussi l'Espagne ou la Nouvelle-Zélande. La France, emmenée par Quentin Delapierre, tentera de jouer sa carte au milieu des favoris. |
+| 2026-11-29 01:22 UTC | 2026-11-29 02:54 UTC | 1st day | **Abu Dhabi Grand Prix** — It's time for the grand finale of the Sail Grand Prix season in Abu Dhabi, the final meeting of the year, where the 2026 title will be awarded. Reigning champion, Great Britain will try to retain its crown, but will have to face an Australian team that is particularly competitive throughout the year, as well as Spain and New Zealand. France, led by Quentin Delapierre, will try to play its card among the favorites. |
 | 2026-11-29 02:54 UTC | 2026-11-29 03:04 UTC | The Zapsport 360 compilation | To discover, a compilation of striking and spectacular images extracted from sporting events concocted by specialists from the Canal+ group. |
 | 2026-11-29 03:04 UTC | 2026-11-29 06:00 UTC | End of programs | **Miscellaneous** — Closure of the antenna at the end of the day's broadcasts. |
 | 2026-11-29 06:00 UTC | 2026-11-29 06:30 UTC | The morning | Every morning from 6 a.m. to 10 a.m., Arthur Darrouzes takes you on a complete world tour of sports news. Team or individual sports, in France or abroad, all the highlights developed and analyzed by the group's journalists and columnists! |
-| 2026-11-29 06:30 UTC | 2026-11-29 08:02 UTC | 1st day | **Grand Prix D'abu Dhabi** — C'est l'heure de la grande finale de la saison du Sail Grand Prix à Abu Dhabi, ultime rendez-vous de l'année, où sera attribué le titre 2026. Championne en titre, la Grande-Bretagne tentera de conserver sa couronne, mais devra faire face à une équipe australienne particulièrement compétitive tout au long de l'année, mais aussi l'Espagne ou la Nouvelle-Zélande. La France, emmenée par Quentin Delapierre, tentera de jouer sa carte au milieu des favoris. |
-| 2026-11-29 08:02 UTC | 2026-11-29 08:34 UTC | Sprint des Moto GP | **Grand Prix De Valence** — C'est la dernière course Sprint de la saison, avec un Marc Marquez (Ducati) qui aurait pu (dû) être sacré champion du monde au Portugal. |
-| 2026-11-29 08:34 UTC | 2026-11-29 09:02 UTC | Warm up des Moto GP | **Grand Prix De Valence** — CANAL+ fait vivre le Championnat du monde de MotoGP™ au plus près des pilotes. Du 1er mars en Thaïlande au 22 novembre à Valence, les vingt-deux Grands Prix sont à suivre en compagnie de la Team Moto™ 2026 de CANAL+ : Antoine Arlot, Marine Clerc, Jules... |
-| 2026-11-29 09:02 UTC | 2026-11-29 09:32 UTC | La parade des pilotes | **Grand Prix De Valence** — Diffusion du Grand Prix de la communauté valencienne, une des manches du championnat du monde de Moto GP. Apparu en 1999, ce Grand Prix se dispute sur le circuit Ricardo Tormo de Valence. Il est l'un des quatre grand prix traditionnellement disputés en Espagne chaque saison. |
-| 2026-11-29 09:32 UTC | 2026-11-29 09:55 UTC | On Board motorcycle | **Emission Du 26 Nov. 2026** — In this magazine dedicated to the discipline, we follow each Moto GP Grand Prix, from the first practices to the podium! |
-| 2026-11-29 09:55 UTC | 2026-11-29 10:51 UTC | La course des Moto 3 | **Grand Prix De Valence** — Le Grand Prix de la communauté valencienne est une des manches du championnat du monde de Moto3. Cette course se dispute sur le circuit Ricardo Tormo de Valence. |
-| 2026-11-29 10:51 UTC | 2026-11-29 11:12 UTC | The Motorcycle grid | **Emission Du 29 Nov. 2026** — The channel's expert journalists and consultants offer interviews and reports, as well as the grid feed just before the start of the day's Grand Prix. |
-| 2026-11-29 11:12 UTC | 2026-11-29 12:11 UTC | La course des Moto 2 | **Grand Prix De Valence** — La saison de Moto 2 connaît son dénouement avec la dernière course de la saison à Valencia, où Manuel Gonzalez et Izan Guevera se disputeront le titre de la discipline. |
-| 2026-11-29 12:11 UTC | 2026-11-29 12:28 UTC | 05/06/2027 On the way to Madrid | **5e Journée : Paris Sg / As Roma** — On June 5, 2027, Madrid will be the scene of the UEFA Champions League final. This finale will mark the end of the season and will be a major event for fans! |
-| 2026-11-29 12:28 UTC | 2026-11-29 14:00 UTC | 2nd day | **Grand Prix D'abu Dhabi** — Le grand jour est arrivé : c'est l'heure de la grande finale de la saison entre les trois meilleures équipes du championnat. |
-| 2026-11-29 14:00 UTC | 2026-11-29 14:52 UTC | Review | **Rally Italy Sardinia** — Qui a été sacré champion du monde à l'issue de ce Rallye de Sardaigne, manche finale du championnat après l'annulation du Rallye d'Arabie Saoudite ? |
+| 2026-11-29 06:30 UTC | 2026-11-29 08:02 UTC | 1st day | **Abu Dhabi Grand Prix** — It's time for the grand finale of the Sail Grand Prix season in Abu Dhabi, the final meeting of the year, where the 2026 title will be awarded. Reigning champion, Great Britain will try to retain its crown, but will have to face an Australian team that is particularly competitive throughout the year, as well as Spain and New Zealand. France, led by Quentin Delapierre, will try to play its card among the favorites. |
+| 2026-11-29 08:02 UTC | 2026-11-29 08:34 UTC | Moto GP sprint | **Valencia Grand Prix** — This is the last Sprint race of the season, with Marc Marquez (Ducati) who could (should) have been crowned world champion in Portugal. |
+| 2026-11-29 08:34 UTC | 2026-11-29 09:02 UTC | Moto GP warm up | **Valencia Grand Prix** — CANAL+ brings the MotoGP™ World Championship closer to the riders. From March 1 in Thailand to November 22 in Valencia, the twenty-two Grands Prix can be followed in the company of the CANAL+ Team Moto™ 2026: Antoine Arlot, Marine Clerc, Jules... |
+| 2026-11-29 09:02 UTC | 2026-11-29 09:32 UTC | The pilots' parade | **Valencia Grand Prix** — Broadcast of the Valencian Community Grand Prix, one of the rounds of the Moto GP world championship. Appearing in 1999, this Grand Prix is ​​contested on the Ricardo Tormo circuit in Valencia. It is one of the four grand prix traditionally contested in Spain each season. |
+| 2026-11-29 09:32 UTC | 2026-11-29 09:55 UTC | On Board motorcycle | **Broadcast From November 26, 2026** — In this magazine dedicated to the discipline, we follow each Moto GP Grand Prix, from the first practices to the podium! |
+| 2026-11-29 09:55 UTC | 2026-11-29 10:51 UTC | The Moto 3 race | **Valencia Grand Prix** — The Valencian Community Grand Prix is ​​one of the rounds of the Moto3 world championship. This race takes place on the Ricardo Tormo circuit in Valencia. |
+| 2026-11-29 10:51 UTC | 2026-11-29 11:12 UTC | The Motorcycle grid | **Broadcast From Nov. 29, 2026** — The channel's expert journalists and consultants offer interviews and reports, as well as the grid feed just before the start of the day's Grand Prix. |
+| 2026-11-29 11:12 UTC | 2026-11-29 12:11 UTC | The Moto 2 race | **Valencia Grand Prix** — The Moto 2 season comes to an end with the last race of the season in Valencia, where Manuel Gonzalez and Izan Guevera will compete for the title of the discipline. |
+| 2026-11-29 12:11 UTC | 2026-11-29 12:28 UTC | 05/06/2027 On the way to Madrid | **5th Day: Paris Sg / As Roma** — On June 5, 2027, Madrid will be the scene of the UEFA Champions League final. This finale will mark the end of the season and will be a major event for fans! |
+| 2026-11-29 12:28 UTC | 2026-11-29 14:00 UTC | 2nd day | **Abu Dhabi Grand Prix** — The big day has arrived: it's time for the grand final of the season between the three best teams in the championship. |
+| 2026-11-29 14:00 UTC | 2026-11-29 14:52 UTC | Review | **Rally Italy Sardinia** — Who was crowned world champion at the end of this Sardinia Rally, the final round of the championship after the cancellation of the Saudi Arabia Rally? |
 | 2026-11-29 14:52 UTC | 2026-11-29 16:10 UTC | Generations Interior Sport | **Eden Hazard, Aïnhoa Risacher and Rc Lens in the Champions League** — New sequences around the “Sports Interior” format to extend the intimate experience of the format and follow up on the stories of the champions told in immersion. |
-| 2026-11-29 16:10 UTC | 2026-11-29 16:30 UTC | The Match | **Big Sunday : Arsenal Manchester City** — Le grand-rendez vous de la Premier League encadre le match du jour. Autour des consultants et des analystes de Canal+, des statistiques et les dernières informations, le tout porté par des correspondants sur site en Angleterre. L'affiche est également décryptée par les spécialistes en plateau. |
-| 2026-11-29 16:30 UTC | 2026-11-29 18:25 UTC | Arsenal / Manchester City | **Premier League 12e Journée** — Solide leader du championnat, Arsenal reçoit une équipe de Manchester City en situation délicate après trois défaites consécutives, qui l'ont relégué à six points du champion sortant. |
-| 2026-11-29 18:25 UTC | 2026-11-29 18:29 UTC | The Match | **Débrief Arsenal Manchester City** — Le grand-rendez vous de la Premier League encadre le match du jour. Autour des consultants et des analystes de Canal+, des statistiques et les dernières informations, le tout porté par des correspondants sur site en Angleterre. L'affiche est également décryptée par les spécialistes en plateau. |
-| 2026-11-29 18:29 UTC | 2026-11-29 19:19 UTC | La course des Moto GP | **Grand Prix De Valence** — A l'aube du Grand Prix du Portugal, l'Espagnol Marc Márquez était leader indiscutable du classement général. Sauf si un cas inattendu se produit, il devrait fêter son titre de champion du monde à Valence. |
+| 2026-11-29 16:10 UTC | 2026-11-29 16:30 UTC | The Match | **Big Sunday: Arsenal Manchester City** — The big meeting of the Premier League frames the match of the day. Around Canal+ consultants and analysts, statistics and the latest information, all carried by on-site correspondents in England. The poster is also deciphered by on-set specialists. |
+| 2026-11-29 16:30 UTC | 2026-11-29 18:25 UTC | Arsenal/Manchester City | **Premier League Matchday 12** — Solid leader of the championship, Arsenal hosts a Manchester City team in a delicate situation after three consecutive defeats, which relegated them to six points behind the outgoing champion. |
+| 2026-11-29 18:25 UTC | 2026-11-29 18:29 UTC | The Match | **Arsenal debrief Manchester City** — The big meeting of the Premier League frames the match of the day. Around Canal+ consultants and analysts, statistics and the latest information, all carried by on-site correspondents in England. The poster is also deciphered by on-set specialists. |
+| 2026-11-29 18:29 UTC | 2026-11-29 19:19 UTC | The Moto GP race | **Valencia Grand Prix** — At the dawn of the Portuguese Grand Prix, the Spaniard Marc Márquez was the undisputed leader of the general classification. Unless something unexpected happens, he should celebrate his world champion title in Valencia. |
 | 2026-11-29 19:19 UTC | 2026-11-29 20:03 UTC | Motorcycle Debrief | **Bezzecchi Triumphs In Qatar, Márquez 2nd, Fernández Heroic On The Podium** — The channel's journalists and experts analyze and decipher the last Grand Prix, with a look back in images and statistics on the defining moments of the race, and of course the first impressions of the victorious drivers. |
-| 2026-11-29 20:03 UTC | 2026-11-29 21:37 UTC | 2nd day | **Grand Prix D'abu Dhabi** — Le grand jour est arrivé : c'est l'heure de la grande finale de la saison entre les trois meilleures équipes du championnat. |
-| 2026-11-29 21:37 UTC | 2026-11-29 22:47 UTC | You will be pro my son | **Doc. Sports** — Sur un million d'enfants licenciés en club en France, c'est la proportion qui deviendra professionnelle par la suite : ce chiffre illustre la difficulté d'accéder au plus haut niveau. Le documentaire plonge au coeur du football amateur français à travers le parcours de trois jeunes joueurs et de leurs familles, pris entre espoir, sacrifice et exigence de performance. |
+| 2026-11-29 20:03 UTC | 2026-11-29 21:37 UTC | 2nd day | **Abu Dhabi Grand Prix** — The big day has arrived: it's time for the grand final of the season between the three best teams in the championship. |
+| 2026-11-29 21:37 UTC | 2026-11-29 22:47 UTC | You will be pro my son | **Doc. Sports** — Out of a million children licensed by clubs in France, this is the proportion who will subsequently become professional: this figure illustrates the difficulty of reaching the highest level. The documentary dives into the heart of French amateur football through the journey of three young players and their families, caught between hope, sacrifice and the demand for performance. |
 | 2026-11-29 22:47 UTC | 2026-11-29 23:00 UTC | The Zapsport 360 compilation | To discover, a compilation of striking and spectacular images extracted from sporting events concocted by specialists from the Canal+ group. |
 | 2026-11-29 23:00 UTC | 2026-11-30 00:00 UTC | Weekend Club | Frédéric Brindelle looks back on all the sporting news of the weekend for thirty minutes through images of the most notable events. |
-| 2026-11-30 00:00 UTC | 2026-11-30 00:57 UTC | Cérémonie des trophées | **Grand Prix De Valence** — . |
-| 2026-11-30 00:57 UTC | 2026-11-30 02:29 UTC | 2nd day | **Grand Prix D'abu Dhabi** — Le grand jour est arrivé : c'est l'heure de la grande finale de la saison entre les trois meilleures équipes du championnat. |
-| 2026-11-30 02:29 UTC | 2026-11-30 02:54 UTC | En tribunes | Deux invités assistent à une grande affiche sportive directement depuis les gradins, tout en étant filmés en continu depuis la tribune d'en face pour capter leurs réactions. |
+| 2026-11-30 00:00 UTC | 2026-11-30 00:57 UTC | Trophy ceremony | **Valencia Grand Prix** — . |
+| 2026-11-30 00:57 UTC | 2026-11-30 02:29 UTC | 2nd day | **Abu Dhabi Grand Prix** — The big day has arrived: it's time for the grand final of the season between the three best teams in the championship. |
+| 2026-11-30 02:29 UTC | 2026-11-30 02:54 UTC | In the stands | Two guests watch a large sports poster directly from the stands, while being filmed continuously from the stand opposite to capture their reactions. |
 | 2026-11-30 02:54 UTC | 2026-11-30 05:00 UTC | End of programs | **Miscellaneous** — Closure of the antenna at the end of the day's broadcasts. |
 | 2026-11-30 05:00 UTC | 2026-11-30 07:00 UTC | The morning | Every morning from 6 a.m. to 10 a.m., Arthur Darrouzes takes you on a complete world tour of sports news. Team or individual sports, in France or abroad, all the highlights developed and analyzed by the group's journalists and columnists! |
-| 2026-11-30 07:00 UTC | 2026-11-30 08:46 UTC | The race | **Grand Prix Du Qatar** — Place à l'avant-dernier Grand Prix de la saison sur le circuit de Losail, au Qatar, et une bataille toujours indécise pour la deuxième place du championnat derrière le champion Kimi Antonelli (Mercedes). |
-| 2026-11-30 08:46 UTC | 2026-11-30 08:58 UTC | The podium | **Emission Du 29 Nov. 2026** — The anthems, the presentation of trophies to the drivers who finished in the first three places, the traditional champagne flowing freely: the entire podium ceremony of today's Formula 1 Grand Prix to follow with the Canal+ teams! |
+| 2026-11-30 07:00 UTC | 2026-11-30 08:46 UTC | The race | **Qatar Grand Prix** — On to the penultimate Grand Prix of the season on the Losail circuit, in Qatar, and a still undecided battle for second place in the championship behind champion Kimi Antonelli (Mercedes). |
+| 2026-11-30 08:46 UTC | 2026-11-30 08:58 UTC | The podium | **Broadcast From Nov. 29, 2026** — The anthems, the presentation of trophies to the drivers who finished in the first three places, the traditional champagne flowing freely: the entire podium ceremony of today's Formula 1 Grand Prix to follow with the Canal+ teams! |
 | 2026-11-30 08:58 UTC | 2026-11-30 09:27 UTC | Formula One, the mag | **Broadcast From November 8, 2026** — “Formula One, the mag” presents Formula 1 news. Latest results, upcoming races, driver interviews, analysis of results with the channel's team of experts, everything can be discovered in “Formula One, the mag”. |
-| 2026-11-30 09:27 UTC | 2026-11-30 11:00 UTC | 2nd day | **Grand Prix D'abu Dhabi** — Le grand jour est arrivé : c'est l'heure de la grande finale de la saison entre les trois meilleures équipes du championnat. |
+| 2026-11-30 09:27 UTC | 2026-11-30 11:00 UTC | 2nd day | **Abu Dhabi Grand Prix** — The big day has arrived: it's time for the grand final of the season between the three best teams in the championship. |
 | 2026-11-30 11:00 UTC | 2026-11-30 12:00 UTC | The news | World tour in brief and images of the latest important news from all sports in the Infosport+ news. |
-| 2026-11-30 12:00 UTC | 2026-11-30 12:50 UTC | La course des Moto GP | **Grand Prix De Valence** — A l'aube du Grand Prix du Portugal, l'Espagnol Marc Márquez était leader indiscutable du classement général. Sauf si un cas inattendu se produit, il devrait fêter son titre de champion du monde à Valence. |
-| 2026-11-30 12:50 UTC | 2026-11-30 13:06 UTC | Motorcycle: The podium | **Emission Du 29 Nov. 2026** — Retrouvez le podium des différentes catégories de Moto avec la remise du trophée, le champagne et les interviews des pilotes. |
+| 2026-11-30 12:00 UTC | 2026-11-30 12:50 UTC | The Moto GP race | **Valencia Grand Prix** — At the dawn of the Portuguese Grand Prix, the Spaniard Marc Márquez was the undisputed leader of the general classification. Unless something unexpected happens, he should celebrate his world champion title in Valencia. |
+| 2026-11-30 12:50 UTC | 2026-11-30 13:06 UTC | Motorcycle: The podium | **Broadcast From Nov. 29, 2026** — Find the podium of the different Motorcycle categories with the trophy presentation, champagne and pilot interviews. |
 | 2026-11-30 13:06 UTC | 2026-11-30 13:49 UTC | Motorcycle Debrief | **Bezzecchi Triumphs In Qatar, Márquez 2nd, Fernández Heroic On The Podium** — The channel's journalists and experts analyze and decipher the last Grand Prix, with a look back in images and statistics on the defining moments of the race, and of course the first impressions of the victorious drivers. |
-| 2026-11-30 13:49 UTC | 2026-11-30 14:45 UTC | Cérémonie des trophées | **Grand Prix De Valence** — . |
+| 2026-11-30 13:49 UTC | 2026-11-30 14:45 UTC | Trophy ceremony | **Valencia Grand Prix** — . |
 | 2026-11-30 14:45 UTC | 2026-11-30 15:30 UTC | The news | World tour in brief and images of the latest important news from all sports in the Infosport+ news. |
-| 2026-11-30 15:30 UTC | 2026-11-30 16:26 UTC | La course des Moto 3 | **Grand Prix De Valence** — Le Grand Prix de la communauté valencienne est une des manches du championnat du monde de Moto3. Cette course se dispute sur le circuit Ricardo Tormo de Valence. |
+| 2026-11-30 15:30 UTC | 2026-11-30 16:26 UTC | The Moto 3 race | **Valencia Grand Prix** — The Valencian Community Grand Prix is ​​one of the rounds of the Moto3 world championship. This race takes place on the Ricardo Tormo circuit in Valencia. |
 | 2026-11-30 16:26 UTC | 2026-11-30 16:53 UTC | Formula One, the mag | **Broadcast From November 8, 2026** — “Formula One, the mag” presents Formula 1 news. Latest results, upcoming races, driver interviews, analysis of results with the channel's team of experts, everything can be discovered in “Formula One, the mag”. |
 | 2026-11-30 16:53 UTC | 2026-11-30 17:00 UTC | Zapsport 360 | Zapsport 360 allows you to find all the significant images of recent sport, in a dynamic format: results, current competitions and spectacular sequences are there. |
 | 2026-11-30 17:00 UTC | 2026-11-30 18:00 UTC | Club 360 | A 360° tour of sports news in this 360 Club where the latest information of the moment is analyzed and deciphered. |
-| 2026-11-30 18:00 UTC | 2026-11-30 18:12 UTC | UEFA: What you didn't see | **4e Journée : Paris Sg As Roma** — The show takes a close look at UEFA Champions League matches, especially through the exchanges that take place between the players on the pitch. |
-| 2026-11-30 18:12 UTC | 2026-11-30 19:23 UTC | You will be pro my son | **Doc. Sports** — Sur un million d'enfants licenciés en club en France, c'est la proportion qui deviendra professionnelle par la suite : ce chiffre illustre la difficulté d'accéder au plus haut niveau. Le documentaire plonge au coeur du football amateur français à travers le parcours de trois jeunes joueurs et de leurs familles, pris entre espoir, sacrifice et exigence de performance. |
+| 2026-11-30 18:00 UTC | 2026-11-30 18:12 UTC | UEFA: What you didn't see | **4th Day: Paris Sg As Roma** — The show takes a close look at UEFA Champions League matches, especially through the exchanges that take place between the players on the pitch. |
+| 2026-11-30 18:12 UTC | 2026-11-30 19:23 UTC | You will be pro my son | **Doc. Sports** — Out of a million children licensed by clubs in France, this is the proportion who will subsequently become professional: this figure illustrates the difficulty of reaching the highest level. The documentary dives into the heart of French amateur football through the journey of three young players and their families, caught between hope, sacrifice and the demand for performance. |
 | 2026-11-30 19:23 UTC | 2026-11-30 19:58 UTC | Kimi Antonelli: The new star | **Doc. Sports** — At 20 years old, Kimi Antonelli became the youngest world champion in the history of Formula 1 in 2026, after just two seasons. A look back at the exceptional and dazzling trajectory of this Italian kid, nurtured by Mercedes, as fast as he is radiant. |
-| 2026-11-30 19:58 UTC | 2026-11-30 20:29 UTC | Monday Grand Prix | **Partie 2 : Gp De Las Vegas : Verstappen Vainqueur D'une Course Spectaculaire** — Monday Grand Prix looks back in detail on the F1 GP contested the previous weekend and delivers all its analyses, also looking ahead to the next round to come. All the information from the different teams, both on the machines and on the drivers, is discussed in Lundi Grand Prix, the debrief meeting for the Formula 1 GPs. |
-| 2026-11-30 20:29 UTC | 2026-11-30 21:00 UTC | Monday Grand Prix | **Partie 2 : Gp De Las Vegas : Verstappen Vainqueur D'une Course Spectaculaire** — Monday Grand Prix looks back in detail on the F1 GP contested the previous weekend and delivers all its analyses, also looking ahead to the next round to come. All the information from the different teams, both on the machines and on the drivers, is discussed in Lundi Grand Prix, the debrief meeting for the Formula 1 GPs. |
+| 2026-11-30 19:58 UTC | 2026-11-30 20:29 UTC | Monday Grand Prix | **Part 2: Las Vegas GP: Verstappen Winner of a Spectacular Race** — Monday Grand Prix looks back in detail on the F1 GP contested the previous weekend and delivers all its analyses, also looking ahead to the next round to come. All the information from the different teams, both on the machines and on the drivers, is discussed in Lundi Grand Prix, the debrief meeting for the Formula 1 GPs. |
+| 2026-11-30 20:29 UTC | 2026-11-30 21:00 UTC | Monday Grand Prix | **Part 2: Las Vegas GP: Verstappen Winner of a Spectacular Race** — Monday Grand Prix looks back in detail on the F1 GP contested the previous weekend and delivers all its analyses, also looking ahead to the next round to come. All the information from the different teams, both on the machines and on the drivers, is discussed in Lundi Grand Prix, the debrief meeting for the Formula 1 GPs. |
 | 2026-11-30 21:00 UTC | 2026-11-30 21:45 UTC | Inspector Dupin | **Jean Alesi** — Laurent Dupin, in “inspector” mode, questions key figures in motor sports in a setting that suggests a police interrogation. |
-| 2026-11-30 21:45 UTC | 2026-11-30 23:18 UTC | 2nd day | **Grand Prix D'abu Dhabi** — Le grand jour est arrivé : c'est l'heure de la grande finale de la saison entre les trois meilleures équipes du championnat. |
-| 2026-11-30 23:18 UTC | 2026-11-30 23:30 UTC | UEFA: What you didn't see | **4e Journée : Paris Sg As Roma** — The show takes a close look at UEFA Champions League matches, especially through the exchanges that take place between the players on the pitch. |
+| 2026-11-30 21:45 UTC | 2026-11-30 23:18 UTC | 2nd day | **Abu Dhabi Grand Prix** — The big day has arrived: it's time for the grand final of the season between the three best teams in the championship. |
+| 2026-11-30 23:18 UTC | 2026-11-30 23:30 UTC | UEFA: What you didn't see | **4th Day: Paris Sg As Roma** — The show takes a close look at UEFA Champions League matches, especially through the exchanges that take place between the players on the pitch. |
 | 2026-11-30 23:30 UTC | 2026-12-01 00:30 UTC | The news | World tour in brief and images of the latest important news from all sports in the Infosport+ news. |
-| 2026-12-01 00:30 UTC | 2026-12-01 00:48 UTC | 05/06/2027 On the way to Madrid | **5e Journée : Lille Bayern Munich** — On June 5, 2027, Madrid will be the scene of the UEFA Champions League final. This finale will mark the end of the season and will be a major event for fans! |
-| 2026-12-01 00:48 UTC | 2026-12-01 01:04 UTC | 05/06/2027 On the way to Madrid | **5e Journée : Paris Sg / As Roma** — On June 5, 2027, Madrid will be the scene of the UEFA Champions League final. This finale will mark the end of the season and will be a major event for fans! |
+| 2026-12-01 00:30 UTC | 2026-12-01 00:48 UTC | 05/06/2027 On the way to Madrid | **5th Day: Lille Bayern Munich** — On June 5, 2027, Madrid will be the scene of the UEFA Champions League final. This finale will mark the end of the season and will be a major event for fans! |
+| 2026-12-01 00:48 UTC | 2026-12-01 01:04 UTC | 05/06/2027 On the way to Madrid | **5th Day: Paris Sg / As Roma** — On June 5, 2027, Madrid will be the scene of the UEFA Champions League final. This finale will mark the end of the season and will be a major event for fans! |
 | 2026-12-01 01:04 UTC | 2026-12-01 01:11 UTC | Zapsport 360 | Zapsport 360 allows you to find all the significant images of recent sport, in a dynamic format: results, current competitions and spectacular sequences are there. |
-| 2026-12-01 01:11 UTC | 2026-12-01 01:41 UTC | Monday Grand Prix | **Partie 2 : Gp De Las Vegas : Verstappen Vainqueur D'une Course Spectaculaire** — Monday Grand Prix looks back in detail on the F1 GP contested the previous weekend and delivers all its analyses, also looking ahead to the next round to come. All the information from the different teams, both on the machines and on the drivers, is discussed in Lundi Grand Prix, the debrief meeting for the Formula 1 GPs. |
-| 2026-12-01 01:41 UTC | 2026-12-01 02:13 UTC | Monday Grand Prix | **Partie 2 : Gp De Las Vegas : Verstappen Vainqueur D'une Course Spectaculaire** — Monday Grand Prix looks back in detail on the F1 GP contested the previous weekend and delivers all its analyses, also looking ahead to the next round to come. All the information from the different teams, both on the machines and on the drivers, is discussed in Lundi Grand Prix, the debrief meeting for the Formula 1 GPs. |
-| 2026-12-01 02:13 UTC | 2026-12-01 03:05 UTC | Review | **Rally Italy Sardinia** — Qui a été sacré champion du monde à l'issue de ce Rallye de Sardaigne, manche finale du championnat après l'annulation du Rallye d'Arabie Saoudite ? |
+| 2026-12-01 01:11 UTC | 2026-12-01 01:41 UTC | Monday Grand Prix | **Part 2: Las Vegas GP: Verstappen Winner of a Spectacular Race** — Monday Grand Prix looks back in detail on the F1 GP contested the previous weekend and delivers all its analyses, also looking ahead to the next round to come. All the information from the different teams, both on the machines and on the drivers, is discussed in Lundi Grand Prix, the debrief meeting for the Formula 1 GPs. |
+| 2026-12-01 01:41 UTC | 2026-12-01 02:13 UTC | Monday Grand Prix | **Part 2: Las Vegas GP: Verstappen Winner of a Spectacular Race** — Monday Grand Prix looks back in detail on the F1 GP contested the previous weekend and delivers all its analyses, also looking ahead to the next round to come. All the information from the different teams, both on the machines and on the drivers, is discussed in Lundi Grand Prix, the debrief meeting for the Formula 1 GPs. |
+| 2026-12-01 02:13 UTC | 2026-12-01 03:05 UTC | Review | **Rally Italy Sardinia** — Who was crowned world champion at the end of this Sardinia Rally, the final round of the championship after the cancellation of the Saudi Arabia Rally? |
 
 ## DigiSport1.ro (118 programmes)
 
@@ -1136,28 +1136,28 @@
 | 2026-11-29 09:30 UTC | 2026-11-29 09:44 UTC | LIVE Digi Sport News |  |
 | 2026-11-29 09:45 UTC | 2026-11-29 10:29 UTC | Football Club |  |
 | 2026-11-29 10:30 UTC | 2026-11-29 10:59 UTC | LIVE Digi Sport News |  |
-| 2026-11-29 11:00 UTC | 2026-11-29 11:39 UTC | LIVE Handbal: Romania-Polonia Handbal Feminin â Amical |  |
+| 2026-11-29 11:00 UTC | 2026-11-29 11:39 UTC | LIVE Handball: Romania-Poland Women's Handball Friendly |  |
 | 2026-11-29 11:40 UTC | 2026-11-29 11:54 UTC | LIVE Digi Sport News |  |
-| 2026-11-29 11:55 UTC | 2026-11-29 12:29 UTC | LIVE Handbal: Romania-Polonia Handbal Feminin â Amical |  |
+| 2026-11-29 11:55 UTC | 2026-11-29 12:29 UTC | LIVE Handball: Romania-Poland Women's Handball Friendly |  |
 | 2026-11-29 12:30 UTC | 2026-11-29 12:59 UTC | LIVE Digi Sport News |  |
-| 2026-11-29 13:00 UTC | 2026-11-29 13:44 UTC | LIVE Superliga: Otelul Galati-UTA Arad Etapa 17 |  |
+| 2026-11-29 13:00 UTC | 2026-11-29 13:44 UTC | LIVE Superliga: Otelul Galati-UTA Arad Stage 17 |  |
 | 2026-11-29 13:45 UTC | 2026-11-29 13:59 UTC | LIVE Digi Sport News |  |
-| 2026-11-29 14:00 UTC | 2026-11-29 14:59 UTC | LIVE Superliga: Otelul Galati-UTA Arad Etapa 17 |  |
+| 2026-11-29 14:00 UTC | 2026-11-29 14:59 UTC | LIVE Superliga: Otelul Galati-UTA Arad Stage 17 |  |
 | 2026-11-29 15:00 UTC | 2026-11-29 15:14 UTC | LIVE Digi Sport News |  |
-| 2026-11-29 15:15 UTC | 2026-11-29 15:59 UTC | LIVE La Liga: Deportivo-Barcelona Etapa 14 |  |
+| 2026-11-29 15:15 UTC | 2026-11-29 15:59 UTC | LIVE La Liga: Deportivo-Barcelona Stage 14 |  |
 | 2026-11-29 16:00 UTC | 2026-11-29 16:14 UTC | LIVE Digi Sport News |  |
-| 2026-11-29 16:15 UTC | 2026-11-29 17:14 UTC | LIVE La Liga: Deportivo-Barcelona Etapa 14 |  |
+| 2026-11-29 16:15 UTC | 2026-11-29 17:14 UTC | LIVE La Liga: Deportivo-Barcelona Stage 14 |  |
 | 2026-11-29 17:15 UTC | 2026-11-29 17:59 UTC | LIVE Football Club |  |
-| 2026-11-29 18:00 UTC | 2026-11-29 18:44 UTC | LIVE Superliga: Rapid-Botosani Etapa 17 |  |
+| 2026-11-29 18:00 UTC | 2026-11-29 18:44 UTC | LIVE Superliga: Rapid-Botosani Stage 17 |  |
 | 2026-11-29 18:45 UTC | 2026-11-29 18:59 UTC | LIVE Football Club |  |
-| 2026-11-29 19:00 UTC | 2026-11-29 19:59 UTC | LIVE Superliga: Rapid-Botosani Etapa 17 |  |
+| 2026-11-29 19:00 UTC | 2026-11-29 19:59 UTC | LIVE Superliga: Rapid-Botosani Stage 17 |  |
 | 2026-11-29 20:00 UTC | 2026-11-29 21:14 UTC | LIVE Football Club |  |
 | 2026-11-29 21:15 UTC | 2026-11-29 22:14 UTC | LIVE Digi Goal |  |
 | 2026-11-29 22:15 UTC | 2026-11-29 22:29 UTC | Digi Sport news |  |
 | 2026-11-29 22:30 UTC | 2026-11-29 23:44 UTC | Football Club |  |
 | 2026-11-29 23:45 UTC | 2026-11-29 23:59 UTC | Digi Sport news |  |
-| 2026-11-30 00:00 UTC | 2026-11-30 01:44 UTC | Superliga: Otelul Galati-UTA Arad Etapa 17 |  |
-| 2026-11-30 01:45 UTC | 2026-11-30 03:29 UTC | Superliga: Rapid-Botosani Etapa 17 |  |
+| 2026-11-30 00:00 UTC | 2026-11-30 01:44 UTC | Superliga: Otelul Galati-UTA Arad Stage 17 |  |
+| 2026-11-30 01:45 UTC | 2026-11-30 03:29 UTC | Superliga: Rapid-Botosani Stage 17 |  |
 | 2026-11-30 03:30 UTC | 2026-11-30 04:14 UTC | Football Club |  |
 | 2026-11-30 04:15 UTC | 2026-11-30 04:59 UTC | Digi Gol |  |
 | 2026-11-30 05:00 UTC | 2026-11-30 05:19 UTC | Digi Sport news |  |
@@ -1176,24 +1176,24 @@
 | 2026-11-30 10:00 UTC | 2026-11-30 10:29 UTC | LIVE Digi Sport News |  |
 | 2026-11-30 10:30 UTC | 2026-11-30 11:59 UTC | LIVE Digi Sport League |  |
 | 2026-11-30 12:00 UTC | 2026-11-30 12:29 UTC | LIVE Digi Sport News |  |
-| 2026-11-30 12:30 UTC | 2026-11-30 13:14 UTC | LIVE Liga a 2-a: Metaloglobus-CSM Cetatea Suceava Etapa 15 |  |
+| 2026-11-30 12:30 UTC | 2026-11-30 13:14 UTC | LIVE 2nd League: Metaloglobus-CSM Cetatea Suceava Stage 15 |  |
 | 2026-11-30 13:15 UTC | 2026-11-30 13:29 UTC | LIVE Digi Sport News |  |
-| 2026-11-30 13:30 UTC | 2026-11-30 14:29 UTC | LIVE Liga a 2-a: Metaloglobus-CSM Cetatea Suceava Etapa 15 |  |
+| 2026-11-30 13:30 UTC | 2026-11-30 14:29 UTC | LIVE 2nd League: Metaloglobus-CSM Cetatea Suceava Stage 15 |  |
 | 2026-11-30 14:30 UTC | 2026-11-30 14:59 UTC | LIVE Digi Sport News |  |
-| 2026-11-30 15:00 UTC | 2026-11-30 15:44 UTC | LIVE Liga a 2-a: Chindia TÍ¢rgoviste-SCM Rm. Valcea Etapa 15 |  |
+| 2026-11-30 15:00 UTC | 2026-11-30 15:44 UTC | LIVE 2nd League: Chindia TÍ¢rgoviste-SCM Rm. Valcea Stage 15 |  |
 | 2026-11-30 15:45 UTC | 2026-11-30 15:59 UTC | LIVE Digi Sport News |  |
-| 2026-11-30 16:00 UTC | 2026-11-30 16:59 UTC | LIVE Liga a 2-a: Chindia TÍ¢rgoviste-SCM Rm. Valcea Etapa 15 |  |
+| 2026-11-30 16:00 UTC | 2026-11-30 16:59 UTC | LIVE 2nd League: Chindia TÍ¢rgoviste-SCM Rm. Valcea Stage 15 |  |
 | 2026-11-30 17:00 UTC | 2026-11-30 17:59 UTC | LIVE Football Club |  |
-| 2026-11-30 18:00 UTC | 2026-11-30 18:44 UTC | LIVE Superliga: Universitatea Craiova-Dinamo Etapa 17 |  |
+| 2026-11-30 18:00 UTC | 2026-11-30 18:44 UTC | LIVE Superliga: Universitatea Craiova-Dinamo Stage 17 |  |
 | 2026-11-30 18:45 UTC | 2026-11-30 18:59 UTC | LIVE Football Club |  |
-| 2026-11-30 19:00 UTC | 2026-11-30 19:59 UTC | LIVE Superliga: Universitatea Craiova-Dinamo Etapa 17 |  |
+| 2026-11-30 19:00 UTC | 2026-11-30 19:59 UTC | LIVE Superliga: Universitatea Craiova-Dinamo Stage 17 |  |
 | 2026-11-30 20:00 UTC | 2026-11-30 21:14 UTC | LIVE Football Club |  |
 | 2026-11-30 21:15 UTC | 2026-11-30 22:44 UTC | LIVE Avanchronica 1X2 |  |
 | 2026-11-30 22:45 UTC | 2026-11-30 22:59 UTC | Digi Sport news |  |
 | 2026-11-30 23:00 UTC | 2026-11-30 23:44 UTC | Football Club |  |
 | 2026-11-30 23:45 UTC | 2026-11-30 23:59 UTC | Digi Sport news |  |
-| 2026-12-01 00:00 UTC | 2026-12-01 01:44 UTC | Liga a 2-a: Chindia TÍ¢rgoviste-SCM Rm. Valcea Etapa 17 |  |
-| 2026-12-01 01:45 UTC | 2026-12-01 03:29 UTC | Superliga: Universitatea Craiova-Dinamo Etapa 17 |  |
+| 2026-12-01 00:00 UTC | 2026-12-01 01:44 UTC | 2nd League: Chindia TÍ¢rgoviste-SCM Rm. Valcea Stage 17 |  |
+| 2026-12-01 01:45 UTC | 2026-12-01 03:29 UTC | Superliga: University of Craiova-Dinamo Stage 17 |  |
 | 2026-12-01 03:30 UTC | 2026-12-01 04:59 UTC | Avanchronic 1X2 |  |
 | 2026-12-01 05:00 UTC | 2026-12-01 05:19 UTC | Digi Sport news |  |
 | 2026-12-01 05:20 UTC | 2026-12-01 05:39 UTC | Digi Sport news |  |
@@ -1235,35 +1235,35 @@
 | 2026-11-29 06:30 UTC | 2026-11-29 07:59 UTC | Tennis: Davis Cup Final 8 – semi-finals |  |
 | 2026-11-29 08:00 UTC | 2026-11-29 09:59 UTC | Tennis: Davis Cup Final 8 – semi-finals |  |
 | 2026-11-29 10:00 UTC | 2026-11-29 11:14 UTC | Tennis: Davis Cup Final 8 – semi-finals |  |
-| 2026-11-29 11:15 UTC | 2026-11-29 13:01 UTC | Rugby: Anglia-Noua Zeelanda Nations Championship |  |
-| 2026-11-29 13:02 UTC | 2026-11-29 15:14 UTC | LIVE Rugby: Scotia-Argentina Nations Championship |  |
+| 2026-11-29 11:15 UTC | 2026-11-29 13:01 UTC | Rugby: England-New Zealand Nations Championship |  |
+| 2026-11-29 13:02 UTC | 2026-11-29 15:14 UTC | LIVE Rugby: Scotland-Argentina Nations Championship |  |
 | 2026-11-29 15:15 UTC | 2026-11-29 15:29 UTC | Digi Sport news |  |
-| 2026-11-29 15:30 UTC | 2026-11-29 16:31 UTC | Interviurile Digi Sport Invitat: Florentin Petre |  |
-| 2026-11-29 16:32 UTC | 2026-11-29 18:29 UTC | LIVE Rugby: Africa de Sud-Franta Nations Championship – Finala |  |
-| 2026-11-29 18:30 UTC | 2026-11-29 20:29 UTC | LIVE Bundesliga: Borussia Dortmund-Leverkusen Etapa 11 |  |
-| 2026-11-29 20:30 UTC | 2026-11-29 22:29 UTC | LIVE Liga Portugal: Porto-Sporting Etapa 12 |  |
-| 2026-11-29 22:30 UTC | 2026-11-30 00:14 UTC | Premiera La Liga: Celta Vigo-Villarreal Etapa 14 |  |
-| 2026-11-30 00:15 UTC | 2026-11-30 01:59 UTC | Tenis: Cupa Davis Final 8 – finala |  |
-| 2026-11-30 02:00 UTC | 2026-11-30 03:29 UTC | Tenis: Cupa Davis Final 8 – finala |  |
-| 2026-11-30 03:30 UTC | 2026-11-30 04:59 UTC | Tenis: Cupa Davis Final 8 – finala |  |
-| 2026-11-30 05:00 UTC | 2026-11-30 06:44 UTC | Liga Portugal: Porto-Sporting Etapa 12 |  |
-| 2026-11-30 06:45 UTC | 2026-11-30 08:44 UTC | Serie A: Como-Juventus Etapa 13 |  |
-| 2026-11-30 08:45 UTC | 2026-11-30 10:29 UTC | La Liga: Deportivo-Barcelona Etapa 14 |  |
-| 2026-11-30 10:30 UTC | 2026-11-30 12:59 UTC | Tenis: Cupa Davis Final 8 – finala |  |
-| 2026-11-30 13:00 UTC | 2026-11-30 14:59 UTC | Tenis: Cupa Davis Final 8 – finala |  |
+| 2026-11-29 15:30 UTC | 2026-11-29 16:31 UTC | Interviews Digi Sport Guest: Florentin Petre |  |
+| 2026-11-29 16:32 UTC | 2026-11-29 18:29 UTC | LIVE Rugby: South Africa-France Nations Championship – Final |  |
+| 2026-11-29 18:30 UTC | 2026-11-29 20:29 UTC | LIVE Bundesliga: Borussia Dortmund-Leverkusen Stage 11 |  |
+| 2026-11-29 20:30 UTC | 2026-11-29 22:29 UTC | LIVE Portugal League: Porto-Sporting Stage 12 |  |
+| 2026-11-29 22:30 UTC | 2026-11-30 00:14 UTC | La Liga premiere: Celta Vigo-Villarreal Round 14 |  |
+| 2026-11-30 00:15 UTC | 2026-11-30 01:59 UTC | Tennis: Davis Cup Final 8 - final |  |
+| 2026-11-30 02:00 UTC | 2026-11-30 03:29 UTC | Tennis: Davis Cup Final 8 - final |  |
+| 2026-11-30 03:30 UTC | 2026-11-30 04:59 UTC | Tennis: Davis Cup Final 8 - final |  |
+| 2026-11-30 05:00 UTC | 2026-11-30 06:44 UTC | Portugal League: Porto-Sporting Stage 12 |  |
+| 2026-11-30 06:45 UTC | 2026-11-30 08:44 UTC | Serie A: Como-Juventus Stage 13 |  |
+| 2026-11-30 08:45 UTC | 2026-11-30 10:29 UTC | La Liga: Deportivo-Barcelona Stage 14 |  |
+| 2026-11-30 10:30 UTC | 2026-11-30 12:59 UTC | Tennis: Davis Cup Final 8 - final |  |
+| 2026-11-30 13:00 UTC | 2026-11-30 14:59 UTC | Tennis: Davis Cup Final 8 - final |  |
 | 2026-11-30 15:00 UTC | 2026-11-30 15:29 UTC | Digi Sport news |  |
-| 2026-11-30 15:30 UTC | 2026-11-30 17:14 UTC | LIVE Futsal: Luceafarul Buzau-ACS FC Corvinul Etapa 11 |  |
+| 2026-11-30 15:30 UTC | 2026-11-30 17:14 UTC | LIVE Futsal: Luceafarul Buzau-ACS FC Corvinul Stage 11 |  |
 | 2026-11-30 17:15 UTC | 2026-11-30 17:29 UTC | Digi Sport news |  |
-| 2026-11-30 17:30 UTC | 2026-11-30 19:29 UTC | LIVE Serie A: Lecce-Atalanta Etapa 13 |  |
+| 2026-11-30 17:30 UTC | 2026-11-30 19:29 UTC | LIVE Serie A: Lecce-Atalanta Stage 13 |  |
 | 2026-11-30 19:30 UTC | 2026-11-30 19:44 UTC | Digi Sport news |  |
-| 2026-11-30 19:45 UTC | 2026-11-30 21:44 UTC | LIVE Serie A: Cagliari-Milan Etapa 13 |  |
+| 2026-11-30 19:45 UTC | 2026-11-30 21:44 UTC | LIVE Serie A: Cagliari-Milan Stage 13 |  |
 | 2026-11-30 21:45 UTC | 2026-11-30 21:59 UTC | Digi Sport news |  |
-| 2026-11-30 22:00 UTC | 2026-11-30 23:44 UTC | La Liga: Deportivo-Barcelona Etapa 14 |  |
+| 2026-11-30 22:00 UTC | 2026-11-30 23:44 UTC | La Liga: Deportivo-Barcelona Stage 14 |  |
 | 2026-11-30 23:45 UTC | 2026-12-01 01:29 UTC | Serie A: Inter-Genoa Stage 13 |  |
-| 2026-12-01 01:30 UTC | 2026-12-01 03:14 UTC | Liga Portugal: Benfica-Famalicao Etapa 12 |  |
-| 2026-12-01 03:15 UTC | 2026-12-01 04:59 UTC | Serie A: Cagliari-Milan Etapa 13 |  |
-| 2026-12-01 05:00 UTC | 2026-12-01 06:44 UTC | Liga a 2-a: Chindia Targoviste-SCM Ramnicu Valcea Etapa 15 |  |
-| 2026-12-01 06:45 UTC | 2026-12-01 08:44 UTC | Superliga: Universitatea Craiova-Dinamo Etapa 17 |  |
+| 2026-12-01 01:30 UTC | 2026-12-01 03:14 UTC | Portugal League: Benfica-Famalicao Round 12 |  |
+| 2026-12-01 03:15 UTC | 2026-12-01 04:59 UTC | Serie A: Cagliari-Milan Stage 13 |  |
+| 2026-12-01 05:00 UTC | 2026-12-01 06:44 UTC | 2nd League: Chindia Targoviste-SCM Ramnicu Valcea Stage 15 |  |
+| 2026-12-01 06:45 UTC | 2026-12-01 08:44 UTC | Superliga: University of Craiova-Dinamo Stage 17 |  |
 
 ## DigiSport3.ro (118 programmes)
 
@@ -1311,21 +1311,21 @@
 | 2026-11-29 07:30 UTC | 2026-11-29 07:44 UTC | Morning gymnastics |  |
 | 2026-11-29 07:45 UTC | 2026-11-29 07:59 UTC | Morning gymnastics |  |
 | 2026-11-29 08:00 UTC | 2026-11-29 08:39 UTC | Digi Sport news |  |
-| 2026-11-29 08:40 UTC | 2026-11-29 08:59 UTC | Live Moto: Marele Premiu al Valenciei MotoGP WUP |  |
+| 2026-11-29 08:40 UTC | 2026-11-29 08:59 UTC | Live Moto: Grand Prix of Valencia MotoGP WUP |  |
 | 2026-11-29 09:00 UTC | 2026-11-29 09:29 UTC | Digi Sport news |  |
-| 2026-11-29 09:30 UTC | 2026-11-29 09:59 UTC | Moto: Marele Premiu al Valenciei MotoGP Sprint |  |
-| 2026-11-29 10:00 UTC | 2026-11-29 10:59 UTC | Live Moto: Marele Premiu al Valenciei Moto3 Cursa |  |
+| 2026-11-29 09:30 UTC | 2026-11-29 09:59 UTC | MotoGP: Grand Prix of Valencia MotoGP Sprint |  |
+| 2026-11-29 10:00 UTC | 2026-11-29 10:59 UTC | Live Moto: Grand Prix of Valencia Moto3 Race |  |
 | 2026-11-29 11:00 UTC | 2026-11-29 11:14 UTC | Digi Sport news |  |
-| 2026-11-29 11:15 UTC | 2026-11-29 12:14 UTC | Live Moto: Marele Premiu al Valenciei Moto2 Cursa |  |
+| 2026-11-29 11:15 UTC | 2026-11-29 12:14 UTC | Live Moto: Grand Prix of Valencia Moto2 Race |  |
 | 2026-11-29 12:15 UTC | 2026-11-29 12:44 UTC | Digi Sport news |  |
-| 2026-11-29 12:45 UTC | 2026-11-29 13:59 UTC | Live Moto: Marele Premiu al Valenciei MotoGP Cursa |  |
-| 2026-11-29 14:00 UTC | 2026-11-29 15:59 UTC | Live Serie A: Sassuolo-Napoli Etapa 13 |  |
-| 2026-11-29 16:00 UTC | 2026-11-29 17:44 UTC | Live Baschet: Romania-Danemarca FIBA EuroBasket 2029 (Precalificari) |  |
-| 2026-11-29 17:45 UTC | 2026-11-29 19:44 UTC | Patinaj: ISU Grand Prix (Tokyo) Exhibition Gala |  |
-| 2026-11-29 19:45 UTC | 2026-11-29 21:44 UTC | Live Serie A: Como-Juventus Etapa 13 |  |
+| 2026-11-29 12:45 UTC | 2026-11-29 13:59 UTC | Live Moto: Grand Prix of Valencia MotoGP Race |  |
+| 2026-11-29 14:00 UTC | 2026-11-29 15:59 UTC | Live Serie A: Sassuolo-Napoli Stage 13 |  |
+| 2026-11-29 16:00 UTC | 2026-11-29 17:44 UTC | Live Basketball: Romania-Denmark FIBA EuroBasket 2029 (Prequalifications) |  |
+| 2026-11-29 17:45 UTC | 2026-11-29 19:44 UTC | Figure Skating: ISU Grand Prix (Tokyo) Exhibition Gala |  |
+| 2026-11-29 19:45 UTC | 2026-11-29 21:44 UTC | Live Serie A: Como-Juventus Stage 13 |  |
 | 2026-11-29 21:45 UTC | 2026-11-29 21:59 UTC | Digi Sport news |  |
-| 2026-11-29 22:00 UTC | 2026-11-29 23:44 UTC | Premiera Serie A: Roma-Monza Etapa 13 |  |
-| 2026-11-29 23:45 UTC | 2026-11-30 00:59 UTC | Moto: Marele Premiu al Valenciei MotoGP Cursa |  |
+| 2026-11-29 22:00 UTC | 2026-11-29 23:44 UTC | Serie A premiere: Roma-Monza Stage 13 |  |
+| 2026-11-29 23:45 UTC | 2026-11-30 00:59 UTC | Moto: Grand Prix of Valencia MotoGP Race |  |
 | 2026-11-30 01:00 UTC | 2026-11-30 01:59 UTC | Digi Sport news |  |
 | 2026-11-30 02:00 UTC | 2026-11-30 02:59 UTC | Digi Sport news |  |
 | 2026-11-30 03:00 UTC | 2026-11-30 03:59 UTC | Digi Sport news |  |
@@ -1354,17 +1354,17 @@
 | 2026-11-30 12:45 UTC | 2026-11-30 13:14 UTC | Digi Sport news |  |
 | 2026-11-30 13:15 UTC | 2026-11-30 13:59 UTC | Champions League: Summaries Stage 5 |  |
 | 2026-11-30 14:00 UTC | 2026-11-30 14:29 UTC | Digi Sport news |  |
-| 2026-11-30 14:30 UTC | 2026-11-30 15:29 UTC | Interviurile Digi Sport Florentin Petre |  |
+| 2026-11-30 14:30 UTC | 2026-11-30 15:29 UTC | Digi Sport Florentin Petre's interviews |  |
 | 2026-11-30 15:30 UTC | 2026-11-30 15:59 UTC | Digi Sport news |  |
 | 2026-11-30 16:00 UTC | 2026-11-30 16:29 UTC | Champions League: Shop Episode 13 |  |
 | 2026-11-30 16:30 UTC | 2026-11-30 16:59 UTC | Digi Sport news |  |
-| 2026-11-30 17:00 UTC | 2026-11-30 17:59 UTC | Premiera Bundesliga: Rezumat Etapa 11 |  |
+| 2026-11-30 17:00 UTC | 2026-11-30 17:59 UTC | Premier League: Round 11 summary |  |
 | 2026-11-30 18:00 UTC | 2026-11-30 18:59 UTC | Digi Sport news |  |
 | 2026-11-30 19:00 UTC | 2026-11-30 19:29 UTC | Digi Sport news |  |
 | 2026-11-30 19:30 UTC | 2026-11-30 19:59 UTC | Champions League: Shop Episode 13 |  |
 | 2026-11-30 20:00 UTC | 2026-11-30 20:14 UTC | Digi Sport news |  |
-| 2026-11-30 20:15 UTC | 2026-11-30 22:14 UTC | Live Liga Portugal: Benfica-Famalicao Etapa 12 |  |
-| 2026-11-30 22:15 UTC | 2026-11-30 23:14 UTC | Bundesliga: Rezumat Etapa 11 |  |
+| 2026-11-30 20:15 UTC | 2026-11-30 22:14 UTC | Live Liga Portugal: Benfica-Famalicao Stage 12 |  |
+| 2026-11-30 22:15 UTC | 2026-11-30 23:14 UTC | Bundesliga: Summary Round 11 |  |
 | 2026-11-30 23:15 UTC | 2026-11-30 23:44 UTC | Digi Sport news |  |
 | 2026-11-30 23:45 UTC | 2026-12-01 00:29 UTC | Champions League: Summaries Stage 5 |  |
 | 2026-12-01 00:30 UTC | 2026-12-01 00:59 UTC | Digi Sport news |  |
@@ -1392,7 +1392,7 @@
 
 | Start (UTC) | Stop (UTC) | Title | Sub-title / Description |
 |---|---|---|---|
-| 2026-11-28 05:00 UTC | 2026-11-28 06:29 UTC | Super League: Cluj-Sepsi Sfantu Gheorghe University Stage 17 |  |
+| 2026-11-28 05:00 UTC | 2026-11-28 06:29 UTC | Superleague: Cluj-Sepsi Sfantu Gheorghe University Stage 17 |  |
 | 2026-11-28 06:30 UTC | 2026-11-28 08:14 UTC | Superliga: Petrolul-FC Arges Stage 17 |  |
 | 2026-11-28 08:15 UTC | 2026-11-28 09:59 UTC | Rugby: Ireland-Australia Nations Championship (5th place match) |  |
 | 2026-11-28 10:00 UTC | 2026-11-28 10:59 UTC | Live Tennis Aces |  |
@@ -1404,32 +1404,32 @@
 | 2026-11-29 03:15 UTC | 2026-11-29 04:59 UTC | Serie A: Frosinone-Parma Round 13 |  |
 | 2026-11-29 05:00 UTC | 2026-11-29 06:44 UTC | Superliga: FCSB-Csikszereda Stage 17 |  |
 | 2026-11-29 06:45 UTC | 2026-11-29 08:29 UTC | Serie A: Inter-Genoa Stage 13 |  |
-| 2026-11-29 08:30 UTC | 2026-11-29 10:29 UTC | La Liga: Real Madrid-Alaves Etapa 14 |  |
-| 2026-11-29 10:30 UTC | 2026-11-29 11:29 UTC | Interviurile Digi Sport Florentin Petre |  |
-| 2026-11-29 11:30 UTC | 2026-11-29 13:29 UTC | Live Serie A: Udinese-Fiorentina Etapa 13 |  |
+| 2026-11-29 08:30 UTC | 2026-11-29 10:29 UTC | La Liga: Real Madrid-Alaves Round 14 |  |
+| 2026-11-29 10:30 UTC | 2026-11-29 11:29 UTC | Digi Sport Florentin Petre's interviews |  |
+| 2026-11-29 11:30 UTC | 2026-11-29 13:29 UTC | Live Serie A: Udinese-Fiorentina Round 13 |  |
 | 2026-11-29 13:30 UTC | 2026-11-29 13:59 UTC | Digi Sport news |  |
-| 2026-11-29 14:00 UTC | 2026-11-29 19:59 UTC | Live Tenis: Cupa Davis Finala |  |
-| 2026-11-29 20:00 UTC | 2026-11-29 21:59 UTC | Live La Liga: Real Sociedad-Sevilla Etapa 14 |  |
-| 2026-11-29 22:00 UTC | 2026-11-29 23:44 UTC | Premiera La Liga: Valencia-Osasuna Etapa 14 |  |
-| 2026-11-29 23:45 UTC | 2026-11-30 01:29 UTC | Rugby: Africa de Sud-Franta Nations Championship (finala) |  |
-| 2026-11-30 01:30 UTC | 2026-11-30 03:14 UTC | Bundesliga: Borussia Dortmund-Leverkusen Etapa 11 |  |
-| 2026-11-30 03:15 UTC | 2026-11-30 04:59 UTC | La Liga: Deportivo-Barcelona Etapa 14 |  |
+| 2026-11-29 14:00 UTC | 2026-11-29 19:59 UTC | Live Tennis: Davis Cup Final |  |
+| 2026-11-29 20:00 UTC | 2026-11-29 21:59 UTC | Live La Liga: Real Sociedad-Sevilla Round 14 |  |
+| 2026-11-29 22:00 UTC | 2026-11-29 23:44 UTC | La Liga premiere: Valencia-Osasuna Stage 14 |  |
+| 2026-11-29 23:45 UTC | 2026-11-30 01:29 UTC | Rugby: South Africa-France Nations Championship (final) |  |
+| 2026-11-30 01:30 UTC | 2026-11-30 03:14 UTC | Bundesliga: Borussia Dortmund-Leverkusen Stage 11 |  |
+| 2026-11-30 03:15 UTC | 2026-11-30 04:59 UTC | La Liga: Deportivo-Barcelona Stage 14 |  |
 | 2026-11-30 05:00 UTC | 2026-11-30 06:29 UTC | Champions League: Summaries Stage 5 |  |
-| 2026-11-30 06:30 UTC | 2026-11-30 07:14 UTC | Rezumate Europa League/ Conference League |  |
-| 2026-11-30 07:15 UTC | 2026-11-30 08:59 UTC | La Liga: Real Madrid-Alaves Etapa 14 |  |
+| 2026-11-30 06:30 UTC | 2026-11-30 07:14 UTC | Europa League/ Conference League summaries |  |
+| 2026-11-30 07:15 UTC | 2026-11-30 08:59 UTC | La Liga: Real Madrid-Alaves Round 14 |  |
 | 2026-11-30 09:00 UTC | 2026-11-30 10:59 UTC | Serie A: Inter-Genoa Stage 13 |  |
-| 2026-11-30 11:00 UTC | 2026-11-30 12:44 UTC | Bundesliga: Borussia Dortmund-Leverkusen Etapa 11 |  |
-| 2026-11-30 12:45 UTC | 2026-11-30 15:59 UTC | Moto: Marele Premiu al Valenciei Curse Moto3/ Moto2/ MotoGP |  |
-| 2026-11-30 16:00 UTC | 2026-11-30 17:59 UTC | Rugby: Tara Galilor-Japonia Nations Championship (meci pentru locul 9) |  |
-| 2026-11-30 18:00 UTC | 2026-11-30 19:59 UTC | Rugby: Africa de Sud-Franta Nations Championship (finala) |  |
-| 2026-11-30 20:00 UTC | 2026-11-30 21:59 UTC | Live La Liga: Espanyol-Getafe Etapa 14 |  |
-| 2026-11-30 22:00 UTC | 2026-11-30 23:44 UTC | Patinaj artistic: ISU Grand Prix Tokyo Exhibition Gala |  |
-| 2026-11-30 23:45 UTC | 2026-12-01 01:29 UTC | La Liga: Celta Vigo-Villarreal Etapa 14 |  |
-| 2026-12-01 01:30 UTC | 2026-12-01 03:14 UTC | Serie A: Lecce-Atalanta Etapa 13 |  |
-| 2026-12-01 03:15 UTC | 2026-12-01 04:59 UTC | La Liga: Espanyol-Getafe Etapa 14 |  |
-| 2026-12-01 05:00 UTC | 2026-12-01 05:59 UTC | Bundesliga: Rezumat Etapa 11 |  |
-| 2026-12-01 06:00 UTC | 2026-12-01 07:44 UTC | Liga Portugal: Benfica-Famalicao Etapa 12 |  |
-| 2026-12-01 07:45 UTC | 2026-12-01 09:44 UTC | Serie A: Cagliari-Milan Etapa 13 |  |
+| 2026-11-30 11:00 UTC | 2026-11-30 12:44 UTC | Bundesliga: Borussia Dortmund-Leverkusen Stage 11 |  |
+| 2026-11-30 12:45 UTC | 2026-11-30 15:59 UTC | Moto: Grand Prix of Valencia Moto3/ Moto2/ MotoGP races |  |
+| 2026-11-30 16:00 UTC | 2026-11-30 17:59 UTC | Rugby: Wales v Japan Nations Championship (9th place match) |  |
+| 2026-11-30 18:00 UTC | 2026-11-30 19:59 UTC | Rugby: South Africa-France Nations Championship (final) |  |
+| 2026-11-30 20:00 UTC | 2026-11-30 21:59 UTC | Live La Liga: Espanyol-Getafe Round 14 |  |
+| 2026-11-30 22:00 UTC | 2026-11-30 23:44 UTC | Figure Skating: ISU Grand Prix Tokyo Exhibition Gala |  |
+| 2026-11-30 23:45 UTC | 2026-12-01 01:29 UTC | La Liga: Celta Vigo-Villarreal Round 14 |  |
+| 2026-12-01 01:30 UTC | 2026-12-01 03:14 UTC | Serie A: Lecce-Atalanta Stage 13 |  |
+| 2026-12-01 03:15 UTC | 2026-12-01 04:59 UTC | La Liga: Espanyol-Getafe Stage 14 |  |
+| 2026-12-01 05:00 UTC | 2026-12-01 05:59 UTC | Bundesliga: Summary Round 11 |  |
+| 2026-12-01 06:00 UTC | 2026-12-01 07:44 UTC | Portugal League: Benfica-Famalicao Round 12 |  |
+| 2026-12-01 07:45 UTC | 2026-12-01 09:44 UTC | Serie A: Cagliari-Milan Stage 13 |  |
 
 ## NovasportsPremierLeague.gr (62 programmes)
 
@@ -1446,57 +1446,57 @@
 | 2026-11-28 11:00 UTC | 2026-11-28 11:30 UTC | Classic Match | Arsenal - Newcastle (2012/13). Watch a classic match from a previous Premier League season selected from the English top flight's rich archive. |
 | 2026-11-28 11:30 UTC | 2026-11-28 12:30 UTC | Live: Premier League Kick-off | 12th Competition. The matchday preview live from the Novasports experts: analysis of the most important matches, the latest news and exclusive specials. Presented by Angelos Styliadis, analyzed by expert Giorgos Samaras. |
 | 2026-11-28 12:30 UTC | 2026-11-28 13:00 UTC | Classic Match | Chelsea - Manchester City (2011/12). Watch a classic match from a previous Premier League season selected from the English top flight's rich archive. |
-| 2026-11-28 13:00 UTC | 2026-11-28 13:30 UTC | Classic Match | Southampton - Arsenal (2015/16). Watch a classic match from a previous Premier League season selected from the English top flight's rich archive. |
+| 2026-11-28 13:00 UTC | 2026-11-28 13:30 UTC | Classic Match | Southampton v Arsenal (2015/16). Watch a classic match from a previous Premier League season selected from the English top flight's rich archive. |
 | 2026-11-28 13:30 UTC | 2026-11-28 14:00 UTC | Classic Match | Wolves - Leicester (2018/19). Watch a classic match from a previous Premier League season selected from the English top flight's rich archive. |
 | 2026-11-28 14:00 UTC | 2026-11-28 14:30 UTC | Classic Match | Tottenham v Newcastle (2006/07). Watch a classic match from a previous Premier League season selected from the English top flight's rich archive. |
 | 2026-11-28 14:30 UTC | 2026-11-28 15:00 UTC | Premier League Preview | 12th Competition. The show offers you a preview of the upcoming season's games, player and coach interviews and featured topics. |
-| 2026-11-28 15:00 UTC | 2026-11-28 17:00 UTC | Live: Football: Manchester United - Brentford | Premier League 2026/27. Η Μάντσεστερ Γ. (19η-8β), που γνώρισε βαριά ήττα με 4-0 από τη Λίβερπουλ εκτός, και η Μπρέντφορντ (6η-17β), που επικράτησε με 4-0 της Έβερτον εντός, συναντιούνται στη 12η αγωνιστική της Premier League. Περιγραφή: Αγ. Στυλιάδης. |
+| 2026-11-28 15:00 UTC | 2026-11-28 17:00 UTC | Live: Football: Manchester United - Brentford | Premier League 2026/27. Manchester City (19th-8th), who suffered a heavy 4-0 away defeat to Liverpool, and Brentford (6th-17th), who beat Everton 4-0 at home, meet in the 12th matchday of the Premier League. Description: Ag. Styliadis. |
 | 2026-11-28 17:00 UTC | 2026-11-28 17:30 UTC | Premier League Preview | 12th Competition. The show offers you a preview of the upcoming season's games, player and coach interviews and featured topics. |
-| 2026-11-28 17:30 UTC | 2026-11-28 19:30 UTC | Live: Football: Ipswich - Aston Villa | Premier League 2026/27. Η Ίπσουιτς (16η-11β), που γνώρισε την ήττα με σκορ 2-0 από την Τότεναμ στο Λονδίνο, υποδέχεται για τη 12η αγωνιστική την Άστον Βίλα (12η-14β), η οποία προέρχεται από τρεις συνεχόμενες ισοπαλίες. Περιγραφή: Μ. Κατσαφάδος. |
+| 2026-11-28 17:30 UTC | 2026-11-28 19:30 UTC | Live: Football: Ipswich - Aston Villa | Premier League 2026/27. Ipswich (16th-11b), who suffered a 2-0 defeat at the hands of Tottenham Hotspur in London, welcome Aston Villa (12th-14b) for the 12th matchday, coming from three consecutive draws. Description: M. Katsafados. |
 | 2026-11-28 19:30 UTC | 2026-11-28 20:00 UTC | Premier League Preview | 12th Competition. The show offers you a preview of the upcoming season's games, player and coach interviews and featured topics. |
 | 2026-11-28 20:00 UTC | 2026-11-28 22:00 UTC | Football: Tottenham - Ipswich | Premier League 2026/27. The Premier League, the top division of English football that captivates millions of fans, exclusively on Novasports! Enjoy the exciting action of the world's most popular soccer league. |
-| 2026-11-28 22:00 UTC | 2026-11-28 22:30 UTC | Premier League Stories | Η Απογείωση των Γλάρων. Αυτό το πρόγραμμα παρουσιάζει τις προσωπικότητες που διαμόρφωσαν την εποχή της Premier League, με ιδιαίτερη έμφαση στις ιστορίες που έχουν απήχηση στο διεθνές κοινό. |
+| 2026-11-28 22:00 UTC | 2026-11-28 22:30 UTC | Premier League Stories | The Takeoff of the Seagulls. This program showcases the personalities who shaped the Premier League era, with a particular focus on stories that resonate with international audiences. |
 | 2026-11-28 22:30 UTC | 2026-11-28 23:00 UTC | Premier League Stories | Nemanja Matic. This program showcases the personalities who shaped the Premier League era, with a particular focus on stories that resonate with international audiences. |
 | 2026-11-28 23:00 UTC | 2026-11-28 23:30 UTC | Classic Match | Aston Villa - Liverpool (1998/99). Watch a classic match from a previous Premier League season selected from the English top flight's rich archive. |
 | 2026-11-28 23:30 UTC | 2026-11-29 00:00 UTC | Classic Match | Arsenal v West Ham (2005/06). Watch a classic match from a previous Premier League season selected from the English top flight's rich archive. |
 | 2026-11-29 00:00 UTC | 2026-11-29 04:00 UTC | Novasports Premier League | A channel exclusively dedicated to the organization of the Premier League! The TOP league in the world with live matches and specials, specials, documentaries and interviews from 1992 to the present day. |
 | 2026-11-29 04:00 UTC | 2026-11-29 08:00 UTC | Novasports Premier League | A channel exclusively dedicated to the organization of the Premier League! The TOP league in the world with live matches and specials, specials, documentaries and interviews from 1992 to the present day. |
 | 2026-11-29 08:00 UTC | 2026-11-29 08:30 UTC | Classic Match | Chelsea - Manchester City (2011/12). Watch a classic match from a previous Premier League season selected from the English top flight's rich archive. |
-| 2026-11-29 08:30 UTC | 2026-11-29 09:00 UTC | Classic Match | Southampton - Arsenal (2015/16). Watch a classic match from a previous Premier League season selected from the English top flight's rich archive. |
+| 2026-11-29 08:30 UTC | 2026-11-29 09:00 UTC | Classic Match | Southampton v Arsenal (2015/16). Watch a classic match from a previous Premier League season selected from the English top flight's rich archive. |
 | 2026-11-29 09:00 UTC | 2026-11-29 09:30 UTC | Classic Match | Wolves - Leicester (2018/19). Watch a classic match from a previous Premier League season selected from the English top flight's rich archive. |
 | 2026-11-29 09:30 UTC | 2026-11-29 10:00 UTC | Classic Match | Tottenham v Newcastle (2006/07). Watch a classic match from a previous Premier League season selected from the English top flight's rich archive. |
-| 2026-11-29 10:00 UTC | 2026-11-29 10:30 UTC | Premier League Stories | Κέβιν Κίγκαν. Αυτό το πρόγραμμα παρουσιάζει τις προσωπικότητες που διαμόρφωσαν την εποχή της Premier League, με ιδιαίτερη έμφαση στις ιστορίες που έχουν απήχηση στο διεθνές κοινό. |
+| 2026-11-29 10:00 UTC | 2026-11-29 10:30 UTC | Premier League Stories | Kevin Keegan. This program showcases the personalities who shaped the Premier League era, with a particular focus on stories that resonate with international audiences. |
 | 2026-11-29 10:30 UTC | 2026-11-29 11:00 UTC | Premier League Stories | Nemanja Matic. This program showcases the personalities who shaped the Premier League era, with a particular focus on stories that resonate with international audiences. |
 | 2026-11-29 11:00 UTC | 2026-11-29 12:00 UTC | Premier League Highlights 2026-27 | 11th Competition. Novasports channels take us on a tour of English living rooms, where some of the world's best teams star in the Premier League. Enjoy the goals and big moments of the previous matchday. |
-| 2026-11-29 12:00 UTC | 2026-11-29 14:00 UTC | Live: Ποδόσφαιρο: Έβερτον - Λίβερπουλ | Premier League 2026/27. Η Έβερτον (9η-16β), που προέρχεται από βαριά ήττα με 4-0 στην έδρα της Μπρέντφορντ, και η Λίβερπουλ (4η-21β), που διέλυσε με 4-0 τη Μάντσεστερ Γ. εντός, συναντιούνται για τη 12η αγωνιστική. Περιγραφή: Χρ. Σωτηρακόπουλος. |
+| 2026-11-29 12:00 UTC | 2026-11-29 14:00 UTC | Live: Football: Everton - Liverpool | Premier League 2026/27. Everton (9th-16th), coming off a heavy 4-0 defeat at home to Brentford, and Liverpool (4th-21th), who demolished Manchester City 4-0 at home, meet for matchday 12. Description: Ch. Sotirakopoulos. |
 | 2026-11-29 14:00 UTC | 2026-11-29 14:30 UTC | Classic Match | Episode: Manchester City v Arsenal (2000/01). Watch a classic match from a previous Premier League season selected from the English top flight's rich archive. |
 | 2026-11-29 14:30 UTC | 2026-11-29 15:00 UTC | Classic Match | Manchester City - Wolves (2003/04). Watch a classic match from a previous Premier League season selected from the English top flight's rich archive. |
 | 2026-11-29 15:00 UTC | 2026-11-29 15:30 UTC | Classic Match | West Ham v Tottenham (2006/07). Watch a classic match from a previous Premier League season selected from the English top flight's rich archive. |
 | 2026-11-29 15:30 UTC | 2026-11-29 16:00 UTC | Classic Match | West Ham v Tottenham (2012/13). Watch a classic match from a previous Premier League season selected from the English top flight's rich archive. |
 | 2026-11-29 16:00 UTC | 2026-11-29 16:30 UTC | Classic Match | Chelsea - Manchester City (2011/12). Watch a classic match from a previous Premier League season selected from the English top flight's rich archive. |
-| 2026-11-29 16:30 UTC | 2026-11-29 18:30 UTC | Live: Ποδόσφαιρο: Άρσεναλ - Μάντσεστερ Σίτι | Premier League 2026/27. Η Άρσεναλ (1η-28β) και η Σίτι (3η-22β) έρχονται αντιμέτωπες στο ντέρμπι της 12ης αγωνιστικής και προέρχονται από ισοπαλίες στα παιχνίδια κόντρα στη Νιούκαστλ εκτός και τη Φούλαμ εντός αντίστοιχα. Περιγραφή: Ηλ. Βλάχος. |
+| 2026-11-29 16:30 UTC | 2026-11-29 18:30 UTC | Live: Football: Arsenal - Manchester City | Premier League 2026/27. Arsenal (1st-28b) and City (3rd-22b) meet in the matchday 12 derby and come from draws against Newcastle away and Fulham at home respectively. Description: Il. Vlachos. |
 | 2026-11-29 18:30 UTC | 2026-11-29 18:55 UTC | Premier League Preview | 12th Competition. The show offers you a preview of the upcoming season's games, player and coach interviews and featured topics. |
-| 2026-11-29 18:55 UTC | 2026-11-29 20:55 UTC | Ποδόσφαιρο: Λιντς - Κόβεντρι | Premier League 2026/27. The Premier League, the top division of English football that captivates millions of fans, exclusively on Novasports! Enjoy the exciting action of the world's most popular soccer league. |
-| 2026-11-29 20:55 UTC | 2026-11-29 22:55 UTC | Ποδόσφαιρο: Μάντσεστερ Γιουνάιτεντ - Μπρέντφορντ | Premier League 2026/27. The Premier League, the top division of English football that captivates millions of fans, exclusively on Novasports! Enjoy the exciting action of the world's most popular soccer league. |
-| 2026-11-29 22:55 UTC | 2026-11-29 23:30 UTC | Classic Match | Λίβερπουλ - Λιντς (2003/04). Δείτε έναν κλασικό αγώνα από προηγούμενη σεζόν της Premier League επιλεγμένο από το πλούσιο αρχείο της κορυφαίας αγγλικής κατηγορίας. |
-| 2026-11-29 23:30 UTC | 2026-11-30 00:00 UTC | Classic Match | Νιούκαστλ - Άστον Βίλα (1996/97). Δείτε έναν κλασικό αγώνα από προηγούμενη σεζόν της Premier League επιλεγμένο από το πλούσιο αρχείο της κορυφαίας αγγλικής κατηγορίας. |
+| 2026-11-29 18:55 UTC | 2026-11-29 20:55 UTC | Football: Leeds - Coventry | Premier League 2026/27. The Premier League, the top division of English football that captivates millions of fans, exclusively on Novasports! Enjoy the exciting action of the world's most popular soccer league. |
+| 2026-11-29 20:55 UTC | 2026-11-29 22:55 UTC | Football: Manchester United - Brentford | Premier League 2026/27. The Premier League, the top division of English football that captivates millions of fans, exclusively on Novasports! Enjoy the exciting action of the world's most popular soccer league. |
+| 2026-11-29 22:55 UTC | 2026-11-29 23:30 UTC | Classic Match | Liverpool - Leeds (2003/04). Watch a classic match from a previous Premier League season selected from the English top flight's rich archive. |
+| 2026-11-29 23:30 UTC | 2026-11-30 00:00 UTC | Classic Match | Newcastle v Aston Villa (1996/97). Watch a classic match from a previous Premier League season selected from the English top flight's rich archive. |
 | 2026-11-30 00:00 UTC | 2026-11-30 04:00 UTC | Novasports Premier League | A channel exclusively dedicated to the organization of the Premier League! The TOP league in the world with live matches and specials, specials, documentaries and interviews from 1992 to the present day. |
 | 2026-11-30 04:00 UTC | 2026-11-30 08:00 UTC | Novasports Premier League | A channel exclusively dedicated to the organization of the Premier League! The TOP league in the world with live matches and specials, specials, documentaries and interviews from 1992 to the present day. |
-| 2026-11-30 08:00 UTC | 2026-11-30 10:00 UTC | Ποδόσφαιρο: Μπέρνλι - Μάντσεστερ Σίτι | Premier League 2024-25. The most popular football league in the world exclusively on Novasports! Enjoy the unique action of the top division of English football, the most expensive league in the world, the exciting Premier League! |
-| 2026-11-30 10:00 UTC | 2026-11-30 12:05 UTC | Ποδόσφαιρο: Μπρέντφορντ - Τότεναμ | Premier League 2024-25. The most popular football league in the world exclusively on Novasports! Enjoy the unique action of the top division of English football, the most expensive league in the world, the exciting Premier League! |
-| 2026-11-30 12:05 UTC | 2026-11-30 14:00 UTC | Ποδόσφαιρο: Φούλαμ - Μπρέντφορντ | Premier League 2024-25. The most popular football league in the world exclusively on Novasports! Enjoy the unique action of the top division of English football, the most expensive league in the world, the exciting Premier League! |
+| 2026-11-30 08:00 UTC | 2026-11-30 10:00 UTC | Football: Burnley - Manchester City | Premier League 2024-25. The most popular football league in the world exclusively on Novasports! Enjoy the unique action of the top division of English football, the most expensive league in the world, the exciting Premier League! |
+| 2026-11-30 10:00 UTC | 2026-11-30 12:05 UTC | Football: Brentford - Tottenham | Premier League 2024-25. The most popular football league in the world exclusively on Novasports! Enjoy the unique action of the top division of English football, the most expensive league in the world, the exciting Premier League! |
+| 2026-11-30 12:05 UTC | 2026-11-30 14:00 UTC | Football: Fulham - Brentford | Premier League 2024-25. The most popular football league in the world exclusively on Novasports! Enjoy the unique action of the top division of English football, the most expensive league in the world, the exciting Premier League! |
 | 2026-11-30 14:00 UTC | 2026-11-30 16:00 UTC | Football: Aston Villa v Sunderland AFC | Premier League 2026/27. The Premier League, the top division of English football that captivates millions of fans, exclusively on Novasports! Enjoy the exciting action of the world's most popular soccer league. |
 | 2026-11-30 16:00 UTC | 2026-11-30 17:00 UTC | Premier League Kick-off | 12th Competition. The matchday preview live from the Novasports experts: analysis of the most important matches, the latest news and exclusive specials. Presented by Angelos Styliadis, analyzed by expert Giorgos Samaras. |
-| 2026-11-30 17:00 UTC | 2026-11-30 19:00 UTC | Ποδόσφαιρο: Νότιγχαμ Φόρεστ - Τσέλσι | Premier League 2026/27. The Premier League, the top division of English football that captivates millions of fans, exclusively on Novasports! Enjoy the exciting action of the world's most popular soccer league. |
-| 2026-11-30 19:00 UTC | 2026-11-30 19:30 UTC | Premier League Stories | Επεισόδιο: Πεπ Γκουαρδιόλα: Η Κληρονομιά. Αυτό το πρόγραμμα παρουσιάζει τις προσωπικότητες που διαμόρφωσαν την εποχή της Premier League, με ιδιαίτερη έμφαση στις ιστορίες που έχουν απήχηση στο διεθνές κοινό. |
-| 2026-11-30 19:30 UTC | 2026-11-30 20:00 UTC | Premier League Stories | Φρανκ Λάμπαρντ. Αυτό το πρόγραμμα παρουσιάζει τις προσωπικότητες που διαμόρφωσαν την εποχή της Premier League, με ιδιαίτερη έμφαση στις ιστορίες που έχουν απήχηση στο διεθνές κοινό. |
-| 2026-11-30 20:00 UTC | 2026-11-30 22:00 UTC | Ποδόσφαιρο: Ίπσουιτς - Άστον Βίλα | Premier League 2026/27. The Premier League, the top division of English football that captivates millions of fans, exclusively on Novasports! Enjoy the exciting action of the world's most popular soccer league. |
-| 2026-11-30 22:00 UTC | 2026-11-30 23:00 UTC | Premier League Preview | 12η Αγωνιστική. Η ανασκόπηση της αγωνιστικής από τους ειδικούς του Novasports, που συνοψίζουν τη δράση, αναλύουν το ντέρμπι της εβδομάδας και παρουσιάζουν μοναδικά αφιερώματα. Παρουσιάζει ο Άγγελος Στυλιάδης, αναλύει ο expert Γιώργος Σαμαράς. |
-| 2026-11-30 23:00 UTC | 2026-11-30 23:30 UTC | Classic Match | Μάντσεστερ Γ. - Γουέστ Χαμ (1999/00). Δείτε έναν κλασικό αγώνα από προηγούμενη σεζόν της Premier League επιλεγμένο από το πλούσιο αρχείο της κορυφαίας αγγλικής κατηγορίας. |
-| 2026-11-30 23:30 UTC | 2026-12-01 00:00 UTC | Classic Match | Μάντσεστερ Γ. - Τότεναμ (2012/13). Δείτε έναν κλασικό αγώνα από προηγούμενη σεζόν της Premier League επιλεγμένο από το πλούσιο αρχείο της κορυφαίας αγγλικής κατηγορίας. |
+| 2026-11-30 17:00 UTC | 2026-11-30 19:00 UTC | Football: Nottingham Forest - Chelsea | Premier League 2026/27. The Premier League, the top division of English football that captivates millions of fans, exclusively on Novasports! Enjoy the exciting action of the world's most popular soccer league. |
+| 2026-11-30 19:00 UTC | 2026-11-30 19:30 UTC | Premier League Stories | Episode: Pep Guardiola: The Legacy. This program showcases the personalities who shaped the Premier League era, with a particular focus on stories that resonate with international audiences. |
+| 2026-11-30 19:30 UTC | 2026-11-30 20:00 UTC | Premier League Stories | Frank Lampard. This program showcases the personalities who shaped the Premier League era, with a particular focus on stories that resonate with international audiences. |
+| 2026-11-30 20:00 UTC | 2026-11-30 22:00 UTC | Football: Ipswich v Aston Villa | Premier League 2026/27. The Premier League, the top division of English football that captivates millions of fans, exclusively on Novasports! Enjoy the exciting action of the world's most popular soccer league. |
+| 2026-11-30 22:00 UTC | 2026-11-30 23:00 UTC | Premier League Preview | 12th Competition. The matchday review from the Novasports experts, who summarize the action, analyze the week's derby and present unique specials. Presented by Angelos Styliadis, analyzed by expert Giorgos Samaras. |
+| 2026-11-30 23:00 UTC | 2026-11-30 23:30 UTC | Classic Match | Manchester City - West Ham (1999/00). Watch a classic match from a previous Premier League season selected from the English top flight's rich archive. |
+| 2026-11-30 23:30 UTC | 2026-12-01 00:00 UTC | Classic Match | Manchester City - Tottenham (2012/13). Watch a classic match from a previous Premier League season selected from the English top flight's rich archive. |
 | 2026-12-01 00:00 UTC | 2026-12-01 04:00 UTC | Novasports Premier League | A channel exclusively dedicated to the organization of the Premier League! The TOP league in the world with live matches and specials, specials, documentaries and interviews from 1992 to the present day. |
 | 2026-12-01 04:00 UTC | 2026-12-01 08:00 UTC | Novasports Premier League | A channel exclusively dedicated to the organization of the Premier League! The TOP league in the world with live matches and specials, specials, documentaries and interviews from 1992 to the present day. |
-| 2026-12-01 08:00 UTC | 2026-12-01 10:00 UTC | Ποδόσφαιρο: Άρσεναλ - Νότιγχαμ Φόρεστ | Premier League 2024-25. The most popular football league in the world exclusively on Novasports! Enjoy the unique action of the top division of English football, the most expensive league in the world, the exciting Premier League! |
+| 2026-12-01 08:00 UTC | 2026-12-01 10:00 UTC | Football: Arsenal - Nottingham Forest | Premier League 2024-25. The most popular football league in the world exclusively on Novasports! Enjoy the unique action of the top division of English football, the most expensive league in the world, the exciting Premier League! |
 
 ## SkySportAustria1.at (94 programmes)
 
@@ -1626,79 +1626,79 @@
 | 2026-11-29 02:00 UTC | 2026-11-29 03:00 UTC | PL: 1 to 11 (Thomas Hitzlsperger) | **Thomas Hitzelsberger** — What does the perfect Premier League eleven look like? Thomas Hitzlsperger presents his dream team. |
 | 2026-11-29 03:00 UTC | 2026-11-29 05:00 UTC | PL: Manchester United - Brentford FC, matchday 12 | From the Old Trafford Stadium in Manchester, England. |
 | 2026-11-29 05:00 UTC | 2026-11-29 07:00 UTC | PL: Manchester United - Brentford FC, matchday 12 | From the Old Trafford Stadium in Manchester, England. |
-| 2026-11-29 07:00 UTC | 2026-11-29 07:30 UTC | PL: PL Stories (Arteta's Arsenal) | **Mikel Arteta** — Beleuchtet wird der prägende Einfluss sowie der strategische Führungsansatz von Mikel Arteta bei Arsenal. Es wird gezeigt, wie seine Kindheit und Fußballausbildung im baskischen San Sebastián sein Denken geformt haben. |
+| 2026-11-29 07:00 UTC | 2026-11-29 07:30 UTC | PL: PL Stories (Arteta's Arsenal) | **Mikel Arteta** — The formative influence and strategic leadership approach of Mikel Arteta at Arsenal is highlighted. It shows how his childhood and football training in the Basque town of San Sebastián shaped his thinking. |
 | 2026-11-29 07:30 UTC | 2026-11-29 08:00 UTC | PL: Classic Match: Manchester City - Arsenal FC | Information about this program will be coming soon! |
 | 2026-11-29 08:00 UTC | 2026-11-29 08:30 UTC | PL: Best Goals: Merseyside Derby | Information about this program will be coming soon! |
 | 2026-11-29 08:30 UTC | 2026-11-29 09:00 UTC | PL: PL Rewind: Dietmar Hamann - My Liverpool Years | Sky expert Didi Hamann played for Liverpool FC for years and celebrated great success. The former midfielder looks back on his years at Anfield. |
 | 2026-11-29 09:00 UTC | 2026-11-29 09:20 UTC | PL: The Greatest Solo Goals | The focus is on the greatest solo goals from the footballers in the Premiere League. |
-| 2026-11-29 09:20 UTC | 2026-11-29 09:50 UTC | PL: 90in30: LEE - COV, 12. Spieltag | 90 minutes in 30 minutes: The top game in the Premier League in a compressed form. |
-| 2026-11-29 09:50 UTC | 2026-11-29 10:20 UTC | PL: 90in30: MUN - BRE, 12. Spieltag | 90 minutes in 30 minutes: The top game in the Premier League in a compressed form. |
-| 2026-11-29 10:20 UTC | 2026-11-29 10:50 UTC | PL: 90in30: IPS - AVL, 12. Spieltag | **IPS - AVL, 12. Spieltag** — 90 minutes in 30 minutes: The top game in the Premier League in a compressed form. |
-| 2026-11-29 10:50 UTC | 2026-11-29 11:20 UTC | PL: PL Stories (Arteta's Arsenal) | **Mikel Arteta** — Beleuchtet wird der prägende Einfluss sowie der strategische Führungsansatz von Mikel Arteta bei Arsenal. Es wird gezeigt, wie seine Kindheit und Fußballausbildung im baskischen San Sebastián sein Denken geformt haben. |
-| 2026-11-29 11:20 UTC | 2026-11-29 11:50 UTC | PL: Classic Match Rewind: Everton - Liverpool | Legendäre Duelle, die niemand mehr vergisst: In Classic Match Rewind werden einige der besten Partien in der Geschichte der Premier League gezeigt. |
-| 2026-11-29 11:50 UTC | 2026-11-29 14:00 UTC | Live PL: FC Everton - FC Liverpool, 12. Spieltag | From Hill Dickinson Stadium in Liverpool, England. |
-| 2026-11-29 14:00 UTC | 2026-11-29 16:05 UTC | Live PL: Goal Rush, SUN - TOT, Premier League Konferenz, 12. Spieltag | The Premier League in the conference: With Goal Rush you won't miss a goal or controversial scene during the main game on Saturday. |
-| 2026-11-29 16:05 UTC | 2026-11-29 18:30 UTC | Live PL: FC Arsenal - Manchester City, Match of the Week, 12. Spieltag | Aus dem Emirates Stadium in London, Großbritannien. |
-| 2026-11-29 18:30 UTC | 2026-11-29 19:00 UTC | Live PL: Match of the Week: Die Analyse, ARS - MCI, 12. Spieltag | Always after the Match of the Week, Sky shows the best moments in the analysis. Experts review the highlights of the top game. |
-| 2026-11-29 19:00 UTC | 2026-11-29 19:30 UTC | Live PL: All Goals: Die Highlight-Show | **12. Spieltag** — Following the “Match of the Week”, the focus will be on all the goals and highlights of the match day. |
-| 2026-11-29 19:30 UTC | 2026-11-29 20:00 UTC | PL: PL Stories (Arteta's Arsenal) | **Mikel Arteta** — Beleuchtet wird der prägende Einfluss sowie der strategische Führungsansatz von Mikel Arteta bei Arsenal. Es wird gezeigt, wie seine Kindheit und Fußballausbildung im baskischen San Sebastián sein Denken geformt haben. |
+| 2026-11-29 09:20 UTC | 2026-11-29 09:50 UTC | PL: 90in30: LEE - COV, 12th matchday | 90 minutes in 30 minutes: The top game in the Premier League in a compressed form. |
+| 2026-11-29 09:50 UTC | 2026-11-29 10:20 UTC | PL: 90in30: MUN - BRE, 12th matchday | 90 minutes in 30 minutes: The top game in the Premier League in a compressed form. |
+| 2026-11-29 10:20 UTC | 2026-11-29 10:50 UTC | PL: 90in30: IPS - AVL, 12th matchday | **IPS - AVL, 12th matchday** — 90 minutes in 30 minutes: The top game in the Premier League in a compressed form. |
+| 2026-11-29 10:50 UTC | 2026-11-29 11:20 UTC | PL: PL Stories (Arteta's Arsenal) | **Mikel Arteta** — The formative influence and strategic leadership approach of Mikel Arteta at Arsenal is highlighted. It shows how his childhood and football training in the Basque town of San Sebastián shaped his thinking. |
+| 2026-11-29 11:20 UTC | 2026-11-29 11:50 UTC | PL: Classic Match Rewind: Everton - Liverpool | Legendary duels that no one forgets: Classic Match Rewind shows some of the best games in the history of the Premier League. |
+| 2026-11-29 11:50 UTC | 2026-11-29 14:00 UTC | Live PL: Everton FC - Liverpool FC, 12th matchday | From Hill Dickinson Stadium in Liverpool, England. |
+| 2026-11-29 14:00 UTC | 2026-11-29 16:05 UTC | Live PL: Goal Rush, SUN - TOT, Premier League Conference, Matchday 12 | The Premier League in the conference: With Goal Rush you won't miss a goal or controversial scene during the main game on Saturday. |
+| 2026-11-29 16:05 UTC | 2026-11-29 18:30 UTC | Live PL: Arsenal FC - Manchester City, Match of the Week, Matchday 12 | From the Emirates Stadium in London, UK. |
+| 2026-11-29 18:30 UTC | 2026-11-29 19:00 UTC | Live PL: Match of the Week: The analysis, ARS - MCI, 12th matchday | Always after the Match of the Week, Sky shows the best moments in the analysis. Experts review the highlights of the top game. |
+| 2026-11-29 19:00 UTC | 2026-11-29 19:30 UTC | Live PL: All Goals: The highlight show | **12th matchday** — Following the “Match of the Week”, the focus will be on all the goals and highlights of the match day. |
+| 2026-11-29 19:30 UTC | 2026-11-29 20:00 UTC | PL: PL Stories (Arteta's Arsenal) | **Mikel Arteta** — The formative influence and strategic leadership approach of Mikel Arteta at Arsenal is highlighted. It shows how his childhood and football training in the Basque town of San Sebastián shaped his thinking. |
 | 2026-11-29 20:00 UTC | 2026-11-29 20:30 UTC | PL: Classic Match: Manchester City - Arsenal FC | Information about this program will be coming soon! |
-| 2026-11-29 20:30 UTC | 2026-11-29 21:00 UTC | PL: 90in30: EVE - LIV, 12. Spieltag | 90 minutes in 30 minutes: The top game in the Premier League in a compressed form. |
-| 2026-11-29 21:00 UTC | 2026-11-29 21:30 UTC | PL: 90in30: ARS - MCI, 12. Spieltag | 90 minutes in 30 minutes: The top game in the Premier League in a compressed form. |
-| 2026-11-29 21:30 UTC | 2026-11-29 22:00 UTC | PL: Match of the Week: Die Analyse, ARS - MCI, 12. Spieltag | Always after the Match of the Week, Sky shows the best moments in the analysis. Experts review the highlights of the top game. |
-| 2026-11-29 22:00 UTC | 2026-11-29 22:30 UTC | PL: All Goals: Die Highlight-Show | **12. Spieltag** — Following the “Match of the Week”, the focus will be on all the goals and highlights of the match day. |
-| 2026-11-29 22:30 UTC | 2026-11-29 23:00 UTC | PL: PL Stories (Arteta's Arsenal) | **Mikel Arteta** — Beleuchtet wird der prägende Einfluss sowie der strategische Führungsansatz von Mikel Arteta bei Arsenal. Es wird gezeigt, wie seine Kindheit und Fußballausbildung im baskischen San Sebastián sein Denken geformt haben. |
-| 2026-11-29 23:00 UTC | 2026-11-30 01:00 UTC | PL: AFC Sunderland - Tottenham Hotspur, 12. Spieltag | Aus dem Stadium of Light in Sunderland, Großbritannien. |
-| 2026-11-30 01:00 UTC | 2026-11-30 01:30 UTC | PL: 90in30: EVE - LIV, 12. Spieltag | 90 minutes in 30 minutes: The top game in the Premier League in a compressed form. |
-| 2026-11-30 01:30 UTC | 2026-11-30 02:00 UTC | PL: 90in30: ARS - MCI, 12. Spieltag | 90 minutes in 30 minutes: The top game in the Premier League in a compressed form. |
-| 2026-11-30 02:00 UTC | 2026-11-30 02:30 UTC | PL: All Goals: Die Highlight-Show | **12. Spieltag** — Following the “Match of the Week”, the focus will be on all the goals and highlights of the match day. |
+| 2026-11-29 20:30 UTC | 2026-11-29 21:00 UTC | PL: 90in30: EVE - LIV, 12th matchday | 90 minutes in 30 minutes: The top game in the Premier League in a compressed form. |
+| 2026-11-29 21:00 UTC | 2026-11-29 21:30 UTC | PL: 90in30: ARS - MCI, 12th matchday | 90 minutes in 30 minutes: The top game in the Premier League in a compressed form. |
+| 2026-11-29 21:30 UTC | 2026-11-29 22:00 UTC | PL: Match of the Week: The analysis, ARS - MCI, 12th matchday | Always after the Match of the Week, Sky shows the best moments in the analysis. Experts review the highlights of the top game. |
+| 2026-11-29 22:00 UTC | 2026-11-29 22:30 UTC | PL: All Goals: The highlight show | **12th matchday** — Following the “Match of the Week”, the focus will be on all the goals and highlights of the match day. |
+| 2026-11-29 22:30 UTC | 2026-11-29 23:00 UTC | PL: PL Stories (Arteta's Arsenal) | **Mikel Arteta** — The formative influence and strategic leadership approach of Mikel Arteta at Arsenal is highlighted. It shows how his childhood and football training in the Basque town of San Sebastián shaped his thinking. |
+| 2026-11-29 23:00 UTC | 2026-11-30 01:00 UTC | PL: AFC Sunderland - Tottenham Hotspur, matchday 12 | From the Stadium of Light in Sunderland, UK. |
+| 2026-11-30 01:00 UTC | 2026-11-30 01:30 UTC | PL: 90in30: EVE - LIV, 12th matchday | 90 minutes in 30 minutes: The top game in the Premier League in a compressed form. |
+| 2026-11-30 01:30 UTC | 2026-11-30 02:00 UTC | PL: 90in30: ARS - MCI, 12th matchday | 90 minutes in 30 minutes: The top game in the Premier League in a compressed form. |
+| 2026-11-30 02:00 UTC | 2026-11-30 02:30 UTC | PL: All Goals: The highlight show | **12th matchday** — Following the “Match of the Week”, the focus will be on all the goals and highlights of the match day. |
 | 2026-11-30 02:30 UTC | 2026-11-30 03:00 UTC | PL: Classic Match: Manchester City - Arsenal FC | Information about this program will be coming soon! |
-| 2026-11-30 03:00 UTC | 2026-11-30 03:30 UTC | PL: Classic Match Rewind: Everton - Liverpool | Legendäre Duelle, die niemand mehr vergisst: In Classic Match Rewind werden einige der besten Partien in der Geschichte der Premier League gezeigt. |
+| 2026-11-30 03:00 UTC | 2026-11-30 03:30 UTC | PL: Classic Match Rewind: Everton - Liverpool | Legendary duels that no one forgets: Classic Match Rewind shows some of the best games in the history of the Premier League. |
 | 2026-11-30 03:30 UTC | 2026-11-30 04:30 UTC | PL: 1 to 11 (Ruud Gullit) | What does the perfect Premier League eleven look like? This time Ruud Gullit presents his dream team. |
 | 2026-11-30 04:30 UTC | 2026-11-30 05:00 UTC | PL: Club 100: Ryan Giggs | We sit down with 13-time Premier League winner Ryan Giggs and celebrate his 109 goals. |
 | 2026-11-30 05:00 UTC | 2026-11-30 05:30 UTC | PL: Classic Match: Manchester City - Arsenal FC | Information about this program will be coming soon! |
 | 2026-11-30 05:30 UTC | 2026-11-30 06:00 UTC | PL: Best Goals: Merseyside Derby | Information about this program will be coming soon! |
-| 2026-11-30 06:00 UTC | 2026-11-30 06:30 UTC | PL: 90in30: EVE - LIV, 12. Spieltag | 90 minutes in 30 minutes: The top game in the Premier League in a compressed form. |
-| 2026-11-30 06:30 UTC | 2026-11-30 07:00 UTC | PL: 90in30: ARS - MCI, 12. Spieltag | 90 minutes in 30 minutes: The top game in the Premier League in a compressed form. |
-| 2026-11-30 07:00 UTC | 2026-11-30 07:30 UTC | PL: Match of the Week: Die Analyse, ARS - MCI, 12. Spieltag | Always after the Match of the Week, Sky shows the best moments in the analysis. Experts review the highlights of the top game. |
-| 2026-11-30 07:30 UTC | 2026-11-30 08:00 UTC | PL: All Goals: Die Highlight-Show | **12. Spieltag** — Following the “Match of the Week”, the focus will be on all the goals and highlights of the match day. |
-| 2026-11-30 08:00 UTC | 2026-11-30 08:30 UTC | PL: PL Stories (Arteta's Arsenal) | **Mikel Arteta** — Beleuchtet wird der prägende Einfluss sowie der strategische Führungsansatz von Mikel Arteta bei Arsenal. Es wird gezeigt, wie seine Kindheit und Fußballausbildung im baskischen San Sebastián sein Denken geformt haben. |
-| 2026-11-30 08:30 UTC | 2026-11-30 09:00 UTC | PL: Club 100: Sergio Agüero | **Fußball: England, Premier League Club 100: Sergio Agüero** — Im Mittelpunkt stehen die erfolgreichsten Torschützen der Premier League, allen voran Sergio Agüero. |
-| 2026-11-30 09:00 UTC | 2026-11-30 09:30 UTC | PL: All Goals: Die Highlight-Show | **12. Spieltag** — Following the “Match of the Week”, the focus will be on all the goals and highlights of the match day. |
+| 2026-11-30 06:00 UTC | 2026-11-30 06:30 UTC | PL: 90in30: EVE - LIV, 12th matchday | 90 minutes in 30 minutes: The top game in the Premier League in a compressed form. |
+| 2026-11-30 06:30 UTC | 2026-11-30 07:00 UTC | PL: 90in30: ARS - MCI, 12th matchday | 90 minutes in 30 minutes: The top game in the Premier League in a compressed form. |
+| 2026-11-30 07:00 UTC | 2026-11-30 07:30 UTC | PL: Match of the Week: The analysis, ARS - MCI, 12th matchday | Always after the Match of the Week, Sky shows the best moments in the analysis. Experts review the highlights of the top game. |
+| 2026-11-30 07:30 UTC | 2026-11-30 08:00 UTC | PL: All Goals: The highlight show | **12th matchday** — Following the “Match of the Week”, the focus will be on all the goals and highlights of the match day. |
+| 2026-11-30 08:00 UTC | 2026-11-30 08:30 UTC | PL: PL Stories (Arteta's Arsenal) | **Mikel Arteta** — The formative influence and strategic leadership approach of Mikel Arteta at Arsenal is highlighted. It shows how his childhood and football training in the Basque town of San Sebastián shaped his thinking. |
+| 2026-11-30 08:30 UTC | 2026-11-30 09:00 UTC | PL: Club 100: Sergio Aguero | **Football: England, Premier League Club 100: Sergio Aguero** — The focus is on the Premier League's most successful goalscorers, especially Sergio Aguero. |
+| 2026-11-30 09:00 UTC | 2026-11-30 09:30 UTC | PL: All Goals: The highlight show | **12th matchday** — Following the “Match of the Week”, the focus will be on all the goals and highlights of the match day. |
 | 2026-11-30 09:30 UTC | 2026-11-30 10:00 UTC | PL: PL Stories (Diogo Jota) | We take a close look at Diogo Jota, a key figure in the Premier League. |
-| 2026-11-30 10:00 UTC | 2026-11-30 10:30 UTC | PL: 90in30: EVE - LIV, 12. Spieltag | 90 minutes in 30 minutes: The top game in the Premier League in a compressed form. |
-| 2026-11-30 10:30 UTC | 2026-11-30 11:00 UTC | PL: 90in30: ARS - MCI, 12. Spieltag | 90 minutes in 30 minutes: The top game in the Premier League in a compressed form. |
-| 2026-11-30 11:00 UTC | 2026-11-30 11:30 UTC | PL: All Goals: Die Highlight-Show | **12. Spieltag** — Following the “Match of the Week”, the focus will be on all the goals and highlights of the match day. |
+| 2026-11-30 10:00 UTC | 2026-11-30 10:30 UTC | PL: 90in30: EVE - LIV, 12th matchday | 90 minutes in 30 minutes: The top game in the Premier League in a compressed form. |
+| 2026-11-30 10:30 UTC | 2026-11-30 11:00 UTC | PL: 90in30: ARS - MCI, 12th matchday | 90 minutes in 30 minutes: The top game in the Premier League in a compressed form. |
+| 2026-11-30 11:00 UTC | 2026-11-30 11:30 UTC | PL: All Goals: The highlight show | **12th matchday** — Following the “Match of the Week”, the focus will be on all the goals and highlights of the match day. |
 | 2026-11-30 11:30 UTC | 2026-11-30 12:00 UTC | PL: Classic Match: Manchester City - Arsenal FC | Information about this program will be coming soon! |
-| 2026-11-30 12:00 UTC | 2026-11-30 12:30 UTC | PL: 90in30: EVE - LIV, 12. Spieltag | 90 minutes in 30 minutes: The top game in the Premier League in a compressed form. |
-| 2026-11-30 12:30 UTC | 2026-11-30 13:00 UTC | PL: 90in30: ARS - MCI, 12. Spieltag | 90 minutes in 30 minutes: The top game in the Premier League in a compressed form. |
-| 2026-11-30 13:00 UTC | 2026-11-30 13:30 UTC | PL: All Goals: Die Highlight-Show | **12. Spieltag** — Following the “Match of the Week”, the focus will be on all the goals and highlights of the match day. |
-| 2026-11-30 13:30 UTC | 2026-11-30 14:00 UTC | PL: PL Stories (Arteta's Arsenal) | **Mikel Arteta** — Beleuchtet wird der prägende Einfluss sowie der strategische Führungsansatz von Mikel Arteta bei Arsenal. Es wird gezeigt, wie seine Kindheit und Fußballausbildung im baskischen San Sebastián sein Denken geformt haben. |
-| 2026-11-30 14:00 UTC | 2026-11-30 14:30 UTC | PL: 90in30: EVE - LIV, 12. Spieltag | 90 minutes in 30 minutes: The top game in the Premier League in a compressed form. |
+| 2026-11-30 12:00 UTC | 2026-11-30 12:30 UTC | PL: 90in30: EVE - LIV, 12th matchday | 90 minutes in 30 minutes: The top game in the Premier League in a compressed form. |
+| 2026-11-30 12:30 UTC | 2026-11-30 13:00 UTC | PL: 90in30: ARS - MCI, 12th matchday | 90 minutes in 30 minutes: The top game in the Premier League in a compressed form. |
+| 2026-11-30 13:00 UTC | 2026-11-30 13:30 UTC | PL: All Goals: The highlight show | **12th matchday** — Following the “Match of the Week”, the focus will be on all the goals and highlights of the match day. |
+| 2026-11-30 13:30 UTC | 2026-11-30 14:00 UTC | PL: PL Stories (Arteta's Arsenal) | **Mikel Arteta** — The formative influence and strategic leadership approach of Mikel Arteta at Arsenal is highlighted. It shows how his childhood and football training in the Basque town of San Sebastián shaped his thinking. |
+| 2026-11-30 14:00 UTC | 2026-11-30 14:30 UTC | PL: 90in30: EVE - LIV, 12th matchday | 90 minutes in 30 minutes: The top game in the Premier League in a compressed form. |
 | 2026-11-30 14:30 UTC | 2026-11-30 14:45 UTC | PL: Greatest Games: Liverpool FC - Everton FC | Information about this program will be coming soon! |
 | 2026-11-30 14:45 UTC | 2026-11-30 15:00 UTC | PL: Goal of the Season Winners | The 2025/26 Premier League season once again offered spectacular top-class football with numerous outstanding goals. Relive the most beautiful goals and first-class play and long-range shots from the past season! |
-| 2026-11-30 15:00 UTC | 2026-11-30 15:30 UTC | PL: 90in30: ARS - MCI, 12. Spieltag | 90 minutes in 30 minutes: The top game in the Premier League in a compressed form. |
-| 2026-11-30 15:30 UTC | 2026-11-30 16:00 UTC | PL: Club 100: Thierry Henry | Im Zentrum steht die Arsenal-Legende Thierry Henry, der 175 Tore in 258 Spielen geschossen hat. |
-| 2026-11-30 16:00 UTC | 2026-11-30 17:00 UTC | PL: Review, 12. Spieltag | Die Zusammenfassung aller Matches des 12. Spieltags der Premier League. |
-| 2026-11-30 17:00 UTC | 2026-11-30 17:30 UTC | PL: PL Stories (Arteta's Arsenal) | **Mikel Arteta** — Beleuchtet wird der prägende Einfluss sowie der strategische Führungsansatz von Mikel Arteta bei Arsenal. Es wird gezeigt, wie seine Kindheit und Fußballausbildung im baskischen San Sebastián sein Denken geformt haben. |
-| 2026-11-30 17:30 UTC | 2026-11-30 18:00 UTC | PL: 90in30: EVE - LIV, 12. Spieltag | 90 minutes in 30 minutes: The top game in the Premier League in a compressed form. |
-| 2026-11-30 18:00 UTC | 2026-11-30 18:30 UTC | PL: Classic Match Rewind: Everton - Liverpool | Legendäre Duelle, die niemand mehr vergisst: In Classic Match Rewind werden einige der besten Partien in der Geschichte der Premier League gezeigt. |
-| 2026-11-30 18:30 UTC | 2026-11-30 19:00 UTC | PL: 90in30: ARS - MCI, 12. Spieltag | 90 minutes in 30 minutes: The top game in the Premier League in a compressed form. |
-| 2026-11-30 19:00 UTC | 2026-11-30 19:30 UTC | PL: 90in30: EVE - LIV, 12. Spieltag | 90 minutes in 30 minutes: The top game in the Premier League in a compressed form. |
+| 2026-11-30 15:00 UTC | 2026-11-30 15:30 UTC | PL: 90in30: ARS - MCI, 12th matchday | 90 minutes in 30 minutes: The top game in the Premier League in a compressed form. |
+| 2026-11-30 15:30 UTC | 2026-11-30 16:00 UTC | PL: Club 100: Thierry Henry | At the center is Arsenal legend Thierry Henry, who scored 175 goals in 258 games. |
+| 2026-11-30 16:00 UTC | 2026-11-30 17:00 UTC | PL: Review, 12th matchday | The summary of all matches on matchday 12 of the Premier League. |
+| 2026-11-30 17:00 UTC | 2026-11-30 17:30 UTC | PL: PL Stories (Arteta's Arsenal) | **Mikel Arteta** — The formative influence and strategic leadership approach of Mikel Arteta at Arsenal is highlighted. It shows how his childhood and football training in the Basque town of San Sebastián shaped his thinking. |
+| 2026-11-30 17:30 UTC | 2026-11-30 18:00 UTC | PL: 90in30: EVE - LIV, 12th matchday | 90 minutes in 30 minutes: The top game in the Premier League in a compressed form. |
+| 2026-11-30 18:00 UTC | 2026-11-30 18:30 UTC | PL: Classic Match Rewind: Everton - Liverpool | Legendary duels that no one forgets: Classic Match Rewind shows some of the best games in the history of the Premier League. |
+| 2026-11-30 18:30 UTC | 2026-11-30 19:00 UTC | PL: 90in30: ARS - MCI, 12th matchday | 90 minutes in 30 minutes: The top game in the Premier League in a compressed form. |
+| 2026-11-30 19:00 UTC | 2026-11-30 19:30 UTC | PL: 90in30: EVE - LIV, 12th matchday | 90 minutes in 30 minutes: The top game in the Premier League in a compressed form. |
 | 2026-11-30 19:30 UTC | 2026-11-30 20:00 UTC | Live PL: Box2Box - Your matchday | Beautiful goals, tough tackles and strong brilliant saves: In Box2Box, Sky looks back on the past weekend in the Premier League. |
-| 2026-11-30 20:00 UTC | 2026-11-30 20:30 UTC | PL: PL Stories (Arteta's Arsenal) | **Mikel Arteta** — Beleuchtet wird der prägende Einfluss sowie der strategische Führungsansatz von Mikel Arteta bei Arsenal. Es wird gezeigt, wie seine Kindheit und Fußballausbildung im baskischen San Sebastián sein Denken geformt haben. |
-| 2026-11-30 20:30 UTC | 2026-11-30 21:00 UTC | PL: 90in30: ARS - MCI, 12. Spieltag | 90 minutes in 30 minutes: The top game in the Premier League in a compressed form. |
+| 2026-11-30 20:00 UTC | 2026-11-30 20:30 UTC | PL: PL Stories (Arteta's Arsenal) | **Mikel Arteta** — The formative influence and strategic leadership approach of Mikel Arteta at Arsenal is highlighted. It shows how his childhood and football training in the Basque town of San Sebastián shaped his thinking. |
+| 2026-11-30 20:30 UTC | 2026-11-30 21:00 UTC | PL: 90in30: ARS - MCI, 12th matchday | 90 minutes in 30 minutes: The top game in the Premier League in a compressed form. |
 | 2026-11-30 21:00 UTC | 2026-11-30 21:30 UTC | PL: Box2Box - Your matchday | Beautiful goals, tough tackles and strong brilliant saves: In Box2Box, Sky looks back on the past weekend in the Premier League. |
 | 2026-11-30 21:30 UTC | 2026-11-30 22:00 UTC | PL: PL Stories (Pep - The Legacy) | **Pep: The Legacy** — As Manchester City embarks on a new chapter, the extraordinary legacy of Pep Guardiola will be honored - the visionary who transformed not just a football club, but the Premier League itself. |
-| 2026-11-30 22:00 UTC | 2026-11-30 23:00 UTC | PL: Review, 12. Spieltag | Die Zusammenfassung aller Matches des 12. Spieltags der Premier League. |
+| 2026-11-30 22:00 UTC | 2026-11-30 23:00 UTC | PL: Review, 12th matchday | The summary of all matches on matchday 12 of the Premier League. |
 | 2026-11-30 23:00 UTC | 2026-12-01 00:00 UTC | PL: 1 to 11 (Thomas Hitzlsperger) | **Thomas Hitzelsberger** — What does the perfect Premier League eleven look like? Thomas Hitzlsperger presents his dream team. |
-| 2026-12-01 00:00 UTC | 2026-12-01 02:00 UTC | PL: FC Everton - FC Liverpool, 12. Spieltag | From Hill Dickinson Stadium in Liverpool, England. |
-| 2026-12-01 02:00 UTC | 2026-12-01 04:00 UTC | PL: Brighton & Hove Albion - Newcastle United, 12. Spieltag | Aus dem American Express Community Stadium in Brighton, England. |
-| 2026-12-01 04:00 UTC | 2026-12-01 06:00 UTC | PL: FC Arsenal - Manchester City, Match of the Week, 12. Spieltag | Aus dem Emirates Stadium in London, Großbritannien. |
+| 2026-12-01 00:00 UTC | 2026-12-01 02:00 UTC | PL: Everton FC - Liverpool FC, 12th matchday | From Hill Dickinson Stadium in Liverpool, England. |
+| 2026-12-01 02:00 UTC | 2026-12-01 04:00 UTC | PL: Brighton & Hove Albion - Newcastle United, matchday 12 | From the American Express Community Stadium in Brighton, England. |
+| 2026-12-01 04:00 UTC | 2026-12-01 06:00 UTC | PL: Arsenal FC - Manchester City, Match of the Week, Matchday 12 | From the Emirates Stadium in London, UK. |
 | 2026-12-01 06:00 UTC | 2026-12-01 06:30 UTC | PL: Box2Box - Your matchday | Beautiful goals, tough tackles and strong brilliant saves: In Box2Box, Sky looks back on the past weekend in the Premier League. |
-| 2026-12-01 06:30 UTC | 2026-12-01 07:00 UTC | PL: 90in30: LEE - COV, 12. Spieltag | 90 minutes in 30 minutes: The top game in the Premier League in a compressed form. |
-| 2026-12-01 07:00 UTC | 2026-12-01 07:30 UTC | PL: 90in30: MUN - BRE, 12. Spieltag | 90 minutes in 30 minutes: The top game in the Premier League in a compressed form. |
-| 2026-12-01 07:30 UTC | 2026-12-01 08:00 UTC | PL: 90in30: ARS - MCI, 12. Spieltag | 90 minutes in 30 minutes: The top game in the Premier League in a compressed form. |
+| 2026-12-01 06:30 UTC | 2026-12-01 07:00 UTC | PL: 90in30: LEE - COV, 12th matchday | 90 minutes in 30 minutes: The top game in the Premier League in a compressed form. |
+| 2026-12-01 07:00 UTC | 2026-12-01 07:30 UTC | PL: 90in30: MUN - BRE, 12th matchday | 90 minutes in 30 minutes: The top game in the Premier League in a compressed form. |
+| 2026-12-01 07:30 UTC | 2026-12-01 08:00 UTC | PL: 90in30: ARS - MCI, 12th matchday | 90 minutes in 30 minutes: The top game in the Premier League in a compressed form. |
 | 2026-12-01 08:00 UTC | 2026-12-01 08:30 UTC | PL: PL Stories (The Ipswich Way) | As Gary O'Neil begins a new chapter following Kieran McKenna's successful era, it examines how Ipswich Town's spirit, identity and ambition continue to strongly shape the club's future. |
 
 ## Sky Sport Calcio.it (0 programmes)
@@ -1716,7 +1716,7 @@
 | Start (UTC) | Stop (UTC) | Title | Sub-title / Description |
 |---|---|---|---|
 | 2026-11-28 04:00 UTC | 2026-11-28 06:00 UTC | UEFA Conference League 26/27 - Hearts x Monaco | Watch the UEFA Conference League match between Hearts and Monaco. |
-| 2026-11-28 06:00 UTC | 2026-11-28 08:00 UTC | UEFA Europa League 26/27 - Juventus x Omonia Nicosia | Assiste ao jogo da UEFA Europa League entre Juventus x Omonia Nicosia. |
+| 2026-11-28 06:00 UTC | 2026-11-28 08:00 UTC | UEFA Europa League 26/27 - Juventus x Omonia Nicosia | Watch the UEFA Europa League game between Juventus and Omonia Nicosia. |
 | 2026-11-28 08:00 UTC | 2026-11-28 10:00 UTC | UEFA Champions League 26/27 - Sabah x Barcelona | Watch the UEFA Champions League game between Sabah and Barcelona. |
 | 2026-11-28 10:00 UTC | 2026-11-28 11:55 UTC | Premier League 26/27 – Nottingham Forest x Chelsea | Watch the Premier League game between Nottingham Forest and Chelsea. |
 | 2026-11-28 11:55 UTC | 2026-11-28 14:00 UTC | 2. Bundesliga 2026-27 - Holstein Kiel x FC Kaiserslautern (Live) | Watch the 2 Bundesliga game between Holstein Kiel x Kaiserlautern. |
@@ -1726,7 +1726,7 @@
 | 2026-11-28 17:20 UTC | 2026-11-28 19:30 UTC | Premier League 26/27 – Ipswich Town x Aston Villa (Live) | Watch the Premier League game between Ipswich Town and Aston Villa. |
 | 2026-11-28 19:30 UTC | 2026-11-28 19:50 UTC | Freetour La Liga 2026/2027 | Watch the LALIGA Freetour. |
 | 2026-11-28 19:50 UTC | 2026-11-28 22:00 UTC | La Liga EA Sports 2026-27 - Real Madrid x Alavés (Live) | Watch the LALIGA game between Real Madrid x Alavés. |
-| 2026-11-28 22:00 UTC | 2026-11-28 22:50 UTC | No Emission | Informação temporariamente indisponível. Iremos atualizar brevemente. |
+| 2026-11-28 22:00 UTC | 2026-11-28 22:50 UTC | No Emission | Information temporarily unavailable. We will update soon. |
 | 2026-11-28 22:50 UTC | 2026-11-29 00:50 UTC | La Liga EA Sports 2026-27 - Elche x At. Madrid | Watch the LALIGA game between Elche x Atl. Madrid. |
 | 2026-11-29 00:50 UTC | 2026-11-29 02:45 UTC | Bundesliga 26/27 - Stuttgart x E. Frankfurt | Watch the Bundesliga game between Stuttgart and Frankfurt. |
 | 2026-11-29 02:45 UTC | 2026-11-29 04:40 UTC | La Liga EA Sports 2026-27 - Malaga x Ath. Bilbao | Watch the LALIGA game between Malaga x Athletic Club. |
@@ -1734,35 +1734,35 @@
 | 2026-11-29 05:00 UTC | 2026-11-29 07:00 UTC | 2. Bundesliga 2026-27 - Holstein Kiel x FC Kaiserslautern | Watch the 2 Bundesliga game between Holstein Kiel x Kaiserlautern. |
 | 2026-11-29 07:00 UTC | 2026-11-29 09:00 UTC | Premier League 26/27 - Man United x Brentford | Watch the Premier League game between Manchester United and Brentford. |
 | 2026-11-29 09:00 UTC | 2026-11-29 09:30 UTC | Premier League The Big Interview 26/27 - The SChmeichels - Ep 04 | The great Premier League interviews. |
-| 2026-11-29 09:30 UTC | 2026-11-29 10:00 UTC | UCL Magazine 26/27 - Ep 13 | Informação temporariamente indisponível. Iremos atualizar brevemente. |
+| 2026-11-29 09:30 UTC | 2026-11-29 10:00 UTC | UCL Magazine 26/27 - Ep 13 | Information temporarily unavailable. We will update soon. |
 | 2026-11-29 10:00 UTC | 2026-11-29 11:50 UTC | La Liga EA Sports 2026-27 - Real Madrid x Alavés | Watch the LALIGA game between Real Madrid x Alavés. |
-| 2026-11-29 11:50 UTC | 2026-11-29 13:55 UTC | Premier League 26/27 - Everton x Liverpool (Direto) | Assiste ao jogo da Premier League entre Everton v Liverpool. |
-| 2026-11-29 13:55 UTC | 2026-11-29 16:01 UTC | Premier League 26/27 - Sunderland x Tottenham Hotspur (Direto) | Assiste ao jogo da Premier League entre Sunderland x Tottenham Hotspur. |
-| 2026-11-29 16:01 UTC | 2026-11-29 18:55 UTC | Premier League 26/27 - Arsenal x Man. City (Direto) | Assiste ao jogo da Premier League entre Arsenal x Manchester City. |
-| 2026-11-29 18:55 UTC | 2026-11-29 21:00 UTC | Campeonato Placard Hóquei Patins 2026/27 - OC Barcelos x FC Porto (Direto) | Assiste ao jogo do Campeonato Placard Hóquei Patins entre OC Barcelos x FC Porto. |
+| 2026-11-29 11:50 UTC | 2026-11-29 13:55 UTC | Premier League 26/27 – Everton x Liverpool (Live) | Watch the Premier League game between Everton v Liverpool. |
+| 2026-11-29 13:55 UTC | 2026-11-29 16:01 UTC | Premier League 26/27 – Sunderland x Tottenham Hotspur (Live) | Watch the Premier League game between Sunderland and Tottenham Hotspur. |
+| 2026-11-29 16:01 UTC | 2026-11-29 18:55 UTC | Premier League 26/27 - Arsenal x Man. City (Live) | Watch the Premier League game between Arsenal and Manchester City. |
+| 2026-11-29 18:55 UTC | 2026-11-29 21:00 UTC | Placard Hóquei Patins Championship 2026/27 - OC Barcelos x FC Porto (Live) | Watch the Placard Hóquei Patins Championship game between OC Barcelos x FC Porto. |
 | 2026-11-29 21:00 UTC | 2026-11-29 21:10 UTC | Custom Series | Custom gives us a summary of action sports events taking place around the world. In each episode you can see the best moments and many interviews. |
 | 2026-11-29 21:10 UTC | 2026-11-29 21:20 UTC | NFL Extra | Behind the scenes of the National Football League. |
-| 2026-11-29 21:20 UTC | 2026-11-30 00:45 UTC | NFL Domestic 2026/2027 - 49Ers x Seahawks (Direto) | Assiste ao jogo de NFL entre 49ers x Seahawks. |
-| 2026-11-30 00:45 UTC | 2026-11-30 01:00 UTC | NFL Extra | Informação temporariamente indisponível. Iremos atualizar brevemente. |
-| 2026-11-30 01:00 UTC | 2026-11-30 01:15 UTC | NFL Extra | Informação temporariamente indisponível. Iremos atualizar brevemente. |
-| 2026-11-30 01:15 UTC | 2026-11-30 04:45 UTC | NFL Domestic 2026/2027 - Browns x Raiders (Direto) | Assiste ao jogo de NFL entre Browns x Raiders. |
+| 2026-11-29 21:20 UTC | 2026-11-30 00:45 UTC | NFL Domestic 2026/2027 - 49Ers x Seahawks (Live) | Watch the NFL game between 49ers x Seahawks. |
+| 2026-11-30 00:45 UTC | 2026-11-30 01:00 UTC | NFL Extra | Information temporarily unavailable. We will update soon. |
+| 2026-11-30 01:00 UTC | 2026-11-30 01:15 UTC | NFL Extra | Information temporarily unavailable. We will update soon. |
+| 2026-11-30 01:15 UTC | 2026-11-30 04:45 UTC | NFL Domestic 2026/2027 - Browns x Raiders (Live) | Watch the NFL game between Browns x Raiders. |
 | 2026-11-30 04:45 UTC | 2026-11-30 05:00 UTC | NFL Extra | Watch NFL Extra. |
 | 2026-11-30 05:00 UTC | 2026-11-30 06:00 UTC | UCL Summaries 2026/27 - Journey 5 | Watch the best moments of this UCL journey. |
-| 2026-11-30 06:00 UTC | 2026-11-30 08:00 UTC | Eredivisie 2026-27 - Feyenoord x Ajax | Assiste ao jogo de Eredivisie entre Feyenoord x Ajax. |
+| 2026-11-30 06:00 UTC | 2026-11-30 08:00 UTC | Eredivisie 2026-27 - Feyenoord x Ajax | Watch the Eredivisie game between Feyenoord x Ajax. |
 | 2026-11-30 08:00 UTC | 2026-11-30 10:00 UTC | Premier League 26/27 - Leeds United x Coventry City | Watch the Premier League game between Leeds United and Coventry City. |
 | 2026-11-30 10:00 UTC | 2026-11-30 10:30 UTC | Premier League Stories 2025-26 - Coventry City Rising Ep 12 | Watch Premier League Stories. |
 | 2026-11-30 10:30 UTC | 2026-11-30 11:00 UTC | Bundesliga Special Report | Special informative space about the Bundesliga. |
 | 2026-11-30 11:00 UTC | 2026-11-30 13:00 UTC | Bundesliga 26/27 - Mainz 05 x Union Berlin | Watch the Bundesliga game between Mainz 05 x Union Berlin. |
-| 2026-11-30 13:00 UTC | 2026-11-30 15:01 UTC | UEFA Champions League 26/27 - Sporting x Man. United | Assiste ao jogo da UEFA Champions League entre Sporting CP x Manchester United. |
-| 2026-11-30 15:01 UTC | 2026-11-30 17:00 UTC | Premier League 26/27 - Crystal Palace x Hull City | Assiste ao jogo da Premier League entre Crystal Palace x Hull City. |
+| 2026-11-30 13:00 UTC | 2026-11-30 15:01 UTC | UEFA Champions League 26/27 - Sporting x Man. United | Watch the UEFA Champions League game between Sporting CP x Manchester United. |
+| 2026-11-30 15:01 UTC | 2026-11-30 17:00 UTC | Premier League 26/27 - Crystal Palace x Hull City | Watch the Premier League game between Crystal Palace and Hull City. |
 | 2026-11-30 17:00 UTC | 2026-11-30 19:00 UTC | La Liga EA Sports 2026-27 - Real Madrid x Alavés | Watch the LALIGA game between Real Madrid x Alavés. |
-| 2026-11-30 19:00 UTC | 2026-11-30 19:50 UTC | Top Or Not For That 26/27 (Direct) | Assiste ao Top Ou Nem Por Isso. |
-| 2026-11-30 19:50 UTC | 2026-11-30 22:00 UTC | La Liga EA Sports 2026-27 - Espanyol x Getafe (Direto) | Assiste ao jogo da LALIGA entre Espanyol x Getafe. |
+| 2026-11-30 19:00 UTC | 2026-11-30 19:50 UTC | Top Or Not For That 26/27 (Direct) | Watch Top Or Not For That. |
+| 2026-11-30 19:50 UTC | 2026-11-30 22:00 UTC | La Liga EA Sports 2026-27 - Espanyol x Getafe (Live) | Watch the LALIGA game between Espanyol x Getafe. |
 | 2026-11-30 22:00 UTC | 2026-11-30 22:55 UTC | Premier League - Summaries | Watch the best moments of this Premier League journey. |
-| 2026-11-30 22:55 UTC | 2026-12-01 00:45 UTC | Bundesliga 26/27 - B. Dortmund x Bayer Leverkusen | Assiste ao jogo da Bundesliga entre Borussia Dortmund x Bayer Leverkusen. |
-| 2026-12-01 00:45 UTC | 2026-12-01 02:40 UTC | Premier League 26/27 - Everton x Liverpool | Assiste ao jogo da Premier League entre Everton v Liverpool. |
+| 2026-11-30 22:55 UTC | 2026-12-01 00:45 UTC | Bundesliga 26/27 - B. Dortmund x Bayer Leverkusen | Watch the Bundesliga game between Borussia Dortmund x Bayer Leverkusen. |
+| 2026-12-01 00:45 UTC | 2026-12-01 02:40 UTC | Premier League 26/27 – Everton x Liverpool | Watch the Premier League game between Everton v Liverpool. |
 | 2026-12-01 02:40 UTC | 2026-12-01 04:30 UTC | Eredivisie 2026-27 - PSV x Go Ahead Eagles | Watch the Eredivisie game between PSV x Go Ahead Eagles. |
-| 2026-12-01 04:30 UTC | 2026-12-01 05:00 UTC | Premier League Netbusters 2026/2027 - Ep 12 | Assiste ao Premier League Netbusters. |
+| 2026-12-01 04:30 UTC | 2026-12-01 05:00 UTC | Premier League Netbusters 2026/2027 - Ep 12 | Watch the Premier League Netbusters. |
 | 2026-12-01 05:00 UTC | 2026-12-01 06:00 UTC | Premier League Stories 2025-26 - Roberto Mancini | The story of the man who transformed Manchester City into Premier League champions. An honest interview with one of football's greatest personalities. |
 | 2026-12-01 06:00 UTC | 2026-12-01 08:00 UTC | UEFA Champions League 26/27 - Slavia Prague x Villarreal | Watch the UEFA Champions League match between Slavia Praha and Villarreal. |
 | 2026-12-01 08:00 UTC | 2026-12-01 10:00 UTC | 2. Bundesliga 2026-27 - Holstein Kiel x FC Kaiserslautern | Watch the 2 Bundesliga game between Holstein Kiel x Kaiserlautern. |
@@ -1772,15 +1772,15 @@
 | Start (UTC) | Stop (UTC) | Title | Sub-title / Description |
 |---|---|---|---|
 | 2026-11-28 04:05 UTC | 2026-11-28 06:00 UTC | UEFA Champions League 26/27 - Bodø / Glimt x Lask | Watch the UEFA Champions League game between Bodø / Glimt vs LASK. |
-| 2026-11-28 06:00 UTC | 2026-11-28 08:00 UTC | UEFA Champions League 26/27 - Atl. de Madrid x Viking | Assiste ao jogo da UEFA Champions League entre Atl. Madrid x Viking. |
-| 2026-11-28 08:00 UTC | 2026-11-28 10:00 UTC | UEFA Europa League 26/27 - Torreense x Celtic | Assiste ao jogo da UEFA Europa League entre Torreense x Celtic. |
+| 2026-11-28 06:00 UTC | 2026-11-28 08:00 UTC | UEFA Champions League 26/27 - Atl. Madrid x Viking | Watch the UEFA Champions League game between Atl. Madrid x Viking. |
+| 2026-11-28 08:00 UTC | 2026-11-28 10:00 UTC | UEFA Europa League 26/27 - Torreense x Celtic | Watch the UEFA Europa League game between Torreense x Celtic. |
 | 2026-11-28 10:00 UTC | 2026-11-28 12:00 UTC | La Liga EA Sports 2026-27 - Levante x Racing de Santander | Watch the LALIGA game between Levante x Racing de Santander. |
 | 2026-11-28 12:00 UTC | 2026-11-28 14:00 UTC | UEFA Europa League 26/27 - Ol. Marseille x Levski Sofia | Watch the UEFA Europa League match between Olympique Marseille and Levski Sofia. |
 | 2026-11-28 14:00 UTC | 2026-11-28 14:25 UTC | Bundesliga Special Report | Special informative space about the Bundesliga. |
 | 2026-11-28 14:25 UTC | 2026-11-28 16:35 UTC | Bundesliga 26/27 – Hamburg Sv x B. Munich (Live) | Watch the Bundesliga game between Hamburg and Bayern Munchen. |
 | 2026-11-28 16:35 UTC | 2026-11-28 16:50 UTC | Bundesliga Clubs - B. Munich Ep2 | Don't miss the historical profile of the clubs that will be part of the Bundesliga this season, an exclusive Eleven Sports Portugal. |
 | 2026-11-28 16:50 UTC | 2026-11-28 17:10 UTC | UEFA Champions League 26/27 - Feyenoord x FC Porto | Watch the UEFA Champions League game between Feyenoord and FC Porto. |
-| 2026-11-28 17:10 UTC | 2026-11-28 17:20 UTC | La Liga Rookies | Assiste ao LALIGA Rookies. |
+| 2026-11-28 17:10 UTC | 2026-11-28 17:20 UTC | La Liga Rookies | Watch LALIGA Rookies. |
 | 2026-11-28 17:20 UTC | 2026-11-28 19:30 UTC | La Liga EA Sports 2026-27 - Elche x At. Madrid (Live) | Watch the LALIGA game between Elche x Atl. Madrid. |
 | 2026-11-28 19:30 UTC | 2026-11-28 20:00 UTC | Premier League The Big Interview 26/27 - Ep 14 - Alex SCott | The best interviews from the Premier League. |
 | 2026-11-28 20:00 UTC | 2026-11-28 22:00 UTC | Premier League 26/27 - Man United x Brentford | Watch the Premier League game between Manchester United and Brentford. |
@@ -1789,290 +1789,290 @@
 | 2026-11-29 02:00 UTC | 2026-11-29 04:00 UTC | Premier League 26/27 – Ipswich Town x Aston Villa | Watch the Premier League game between Ipswich Town and Aston Villa. |
 | 2026-11-29 04:00 UTC | 2026-11-29 06:00 UTC | La Liga EA Sports 2026-27 - Betis x Rayo Vallecano | Watch the LALIGA game between Real Madrid x Rayo Vallecano. |
 | 2026-11-29 06:00 UTC | 2026-11-29 08:00 UTC | Eredivisie 2026-27 - PSV x Go Ahead Eagles | Watch the Eredivisie game between PSV x Go Ahead Eagles. |
-| 2026-11-29 08:00 UTC | 2026-11-29 10:00 UTC | UEFA Europa League 26/27 - Celta de Vigo x Bournemouth | Assiste ao jogo da UEFA Europa League entre Celta de Vigo x AFC Bournemouth. |
+| 2026-11-29 08:00 UTC | 2026-11-29 10:00 UTC | UEFA Europa League 26/27 - Celta Vigo x Bournemouth | Watch the UEFA Europa League game between Celta Vigo and AFC Bournemouth. |
 | 2026-11-29 10:00 UTC | 2026-11-29 10:30 UTC | Premier League Stories 2025-26 - Ep. 25 - Nemanja Matic | Watch Premier League Stories. |
-| 2026-11-29 10:30 UTC | 2026-11-29 12:25 UTC | Bundesliga 26/27 - Hamburgo Sv x B. Munique | Watch the Bundesliga game between Hamburg and Bayern Munchen. |
+| 2026-11-29 10:30 UTC | 2026-11-29 12:25 UTC | Bundesliga 26/27 – Hamburg Sv x B. Munich | Watch the Bundesliga game between Hamburg and Bayern Munchen. |
 | 2026-11-29 12:25 UTC | 2026-11-29 12:40 UTC | Bundesliga Clubs - B. Munich Ep2 | Don't miss the historical profile of the clubs that will be part of the Bundesliga this season, an exclusive Eleven Sports Portugal. |
 | 2026-11-29 12:40 UTC | 2026-11-29 12:50 UTC | Freetour La Liga 2026/2027 | Watch the LALIGA Freetour. |
-| 2026-11-29 12:50 UTC | 2026-11-29 15:05 UTC | La Liga EA Sports 2026-27 - Valência x Osasuna (Direto) | Assiste ao jogo da LALIGA entre Valencia x Osasuna. |
-| 2026-11-29 15:05 UTC | 2026-11-29 17:20 UTC | La Liga EA Sports 2026-27 - Deportivo de La Coruña x Barcelona (Direto) | Assiste ao jogo da LALIGA entre Deportivo de La Coruña x Barcelona. |
-| 2026-11-29 17:20 UTC | 2026-11-29 19:40 UTC | La Liga EA Sports 2026-27 - Celta de Vigo x Villarreal (Direto) | Assiste ao jogo da LALIGA entre Celta de Vigo x Villarreal. |
-| 2026-11-29 19:40 UTC | 2026-11-29 19:50 UTC | La Liga Rookies | Assiste ao LALIGA Rookies. |
-| 2026-11-29 19:50 UTC | 2026-11-29 22:00 UTC | La Liga EA Sports 2026-27 - Real Sociedad x Sevilha (Direto) | Assiste ao jogo da LALIGA entre Real Sociedad x Sevilla. |
-| 2026-11-29 22:00 UTC | 2026-11-30 00:00 UTC | Premier League 26/27 - Arsenal x Man. City | Assiste ao jogo da Premier League entre Arsenal x Manchester City. |
-| 2026-11-30 00:00 UTC | 2026-11-30 02:00 UTC | Bundesliga 26/27 - Hoffenheim x Augsburg | Assiste ao jogo da Bundesliga entre Hoffenheim x Augsburg. |
-| 2026-11-30 02:00 UTC | 2026-11-30 04:00 UTC | La Liga EA Sports 2026-27 - Valência x Osasuna | Assiste ao jogo da LALIGA entre Valencia x Osasuna. |
-| 2026-11-30 04:00 UTC | 2026-11-30 06:00 UTC | Premier League 26/27 - Brighton And Hove Albion x Newcastle United | Assiste ao jogo da Premier League entre Brighton And Hove Albion x Newcastle United. |
-| 2026-11-30 06:00 UTC | 2026-11-30 08:00 UTC | 2. Bundesliga 2026-27 - E. Braunschweig x Wolfsburg | Assiste ao jogo da 2 Bundesliga entre Eintracht Braunschweig x Wolfsburg. |
-| 2026-11-30 08:00 UTC | 2026-11-30 08:20 UTC | Bundesliga Clubs - Estugarda - Ep 15 | Don't miss the historical profile of the clubs that will be part of the Bundesliga this season, an exclusive Eleven Sports Portugal. |
+| 2026-11-29 12:50 UTC | 2026-11-29 15:05 UTC | La Liga EA Sports 2026-27 - Valencia x Osasuna (Live) | Watch the LALIGA game between Valencia x Osasuna. |
+| 2026-11-29 15:05 UTC | 2026-11-29 17:20 UTC | La Liga EA Sports 2026-27 - Deportivo de La Coruña x Barcelona (Live) | Watch the LALIGA game between Deportivo de La Coruña x Barcelona. |
+| 2026-11-29 17:20 UTC | 2026-11-29 19:40 UTC | La Liga EA Sports 2026-27 - Celta de Vigo x Villarreal (Live) | Watch the LALIGA game between Celta de Vigo x Villarreal. |
+| 2026-11-29 19:40 UTC | 2026-11-29 19:50 UTC | La Liga Rookies | Watch LALIGA Rookies. |
+| 2026-11-29 19:50 UTC | 2026-11-29 22:00 UTC | La Liga EA Sports 2026-27 - Real Sociedad x Sevilla (Live) | Watch the LALIGA game between Real Sociedad x Sevilla. |
+| 2026-11-29 22:00 UTC | 2026-11-30 00:00 UTC | Premier League 26/27 - Arsenal x Man City | Watch the Premier League game between Arsenal and Manchester City. |
+| 2026-11-30 00:00 UTC | 2026-11-30 02:00 UTC | Bundesliga 26/27 - Hoffenheim x Augsburg | Watch the Bundesliga game between Hoffenheim and Augsburg. |
+| 2026-11-30 02:00 UTC | 2026-11-30 04:00 UTC | La Liga EA Sports 2026-27 - Valencia x Osasuna | Watch the LALIGA game between Valencia x Osasuna. |
+| 2026-11-30 04:00 UTC | 2026-11-30 06:00 UTC | Premier League 26/27 - Brighton And Hove Albion x Newcastle United | Watch the Premier League game between Brighton And Hove Albion x Newcastle United. |
+| 2026-11-30 06:00 UTC | 2026-11-30 08:00 UTC | 2. Bundesliga 2026-27 - E. Braunschweig x Wolfsburg | Watch the 2 Bundesliga game between Eintracht Braunschweig x Wolfsburg. |
+| 2026-11-30 08:00 UTC | 2026-11-30 08:20 UTC | Bundesliga Clubs - Stuttgart - Ep 15 | Don't miss the historical profile of the clubs that will be part of the Bundesliga this season, an exclusive Eleven Sports Portugal. |
 | 2026-11-30 08:20 UTC | 2026-11-30 08:35 UTC | Bundesliga Clubs - E. Frankfurt | Don't miss the historical profile of the clubs that will be part of the Bundesliga this season, an exclusive Eleven Sports Portugal. |
 | 2026-11-30 08:35 UTC | 2026-11-30 10:30 UTC | Bundesliga 26/27 - Stuttgart x E. Frankfurt | Watch the Bundesliga game between Stuttgart and Frankfurt. |
 | 2026-11-30 10:30 UTC | 2026-11-30 12:20 UTC | Premier League 26/27 – Ipswich Town x Aston Villa | Watch the Premier League game between Ipswich Town and Aston Villa. |
-| 2026-11-30 12:20 UTC | 2026-11-30 12:40 UTC | UEFA Champions League 26/27 - Sporting x Man. United | Assiste ao jogo da UEFA Champions League entre Sporting CP x Manchester United. |
-| 2026-11-30 12:40 UTC | 2026-11-30 13:00 UTC | La Liga Rookies | Assiste ao LALIGA Rookies. |
+| 2026-11-30 12:20 UTC | 2026-11-30 12:40 UTC | UEFA Champions League 26/27 - Sporting x Man. United | Watch the UEFA Champions League game between Sporting CP x Manchester United. |
+| 2026-11-30 12:40 UTC | 2026-11-30 13:00 UTC | La Liga Rookies | Watch LALIGA Rookies. |
 | 2026-11-30 13:00 UTC | 2026-11-30 15:01 UTC | La Liga EA Sports 2026-27 - Elche x At. Madrid | Watch the LALIGA game between Elche x Atl. Madrid. |
-| 2026-11-30 15:01 UTC | 2026-11-30 17:00 UTC | Bundesliga 26/27 - Hamburgo Sv x B. Munique | Watch the Bundesliga game between Hamburg and Bayern Munchen. |
+| 2026-11-30 15:01 UTC | 2026-11-30 17:00 UTC | Bundesliga 26/27 – Hamburg Sv x B. Munich | Watch the Bundesliga game between Hamburg and Bayern Munchen. |
 | 2026-11-30 17:00 UTC | 2026-11-30 17:30 UTC | Premier League Stories 2025-26 - Ep. 25 - Nemanja Matic | Watch Premier League Stories. |
-| 2026-11-30 17:30 UTC | 2026-11-30 19:25 UTC | Premier League 26/27 - Fulham x Bournemouth | Assiste ao jogo da Fulham x AFC Bournemouth. |
-| 2026-11-30 19:25 UTC | 2026-11-30 21:30 UTC | La Liga Hypermotion 2026-27 - Real Oviedo x Celta de Vigo Ii (Direto) | Assiste ao jogo da LALIGA Hypermotion entre Real Oviedo x Celta de Vigo II. |
+| 2026-11-30 17:30 UTC | 2026-11-30 19:25 UTC | Premier League 26/27 - Fulham x Bournemouth | Watch the Fulham x AFC Bournemouth game. |
+| 2026-11-30 19:25 UTC | 2026-11-30 21:30 UTC | La Liga Hypermotion 2026-27 - Real Oviedo x Celta de Vigo II (Live) | Watch the LALIGA Hypermotion game between Real Oviedo x Celta de Vigo II. |
 | 2026-11-30 21:30 UTC | 2026-11-30 23:00 UTC | UEFA Champions League 26/27 - PSG x Roma | Watch the UEFA Champions League match between PSG and Roma. |
-| 2026-11-30 23:00 UTC | 2026-12-01 00:00 UTC | Top Or Not For That 2026/27 | Assiste ao Top Ou Nem Por Isso. |
-| 2026-12-01 00:00 UTC | 2026-12-01 02:00 UTC | La Liga EA Sports 2026-27 - Espanyol x Getafe | Assiste ao jogo da LALIGA entre Espanyol x Getafe. |
-| 2026-12-01 02:00 UTC | 2026-12-01 04:00 UTC | Bundesliga 26/27 - Paderborn x Schalke 04 | Assiste ao jogo da Bundesliga entre Paderborn Schalke 04. |
-| 2026-12-01 04:00 UTC | 2026-12-01 06:00 UTC | UEFA Europa League 26/27 - Crystal Palace x Real Sociedad | Assiste ao jogo da UEFA Europa League entre Crystal Palace x Real Sociedad. |
-| 2026-12-01 06:00 UTC | 2026-12-01 08:00 UTC | Premier League 26/27 - Sunderland x Tottenham Hotspur | Assiste ao jogo da Premier League entre Sunderland x Tottenham Hotspur. |
+| 2026-11-30 23:00 UTC | 2026-12-01 00:00 UTC | Top Or Not For That 2026/27 | Watch Top Or Not For That. |
+| 2026-12-01 00:00 UTC | 2026-12-01 02:00 UTC | La Liga EA Sports 2026-27 - Espanyol x Getafe | Watch the LALIGA game between Espanyol x Getafe. |
+| 2026-12-01 02:00 UTC | 2026-12-01 04:00 UTC | Bundesliga 26/27 - Paderborn x Schalke 04 | Watch the Bundesliga game between Paderborn Schalk and 04. |
+| 2026-12-01 04:00 UTC | 2026-12-01 06:00 UTC | UEFA Europa League 26/27 - Crystal Palace x Real Sociedad | Watch the UEFA Europa League match between Crystal Palace and Real Sociedad. |
+| 2026-12-01 06:00 UTC | 2026-12-01 08:00 UTC | Premier League 26/27 – Sunderland x Tottenham Hotspur | Watch the Premier League game between Sunderland and Tottenham Hotspur. |
 | 2026-12-01 08:00 UTC | 2026-12-01 10:00 UTC | UEFA Champions League 26/27 - Galatasaray x Aston Villa | Watch the UEFA Champions League game between Galatasaray and Aston Villa. |
 
 ## DAZN3.pt (81 programmes)
 
 | Start (UTC) | Stop (UTC) | Title | Sub-title / Description |
 |---|---|---|---|
-| 2026-11-28 05:40 UTC | 2026-11-28 06:15 UTC | No Emission | SEM EMISSÍO. |
-| 2026-11-28 06:15 UTC | 2026-11-28 06:50 UTC | No Emission | SEM EMISSÍO. |
-| 2026-11-28 06:50 UTC | 2026-11-28 07:00 UTC | No Emission | SEM EMISSÍO. |
-| 2026-11-28 07:00 UTC | 2026-11-28 07:30 UTC | No Emission | SEM EMISSÍO. |
-| 2026-11-28 07:30 UTC | 2026-11-28 08:05 UTC | No Emission | SEM EMISSÍO. |
-| 2026-11-28 08:05 UTC | 2026-11-28 08:35 UTC | No Emission | SEM EMISSÍO. |
-| 2026-11-28 08:35 UTC | 2026-11-28 09:05 UTC | No Emission | SEM EMISSÍO. |
-| 2026-11-28 09:05 UTC | 2026-11-28 09:40 UTC | No Emission | SEM EMISSÍO. |
-| 2026-11-28 09:40 UTC | 2026-11-28 10:00 UTC | No Emission | SEM EMISSÍO. |
+| 2026-11-28 05:40 UTC | 2026-11-28 06:15 UTC | No Emission | NO EMISSION. |
+| 2026-11-28 06:15 UTC | 2026-11-28 06:50 UTC | No Emission | NO EMISSION. |
+| 2026-11-28 06:50 UTC | 2026-11-28 07:00 UTC | No Emission | NO EMISSION. |
+| 2026-11-28 07:00 UTC | 2026-11-28 07:30 UTC | No Emission | NO EMISSION. |
+| 2026-11-28 07:30 UTC | 2026-11-28 08:05 UTC | No Emission | NO EMISSION. |
+| 2026-11-28 08:05 UTC | 2026-11-28 08:35 UTC | No Emission | NO EMISSION. |
+| 2026-11-28 08:35 UTC | 2026-11-28 09:05 UTC | No Emission | NO EMISSION. |
+| 2026-11-28 09:05 UTC | 2026-11-28 09:40 UTC | No Emission | NO EMISSION. |
+| 2026-11-28 09:40 UTC | 2026-11-28 10:00 UTC | No Emission | NO EMISSION. |
 | 2026-11-28 10:00 UTC | 2026-11-28 11:00 UTC | UCL Summaries 2026/27 - Journey 5 | Watch the best moments of this UCL journey. |
 | 2026-11-28 11:00 UTC | 2026-11-28 12:50 UTC | UEFA Conference League 26/27 - Borac Banja Luka x Atalanta | Watch the UEFA Conference League game between Borac Banja Luka vs Atalanta. |
 | 2026-11-28 12:50 UTC | 2026-11-28 14:55 UTC | La Liga EA Sports 2026-27 - Betis x Rayo Vallecano (Live) | Watch the LALIGA game between Real Madrid x Rayo Vallecano. |
-| 2026-11-28 14:55 UTC | 2026-11-28 15:05 UTC | UEFA Champions League 26/27 - Sporting x Man. United | Assiste ao jogo da UEFA Champions League entre Sporting CP x Manchester United. |
+| 2026-11-28 14:55 UTC | 2026-11-28 15:05 UTC | UEFA Champions League 26/27 - Sporting x Man. United | Watch the UEFA Champions League game between Sporting CP x Manchester United. |
 | 2026-11-28 15:05 UTC | 2026-11-28 17:05 UTC | La Liga EA Sports 2026-27 - Malaga x Ath. Bilbao (Live) | Watch the LALIGA game between Malaga x Athletic Club. |
 | 2026-11-28 17:05 UTC | 2026-11-28 17:25 UTC | Rico Momento - New Era, New Jersey 7 | In this week's Rico Momento, we take a look at what's going on in the Real Madrid locker room, discover Kimi Antonelli's new look and discover what's new in Cristiano Ronaldo's life. |
 | 2026-11-28 17:25 UTC | 2026-11-28 19:35 UTC | Bundesliga 26/27 – Stuttgart x E. Frankfurt (Live) | Watch the Bundesliga game between Stuttgart and Frankfurt. |
 | 2026-11-28 19:35 UTC | 2026-11-28 21:25 UTC | Bundesliga 26/27 - Mainz 05 x Union Berlin | Watch the Bundesliga game between Mainz 05 x Union Berlin. |
 | 2026-11-28 21:25 UTC | 2026-11-28 23:20 UTC | La Liga EA Sports 2026-27 - Levante x Racing de Santander | Watch the LALIGA game between Levante x Racing de Santander. |
 | 2026-11-28 23:20 UTC | 2026-11-29 01:15 UTC | Premier League 26/27 - Leeds United x Coventry City | Watch the Premier League game between Leeds United and Coventry City. |
-| 2026-11-29 01:15 UTC | 2026-11-29 01:50 UTC | No Emission | SEM EMISSÍO. |
-| 2026-11-29 01:50 UTC | 2026-11-29 02:20 UTC | No Emission | SEM EMISSÍO. |
-| 2026-11-29 02:20 UTC | 2026-11-29 02:50 UTC | No Emission | SEM EMISSÍO. |
-| 2026-11-29 02:50 UTC | 2026-11-29 03:20 UTC | No Emission | SEM EMISSÍO. |
-| 2026-11-29 03:20 UTC | 2026-11-29 03:55 UTC | No Emission | SEM EMISSÍO. |
-| 2026-11-29 03:55 UTC | 2026-11-29 04:25 UTC | No Emission | SEM EMISSÍO. |
-| 2026-11-29 04:25 UTC | 2026-11-29 04:55 UTC | No Emission | SEM EMISSÍO. |
-| 2026-11-29 04:55 UTC | 2026-11-29 05:25 UTC | No Emission | SEM EMISSÍO. |
-| 2026-11-29 05:25 UTC | 2026-11-29 06:00 UTC | No Emission | SEM EMISSÍO. |
-| 2026-11-29 06:00 UTC | 2026-11-29 06:30 UTC | No Emission | SEM EMISSÍO. |
-| 2026-11-29 06:30 UTC | 2026-11-29 07:00 UTC | No Emission | SEM EMISSÍO. |
-| 2026-11-29 07:00 UTC | 2026-11-29 07:35 UTC | No Emission | SEM EMISSÍO. |
-| 2026-11-29 07:35 UTC | 2026-11-29 08:10 UTC | No Emission | SEM EMISSÍO. |
-| 2026-11-29 08:10 UTC | 2026-11-29 08:45 UTC | No Emission | SEM EMISSÍO. |
-| 2026-11-29 08:45 UTC | 2026-11-29 09:20 UTC | No Emission | SEM EMISSÍO. |
-| 2026-11-29 09:20 UTC | 2026-11-29 09:56 UTC | No Emission | SEM EMISSÍO. |
-| 2026-11-29 09:56 UTC | 2026-11-29 10:00 UTC | No Emission | SEM EMISSÍO. |
-| 2026-11-29 10:00 UTC | 2026-11-29 10:55 UTC | Top Or Not For That 2026/27 | Assiste ao Top Ou Nem Por Isso. |
-| 2026-11-29 10:55 UTC | 2026-11-29 11:25 UTC | WTA Tournament Highlights 2026 - Highlights WTA Indian Wells | Assiste aos melhores momentos desta ronda de WTA. |
-| 2026-11-29 11:25 UTC | 2026-11-29 13:35 UTC | Liga Betclic Basquetebol Feminina 26/27 - Francisco Franco x Sporting (Direto) | Assiste ao jogo da Liga Betclic Basquetebol Feminina entre Francisco Franco x Sporting CP. |
+| 2026-11-29 01:15 UTC | 2026-11-29 01:50 UTC | No Emission | NO EMISSION. |
+| 2026-11-29 01:50 UTC | 2026-11-29 02:20 UTC | No Emission | NO EMISSION. |
+| 2026-11-29 02:20 UTC | 2026-11-29 02:50 UTC | No Emission | NO EMISSION. |
+| 2026-11-29 02:50 UTC | 2026-11-29 03:20 UTC | No Emission | NO EMISSION. |
+| 2026-11-29 03:20 UTC | 2026-11-29 03:55 UTC | No Emission | NO EMISSION. |
+| 2026-11-29 03:55 UTC | 2026-11-29 04:25 UTC | No Emission | NO EMISSION. |
+| 2026-11-29 04:25 UTC | 2026-11-29 04:55 UTC | No Emission | NO EMISSION. |
+| 2026-11-29 04:55 UTC | 2026-11-29 05:25 UTC | No Emission | NO EMISSION. |
+| 2026-11-29 05:25 UTC | 2026-11-29 06:00 UTC | No Emission | NO EMISSION. |
+| 2026-11-29 06:00 UTC | 2026-11-29 06:30 UTC | No Emission | NO EMISSION. |
+| 2026-11-29 06:30 UTC | 2026-11-29 07:00 UTC | No Emission | NO EMISSION. |
+| 2026-11-29 07:00 UTC | 2026-11-29 07:35 UTC | No Emission | NO EMISSION. |
+| 2026-11-29 07:35 UTC | 2026-11-29 08:10 UTC | No Emission | NO EMISSION. |
+| 2026-11-29 08:10 UTC | 2026-11-29 08:45 UTC | No Emission | NO EMISSION. |
+| 2026-11-29 08:45 UTC | 2026-11-29 09:20 UTC | No Emission | NO EMISSION. |
+| 2026-11-29 09:20 UTC | 2026-11-29 09:56 UTC | No Emission | NO EMISSION. |
+| 2026-11-29 09:56 UTC | 2026-11-29 10:00 UTC | No Emission | NO EMISSION. |
+| 2026-11-29 10:00 UTC | 2026-11-29 10:55 UTC | Top Or Not For That 2026/27 | Watch Top Or Not For That. |
+| 2026-11-29 10:55 UTC | 2026-11-29 11:25 UTC | WTA Tournament Highlights 2026 - Highlights WTA Indian Wells | Watch the best moments from this WTA round. |
+| 2026-11-29 11:25 UTC | 2026-11-29 13:35 UTC | Betclic Women's Basketball League 26/27 - Francisco Franco x Sporting (Live) | Watch the Betclic Basketball Women's League game between Francisco Franco x Sporting CP. |
 | 2026-11-29 13:35 UTC | 2026-11-29 13:55 UTC | UEFA Europa League 26/27 - Viktoria Plzeň x Benfica | Watch the UEFA Europa League match between Viktoria Plzeň x SL Benfica. |
-| 2026-11-29 13:55 UTC | 2026-11-29 16:05 UTC | Premier League 26/27 - Brighton And Hove Albion x Newcastle United (Direto) | Assiste ao jogo da Premier League entre Brighton And Hove Albion x Newcastle United. |
-| 2026-11-29 16:05 UTC | 2026-11-29 16:25 UTC | UEFA Champions League 26/27 - Sporting x Man. United | Assiste ao jogo da UEFA Champions League entre Sporting CP x Manchester United. |
-| 2026-11-29 16:25 UTC | 2026-11-29 18:25 UTC | Bundesliga 26/27 - Hoffenheim x Augsburg (Direto) | Assiste ao jogo da Bundesliga entre Hoffenheim x Augsburg. |
-| 2026-11-29 18:25 UTC | 2026-11-29 20:30 UTC | Bundesliga 26/27 - B. Dortmund x Bayer Leverkusen (Direto) | Assiste ao jogo da Bundesliga entre Borussia Dortmund x Bayer Leverkusen. |
-| 2026-11-29 20:30 UTC | 2026-11-29 22:20 UTC | Eredivisie 2026-27 - Feyenoord x Ajax | Assiste ao jogo de Eredivisie entre Feyenoord x Ajax. |
+| 2026-11-29 13:55 UTC | 2026-11-29 16:05 UTC | Premier League 26/27 - Brighton And Hove Albion x Newcastle United (Live) | Watch the Premier League game between Brighton And Hove Albion x Newcastle United. |
+| 2026-11-29 16:05 UTC | 2026-11-29 16:25 UTC | UEFA Champions League 26/27 - Sporting x Man. United | Watch the UEFA Champions League game between Sporting CP x Manchester United. |
+| 2026-11-29 16:25 UTC | 2026-11-29 18:25 UTC | Bundesliga 26/27 – Hoffenheim x Augsburg (Live) | Watch the Bundesliga game between Hoffenheim and Augsburg. |
+| 2026-11-29 18:25 UTC | 2026-11-29 20:30 UTC | Bundesliga 26/27 – B. Dortmund x Bayer Leverkusen (Live) | Watch the Bundesliga game between Borussia Dortmund x Bayer Leverkusen. |
+| 2026-11-29 20:30 UTC | 2026-11-29 22:20 UTC | Eredivisie 2026-27 - Feyenoord x Ajax | Watch the Eredivisie game between Feyenoord x Ajax. |
 | 2026-11-29 22:20 UTC | 2026-11-29 22:40 UTC | UEFA Champions League 26/27 - Feyenoord x FC Porto | Watch the UEFA Champions League game between Feyenoord and FC Porto. |
 | 2026-11-29 22:40 UTC | 2026-11-29 23:05 UTC | Custom Series | Custom gives us a summary of action sports events taking place around the world. In each episode you can see the best moments and many interviews. |
-| 2026-11-29 23:05 UTC | 2026-11-30 01:00 UTC | Liga Betclic Basquetebol Feminina 26/27 - Benfica x Barreiro | Assiste ao jogo da Liga Betclic Basquetebol Feminina entre SL Benfica x Barreiro. |
-| 2026-11-30 01:00 UTC | 2026-11-30 01:35 UTC | No Emission | SEM EMISSÍO. |
-| 2026-11-30 01:35 UTC | 2026-11-30 02:10 UTC | No Emission | SEM EMISSÍO. |
-| 2026-11-30 02:10 UTC | 2026-11-30 02:45 UTC | No Emission | SEM EMISSÍO. |
-| 2026-11-30 02:45 UTC | 2026-11-30 03:20 UTC | No Emission | SEM EMISSÍO. |
-| 2026-11-30 03:20 UTC | 2026-11-30 03:55 UTC | No Emission | SEM EMISSÍO. |
-| 2026-11-30 03:55 UTC | 2026-11-30 04:30 UTC | No Emission | SEM EMISSÍO. |
-| 2026-11-30 04:30 UTC | 2026-11-30 05:05 UTC | No Emission | SEM EMISSÍO. |
-| 2026-11-30 05:05 UTC | 2026-11-30 05:40 UTC | No Emission | SEM EMISSÍO. |
-| 2026-11-30 05:40 UTC | 2026-11-30 06:15 UTC | No Emission | SEM EMISSÍO. |
-| 2026-11-30 06:15 UTC | 2026-11-30 06:55 UTC | No Emission | SEM EMISSÍO. |
-| 2026-11-30 06:55 UTC | 2026-11-30 07:00 UTC | No Emission | SEM EMISSÍO. |
-| 2026-11-30 07:00 UTC | 2026-11-30 07:35 UTC | No Emission | SEM EMISSÍO. |
-| 2026-11-30 07:35 UTC | 2026-11-30 08:10 UTC | No Emission | SEM EMISSÍO. |
-| 2026-11-30 08:10 UTC | 2026-11-30 08:40 UTC | No Emission | SEM EMISSÍO. |
-| 2026-11-30 08:40 UTC | 2026-11-30 08:55 UTC | No Emission | SEM EMISSÍO. |
-| 2026-11-30 08:55 UTC | 2026-11-30 09:15 UTC | No Emission | SEM EMISSÍO. |
-| 2026-11-30 09:15 UTC | 2026-11-30 09:30 UTC | No Emission | SEM EMISSÍO. |
-| 2026-11-30 09:30 UTC | 2026-11-30 09:45 UTC | No Emission | SEM EMISSÍO. |
-| 2026-11-30 09:45 UTC | 2026-11-30 10:00 UTC | No Emission | SEM EMISSÍO. |
-| 2026-11-30 10:00 UTC | 2026-11-30 13:00 UTC | NFL Domestic 2026/2027 - 49Ers x Seahawks | Assiste ao jogo de NFL entre 49ers x Seahawks. |
-| 2026-11-30 13:00 UTC | 2026-11-30 15:00 UTC | Liga Betclic Basquetebol Feminina 26/27 - Francisco Franco x Sporting | Assiste ao jogo da Liga Betclic Basquetebol Feminina entre Francisco Franco x Sporting CP. |
+| 2026-11-29 23:05 UTC | 2026-11-30 01:00 UTC | Betclic Women's Basketball League 26/27 - Benfica x Barreiro | Watch the Betclic Basketball Women's League game between SL Benfica x Barreiro. |
+| 2026-11-30 01:00 UTC | 2026-11-30 01:35 UTC | No Emission | NO EMISSION. |
+| 2026-11-30 01:35 UTC | 2026-11-30 02:10 UTC | No Emission | NO EMISSION. |
+| 2026-11-30 02:10 UTC | 2026-11-30 02:45 UTC | No Emission | NO EMISSION. |
+| 2026-11-30 02:45 UTC | 2026-11-30 03:20 UTC | No Emission | NO EMISSION. |
+| 2026-11-30 03:20 UTC | 2026-11-30 03:55 UTC | No Emission | NO EMISSION. |
+| 2026-11-30 03:55 UTC | 2026-11-30 04:30 UTC | No Emission | NO EMISSION. |
+| 2026-11-30 04:30 UTC | 2026-11-30 05:05 UTC | No Emission | NO EMISSION. |
+| 2026-11-30 05:05 UTC | 2026-11-30 05:40 UTC | No Emission | NO EMISSION. |
+| 2026-11-30 05:40 UTC | 2026-11-30 06:15 UTC | No Emission | NO EMISSION. |
+| 2026-11-30 06:15 UTC | 2026-11-30 06:55 UTC | No Emission | NO EMISSION. |
+| 2026-11-30 06:55 UTC | 2026-11-30 07:00 UTC | No Emission | NO EMISSION. |
+| 2026-11-30 07:00 UTC | 2026-11-30 07:35 UTC | No Emission | NO EMISSION. |
+| 2026-11-30 07:35 UTC | 2026-11-30 08:10 UTC | No Emission | NO EMISSION. |
+| 2026-11-30 08:10 UTC | 2026-11-30 08:40 UTC | No Emission | NO EMISSION. |
+| 2026-11-30 08:40 UTC | 2026-11-30 08:55 UTC | No Emission | NO EMISSION. |
+| 2026-11-30 08:55 UTC | 2026-11-30 09:15 UTC | No Emission | NO EMISSION. |
+| 2026-11-30 09:15 UTC | 2026-11-30 09:30 UTC | No Emission | NO EMISSION. |
+| 2026-11-30 09:30 UTC | 2026-11-30 09:45 UTC | No Emission | NO EMISSION. |
+| 2026-11-30 09:45 UTC | 2026-11-30 10:00 UTC | No Emission | NO EMISSION. |
+| 2026-11-30 10:00 UTC | 2026-11-30 13:00 UTC | NFL Domestic 2026/2027 - 49Ers x Seahawks | Watch the NFL game between 49ers x Seahawks. |
+| 2026-11-30 13:00 UTC | 2026-11-30 15:00 UTC | Betclic Women's Basketball League 26/27 - Francisco Franco x Sporting | Watch the Betclic Basketball Women's League game between Francisco Franco x Sporting CP. |
 | 2026-11-30 15:00 UTC | 2026-11-30 17:00 UTC | UEFA Conference League 26/27 - Hearts x Monaco | Watch the UEFA Conference League match between Hearts and Monaco. |
-| 2026-11-30 17:00 UTC | 2026-11-30 19:00 UTC | Liga Betclic Basquetebol Feminina 26/27 - CAB Madeira x Sporting | Assiste ao jogo da Liga Betclic Basquetebol Feminina entre CAB Madeira x Sporting CP. |
-| 2026-11-30 19:00 UTC | 2026-11-30 21:00 UTC | Campeonato Placard Hóquei Patins 2026/27 - OC Barcelos x FC Porto | Assiste ao jogo do Campeonato Placard Hóquei Patins entre OC Barcelos x FC Porto. |
-| 2026-11-30 21:00 UTC | 2026-11-30 23:00 UTC | UEFA Conference League 26/27 - Sporting Braga x Kups | Assiste ao jogo da UEFA Conference League entre Sporting Braga x KuPS. |
-| 2026-11-30 23:00 UTC | 2026-12-01 01:00 UTC | Premier League 26/27 - Sunderland x Tottenham Hotspur | Assiste ao jogo da Premier League entre Sunderland x Tottenham Hotspur. |
-| 2026-12-01 01:00 UTC | 2026-12-01 01:30 UTC | No Emission | SEM EMISSÍO. |
-| 2026-12-01 01:30 UTC | 2026-12-01 02:05 UTC | No Emission | SEM EMISSÍO. |
-| 2026-12-01 02:05 UTC | 2026-12-01 02:40 UTC | No Emission | SEM EMISSÍO. |
-| 2026-12-01 02:40 UTC | 2026-12-01 07:00 UTC | No Emission | SEM EMISSÍO. |
-| 2026-12-01 07:00 UTC | 2026-12-01 07:40 UTC | No Emission | SEM EMISSÍO. |
-| 2026-12-01 07:40 UTC | 2026-12-01 08:20 UTC | No Emission | SEM EMISSÍO. |
-| 2026-12-01 08:20 UTC | 2026-12-01 09:00 UTC | No Emission | SEM EMISSÍO. |
+| 2026-11-30 17:00 UTC | 2026-11-30 19:00 UTC | Betclic Women's Basketball League 26/27 - CAB Madeira x Sporting | Watch the Betclic Basketball Women's League game between CAB Madeira x Sporting CP. |
+| 2026-11-30 19:00 UTC | 2026-11-30 21:00 UTC | Placard Hóquei Patins Championship 2026/27 - OC Barcelos x FC Porto | Watch the Placard Hóquei Patins Championship game between OC Barcelos x FC Porto. |
+| 2026-11-30 21:00 UTC | 2026-11-30 23:00 UTC | UEFA Conference League 26/27 - Sporting Braga x Kups | Watch the UEFA Conference League game between Sporting Braga x KuPS. |
+| 2026-11-30 23:00 UTC | 2026-12-01 01:00 UTC | Premier League 26/27 – Sunderland x Tottenham Hotspur | Watch the Premier League game between Sunderland and Tottenham Hotspur. |
+| 2026-12-01 01:00 UTC | 2026-12-01 01:30 UTC | No Emission | NO EMISSION. |
+| 2026-12-01 01:30 UTC | 2026-12-01 02:05 UTC | No Emission | NO EMISSION. |
+| 2026-12-01 02:05 UTC | 2026-12-01 02:40 UTC | No Emission | NO EMISSION. |
+| 2026-12-01 02:40 UTC | 2026-12-01 07:00 UTC | No Emission | NO EMISSION. |
+| 2026-12-01 07:00 UTC | 2026-12-01 07:40 UTC | No Emission | NO EMISSION. |
+| 2026-12-01 07:40 UTC | 2026-12-01 08:20 UTC | No Emission | NO EMISSION. |
+| 2026-12-01 08:20 UTC | 2026-12-01 09:00 UTC | No Emission | NO EMISSION. |
 
 ## DAZN4.pt (158 programmes)
 
 | Start (UTC) | Stop (UTC) | Title | Sub-title / Description |
 |---|---|---|---|
-| 2026-11-27 08:35 UTC | 2026-11-27 09:10 UTC | No Emission | S1 — sex 27-nov, 08:35O melhor do futebol internacional e outros conteúdos premium estão na sua casa com a DAZN. Transmissões exclusivas: Premier League, Liga dos Campeões, LaLiga (Espanha), Bundesliga (Alemanha), Jupiler Pro League e Supercup (Bélgica), NFL e muito mais. |
-| 2026-11-27 09:10 UTC | 2026-11-27 09:40 UTC | No Emission | S1 — sex 27-nov, 09:10O melhor do futebol internacional e outros conteúdos premium estão na sua casa com a DAZN. Transmissões exclusivas: Premier League, Liga dos Campeões, LaLiga (Espanha), Bundesliga (Alemanha), Jupiler Pro League e Supercup (Bélgica), NFL e muito mais. |
-| 2026-11-27 09:40 UTC | 2026-11-27 10:10 UTC | No Emission | S1 — sex 27-nov, 09:40O melhor do futebol internacional e outros conteúdos premium estão na sua casa com a DAZN. Transmissões exclusivas: Premier League, Liga dos Campeões, LaLiga (Espanha), Bundesliga (Alemanha), Jupiler Pro League e Supercup (Bélgica), NFL e muito mais. |
-| 2026-11-27 10:10 UTC | 2026-11-27 10:45 UTC | No Emission | S1 — sex 27-nov, 10:10O melhor do futebol internacional e outros conteúdos premium estão na sua casa com a DAZN. Transmissões exclusivas: Premier League, Liga dos Campeões, LaLiga (Espanha), Bundesliga (Alemanha), Jupiler Pro League e Supercup (Bélgica), NFL e muito mais. |
-| 2026-11-27 10:45 UTC | 2026-11-27 11:15 UTC | No Emission | S1 — sex 27-nov, 10:45O melhor do futebol internacional e outros conteúdos premium estão na sua casa com a DAZN. Transmissões exclusivas: Premier League, Liga dos Campeões, LaLiga (Espanha), Bundesliga (Alemanha), Jupiler Pro League e Supercup (Bélgica), NFL e muito mais. |
-| 2026-11-27 11:15 UTC | 2026-11-27 11:45 UTC | No Emission | S1 — sex 27-nov, 11:15O melhor do futebol internacional e outros conteúdos premium estão na sua casa com a DAZN. Transmissões exclusivas: Premier League, Liga dos Campeões, LaLiga (Espanha), Bundesliga (Alemanha), Jupiler Pro League e Supercup (Bélgica), NFL e muito mais. |
-| 2026-11-27 11:45 UTC | 2026-11-27 12:20 UTC | No Emission | S1 — sex 27-nov, 11:45O melhor do futebol internacional e outros conteúdos premium estão na sua casa com a DAZN. Transmissões exclusivas: Premier League, Liga dos Campeões, LaLiga (Espanha), Bundesliga (Alemanha), Jupiler Pro League e Supercup (Bélgica), NFL e muito mais. |
-| 2026-11-27 12:20 UTC | 2026-11-27 12:50 UTC | No Emission | S1 — sex 27-nov, 12:20O melhor do futebol internacional e outros conteúdos premium estão na sua casa com a DAZN. Transmissões exclusivas: Premier League, Liga dos Campeões, LaLiga (Espanha), Bundesliga (Alemanha), Jupiler Pro League e Supercup (Bélgica), NFL e muito mais. |
-| 2026-11-27 12:50 UTC | 2026-11-27 13:25 UTC | No Emission | S1 — sex 27-nov, 12:50O melhor do futebol internacional e outros conteúdos premium estão na sua casa com a DAZN. Transmissões exclusivas: Premier League, Liga dos Campeões, LaLiga (Espanha), Bundesliga (Alemanha), Jupiler Pro League e Supercup (Bélgica), NFL e muito mais. |
-| 2026-11-27 13:25 UTC | 2026-11-27 13:55 UTC | No Emission | S1 — sex 27-nov, 13:25O melhor do futebol internacional e outros conteúdos premium estão na sua casa com a DAZN. Transmissões exclusivas: Premier League, Liga dos Campeões, LaLiga (Espanha), Bundesliga (Alemanha), Jupiler Pro League e Supercup (Bélgica), NFL e muito mais. |
-| 2026-11-27 13:55 UTC | 2026-11-27 14:25 UTC | No Emission | S1 — sex 27-nov, 13:55O melhor do futebol internacional e outros conteúdos premium estão na sua casa com a DAZN. Transmissões exclusivas: Premier League, Liga dos Campeões, LaLiga (Espanha), Bundesliga (Alemanha), Jupiler Pro League e Supercup (Bélgica), NFL e muito mais. |
-| 2026-11-27 14:25 UTC | 2026-11-27 15:00 UTC | No Emission | S1 — sex 27-nov, 14:25O melhor do futebol internacional e outros conteúdos premium estão na sua casa com a DAZN. Transmissões exclusivas: Premier League, Liga dos Campeões, LaLiga (Espanha), Bundesliga (Alemanha), Jupiler Pro League e Supercup (Bélgica), NFL e muito mais. |
-| 2026-11-27 15:00 UTC | 2026-11-27 15:30 UTC | No Emission | S1 — sex 27-nov, 15:00O melhor do futebol internacional e outros conteúdos premium estão na sua casa com a DAZN. Transmissões exclusivas: Premier League, Liga dos Campeões, LaLiga (Espanha), Bundesliga (Alemanha), Jupiler Pro League e Supercup (Bélgica), NFL e muito mais. |
-| 2026-11-27 15:30 UTC | 2026-11-27 16:00 UTC | No Emission | S1 — sex 27-nov, 15:30O melhor do futebol internacional e outros conteúdos premium estão na sua casa com a DAZN. Transmissões exclusivas: Premier League, Liga dos Campeões, LaLiga (Espanha), Bundesliga (Alemanha), Jupiler Pro League e Supercup (Bélgica), NFL e muito mais. |
-| 2026-11-27 16:00 UTC | 2026-11-27 16:35 UTC | No Emission | S1 — sex 27-nov, 16:00O melhor do futebol internacional e outros conteúdos premium estão na sua casa com a DAZN. Transmissões exclusivas: Premier League, Liga dos Campeões, LaLiga (Espanha), Bundesliga (Alemanha), Jupiler Pro League e Supercup (Bélgica), NFL e muito mais. |
-| 2026-11-27 16:35 UTC | 2026-11-27 17:05 UTC | No Emission | S1 — sex 27-nov, 16:35O melhor do futebol internacional e outros conteúdos premium estão na sua casa com a DAZN. Transmissões exclusivas: Premier League, Liga dos Campeões, LaLiga (Espanha), Bundesliga (Alemanha), Jupiler Pro League e Supercup (Bélgica), NFL e muito mais. |
-| 2026-11-27 17:05 UTC | 2026-11-27 17:40 UTC | No Emission | S1 — sex 27-nov, 17:05O melhor do futebol internacional e outros conteúdos premium estão na sua casa com a DAZN. Transmissões exclusivas: Premier League, Liga dos Campeões, LaLiga (Espanha), Bundesliga (Alemanha), Jupiler Pro League e Supercup (Bélgica), NFL e muito mais. |
-| 2026-11-27 17:40 UTC | 2026-11-27 18:10 UTC | No Emission | S1 — sex 27-nov, 17:40O melhor do futebol internacional e outros conteúdos premium estão na sua casa com a DAZN. Transmissões exclusivas: Premier League, Liga dos Campeões, LaLiga (Espanha), Bundesliga (Alemanha), Jupiler Pro League e Supercup (Bélgica), NFL e muito mais. |
-| 2026-11-27 18:10 UTC | 2026-11-27 18:45 UTC | No Emission | S1 — sex 27-nov, 18:10O melhor do futebol internacional e outros conteúdos premium estão na sua casa com a DAZN. Transmissões exclusivas: Premier League, Liga dos Campeões, LaLiga (Espanha), Bundesliga (Alemanha), Jupiler Pro League e Supercup (Bélgica), NFL e muito mais. |
-| 2026-11-27 18:45 UTC | 2026-11-27 19:15 UTC | No Emission | S1 — sex 27-nov, 18:45O melhor do futebol internacional e outros conteúdos premium estão na sua casa com a DAZN. Transmissões exclusivas: Premier League, Liga dos Campeões, LaLiga (Espanha), Bundesliga (Alemanha), Jupiler Pro League e Supercup (Bélgica), NFL e muito mais. |
-| 2026-11-27 19:15 UTC | 2026-11-27 19:45 UTC | No Emission | S1 — sex 27-nov, 19:15O melhor do futebol internacional e outros conteúdos premium estão na sua casa com a DAZN. Transmissões exclusivas: Premier League, Liga dos Campeões, LaLiga (Espanha), Bundesliga (Alemanha), Jupiler Pro League e Supercup (Bélgica), NFL e muito mais. |
-| 2026-11-27 19:45 UTC | 2026-11-27 20:20 UTC | No Emission | S1 — sex 27-nov, 19:45O melhor do futebol internacional e outros conteúdos premium estão na sua casa com a DAZN. Transmissões exclusivas: Premier League, Liga dos Campeões, LaLiga (Espanha), Bundesliga (Alemanha), Jupiler Pro League e Supercup (Bélgica), NFL e muito mais. |
-| 2026-11-27 20:20 UTC | 2026-11-27 20:50 UTC | No Emission | S1 — sex 27-nov, 20:20O melhor do futebol internacional e outros conteúdos premium estão na sua casa com a DAZN. Transmissões exclusivas: Premier League, Liga dos Campeões, LaLiga (Espanha), Bundesliga (Alemanha), Jupiler Pro League e Supercup (Bélgica), NFL e muito mais. |
-| 2026-11-27 20:50 UTC | 2026-11-27 21:20 UTC | No Emission | S1 — sex 27-nov, 20:50O melhor do futebol internacional e outros conteúdos premium estão na sua casa com a DAZN. Transmissões exclusivas: Premier League, Liga dos Campeões, LaLiga (Espanha), Bundesliga (Alemanha), Jupiler Pro League e Supercup (Bélgica), NFL e muito mais. |
-| 2026-11-27 21:20 UTC | 2026-11-27 21:55 UTC | No Emission | S1 — sex 27-nov, 21:20O melhor do futebol internacional e outros conteúdos premium estão na sua casa com a DAZN. Transmissões exclusivas: Premier League, Liga dos Campeões, LaLiga (Espanha), Bundesliga (Alemanha), Jupiler Pro League e Supercup (Bélgica), NFL e muito mais. |
-| 2026-11-27 21:55 UTC | 2026-11-27 22:25 UTC | No Emission | S1 — sex 27-nov, 21:55O melhor do futebol internacional e outros conteúdos premium estão na sua casa com a DAZN. Transmissões exclusivas: Premier League, Liga dos Campeões, LaLiga (Espanha), Bundesliga (Alemanha), Jupiler Pro League e Supercup (Bélgica), NFL e muito mais. |
-| 2026-11-27 22:25 UTC | 2026-11-27 22:55 UTC | No Emission | S1 — sex 27-nov, 22:25O melhor do futebol internacional e outros conteúdos premium estão na sua casa com a DAZN. Transmissões exclusivas: Premier League, Liga dos Campeões, LaLiga (Espanha), Bundesliga (Alemanha), Jupiler Pro League e Supercup (Bélgica), NFL e muito mais. |
-| 2026-11-27 22:55 UTC | 2026-11-27 23:30 UTC | No Emission | S1 — sex 27-nov, 22:55O melhor do futebol internacional e outros conteúdos premium estão na sua casa com a DAZN. Transmissões exclusivas: Premier League, Liga dos Campeões, LaLiga (Espanha), Bundesliga (Alemanha), Jupiler Pro League e Supercup (Bélgica), NFL e muito mais. |
-| 2026-11-27 23:30 UTC | 2026-11-28 00:00 UTC | No Emission | S1 — sex 27-nov, 23:30O melhor do futebol internacional e outros conteúdos premium estão na sua casa com a DAZN. Transmissões exclusivas: Premier League, Liga dos Campeões, LaLiga (Espanha), Bundesliga (Alemanha), Jupiler Pro League e Supercup (Bélgica), NFL e muito mais. |
-| 2026-11-28 00:00 UTC | 2026-11-28 00:30 UTC | No Emission | S1 — sáb 28-nov, 00:00O melhor do futebol internacional e outros conteúdos premium estão na sua casa com a DAZN. Transmissões exclusivas: Premier League, Liga dos Campeões, LaLiga (Espanha), Bundesliga (Alemanha), Jupiler Pro League e Supercup (Bélgica), NFL e muito mais. |
-| 2026-11-28 00:30 UTC | 2026-11-28 01:05 UTC | No Emission | S1 — sáb 28-nov, 00:30O melhor do futebol internacional e outros conteúdos premium estão na sua casa com a DAZN. Transmissões exclusivas: Premier League, Liga dos Campeões, LaLiga (Espanha), Bundesliga (Alemanha), Jupiler Pro League e Supercup (Bélgica), NFL e muito mais. |
-| 2026-11-28 01:05 UTC | 2026-11-28 01:35 UTC | No Emission | S1 — sáb 28-nov, 01:05O melhor do futebol internacional e outros conteúdos premium estão na sua casa com a DAZN. Transmissões exclusivas: Premier League, Liga dos Campeões, LaLiga (Espanha), Bundesliga (Alemanha), Jupiler Pro League e Supercup (Bélgica), NFL e muito mais. |
-| 2026-11-28 01:35 UTC | 2026-11-28 02:10 UTC | No Emission | S1 — sáb 28-nov, 01:35O melhor do futebol internacional e outros conteúdos premium estão na sua casa com a DAZN. Transmissões exclusivas: Premier League, Liga dos Campeões, LaLiga (Espanha), Bundesliga (Alemanha), Jupiler Pro League e Supercup (Bélgica), NFL e muito mais. |
-| 2026-11-28 02:10 UTC | 2026-11-28 02:40 UTC | No Emission | S1 — sáb 28-nov, 02:10O melhor do futebol internacional e outros conteúdos premium estão na sua casa com a DAZN. Transmissões exclusivas: Premier League, Liga dos Campeões, LaLiga (Espanha), Bundesliga (Alemanha), Jupiler Pro League e Supercup (Bélgica), NFL e muito mais. |
-| 2026-11-28 02:40 UTC | 2026-11-28 03:10 UTC | No Emission | S1 — sáb 28-nov, 02:40O melhor do futebol internacional e outros conteúdos premium estão na sua casa com a DAZN. Transmissões exclusivas: Premier League, Liga dos Campeões, LaLiga (Espanha), Bundesliga (Alemanha), Jupiler Pro League e Supercup (Bélgica), NFL e muito mais. |
-| 2026-11-28 03:10 UTC | 2026-11-28 03:45 UTC | No Emission | S1 — sáb 28-nov, 03:10O melhor do futebol internacional e outros conteúdos premium estão na sua casa com a DAZN. Transmissões exclusivas: Premier League, Liga dos Campeões, LaLiga (Espanha), Bundesliga (Alemanha), Jupiler Pro League e Supercup (Bélgica), NFL e muito mais. |
-| 2026-11-28 03:45 UTC | 2026-11-28 04:15 UTC | No Emission | S1 — sáb 28-nov, 03:45O melhor do futebol internacional e outros conteúdos premium estão na sua casa com a DAZN. Transmissões exclusivas: Premier League, Liga dos Campeões, LaLiga (Espanha), Bundesliga (Alemanha), Jupiler Pro League e Supercup (Bélgica), NFL e muito mais. |
-| 2026-11-28 04:15 UTC | 2026-11-28 04:45 UTC | No Emission | S1 — sáb 28-nov, 04:15O melhor do futebol internacional e outros conteúdos premium estão na sua casa com a DAZN. Transmissões exclusivas: Premier League, Liga dos Campeões, LaLiga (Espanha), Bundesliga (Alemanha), Jupiler Pro League e Supercup (Bélgica), NFL e muito mais. |
-| 2026-11-28 04:45 UTC | 2026-11-28 05:20 UTC | No Emission | S1 — sáb 28-nov, 04:45O melhor do futebol internacional e outros conteúdos premium estão na sua casa com a DAZN. Transmissões exclusivas: Premier League, Liga dos Campeões, LaLiga (Espanha), Bundesliga (Alemanha), Jupiler Pro League e Supercup (Bélgica), NFL e muito mais. |
-| 2026-11-28 05:20 UTC | 2026-11-28 05:50 UTC | No Emission | S1 — sáb 28-nov, 05:20O melhor do futebol internacional e outros conteúdos premium estão na sua casa com a DAZN. Transmissões exclusivas: Premier League, Liga dos Campeões, LaLiga (Espanha), Bundesliga (Alemanha), Jupiler Pro League e Supercup (Bélgica), NFL e muito mais. |
-| 2026-11-28 05:50 UTC | 2026-11-28 06:25 UTC | No Emission | S1 — sáb 28-nov, 05:50O melhor do futebol internacional e outros conteúdos premium estão na sua casa com a DAZN. Transmissões exclusivas: Premier League, Liga dos Campeões, LaLiga (Espanha), Bundesliga (Alemanha), Jupiler Pro League e Supercup (Bélgica), NFL e muito mais. |
-| 2026-11-28 06:25 UTC | 2026-11-28 06:56 UTC | No Emission | S1 — sáb 28-nov, 06:25O melhor do futebol internacional e outros conteúdos premium estão na sua casa com a DAZN. Transmissões exclusivas: Premier League, Liga dos Campeões, LaLiga (Espanha), Bundesliga (Alemanha), Jupiler Pro League e Supercup (Bélgica), NFL e muito mais. |
-| 2026-11-28 06:56 UTC | 2026-11-28 07:00 UTC | No Emission | S1 — sáb 28-nov, 06:56O melhor do futebol internacional e outros conteúdos premium estão na sua casa com a DAZN. Transmissões exclusivas: Premier League, Liga dos Campeões, LaLiga (Espanha), Bundesliga (Alemanha), Jupiler Pro League e Supercup (Bélgica), NFL e muito mais. |
-| 2026-11-28 07:00 UTC | 2026-11-28 07:30 UTC | No Emission | S1 — sáb 28-nov, 07:00O melhor do futebol internacional e outros conteúdos premium estão na sua casa com a DAZN. Transmissões exclusivas: Premier League, Liga dos Campeões, LaLiga (Espanha), Bundesliga (Alemanha), Jupiler Pro League e Supercup (Bélgica), NFL e muito mais. |
-| 2026-11-28 07:30 UTC | 2026-11-28 08:05 UTC | No Emission | S1 — sáb 28-nov, 07:30O melhor do futebol internacional e outros conteúdos premium estão na sua casa com a DAZN. Transmissões exclusivas: Premier League, Liga dos Campeões, LaLiga (Espanha), Bundesliga (Alemanha), Jupiler Pro League e Supercup (Bélgica), NFL e muito mais. |
-| 2026-11-28 08:05 UTC | 2026-11-28 08:40 UTC | No Emission | S1 — sáb 28-nov, 08:05O melhor do futebol internacional e outros conteúdos premium estão na sua casa com a DAZN. Transmissões exclusivas: Premier League, Liga dos Campeões, LaLiga (Espanha), Bundesliga (Alemanha), Jupiler Pro League e Supercup (Bélgica), NFL e muito mais. |
-| 2026-11-28 08:40 UTC | 2026-11-28 09:10 UTC | No Emission | S1 — sáb 28-nov, 08:40O melhor do futebol internacional e outros conteúdos premium estão na sua casa com a DAZN. Transmissões exclusivas: Premier League, Liga dos Campeões, LaLiga (Espanha), Bundesliga (Alemanha), Jupiler Pro League e Supercup (Bélgica), NFL e muito mais. |
-| 2026-11-28 09:10 UTC | 2026-11-28 09:40 UTC | No Emission | S1 — sáb 28-nov, 09:10O melhor do futebol internacional e outros conteúdos premium estão na sua casa com a DAZN. Transmissões exclusivas: Premier League, Liga dos Campeões, LaLiga (Espanha), Bundesliga (Alemanha), Jupiler Pro League e Supercup (Bélgica), NFL e muito mais. |
-| 2026-11-28 09:40 UTC | 2026-11-28 10:15 UTC | No Emission | S1 — sáb 28-nov, 09:40O melhor do futebol internacional e outros conteúdos premium estão na sua casa com a DAZN. Transmissões exclusivas: Premier League, Liga dos Campeões, LaLiga (Espanha), Bundesliga (Alemanha), Jupiler Pro League e Supercup (Bélgica), NFL e muito mais. |
-| 2026-11-28 10:15 UTC | 2026-11-28 10:45 UTC | No Emission | S1 — sáb 28-nov, 10:15O melhor do futebol internacional e outros conteúdos premium estão na sua casa com a DAZN. Transmissões exclusivas: Premier League, Liga dos Campeões, LaLiga (Espanha), Bundesliga (Alemanha), Jupiler Pro League e Supercup (Bélgica), NFL e muito mais. |
-| 2026-11-28 10:45 UTC | 2026-11-28 11:10 UTC | No Emission | S1 — sáb 28-nov, 10:45O melhor do futebol internacional e outros conteúdos premium estão na sua casa com a DAZN. Transmissões exclusivas: Premier League, Liga dos Campeões, LaLiga (Espanha), Bundesliga (Alemanha), Jupiler Pro League e Supercup (Bélgica), NFL e muito mais. |
-| 2026-11-28 11:10 UTC | 2026-11-28 11:25 UTC | Custom Series | S1 E9Assista ao Custom Series. |
-| 2026-11-28 11:25 UTC | 2026-11-28 13:40 UTC | CAB Madeira x Sporting CP - Liga Betclic Basquetebol Feminino | S1 — CAB Madeira x Sporting CPAssiste ao jogo da Liga Betclic Basquetebol Feminina entre CAB Madeira x Sporting CP. |
-| 2026-11-28 13:40 UTC | 2026-11-28 14:05 UTC | WTA Tournament Highlights 2026 | S1 E7 — Finals RiyhadAssiste aos melhores momentos desta ronda de WTA. |
+| 2026-11-27 08:35 UTC | 2026-11-27 09:10 UTC | No Emission | S1 — Fri 27-Nov, 08:35The best of international football and other premium content are in your home with DAZN. Exclusive broadcasts: Premier League, Champions League, LaLiga (Spain), Bundesliga (Germany), Jupiler Pro League and Supercup (Belgium), NFL and much more. |
+| 2026-11-27 09:10 UTC | 2026-11-27 09:40 UTC | No Emission | S1 — Fri 27-Nov, 09:10The best of international football and other premium content are in your home with DAZN. Exclusive broadcasts: Premier League, Champions League, LaLiga (Spain), Bundesliga (Germany), Jupiler Pro League and Supercup (Belgium), NFL and much more. |
+| 2026-11-27 09:40 UTC | 2026-11-27 10:10 UTC | No Emission | S1 — Fri 27-Nov, 09:40The best of international football and other premium content are in your home with DAZN. Exclusive broadcasts: Premier League, Champions League, LaLiga (Spain), Bundesliga (Germany), Jupiler Pro League and Supercup (Belgium), NFL and much more. |
+| 2026-11-27 10:10 UTC | 2026-11-27 10:45 UTC | No Emission | S1 — Fri 27-Nov, 10:10The best of international football and other premium content are in your home with DAZN. Exclusive broadcasts: Premier League, Champions League, LaLiga (Spain), Bundesliga (Germany), Jupiler Pro League and Supercup (Belgium), NFL and much more. |
+| 2026-11-27 10:45 UTC | 2026-11-27 11:15 UTC | No Emission | S1 — Fri 27-Nov, 10:45The best of international football and other premium content are in your home with DAZN. Exclusive broadcasts: Premier League, Champions League, LaLiga (Spain), Bundesliga (Germany), Jupiler Pro League and Supercup (Belgium), NFL and much more. |
+| 2026-11-27 11:15 UTC | 2026-11-27 11:45 UTC | No Emission | S1 — Fri 27-Nov, 11:15The best of international football and other premium content are in your home with DAZN. Exclusive broadcasts: Premier League, Champions League, LaLiga (Spain), Bundesliga (Germany), Jupiler Pro League and Supercup (Belgium), NFL and much more. |
+| 2026-11-27 11:45 UTC | 2026-11-27 12:20 UTC | No Emission | S1 — Fri 27-Nov, 11:45The best of international football and other premium content are in your home with DAZN. Exclusive broadcasts: Premier League, Champions League, LaLiga (Spain), Bundesliga (Germany), Jupiler Pro League and Supercup (Belgium), NFL and much more. |
+| 2026-11-27 12:20 UTC | 2026-11-27 12:50 UTC | No Emission | S1 — Fri 27-Nov, 12:20The best of international football and other premium content are in your home with DAZN. Exclusive broadcasts: Premier League, Champions League, LaLiga (Spain), Bundesliga (Germany), Jupiler Pro League and Supercup (Belgium), NFL and much more. |
+| 2026-11-27 12:50 UTC | 2026-11-27 13:25 UTC | No Emission | S1 — Fri 27-Nov, 12:50The best of international football and other premium content are in your home with DAZN. Exclusive broadcasts: Premier League, Champions League, LaLiga (Spain), Bundesliga (Germany), Jupiler Pro League and Supercup (Belgium), NFL and much more. |
+| 2026-11-27 13:25 UTC | 2026-11-27 13:55 UTC | No Emission | S1 — Fri 27-Nov, 13:25The best of international football and other premium content are in your home with DAZN. Exclusive broadcasts: Premier League, Champions League, LaLiga (Spain), Bundesliga (Germany), Jupiler Pro League and Supercup (Belgium), NFL and much more. |
+| 2026-11-27 13:55 UTC | 2026-11-27 14:25 UTC | No Emission | S1 — Fri 27-Nov, 13:55The best of international football and other premium content are in your home with DAZN. Exclusive broadcasts: Premier League, Champions League, LaLiga (Spain), Bundesliga (Germany), Jupiler Pro League and Supercup (Belgium), NFL and much more. |
+| 2026-11-27 14:25 UTC | 2026-11-27 15:00 UTC | No Emission | S1 — Fri 27-Nov, 14:25The best of international football and other premium content are in your home with DAZN. Exclusive broadcasts: Premier League, Champions League, LaLiga (Spain), Bundesliga (Germany), Jupiler Pro League and Supercup (Belgium), NFL and much more. |
+| 2026-11-27 15:00 UTC | 2026-11-27 15:30 UTC | No Emission | S1 — Fri 27-Nov, 15:00The best of international football and other premium content are in your home with DAZN. Exclusive broadcasts: Premier League, Champions League, LaLiga (Spain), Bundesliga (Germany), Jupiler Pro League and Supercup (Belgium), NFL and much more. |
+| 2026-11-27 15:30 UTC | 2026-11-27 16:00 UTC | No Emission | S1 — Fri 27-Nov, 15:30The best of international football and other premium content are in your home with DAZN. Exclusive broadcasts: Premier League, Champions League, LaLiga (Spain), Bundesliga (Germany), Jupiler Pro League and Supercup (Belgium), NFL and much more. |
+| 2026-11-27 16:00 UTC | 2026-11-27 16:35 UTC | No Emission | S1 — Fri 27-Nov, 16:00The best of international football and other premium content are in your home with DAZN. Exclusive broadcasts: Premier League, Champions League, LaLiga (Spain), Bundesliga (Germany), Jupiler Pro League and Supercup (Belgium), NFL and much more. |
+| 2026-11-27 16:35 UTC | 2026-11-27 17:05 UTC | No Emission | S1 — Fri 27-Nov, 16:35The best of international football and other premium content are in your home with DAZN. Exclusive broadcasts: Premier League, Champions League, LaLiga (Spain), Bundesliga (Germany), Jupiler Pro League and Supercup (Belgium), NFL and much more. |
+| 2026-11-27 17:05 UTC | 2026-11-27 17:40 UTC | No Emission | S1 — Fri 27-Nov, 17:05The best of international football and other premium content are in your home with DAZN. Exclusive broadcasts: Premier League, Champions League, LaLiga (Spain), Bundesliga (Germany), Jupiler Pro League and Supercup (Belgium), NFL and much more. |
+| 2026-11-27 17:40 UTC | 2026-11-27 18:10 UTC | No Emission | S1 — Fri 27-Nov, 17:40The best of international football and other premium content are in your home with DAZN. Exclusive broadcasts: Premier League, Champions League, LaLiga (Spain), Bundesliga (Germany), Jupiler Pro League and Supercup (Belgium), NFL and much more. |
+| 2026-11-27 18:10 UTC | 2026-11-27 18:45 UTC | No Emission | S1 — Fri 27-Nov, 18:10The best of international football and other premium content are in your home with DAZN. Exclusive broadcasts: Premier League, Champions League, LaLiga (Spain), Bundesliga (Germany), Jupiler Pro League and Supercup (Belgium), NFL and much more. |
+| 2026-11-27 18:45 UTC | 2026-11-27 19:15 UTC | No Emission | S1 — Fri 27-Nov, 18:45The best of international football and other premium content are in your home with DAZN. Exclusive broadcasts: Premier League, Champions League, LaLiga (Spain), Bundesliga (Germany), Jupiler Pro League and Supercup (Belgium), NFL and much more. |
+| 2026-11-27 19:15 UTC | 2026-11-27 19:45 UTC | No Emission | S1 — Fri 27-Nov, 19:15The best of international football and other premium content are in your home with DAZN. Exclusive broadcasts: Premier League, Champions League, LaLiga (Spain), Bundesliga (Germany), Jupiler Pro League and Supercup (Belgium), NFL and much more. |
+| 2026-11-27 19:45 UTC | 2026-11-27 20:20 UTC | No Emission | S1 — Fri 27-Nov, 19:45The best of international football and other premium content are in your home with DAZN. Exclusive broadcasts: Premier League, Champions League, LaLiga (Spain), Bundesliga (Germany), Jupiler Pro League and Supercup (Belgium), NFL and much more. |
+| 2026-11-27 20:20 UTC | 2026-11-27 20:50 UTC | No Emission | S1 — Fri 27-Nov, 20:20The best of international football and other premium content are in your home with DAZN. Exclusive broadcasts: Premier League, Champions League, LaLiga (Spain), Bundesliga (Germany), Jupiler Pro League and Supercup (Belgium), NFL and much more. |
+| 2026-11-27 20:50 UTC | 2026-11-27 21:20 UTC | No Emission | S1 — Fri 27-Nov, 20:50The best of international football and other premium content are in your home with DAZN. Exclusive broadcasts: Premier League, Champions League, LaLiga (Spain), Bundesliga (Germany), Jupiler Pro League and Supercup (Belgium), NFL and much more. |
+| 2026-11-27 21:20 UTC | 2026-11-27 21:55 UTC | No Emission | S1 — Fri 27-Nov, 21:20The best of international football and other premium content are in your home with DAZN. Exclusive broadcasts: Premier League, Champions League, LaLiga (Spain), Bundesliga (Germany), Jupiler Pro League and Supercup (Belgium), NFL and much more. |
+| 2026-11-27 21:55 UTC | 2026-11-27 22:25 UTC | No Emission | S1 — Fri 27-Nov, 21:55The best of international football and other premium content are in your home with DAZN. Exclusive broadcasts: Premier League, Champions League, LaLiga (Spain), Bundesliga (Germany), Jupiler Pro League and Supercup (Belgium), NFL and much more. |
+| 2026-11-27 22:25 UTC | 2026-11-27 22:55 UTC | No Emission | S1 — Fri 27-Nov, 22:25The best of international football and other premium content are in your home with DAZN. Exclusive broadcasts: Premier League, Champions League, LaLiga (Spain), Bundesliga (Germany), Jupiler Pro League and Supercup (Belgium), NFL and much more. |
+| 2026-11-27 22:55 UTC | 2026-11-27 23:30 UTC | No Emission | S1 — Fri 27-Nov, 22:55The best of international football and other premium content are in your home with DAZN. Exclusive broadcasts: Premier League, Champions League, LaLiga (Spain), Bundesliga (Germany), Jupiler Pro League and Supercup (Belgium), NFL and much more. |
+| 2026-11-27 23:30 UTC | 2026-11-28 00:00 UTC | No Emission | S1 — Fri 27-Nov, 23:30The best of international football and other premium content are in your home with DAZN. Exclusive broadcasts: Premier League, Champions League, LaLiga (Spain), Bundesliga (Germany), Jupiler Pro League and Supercup (Belgium), NFL and much more. |
+| 2026-11-28 00:00 UTC | 2026-11-28 00:30 UTC | No Emission | S1 — Sat 28-Nov, 00:00The best of international football and other premium content are in your home with DAZN. Exclusive broadcasts: Premier League, Champions League, LaLiga (Spain), Bundesliga (Germany), Jupiler Pro League and Supercup (Belgium), NFL and much more. |
+| 2026-11-28 00:30 UTC | 2026-11-28 01:05 UTC | No Emission | S1 — Sat 28-Nov, 00:30The best of international football and other premium content are in your home with DAZN. Exclusive broadcasts: Premier League, Champions League, LaLiga (Spain), Bundesliga (Germany), Jupiler Pro League and Supercup (Belgium), NFL and much more. |
+| 2026-11-28 01:05 UTC | 2026-11-28 01:35 UTC | No Emission | S1 — Sat 28-Nov, 01:05The best of international football and other premium content are in your home with DAZN. Exclusive broadcasts: Premier League, Champions League, LaLiga (Spain), Bundesliga (Germany), Jupiler Pro League and Supercup (Belgium), NFL and much more. |
+| 2026-11-28 01:35 UTC | 2026-11-28 02:10 UTC | No Emission | S1 — Sat 28-Nov, 01:35The best of international football and other premium content are in your home with DAZN. Exclusive broadcasts: Premier League, Champions League, LaLiga (Spain), Bundesliga (Germany), Jupiler Pro League and Supercup (Belgium), NFL and much more. |
+| 2026-11-28 02:10 UTC | 2026-11-28 02:40 UTC | No Emission | S1 — Sat 28-Nov, 02:10The best of international football and other premium content are in your home with DAZN. Exclusive broadcasts: Premier League, Champions League, LaLiga (Spain), Bundesliga (Germany), Jupiler Pro League and Supercup (Belgium), NFL and much more. |
+| 2026-11-28 02:40 UTC | 2026-11-28 03:10 UTC | No Emission | S1 — Sat 28-Nov, 02:40The best of international football and other premium content are in your home with DAZN. Exclusive broadcasts: Premier League, Champions League, LaLiga (Spain), Bundesliga (Germany), Jupiler Pro League and Supercup (Belgium), NFL and much more. |
+| 2026-11-28 03:10 UTC | 2026-11-28 03:45 UTC | No Emission | S1 — Sat 28-Nov, 03:10The best of international football and other premium content are in your home with DAZN. Exclusive broadcasts: Premier League, Champions League, LaLiga (Spain), Bundesliga (Germany), Jupiler Pro League and Supercup (Belgium), NFL and much more. |
+| 2026-11-28 03:45 UTC | 2026-11-28 04:15 UTC | No Emission | S1 — Sat 28-Nov, 03:45The best of international football and other premium content are in your home with DAZN. Exclusive broadcasts: Premier League, Champions League, LaLiga (Spain), Bundesliga (Germany), Jupiler Pro League and Supercup (Belgium), NFL and much more. |
+| 2026-11-28 04:15 UTC | 2026-11-28 04:45 UTC | No Emission | S1 — Sat 28-Nov, 04:15The best of international football and other premium content are in your home with DAZN. Exclusive broadcasts: Premier League, Champions League, LaLiga (Spain), Bundesliga (Germany), Jupiler Pro League and Supercup (Belgium), NFL and much more. |
+| 2026-11-28 04:45 UTC | 2026-11-28 05:20 UTC | No Emission | S1 — Sat 28-Nov, 04:45The best of international football and other premium content are in your home with DAZN. Exclusive broadcasts: Premier League, Champions League, LaLiga (Spain), Bundesliga (Germany), Jupiler Pro League and Supercup (Belgium), NFL and much more. |
+| 2026-11-28 05:20 UTC | 2026-11-28 05:50 UTC | No Emission | S1 — Sat 28-Nov, 05:20The best of international football and other premium content are in your home with DAZN. Exclusive broadcasts: Premier League, Champions League, LaLiga (Spain), Bundesliga (Germany), Jupiler Pro League and Supercup (Belgium), NFL and much more. |
+| 2026-11-28 05:50 UTC | 2026-11-28 06:25 UTC | No Emission | S1 — Sat 28-Nov, 05:50The best of international football and other premium content are in your home with DAZN. Exclusive broadcasts: Premier League, Champions League, LaLiga (Spain), Bundesliga (Germany), Jupiler Pro League and Supercup (Belgium), NFL and much more. |
+| 2026-11-28 06:25 UTC | 2026-11-28 06:56 UTC | No Emission | S1 — Sat 28-Nov, 06:25The best of international football and other premium content are in your home with DAZN. Exclusive broadcasts: Premier League, Champions League, LaLiga (Spain), Bundesliga (Germany), Jupiler Pro League and Supercup (Belgium), NFL and much more. |
+| 2026-11-28 06:56 UTC | 2026-11-28 07:00 UTC | No Emission | S1 — Sat 28-Nov, 06:56The best of international football and other premium content are in your home with DAZN. Exclusive broadcasts: Premier League, Champions League, LaLiga (Spain), Bundesliga (Germany), Jupiler Pro League and Supercup (Belgium), NFL and much more. |
+| 2026-11-28 07:00 UTC | 2026-11-28 07:30 UTC | No Emission | S1 — Sat 28-Nov, 07:00The best of international football and other premium content are in your home with DAZN. Exclusive broadcasts: Premier League, Champions League, LaLiga (Spain), Bundesliga (Germany), Jupiler Pro League and Supercup (Belgium), NFL and much more. |
+| 2026-11-28 07:30 UTC | 2026-11-28 08:05 UTC | No Emission | S1 — Sat 28-Nov, 07:30The best of international football and other premium content are in your home with DAZN. Exclusive broadcasts: Premier League, Champions League, LaLiga (Spain), Bundesliga (Germany), Jupiler Pro League and Supercup (Belgium), NFL and much more. |
+| 2026-11-28 08:05 UTC | 2026-11-28 08:40 UTC | No Emission | S1 — Sat 28-Nov, 08:05The best of international football and other premium content are in your home with DAZN. Exclusive broadcasts: Premier League, Champions League, LaLiga (Spain), Bundesliga (Germany), Jupiler Pro League and Supercup (Belgium), NFL and much more. |
+| 2026-11-28 08:40 UTC | 2026-11-28 09:10 UTC | No Emission | S1 — Sat 28-Nov, 08:40The best of international football and other premium content are in your home with DAZN. Exclusive broadcasts: Premier League, Champions League, LaLiga (Spain), Bundesliga (Germany), Jupiler Pro League and Supercup (Belgium), NFL and much more. |
+| 2026-11-28 09:10 UTC | 2026-11-28 09:40 UTC | No Emission | S1 — Sat 28-Nov, 09:10The best of international football and other premium content are in your home with DAZN. Exclusive broadcasts: Premier League, Champions League, LaLiga (Spain), Bundesliga (Germany), Jupiler Pro League and Supercup (Belgium), NFL and much more. |
+| 2026-11-28 09:40 UTC | 2026-11-28 10:15 UTC | No Emission | S1 — Sat 28-Nov, 09:40The best of international football and other premium content are in your home with DAZN. Exclusive broadcasts: Premier League, Champions League, LaLiga (Spain), Bundesliga (Germany), Jupiler Pro League and Supercup (Belgium), NFL and much more. |
+| 2026-11-28 10:15 UTC | 2026-11-28 10:45 UTC | No Emission | S1 — Sat 28-Nov, 10:15The best of international football and other premium content are in your home with DAZN. Exclusive broadcasts: Premier League, Champions League, LaLiga (Spain), Bundesliga (Germany), Jupiler Pro League and Supercup (Belgium), NFL and much more. |
+| 2026-11-28 10:45 UTC | 2026-11-28 11:10 UTC | No Emission | S1 — Sat 28-Nov, 10:45The best of international football and other premium content are in your home with DAZN. Exclusive broadcasts: Premier League, Champions League, LaLiga (Spain), Bundesliga (Germany), Jupiler Pro League and Supercup (Belgium), NFL and much more. |
+| 2026-11-28 11:10 UTC | 2026-11-28 11:25 UTC | Custom Series | S1 E9Watch the Custom Series. |
+| 2026-11-28 11:25 UTC | 2026-11-28 13:40 UTC | CAB Madeira x Sporting CP - Liga Betclic Basquetebol Feminino | S1 — CAB Madeira x Sporting CPWatch the Betclic Basketball Women's League game between CAB Madeira x Sporting CP. |
+| 2026-11-28 13:40 UTC | 2026-11-28 14:05 UTC | WTA Tournament Highlights 2026 | S1 E7 — Finals RiyhadWatch the best moments of this WTA round. |
 | 2026-11-28 14:05 UTC | 2026-11-28 14:25 UTC | Custom Series | S1 E10Watch the Custom Series. |
 | 2026-11-28 14:25 UTC | 2026-11-28 14:50 UTC | Coventry Rising - Premier League Stories | S1 — Coventry RisingWatch Premier League Stories. |
 | 2026-11-28 14:50 UTC | 2026-11-28 16:55 UTC | Leeds United x Coventry City - Premier League | S1 — Leeds United x Coventry CityWatch the Premier League game between Leeds United x Coventry City. |
 | 2026-11-28 16:55 UTC | 2026-11-28 17:25 UTC | Premier League - The Big Interview | S1 E9 — Noah OkaforThe best interviews from the Premier League. |
-| 2026-11-28 17:25 UTC | 2026-11-28 17:40 UTC | Champions League | S1 — Feyenoord x FC PortoAssiste ao jogo da UEFA Champions League entre Feyenoord x FC Porto. |
+| 2026-11-28 17:25 UTC | 2026-11-28 17:40 UTC | Champions League | S1 — Feyenoord x FC PortoWatch the UEFA Champions League game between Feyenoord x FC Porto. |
 | 2026-11-28 17:40 UTC | 2026-11-28 19:50 UTC | PSV x Go Ahead Eagles - Eredivisie | S1 — PSV x Go Ahead EaglesWatch the Eredivisie game between PSV x Go Ahead Eagles. |
 | 2026-11-28 19:50 UTC | 2026-11-28 21:45 UTC | Bundesliga | S1 — Paderborn x Schalke 04Watch the Bundesliga game between Paderborn Schalke 04. |
-| 2026-11-28 21:45 UTC | 2026-11-28 22:15 UTC | No Emission | S1 — sáb 28-nov, 21:45O melhor do futebol internacional e outros conteúdos premium estão na sua casa com a DAZN. Transmissões exclusivas: Premier League, Liga dos Campeões, LaLiga (Espanha), Bundesliga (Alemanha), Jupiler Pro League e Supercup (Bélgica), NFL e muito mais. |
-| 2026-11-28 22:15 UTC | 2026-11-28 22:45 UTC | No Emission | S1 — sáb 28-nov, 22:15O melhor do futebol internacional e outros conteúdos premium estão na sua casa com a DAZN. Transmissões exclusivas: Premier League, Liga dos Campeões, LaLiga (Espanha), Bundesliga (Alemanha), Jupiler Pro League e Supercup (Bélgica), NFL e muito mais. |
-| 2026-11-28 22:45 UTC | 2026-11-28 23:20 UTC | No Emission | S1 — sáb 28-nov, 22:45O melhor do futebol internacional e outros conteúdos premium estão na sua casa com a DAZN. Transmissões exclusivas: Premier League, Liga dos Campeões, LaLiga (Espanha), Bundesliga (Alemanha), Jupiler Pro League e Supercup (Bélgica), NFL e muito mais. |
-| 2026-11-28 23:20 UTC | 2026-11-28 23:50 UTC | No Emission | S1 — sáb 28-nov, 23:20O melhor do futebol internacional e outros conteúdos premium estão na sua casa com a DAZN. Transmissões exclusivas: Premier League, Liga dos Campeões, LaLiga (Espanha), Bundesliga (Alemanha), Jupiler Pro League e Supercup (Bélgica), NFL e muito mais. |
-| 2026-11-28 23:50 UTC | 2026-11-29 00:20 UTC | No Emission | S1 — sáb 28-nov, 23:50O melhor do futebol internacional e outros conteúdos premium estão na sua casa com a DAZN. Transmissões exclusivas: Premier League, Liga dos Campeões, LaLiga (Espanha), Bundesliga (Alemanha), Jupiler Pro League e Supercup (Bélgica), NFL e muito mais. |
-| 2026-11-29 00:20 UTC | 2026-11-29 01:00 UTC | No Emission | S1 — dom 29-nov, 00:20O melhor do futebol internacional e outros conteúdos premium estão na sua casa com a DAZN. Transmissões exclusivas: Premier League, Liga dos Campeões, LaLiga (Espanha), Bundesliga (Alemanha), Jupiler Pro League e Supercup (Bélgica), NFL e muito mais. |
-| 2026-11-29 01:00 UTC | 2026-11-29 01:30 UTC | No Emission | S1 — dom 29-nov, 01:00O melhor do futebol internacional e outros conteúdos premium estão na sua casa com a DAZN. Transmissões exclusivas: Premier League, Liga dos Campeões, LaLiga (Espanha), Bundesliga (Alemanha), Jupiler Pro League e Supercup (Bélgica), NFL e muito mais. |
-| 2026-11-29 01:30 UTC | 2026-11-29 02:00 UTC | No Emission | S1 — dom 29-nov, 01:30O melhor do futebol internacional e outros conteúdos premium estão na sua casa com a DAZN. Transmissões exclusivas: Premier League, Liga dos Campeões, LaLiga (Espanha), Bundesliga (Alemanha), Jupiler Pro League e Supercup (Bélgica), NFL e muito mais. |
-| 2026-11-29 02:00 UTC | 2026-11-29 02:35 UTC | No Emission | S1 — dom 29-nov, 02:00O melhor do futebol internacional e outros conteúdos premium estão na sua casa com a DAZN. Transmissões exclusivas: Premier League, Liga dos Campeões, LaLiga (Espanha), Bundesliga (Alemanha), Jupiler Pro League e Supercup (Bélgica), NFL e muito mais. |
-| 2026-11-29 02:35 UTC | 2026-11-29 03:05 UTC | No Emission | S1 — dom 29-nov, 02:35O melhor do futebol internacional e outros conteúdos premium estão na sua casa com a DAZN. Transmissões exclusivas: Premier League, Liga dos Campeões, LaLiga (Espanha), Bundesliga (Alemanha), Jupiler Pro League e Supercup (Bélgica), NFL e muito mais. |
-| 2026-11-29 03:05 UTC | 2026-11-29 03:40 UTC | No Emission | S1 — dom 29-nov, 03:05O melhor do futebol internacional e outros conteúdos premium estão na sua casa com a DAZN. Transmissões exclusivas: Premier League, Liga dos Campeões, LaLiga (Espanha), Bundesliga (Alemanha), Jupiler Pro League e Supercup (Bélgica), NFL e muito mais. |
-| 2026-11-29 03:40 UTC | 2026-11-29 04:15 UTC | No Emission | S1 — dom 29-nov, 03:40O melhor do futebol internacional e outros conteúdos premium estão na sua casa com a DAZN. Transmissões exclusivas: Premier League, Liga dos Campeões, LaLiga (Espanha), Bundesliga (Alemanha), Jupiler Pro League e Supercup (Bélgica), NFL e muito mais. |
-| 2026-11-29 04:15 UTC | 2026-11-29 04:45 UTC | No Emission | S1 — dom 29-nov, 04:15O melhor do futebol internacional e outros conteúdos premium estão na sua casa com a DAZN. Transmissões exclusivas: Premier League, Liga dos Campeões, LaLiga (Espanha), Bundesliga (Alemanha), Jupiler Pro League e Supercup (Bélgica), NFL e muito mais. |
-| 2026-11-29 04:45 UTC | 2026-11-29 05:15 UTC | No Emission | S1 — dom 29-nov, 04:45O melhor do futebol internacional e outros conteúdos premium estão na sua casa com a DAZN. Transmissões exclusivas: Premier League, Liga dos Campeões, LaLiga (Espanha), Bundesliga (Alemanha), Jupiler Pro League e Supercup (Bélgica), NFL e muito mais. |
-| 2026-11-29 05:15 UTC | 2026-11-29 05:50 UTC | No Emission | S1 — dom 29-nov, 05:15O melhor do futebol internacional e outros conteúdos premium estão na sua casa com a DAZN. Transmissões exclusivas: Premier League, Liga dos Campeões, LaLiga (Espanha), Bundesliga (Alemanha), Jupiler Pro League e Supercup (Bélgica), NFL e muito mais. |
-| 2026-11-29 05:50 UTC | 2026-11-29 06:20 UTC | No Emission | S1 — dom 29-nov, 05:50O melhor do futebol internacional e outros conteúdos premium estão na sua casa com a DAZN. Transmissões exclusivas: Premier League, Liga dos Campeões, LaLiga (Espanha), Bundesliga (Alemanha), Jupiler Pro League e Supercup (Bélgica), NFL e muito mais. |
-| 2026-11-29 06:20 UTC | 2026-11-29 06:55 UTC | No Emission | S1 — dom 29-nov, 06:20O melhor do futebol internacional e outros conteúdos premium estão na sua casa com a DAZN. Transmissões exclusivas: Premier League, Liga dos Campeões, LaLiga (Espanha), Bundesliga (Alemanha), Jupiler Pro League e Supercup (Bélgica), NFL e muito mais. |
-| 2026-11-29 06:55 UTC | 2026-11-29 07:00 UTC | No Emission | S1 — dom 29-nov, 06:55O melhor do futebol internacional e outros conteúdos premium estão na sua casa com a DAZN. Transmissões exclusivas: Premier League, Liga dos Campeões, LaLiga (Espanha), Bundesliga (Alemanha), Jupiler Pro League e Supercup (Bélgica), NFL e muito mais. |
-| 2026-11-29 07:00 UTC | 2026-11-29 07:35 UTC | No Emission | S1 — dom 29-nov, 07:00O melhor do futebol internacional e outros conteúdos premium estão na sua casa com a DAZN. Transmissões exclusivas: Premier League, Liga dos Campeões, LaLiga (Espanha), Bundesliga (Alemanha), Jupiler Pro League e Supercup (Bélgica), NFL e muito mais. |
-| 2026-11-29 07:35 UTC | 2026-11-29 08:05 UTC | No Emission | S1 — dom 29-nov, 07:35O melhor do futebol internacional e outros conteúdos premium estão na sua casa com a DAZN. Transmissões exclusivas: Premier League, Liga dos Campeões, LaLiga (Espanha), Bundesliga (Alemanha), Jupiler Pro League e Supercup (Bélgica), NFL e muito mais. |
-| 2026-11-29 08:05 UTC | 2026-11-29 08:35 UTC | No Emission | S1 — dom 29-nov, 08:05O melhor do futebol internacional e outros conteúdos premium estão na sua casa com a DAZN. Transmissões exclusivas: Premier League, Liga dos Campeões, LaLiga (Espanha), Bundesliga (Alemanha), Jupiler Pro League e Supercup (Bélgica), NFL e muito mais. |
-| 2026-11-29 08:35 UTC | 2026-11-29 09:10 UTC | No Emission | S1 — dom 29-nov, 08:35O melhor do futebol internacional e outros conteúdos premium estão na sua casa com a DAZN. Transmissões exclusivas: Premier League, Liga dos Campeões, LaLiga (Espanha), Bundesliga (Alemanha), Jupiler Pro League e Supercup (Bélgica), NFL e muito mais. |
-| 2026-11-29 09:10 UTC | 2026-11-29 09:45 UTC | No Emission | S1 — dom 29-nov, 09:10O melhor do futebol internacional e outros conteúdos premium estão na sua casa com a DAZN. Transmissões exclusivas: Premier League, Liga dos Campeões, LaLiga (Espanha), Bundesliga (Alemanha), Jupiler Pro League e Supercup (Bélgica), NFL e muito mais. |
-| 2026-11-29 09:45 UTC | 2026-11-29 10:15 UTC | No Emission | S1 — dom 29-nov, 09:45O melhor do futebol internacional e outros conteúdos premium estão na sua casa com a DAZN. Transmissões exclusivas: Premier League, Liga dos Campeões, LaLiga (Espanha), Bundesliga (Alemanha), Jupiler Pro League e Supercup (Bélgica), NFL e muito mais. |
-| 2026-11-29 10:15 UTC | 2026-11-29 10:30 UTC | No Emission | S1 — dom 29-nov, 10:15O melhor do futebol internacional e outros conteúdos premium estão na sua casa com a DAZN. Transmissões exclusivas: Premier League, Liga dos Campeões, LaLiga (Espanha), Bundesliga (Alemanha), Jupiler Pro League e Supercup (Bélgica), NFL e muito mais. |
-| 2026-11-29 10:30 UTC | 2026-11-29 12:25 UTC | Bundesliga | S1 — Stuttgart x Eintracht FrankfurtAssiste ao jogo da Bundesliga entre Stuttgart Eintracht Frankfurt. |
-| 2026-11-29 12:25 UTC | 2026-11-29 14:25 UTC | 2. Bundesliga | S1 — Eintracht Braunschweig x WolfsburgAssiste ao jogo da 2 Bundesliga entre Eintracht Braunschweig x Wolfsburg. |
-| 2026-11-29 14:25 UTC | 2026-11-29 16:30 UTC | Bundesliga | S1 — Freiburg x RB LeipzigAssiste ao jogo da Bundesliga entre Freiburg x RB Leipzig. |
-| 2026-11-29 16:30 UTC | 2026-11-29 18:25 UTC | Everton x Liverpool - Premier League | S1 — Everton x LiverpoolAssiste ao jogo da Premier League entre Everton v Liverpool. |
-| 2026-11-29 18:25 UTC | 2026-11-29 19:00 UTC | No Emission | S1 — dom 29-nov, 18:25O melhor do futebol internacional e outros conteúdos premium estão na sua casa com a DAZN. Transmissões exclusivas: Premier League, Liga dos Campeões, LaLiga (Espanha), Bundesliga (Alemanha), Jupiler Pro League e Supercup (Bélgica), NFL e muito mais. |
-| 2026-11-29 19:00 UTC | 2026-11-29 19:30 UTC | No Emission | S1 — dom 29-nov, 19:00O melhor do futebol internacional e outros conteúdos premium estão na sua casa com a DAZN. Transmissões exclusivas: Premier League, Liga dos Campeões, LaLiga (Espanha), Bundesliga (Alemanha), Jupiler Pro League e Supercup (Bélgica), NFL e muito mais. |
-| 2026-11-29 19:30 UTC | 2026-11-29 20:00 UTC | No Emission | S1 — dom 29-nov, 19:30O melhor do futebol internacional e outros conteúdos premium estão na sua casa com a DAZN. Transmissões exclusivas: Premier League, Liga dos Campeões, LaLiga (Espanha), Bundesliga (Alemanha), Jupiler Pro League e Supercup (Bélgica), NFL e muito mais. |
-| 2026-11-29 20:00 UTC | 2026-11-29 20:35 UTC | No Emission | S1 — dom 29-nov, 20:00O melhor do futebol internacional e outros conteúdos premium estão na sua casa com a DAZN. Transmissões exclusivas: Premier League, Liga dos Campeões, LaLiga (Espanha), Bundesliga (Alemanha), Jupiler Pro League e Supercup (Bélgica), NFL e muito mais. |
-| 2026-11-29 20:35 UTC | 2026-11-29 21:10 UTC | No Emission | S1 — dom 29-nov, 20:35O melhor do futebol internacional e outros conteúdos premium estão na sua casa com a DAZN. Transmissões exclusivas: Premier League, Liga dos Campeões, LaLiga (Espanha), Bundesliga (Alemanha), Jupiler Pro League e Supercup (Bélgica), NFL e muito mais. |
-| 2026-11-29 21:10 UTC | 2026-11-29 21:40 UTC | No Emission | S1 — dom 29-nov, 21:10O melhor do futebol internacional e outros conteúdos premium estão na sua casa com a DAZN. Transmissões exclusivas: Premier League, Liga dos Campeões, LaLiga (Espanha), Bundesliga (Alemanha), Jupiler Pro League e Supercup (Bélgica), NFL e muito mais. |
-| 2026-11-29 21:40 UTC | 2026-11-29 22:15 UTC | No Emission | S1 — dom 29-nov, 21:40O melhor do futebol internacional e outros conteúdos premium estão na sua casa com a DAZN. Transmissões exclusivas: Premier League, Liga dos Campeões, LaLiga (Espanha), Bundesliga (Alemanha), Jupiler Pro League e Supercup (Bélgica), NFL e muito mais. |
-| 2026-11-29 22:15 UTC | 2026-11-29 22:50 UTC | No Emission | S1 — dom 29-nov, 22:15O melhor do futebol internacional e outros conteúdos premium estão na sua casa com a DAZN. Transmissões exclusivas: Premier League, Liga dos Campeões, LaLiga (Espanha), Bundesliga (Alemanha), Jupiler Pro League e Supercup (Bélgica), NFL e muito mais. |
-| 2026-11-29 22:50 UTC | 2026-11-29 23:20 UTC | No Emission | S1 — dom 29-nov, 22:50O melhor do futebol internacional e outros conteúdos premium estão na sua casa com a DAZN. Transmissões exclusivas: Premier League, Liga dos Campeões, LaLiga (Espanha), Bundesliga (Alemanha), Jupiler Pro League e Supercup (Bélgica), NFL e muito mais. |
-| 2026-11-29 23:20 UTC | 2026-11-29 23:55 UTC | No Emission | S1 — dom 29-nov, 23:20O melhor do futebol internacional e outros conteúdos premium estão na sua casa com a DAZN. Transmissões exclusivas: Premier League, Liga dos Campeões, LaLiga (Espanha), Bundesliga (Alemanha), Jupiler Pro League e Supercup (Bélgica), NFL e muito mais. |
-| 2026-11-29 23:55 UTC | 2026-11-30 00:25 UTC | No Emission | S1 — dom 29-nov, 23:55O melhor do futebol internacional e outros conteúdos premium estão na sua casa com a DAZN. Transmissões exclusivas: Premier League, Liga dos Campeões, LaLiga (Espanha), Bundesliga (Alemanha), Jupiler Pro League e Supercup (Bélgica), NFL e muito mais. |
-| 2026-11-30 00:25 UTC | 2026-11-30 00:55 UTC | No Emission | S1 — seg 30-nov, 00:25O melhor do futebol internacional e outros conteúdos premium estão na sua casa com a DAZN. Transmissões exclusivas: Premier League, Liga dos Campeões, LaLiga (Espanha), Bundesliga (Alemanha), Jupiler Pro League e Supercup (Bélgica), NFL e muito mais. |
-| 2026-11-30 00:55 UTC | 2026-11-30 01:30 UTC | No Emission | S1 — seg 30-nov, 00:55O melhor do futebol internacional e outros conteúdos premium estão na sua casa com a DAZN. Transmissões exclusivas: Premier League, Liga dos Campeões, LaLiga (Espanha), Bundesliga (Alemanha), Jupiler Pro League e Supercup (Bélgica), NFL e muito mais. |
-| 2026-11-30 01:30 UTC | 2026-11-30 02:05 UTC | No Emission | S1 — seg 30-nov, 01:30O melhor do futebol internacional e outros conteúdos premium estão na sua casa com a DAZN. Transmissões exclusivas: Premier League, Liga dos Campeões, LaLiga (Espanha), Bundesliga (Alemanha), Jupiler Pro League e Supercup (Bélgica), NFL e muito mais. |
-| 2026-11-30 02:05 UTC | 2026-11-30 02:35 UTC | No Emission | S1 — seg 30-nov, 02:05O melhor do futebol internacional e outros conteúdos premium estão na sua casa com a DAZN. Transmissões exclusivas: Premier League, Liga dos Campeões, LaLiga (Espanha), Bundesliga (Alemanha), Jupiler Pro League e Supercup (Bélgica), NFL e muito mais. |
-| 2026-11-30 02:35 UTC | 2026-11-30 03:10 UTC | No Emission | S1 — seg 30-nov, 02:35O melhor do futebol internacional e outros conteúdos premium estão na sua casa com a DAZN. Transmissões exclusivas: Premier League, Liga dos Campeões, LaLiga (Espanha), Bundesliga (Alemanha), Jupiler Pro League e Supercup (Bélgica), NFL e muito mais. |
-| 2026-11-30 03:10 UTC | 2026-11-30 03:45 UTC | No Emission | S1 — seg 30-nov, 03:10O melhor do futebol internacional e outros conteúdos premium estão na sua casa com a DAZN. Transmissões exclusivas: Premier League, Liga dos Campeões, LaLiga (Espanha), Bundesliga (Alemanha), Jupiler Pro League e Supercup (Bélgica), NFL e muito mais. |
-| 2026-11-30 03:45 UTC | 2026-11-30 04:15 UTC | No Emission | S1 — seg 30-nov, 03:45O melhor do futebol internacional e outros conteúdos premium estão na sua casa com a DAZN. Transmissões exclusivas: Premier League, Liga dos Campeões, LaLiga (Espanha), Bundesliga (Alemanha), Jupiler Pro League e Supercup (Bélgica), NFL e muito mais. |
-| 2026-11-30 04:15 UTC | 2026-11-30 04:50 UTC | No Emission | S1 — seg 30-nov, 04:15O melhor do futebol internacional e outros conteúdos premium estão na sua casa com a DAZN. Transmissões exclusivas: Premier League, Liga dos Campeões, LaLiga (Espanha), Bundesliga (Alemanha), Jupiler Pro League e Supercup (Bélgica), NFL e muito mais. |
-| 2026-11-30 04:50 UTC | 2026-11-30 05:20 UTC | No Emission | S1 — seg 30-nov, 04:50O melhor do futebol internacional e outros conteúdos premium estão na sua casa com a DAZN. Transmissões exclusivas: Premier League, Liga dos Campeões, LaLiga (Espanha), Bundesliga (Alemanha), Jupiler Pro League e Supercup (Bélgica), NFL e muito mais. |
-| 2026-11-30 05:20 UTC | 2026-11-30 05:50 UTC | No Emission | S1 — seg 30-nov, 05:20O melhor do futebol internacional e outros conteúdos premium estão na sua casa com a DAZN. Transmissões exclusivas: Premier League, Liga dos Campeões, LaLiga (Espanha), Bundesliga (Alemanha), Jupiler Pro League e Supercup (Bélgica), NFL e muito mais. |
-| 2026-11-30 05:50 UTC | 2026-11-30 06:30 UTC | No Emission | S1 — seg 30-nov, 05:50O melhor do futebol internacional e outros conteúdos premium estão na sua casa com a DAZN. Transmissões exclusivas: Premier League, Liga dos Campeões, LaLiga (Espanha), Bundesliga (Alemanha), Jupiler Pro League e Supercup (Bélgica), NFL e muito mais. |
-| 2026-11-30 06:30 UTC | 2026-11-30 07:00 UTC | No Emission | S1 — seg 30-nov, 06:30O melhor do futebol internacional e outros conteúdos premium estão na sua casa com a DAZN. Transmissões exclusivas: Premier League, Liga dos Campeões, LaLiga (Espanha), Bundesliga (Alemanha), Jupiler Pro League e Supercup (Bélgica), NFL e muito mais. |
-| 2026-11-30 07:00 UTC | 2026-11-30 07:35 UTC | No Emission | S1 — seg 30-nov, 07:00O melhor do futebol internacional e outros conteúdos premium estão na sua casa com a DAZN. Transmissões exclusivas: Premier League, Liga dos Campeões, LaLiga (Espanha), Bundesliga (Alemanha), Jupiler Pro League e Supercup (Bélgica), NFL e muito mais. |
-| 2026-11-30 07:35 UTC | 2026-11-30 08:10 UTC | No Emission | S1 — seg 30-nov, 07:35O melhor do futebol internacional e outros conteúdos premium estão na sua casa com a DAZN. Transmissões exclusivas: Premier League, Liga dos Campeões, LaLiga (Espanha), Bundesliga (Alemanha), Jupiler Pro League e Supercup (Bélgica), NFL e muito mais. |
-| 2026-11-30 08:10 UTC | 2026-11-30 08:45 UTC | No Emission | S1 — seg 30-nov, 08:10O melhor do futebol internacional e outros conteúdos premium estão na sua casa com a DAZN. Transmissões exclusivas: Premier League, Liga dos Campeões, LaLiga (Espanha), Bundesliga (Alemanha), Jupiler Pro League e Supercup (Bélgica), NFL e muito mais. |
-| 2026-11-30 08:45 UTC | 2026-11-30 09:20 UTC | No Emission | S1 — seg 30-nov, 08:45O melhor do futebol internacional e outros conteúdos premium estão na sua casa com a DAZN. Transmissões exclusivas: Premier League, Liga dos Campeões, LaLiga (Espanha), Bundesliga (Alemanha), Jupiler Pro League e Supercup (Bélgica), NFL e muito mais. |
-| 2026-11-30 09:20 UTC | 2026-11-30 09:55 UTC | No Emission | S1 — seg 30-nov, 09:20O melhor do futebol internacional e outros conteúdos premium estão na sua casa com a DAZN. Transmissões exclusivas: Premier League, Liga dos Campeões, LaLiga (Espanha), Bundesliga (Alemanha), Jupiler Pro League e Supercup (Bélgica), NFL e muito mais. |
-| 2026-11-30 09:55 UTC | 2026-11-30 10:25 UTC | No Emission | S1 — seg 30-nov, 09:55O melhor do futebol internacional e outros conteúdos premium estão na sua casa com a DAZN. Transmissões exclusivas: Premier League, Liga dos Campeões, LaLiga (Espanha), Bundesliga (Alemanha), Jupiler Pro League e Supercup (Bélgica), NFL e muito mais. |
-| 2026-11-30 10:25 UTC | 2026-11-30 11:00 UTC | No Emission | S1 — seg 30-nov, 10:25O melhor do futebol internacional e outros conteúdos premium estão na sua casa com a DAZN. Transmissões exclusivas: Premier League, Liga dos Campeões, LaLiga (Espanha), Bundesliga (Alemanha), Jupiler Pro League e Supercup (Bélgica), NFL e muito mais. |
-| 2026-11-30 11:00 UTC | 2026-11-30 11:35 UTC | No Emission | S1 — seg 30-nov, 11:00O melhor do futebol internacional e outros conteúdos premium estão na sua casa com a DAZN. Transmissões exclusivas: Premier League, Liga dos Campeões, LaLiga (Espanha), Bundesliga (Alemanha), Jupiler Pro League e Supercup (Bélgica), NFL e muito mais. |
-| 2026-11-30 11:35 UTC | 2026-11-30 12:10 UTC | No Emission | S1 — seg 30-nov, 11:35O melhor do futebol internacional e outros conteúdos premium estão na sua casa com a DAZN. Transmissões exclusivas: Premier League, Liga dos Campeões, LaLiga (Espanha), Bundesliga (Alemanha), Jupiler Pro League e Supercup (Bélgica), NFL e muito mais. |
-| 2026-11-30 12:10 UTC | 2026-11-30 12:45 UTC | No Emission | S1 — seg 30-nov, 12:10O melhor do futebol internacional e outros conteúdos premium estão na sua casa com a DAZN. Transmissões exclusivas: Premier League, Liga dos Campeões, LaLiga (Espanha), Bundesliga (Alemanha), Jupiler Pro League e Supercup (Bélgica), NFL e muito mais. |
-| 2026-11-30 12:45 UTC | 2026-11-30 13:20 UTC | No Emission | S1 — seg 30-nov, 12:45O melhor do futebol internacional e outros conteúdos premium estão na sua casa com a DAZN. Transmissões exclusivas: Premier League, Liga dos Campeões, LaLiga (Espanha), Bundesliga (Alemanha), Jupiler Pro League e Supercup (Bélgica), NFL e muito mais. |
-| 2026-11-30 13:20 UTC | 2026-11-30 13:55 UTC | No Emission | S1 — seg 30-nov, 13:20O melhor do futebol internacional e outros conteúdos premium estão na sua casa com a DAZN. Transmissões exclusivas: Premier League, Liga dos Campeões, LaLiga (Espanha), Bundesliga (Alemanha), Jupiler Pro League e Supercup (Bélgica), NFL e muito mais. |
-| 2026-11-30 13:55 UTC | 2026-11-30 14:30 UTC | No Emission | S1 — seg 30-nov, 13:55O melhor do futebol internacional e outros conteúdos premium estão na sua casa com a DAZN. Transmissões exclusivas: Premier League, Liga dos Campeões, LaLiga (Espanha), Bundesliga (Alemanha), Jupiler Pro League e Supercup (Bélgica), NFL e muito mais. |
-| 2026-11-30 14:30 UTC | 2026-11-30 15:00 UTC | No Emission | S1 — seg 30-nov, 14:30O melhor do futebol internacional e outros conteúdos premium estão na sua casa com a DAZN. Transmissões exclusivas: Premier League, Liga dos Campeões, LaLiga (Espanha), Bundesliga (Alemanha), Jupiler Pro League e Supercup (Bélgica), NFL e muito mais. |
-| 2026-11-30 15:00 UTC | 2026-11-30 15:35 UTC | No Emission | S1 — seg 30-nov, 15:00O melhor do futebol internacional e outros conteúdos premium estão na sua casa com a DAZN. Transmissões exclusivas: Premier League, Liga dos Campeões, LaLiga (Espanha), Bundesliga (Alemanha), Jupiler Pro League e Supercup (Bélgica), NFL e muito mais. |
-| 2026-11-30 15:35 UTC | 2026-11-30 16:10 UTC | No Emission | S1 — seg 30-nov, 15:35O melhor do futebol internacional e outros conteúdos premium estão na sua casa com a DAZN. Transmissões exclusivas: Premier League, Liga dos Campeões, LaLiga (Espanha), Bundesliga (Alemanha), Jupiler Pro League e Supercup (Bélgica), NFL e muito mais. |
-| 2026-11-30 16:10 UTC | 2026-11-30 16:45 UTC | No Emission | S1 — seg 30-nov, 16:10O melhor do futebol internacional e outros conteúdos premium estão na sua casa com a DAZN. Transmissões exclusivas: Premier League, Liga dos Campeões, LaLiga (Espanha), Bundesliga (Alemanha), Jupiler Pro League e Supercup (Bélgica), NFL e muito mais. |
-| 2026-11-30 16:45 UTC | 2026-11-30 17:20 UTC | No Emission | S1 — seg 30-nov, 16:45O melhor do futebol internacional e outros conteúdos premium estão na sua casa com a DAZN. Transmissões exclusivas: Premier League, Liga dos Campeões, LaLiga (Espanha), Bundesliga (Alemanha), Jupiler Pro League e Supercup (Bélgica), NFL e muito mais. |
-| 2026-11-30 17:20 UTC | 2026-11-30 17:55 UTC | No Emission | S1 — seg 30-nov, 17:20O melhor do futebol internacional e outros conteúdos premium estão na sua casa com a DAZN. Transmissões exclusivas: Premier League, Liga dos Campeões, LaLiga (Espanha), Bundesliga (Alemanha), Jupiler Pro League e Supercup (Bélgica), NFL e muito mais. |
-| 2026-11-30 17:55 UTC | 2026-11-30 18:25 UTC | No Emission | S1 — seg 30-nov, 17:55O melhor do futebol internacional e outros conteúdos premium estão na sua casa com a DAZN. Transmissões exclusivas: Premier League, Liga dos Campeões, LaLiga (Espanha), Bundesliga (Alemanha), Jupiler Pro League e Supercup (Bélgica), NFL e muito mais. |
-| 2026-11-30 18:25 UTC | 2026-11-30 19:00 UTC | No Emission | S1 — seg 30-nov, 18:25O melhor do futebol internacional e outros conteúdos premium estão na sua casa com a DAZN. Transmissões exclusivas: Premier League, Liga dos Campeões, LaLiga (Espanha), Bundesliga (Alemanha), Jupiler Pro League e Supercup (Bélgica), NFL e muito mais. |
-| 2026-11-30 19:00 UTC | 2026-11-30 19:35 UTC | No Emission | S1 — seg 30-nov, 19:00O melhor do futebol internacional e outros conteúdos premium estão na sua casa com a DAZN. Transmissões exclusivas: Premier League, Liga dos Campeões, LaLiga (Espanha), Bundesliga (Alemanha), Jupiler Pro League e Supercup (Bélgica), NFL e muito mais. |
-| 2026-11-30 19:35 UTC | 2026-11-30 20:10 UTC | No Emission | S1 — seg 30-nov, 19:35O melhor do futebol internacional e outros conteúdos premium estão na sua casa com a DAZN. Transmissões exclusivas: Premier League, Liga dos Campeões, LaLiga (Espanha), Bundesliga (Alemanha), Jupiler Pro League e Supercup (Bélgica), NFL e muito mais. |
-| 2026-11-30 20:10 UTC | 2026-11-30 20:45 UTC | No Emission | S1 — seg 30-nov, 20:10O melhor do futebol internacional e outros conteúdos premium estão na sua casa com a DAZN. Transmissões exclusivas: Premier League, Liga dos Campeões, LaLiga (Espanha), Bundesliga (Alemanha), Jupiler Pro League e Supercup (Bélgica), NFL e muito mais. |
-| 2026-11-30 20:45 UTC | 2026-11-30 21:20 UTC | No Emission | S1 — seg 30-nov, 20:45O melhor do futebol internacional e outros conteúdos premium estão na sua casa com a DAZN. Transmissões exclusivas: Premier League, Liga dos Campeões, LaLiga (Espanha), Bundesliga (Alemanha), Jupiler Pro League e Supercup (Bélgica), NFL e muito mais. |
-| 2026-11-30 21:20 UTC | 2026-11-30 21:55 UTC | No Emission | S1 — seg 30-nov, 21:20O melhor do futebol internacional e outros conteúdos premium estão na sua casa com a DAZN. Transmissões exclusivas: Premier League, Liga dos Campeões, LaLiga (Espanha), Bundesliga (Alemanha), Jupiler Pro League e Supercup (Bélgica), NFL e muito mais. |
-| 2026-11-30 21:55 UTC | 2026-11-30 22:25 UTC | No Emission | S1 — seg 30-nov, 21:55O melhor do futebol internacional e outros conteúdos premium estão na sua casa com a DAZN. Transmissões exclusivas: Premier League, Liga dos Campeões, LaLiga (Espanha), Bundesliga (Alemanha), Jupiler Pro League e Supercup (Bélgica), NFL e muito mais. |
-| 2026-11-30 22:25 UTC | 2026-11-30 23:00 UTC | No Emission | S1 — seg 30-nov, 22:25O melhor do futebol internacional e outros conteúdos premium estão na sua casa com a DAZN. Transmissões exclusivas: Premier League, Liga dos Campeões, LaLiga (Espanha), Bundesliga (Alemanha), Jupiler Pro League e Supercup (Bélgica), NFL e muito mais. |
-| 2026-11-30 23:00 UTC | 2026-11-30 23:35 UTC | No Emission | S1 — seg 30-nov, 23:00O melhor do futebol internacional e outros conteúdos premium estão na sua casa com a DAZN. Transmissões exclusivas: Premier League, Liga dos Campeões, LaLiga (Espanha), Bundesliga (Alemanha), Jupiler Pro League e Supercup (Bélgica), NFL e muito mais. |
-| 2026-11-30 23:35 UTC | 2026-12-01 00:10 UTC | No Emission | S1 — seg 30-nov, 23:35O melhor do futebol internacional e outros conteúdos premium estão na sua casa com a DAZN. Transmissões exclusivas: Premier League, Liga dos Campeões, LaLiga (Espanha), Bundesliga (Alemanha), Jupiler Pro League e Supercup (Bélgica), NFL e muito mais. |
-| 2026-12-01 00:10 UTC | 2026-12-01 00:45 UTC | No Emission | S1 — ter 1-dez, 00:10O melhor do futebol internacional e outros conteúdos premium estão na sua casa com a DAZN. Transmissões exclusivas: Premier League, Liga dos Campeões, LaLiga (Espanha), Bundesliga (Alemanha), Jupiler Pro League e Supercup (Bélgica), NFL e muito mais. |
-| 2026-12-01 00:45 UTC | 2026-12-01 01:20 UTC | No Emission | S1 — ter 1-dez, 00:45O melhor do futebol internacional e outros conteúdos premium estão na sua casa com a DAZN. Transmissões exclusivas: Premier League, Liga dos Campeões, LaLiga (Espanha), Bundesliga (Alemanha), Jupiler Pro League e Supercup (Bélgica), NFL e muito mais. |
-| 2026-12-01 01:20 UTC | 2026-12-01 01:55 UTC | No Emission | S1 — ter 1-dez, 01:20O melhor do futebol internacional e outros conteúdos premium estão na sua casa com a DAZN. Transmissões exclusivas: Premier League, Liga dos Campeões, LaLiga (Espanha), Bundesliga (Alemanha), Jupiler Pro League e Supercup (Bélgica), NFL e muito mais. |
-| 2026-12-01 01:55 UTC | 2026-12-01 02:30 UTC | No Emission | S1 — ter 1-dez, 01:55O melhor do futebol internacional e outros conteúdos premium estão na sua casa com a DAZN. Transmissões exclusivas: Premier League, Liga dos Campeões, LaLiga (Espanha), Bundesliga (Alemanha), Jupiler Pro League e Supercup (Bélgica), NFL e muito mais. |
-| 2026-12-01 02:30 UTC | 2026-12-01 03:00 UTC | No Emission | S1 — ter 1-dez, 02:30O melhor do futebol internacional e outros conteúdos premium estão na sua casa com a DAZN. Transmissões exclusivas: Premier League, Liga dos Campeões, LaLiga (Espanha), Bundesliga (Alemanha), Jupiler Pro League e Supercup (Bélgica), NFL e muito mais. |
-| 2026-12-01 03:00 UTC | 2026-12-01 03:35 UTC | No Emission | S1 — ter 1-dez, 03:00O melhor do futebol internacional e outros conteúdos premium estão na sua casa com a DAZN. Transmissões exclusivas: Premier League, Liga dos Campeões, LaLiga (Espanha), Bundesliga (Alemanha), Jupiler Pro League e Supercup (Bélgica), NFL e muito mais. |
-| 2026-12-01 03:35 UTC | 2026-12-01 04:10 UTC | No Emission | S1 — ter 1-dez, 03:35O melhor do futebol internacional e outros conteúdos premium estão na sua casa com a DAZN. Transmissões exclusivas: Premier League, Liga dos Campeões, LaLiga (Espanha), Bundesliga (Alemanha), Jupiler Pro League e Supercup (Bélgica), NFL e muito mais. |
-| 2026-12-01 04:10 UTC | 2026-12-01 04:45 UTC | No Emission | S1 — ter 1-dez, 04:10O melhor do futebol internacional e outros conteúdos premium estão na sua casa com a DAZN. Transmissões exclusivas: Premier League, Liga dos Campeões, LaLiga (Espanha), Bundesliga (Alemanha), Jupiler Pro League e Supercup (Bélgica), NFL e muito mais. |
-| 2026-12-01 04:45 UTC | 2026-12-01 05:20 UTC | No Emission | S1 — ter 1-dez, 04:45O melhor do futebol internacional e outros conteúdos premium estão na sua casa com a DAZN. Transmissões exclusivas: Premier League, Liga dos Campeões, LaLiga (Espanha), Bundesliga (Alemanha), Jupiler Pro League e Supercup (Bélgica), NFL e muito mais. |
-| 2026-12-01 05:20 UTC | 2026-12-01 05:55 UTC | No Emission | S1 — ter 1-dez, 05:20O melhor do futebol internacional e outros conteúdos premium estão na sua casa com a DAZN. Transmissões exclusivas: Premier League, Liga dos Campeões, LaLiga (Espanha), Bundesliga (Alemanha), Jupiler Pro League e Supercup (Bélgica), NFL e muito mais. |
-| 2026-12-01 05:55 UTC | 2026-12-01 06:30 UTC | No Emission | S1 — ter 1-dez, 05:55O melhor do futebol internacional e outros conteúdos premium estão na sua casa com a DAZN. Transmissões exclusivas: Premier League, Liga dos Campeões, LaLiga (Espanha), Bundesliga (Alemanha), Jupiler Pro League e Supercup (Bélgica), NFL e muito mais. |
-| 2026-12-01 06:30 UTC | 2026-12-01 07:00 UTC | No Emission | S1 — ter 1-dez, 06:30O melhor do futebol internacional e outros conteúdos premium estão na sua casa com a DAZN. Transmissões exclusivas: Premier League, Liga dos Campeões, LaLiga (Espanha), Bundesliga (Alemanha), Jupiler Pro League e Supercup (Bélgica), NFL e muito mais. |
-| 2026-12-01 07:00 UTC | 2026-12-01 07:35 UTC | No Emission | S1 — ter 1-dez, 07:00O melhor do futebol internacional e outros conteúdos premium estão na sua casa com a DAZN. Transmissões exclusivas: Premier League, Liga dos Campeões, LaLiga (Espanha), Bundesliga (Alemanha), Jupiler Pro League e Supercup (Bélgica), NFL e muito mais. |
-| 2026-12-01 07:35 UTC | 2026-12-01 08:10 UTC | No Emission | S1 — ter 1-dez, 07:35O melhor do futebol internacional e outros conteúdos premium estão na sua casa com a DAZN. Transmissões exclusivas: Premier League, Liga dos Campeões, LaLiga (Espanha), Bundesliga (Alemanha), Jupiler Pro League e Supercup (Bélgica), NFL e muito mais. |
-| 2026-12-01 08:10 UTC | 2026-12-01 08:45 UTC | No Emission | S1 — ter 1-dez, 08:10O melhor do futebol internacional e outros conteúdos premium estão na sua casa com a DAZN. Transmissões exclusivas: Premier League, Liga dos Campeões, LaLiga (Espanha), Bundesliga (Alemanha), Jupiler Pro League e Supercup (Bélgica), NFL e muito mais. |
+| 2026-11-28 21:45 UTC | 2026-11-28 22:15 UTC | No Emission | S1 — Sat 28-Nov, 21:45The best of international football and other premium content are in your home with DAZN. Exclusive broadcasts: Premier League, Champions League, LaLiga (Spain), Bundesliga (Germany), Jupiler Pro League and Supercup (Belgium), NFL and much more. |
+| 2026-11-28 22:15 UTC | 2026-11-28 22:45 UTC | No Emission | S1 — Sat 28-Nov, 22:15The best of international football and other premium content are in your home with DAZN. Exclusive broadcasts: Premier League, Champions League, LaLiga (Spain), Bundesliga (Germany), Jupiler Pro League and Supercup (Belgium), NFL and much more. |
+| 2026-11-28 22:45 UTC | 2026-11-28 23:20 UTC | No Emission | S1 — Sat 28-Nov, 22:45The best of international football and other premium content are in your home with DAZN. Exclusive broadcasts: Premier League, Champions League, LaLiga (Spain), Bundesliga (Germany), Jupiler Pro League and Supercup (Belgium), NFL and much more. |
+| 2026-11-28 23:20 UTC | 2026-11-28 23:50 UTC | No Emission | S1 — Sat 28-Nov, 23:20The best of international football and other premium content are in your home with DAZN. Exclusive broadcasts: Premier League, Champions League, LaLiga (Spain), Bundesliga (Germany), Jupiler Pro League and Supercup (Belgium), NFL and much more. |
+| 2026-11-28 23:50 UTC | 2026-11-29 00:20 UTC | No Emission | S1 — Sat 28-Nov, 23:50The best of international football and other premium content are in your home with DAZN. Exclusive broadcasts: Premier League, Champions League, LaLiga (Spain), Bundesliga (Germany), Jupiler Pro League and Supercup (Belgium), NFL and much more. |
+| 2026-11-29 00:20 UTC | 2026-11-29 01:00 UTC | No Emission | S1 — Sun 29-Nov, 00:20The best of international football and other premium content are in your home with DAZN. Exclusive broadcasts: Premier League, Champions League, LaLiga (Spain), Bundesliga (Germany), Jupiler Pro League and Supercup (Belgium), NFL and much more. |
+| 2026-11-29 01:00 UTC | 2026-11-29 01:30 UTC | No Emission | S1 — Sun 29-Nov, 01:00The best of international football and other premium content are in your home with DAZN. Exclusive broadcasts: Premier League, Champions League, LaLiga (Spain), Bundesliga (Germany), Jupiler Pro League and Supercup (Belgium), NFL and much more. |
+| 2026-11-29 01:30 UTC | 2026-11-29 02:00 UTC | No Emission | S1 — Sun 29-Nov, 01:30The best of international football and other premium content are in your home with DAZN. Exclusive broadcasts: Premier League, Champions League, LaLiga (Spain), Bundesliga (Germany), Jupiler Pro League and Supercup (Belgium), NFL and much more. |
+| 2026-11-29 02:00 UTC | 2026-11-29 02:35 UTC | No Emission | S1 — Sun 29-Nov, 02:00The best of international football and other premium content are in your home with DAZN. Exclusive broadcasts: Premier League, Champions League, LaLiga (Spain), Bundesliga (Germany), Jupiler Pro League and Supercup (Belgium), NFL and much more. |
+| 2026-11-29 02:35 UTC | 2026-11-29 03:05 UTC | No Emission | S1 — Sun 29-Nov, 02:35The best of international football and other premium content are in your home with DAZN. Exclusive broadcasts: Premier League, Champions League, LaLiga (Spain), Bundesliga (Germany), Jupiler Pro League and Supercup (Belgium), NFL and much more. |
+| 2026-11-29 03:05 UTC | 2026-11-29 03:40 UTC | No Emission | S1 — Sun 29-Nov, 03:05The best of international football and other premium content are in your home with DAZN. Exclusive broadcasts: Premier League, Champions League, LaLiga (Spain), Bundesliga (Germany), Jupiler Pro League and Supercup (Belgium), NFL and much more. |
+| 2026-11-29 03:40 UTC | 2026-11-29 04:15 UTC | No Emission | S1 — Sun 29-Nov, 03:40The best of international football and other premium content are in your home with DAZN. Exclusive broadcasts: Premier League, Champions League, LaLiga (Spain), Bundesliga (Germany), Jupiler Pro League and Supercup (Belgium), NFL and much more. |
+| 2026-11-29 04:15 UTC | 2026-11-29 04:45 UTC | No Emission | S1 — Sun 29-Nov, 04:15The best of international football and other premium content are in your home with DAZN. Exclusive broadcasts: Premier League, Champions League, LaLiga (Spain), Bundesliga (Germany), Jupiler Pro League and Supercup (Belgium), NFL and much more. |
+| 2026-11-29 04:45 UTC | 2026-11-29 05:15 UTC | No Emission | S1 — Sun 29-Nov, 04:45The best of international football and other premium content are in your home with DAZN. Exclusive broadcasts: Premier League, Champions League, LaLiga (Spain), Bundesliga (Germany), Jupiler Pro League and Supercup (Belgium), NFL and much more. |
+| 2026-11-29 05:15 UTC | 2026-11-29 05:50 UTC | No Emission | S1 — Sun 29-Nov, 05:15The best of international football and other premium content are in your home with DAZN. Exclusive broadcasts: Premier League, Champions League, LaLiga (Spain), Bundesliga (Germany), Jupiler Pro League and Supercup (Belgium), NFL and much more. |
+| 2026-11-29 05:50 UTC | 2026-11-29 06:20 UTC | No Emission | S1 — Sun 29-Nov, 05:50The best of international football and other premium content are in your home with DAZN. Exclusive broadcasts: Premier League, Champions League, LaLiga (Spain), Bundesliga (Germany), Jupiler Pro League and Supercup (Belgium), NFL and much more. |
+| 2026-11-29 06:20 UTC | 2026-11-29 06:55 UTC | No Emission | S1 — Sun 29-Nov, 06:20The best of international football and other premium content are in your home with DAZN. Exclusive broadcasts: Premier League, Champions League, LaLiga (Spain), Bundesliga (Germany), Jupiler Pro League and Supercup (Belgium), NFL and much more. |
+| 2026-11-29 06:55 UTC | 2026-11-29 07:00 UTC | No Emission | S1 — Sun 29-Nov, 06:55The best of international football and other premium content are in your home with DAZN. Exclusive broadcasts: Premier League, Champions League, LaLiga (Spain), Bundesliga (Germany), Jupiler Pro League and Supercup (Belgium), NFL and much more. |
+| 2026-11-29 07:00 UTC | 2026-11-29 07:35 UTC | No Emission | S1 — Sun 29-Nov, 07:00The best of international football and other premium content are in your home with DAZN. Exclusive broadcasts: Premier League, Champions League, LaLiga (Spain), Bundesliga (Germany), Jupiler Pro League and Supercup (Belgium), NFL and much more. |
+| 2026-11-29 07:35 UTC | 2026-11-29 08:05 UTC | No Emission | S1 — Sun 29-Nov, 07:35The best of international football and other premium content are in your home with DAZN. Exclusive broadcasts: Premier League, Champions League, LaLiga (Spain), Bundesliga (Germany), Jupiler Pro League and Supercup (Belgium), NFL and much more. |
+| 2026-11-29 08:05 UTC | 2026-11-29 08:35 UTC | No Emission | S1 — Sun 29-Nov, 08:05The best of international football and other premium content are in your home with DAZN. Exclusive broadcasts: Premier League, Champions League, LaLiga (Spain), Bundesliga (Germany), Jupiler Pro League and Supercup (Belgium), NFL and much more. |
+| 2026-11-29 08:35 UTC | 2026-11-29 09:10 UTC | No Emission | S1 — Sun 29-Nov, 08:35The best of international football and other premium content are in your home with DAZN. Exclusive broadcasts: Premier League, Champions League, LaLiga (Spain), Bundesliga (Germany), Jupiler Pro League and Supercup (Belgium), NFL and much more. |
+| 2026-11-29 09:10 UTC | 2026-11-29 09:45 UTC | No Emission | S1 — Sun 29-Nov, 09:10The best of international football and other premium content are in your home with DAZN. Exclusive broadcasts: Premier League, Champions League, LaLiga (Spain), Bundesliga (Germany), Jupiler Pro League and Supercup (Belgium), NFL and much more. |
+| 2026-11-29 09:45 UTC | 2026-11-29 10:15 UTC | No Emission | S1 — Sun 29-Nov, 09:45The best of international football and other premium content are in your home with DAZN. Exclusive broadcasts: Premier League, Champions League, LaLiga (Spain), Bundesliga (Germany), Jupiler Pro League and Supercup (Belgium), NFL and much more. |
+| 2026-11-29 10:15 UTC | 2026-11-29 10:30 UTC | No Emission | S1 — Sun 29-Nov, 10:15The best of international football and other premium content are in your home with DAZN. Exclusive broadcasts: Premier League, Champions League, LaLiga (Spain), Bundesliga (Germany), Jupiler Pro League and Supercup (Belgium), NFL and much more. |
+| 2026-11-29 10:30 UTC | 2026-11-29 12:25 UTC | Bundesliga | S1 — Stuttgart x Eintracht FrankfurtWatch the Bundesliga game between Stuttgart and Eintracht Frankfurt. |
+| 2026-11-29 12:25 UTC | 2026-11-29 14:25 UTC | 2. Bundesliga | S1 — Eintracht Braunschweig x WolfsburgWatch the 2 Bundesliga game between Eintracht Braunschweig x Wolfsburg. |
+| 2026-11-29 14:25 UTC | 2026-11-29 16:30 UTC | Bundesliga | S1 — Freiburg x RB LeipzigWatch the Bundesliga game between Freiburg x RB Leipzig. |
+| 2026-11-29 16:30 UTC | 2026-11-29 18:25 UTC | Everton x Liverpool - Premier League | S1 — Everton x LiverpoolWatch the Premier League game between Everton v Liverpool. |
+| 2026-11-29 18:25 UTC | 2026-11-29 19:00 UTC | No Emission | S1 — Sun 29-Nov, 18:25The best of international football and other premium content are in your home with DAZN. Exclusive broadcasts: Premier League, Champions League, LaLiga (Spain), Bundesliga (Germany), Jupiler Pro League and Supercup (Belgium), NFL and much more. |
+| 2026-11-29 19:00 UTC | 2026-11-29 19:30 UTC | No Emission | S1 — Sun 29-Nov, 19:00The best of international football and other premium content are in your home with DAZN. Exclusive broadcasts: Premier League, Champions League, LaLiga (Spain), Bundesliga (Germany), Jupiler Pro League and Supercup (Belgium), NFL and much more. |
+| 2026-11-29 19:30 UTC | 2026-11-29 20:00 UTC | No Emission | S1 — Sun 29-Nov, 19:30The best of international football and other premium content are in your home with DAZN. Exclusive broadcasts: Premier League, Champions League, LaLiga (Spain), Bundesliga (Germany), Jupiler Pro League and Supercup (Belgium), NFL and much more. |
+| 2026-11-29 20:00 UTC | 2026-11-29 20:35 UTC | No Emission | S1 — Sun 29-Nov, 20:00The best of international football and other premium content are in your home with DAZN. Exclusive broadcasts: Premier League, Champions League, LaLiga (Spain), Bundesliga (Germany), Jupiler Pro League and Supercup (Belgium), NFL and much more. |
+| 2026-11-29 20:35 UTC | 2026-11-29 21:10 UTC | No Emission | S1 — Sun 29-Nov, 20:35The best of international football and other premium content are in your home with DAZN. Exclusive broadcasts: Premier League, Champions League, LaLiga (Spain), Bundesliga (Germany), Jupiler Pro League and Supercup (Belgium), NFL and much more. |
+| 2026-11-29 21:10 UTC | 2026-11-29 21:40 UTC | No Emission | S1 — Sun 29-Nov, 21:10The best of international football and other premium content are in your home with DAZN. Exclusive broadcasts: Premier League, Champions League, LaLiga (Spain), Bundesliga (Germany), Jupiler Pro League and Supercup (Belgium), NFL and much more. |
+| 2026-11-29 21:40 UTC | 2026-11-29 22:15 UTC | No Emission | S1 — Sun 29-Nov, 21:40The best of international football and other premium content are in your home with DAZN. Exclusive broadcasts: Premier League, Champions League, LaLiga (Spain), Bundesliga (Germany), Jupiler Pro League and Supercup (Belgium), NFL and much more. |
+| 2026-11-29 22:15 UTC | 2026-11-29 22:50 UTC | No Emission | S1 — Sun 29-Nov, 22:15The best of international football and other premium content are in your home with DAZN. Exclusive broadcasts: Premier League, Champions League, LaLiga (Spain), Bundesliga (Germany), Jupiler Pro League and Supercup (Belgium), NFL and much more. |
+| 2026-11-29 22:50 UTC | 2026-11-29 23:20 UTC | No Emission | S1 — Sun 29-Nov, 22:50The best of international football and other premium content are in your home with DAZN. Exclusive broadcasts: Premier League, Champions League, LaLiga (Spain), Bundesliga (Germany), Jupiler Pro League and Supercup (Belgium), NFL and much more. |
+| 2026-11-29 23:20 UTC | 2026-11-29 23:55 UTC | No Emission | S1 — Sun 29-Nov, 23:20The best of international football and other premium content are in your home with DAZN. Exclusive broadcasts: Premier League, Champions League, LaLiga (Spain), Bundesliga (Germany), Jupiler Pro League and Supercup (Belgium), NFL and much more. |
+| 2026-11-29 23:55 UTC | 2026-11-30 00:25 UTC | No Emission | S1 — Sun 29-Nov, 23:55The best of international football and other premium content are in your home with DAZN. Exclusive broadcasts: Premier League, Champions League, LaLiga (Spain), Bundesliga (Germany), Jupiler Pro League and Supercup (Belgium), NFL and much more. |
+| 2026-11-30 00:25 UTC | 2026-11-30 00:55 UTC | No Emission | S1 — Mon 30-Nov, 00:25The best of international football and other premium content are in your home with DAZN. Exclusive broadcasts: Premier League, Champions League, LaLiga (Spain), Bundesliga (Germany), Jupiler Pro League and Supercup (Belgium), NFL and much more. |
+| 2026-11-30 00:55 UTC | 2026-11-30 01:30 UTC | No Emission | S1 — Mon 30-Nov, 00:55The best of international football and other premium content are in your home with DAZN. Exclusive broadcasts: Premier League, Champions League, LaLiga (Spain), Bundesliga (Germany), Jupiler Pro League and Supercup (Belgium), NFL and much more. |
+| 2026-11-30 01:30 UTC | 2026-11-30 02:05 UTC | No Emission | S1 — Mon 30-Nov, 01:30The best of international football and other premium content are in your home with DAZN. Exclusive broadcasts: Premier League, Champions League, LaLiga (Spain), Bundesliga (Germany), Jupiler Pro League and Supercup (Belgium), NFL and much more. |
+| 2026-11-30 02:05 UTC | 2026-11-30 02:35 UTC | No Emission | S1 — Mon 30-Nov, 02:05The best of international football and other premium content are in your home with DAZN. Exclusive broadcasts: Premier League, Champions League, LaLiga (Spain), Bundesliga (Germany), Jupiler Pro League and Supercup (Belgium), NFL and much more. |
+| 2026-11-30 02:35 UTC | 2026-11-30 03:10 UTC | No Emission | S1 — Mon 30-Nov, 02:35The best of international football and other premium content are in your home with DAZN. Exclusive broadcasts: Premier League, Champions League, LaLiga (Spain), Bundesliga (Germany), Jupiler Pro League and Supercup (Belgium), NFL and much more. |
+| 2026-11-30 03:10 UTC | 2026-11-30 03:45 UTC | No Emission | S1 — Mon 30-Nov, 03:10The best of international football and other premium content are in your home with DAZN. Exclusive broadcasts: Premier League, Champions League, LaLiga (Spain), Bundesliga (Germany), Jupiler Pro League and Supercup (Belgium), NFL and much more. |
+| 2026-11-30 03:45 UTC | 2026-11-30 04:15 UTC | No Emission | S1 — Mon 30-Nov, 03:45The best of international football and other premium content are in your home with DAZN. Exclusive broadcasts: Premier League, Champions League, LaLiga (Spain), Bundesliga (Germany), Jupiler Pro League and Supercup (Belgium), NFL and much more. |
+| 2026-11-30 04:15 UTC | 2026-11-30 04:50 UTC | No Emission | S1 — Mon 30-Nov, 04:15The best of international football and other premium content are in your home with DAZN. Exclusive broadcasts: Premier League, Champions League, LaLiga (Spain), Bundesliga (Germany), Jupiler Pro League and Supercup (Belgium), NFL and much more. |
+| 2026-11-30 04:50 UTC | 2026-11-30 05:20 UTC | No Emission | S1 — Mon 30-Nov, 04:50The best of international football and other premium content are in your home with DAZN. Exclusive broadcasts: Premier League, Champions League, LaLiga (Spain), Bundesliga (Germany), Jupiler Pro League and Supercup (Belgium), NFL and much more. |
+| 2026-11-30 05:20 UTC | 2026-11-30 05:50 UTC | No Emission | S1 — Mon 30-Nov, 05:20The best of international football and other premium content are in your home with DAZN. Exclusive broadcasts: Premier League, Champions League, LaLiga (Spain), Bundesliga (Germany), Jupiler Pro League and Supercup (Belgium), NFL and much more. |
+| 2026-11-30 05:50 UTC | 2026-11-30 06:30 UTC | No Emission | S1 — Mon 30-Nov, 05:50The best of international football and other premium content are in your home with DAZN. Exclusive broadcasts: Premier League, Champions League, LaLiga (Spain), Bundesliga (Germany), Jupiler Pro League and Supercup (Belgium), NFL and much more. |
+| 2026-11-30 06:30 UTC | 2026-11-30 07:00 UTC | No Emission | S1 — Mon 30-Nov, 06:30The best of international football and other premium content are in your home with DAZN. Exclusive broadcasts: Premier League, Champions League, LaLiga (Spain), Bundesliga (Germany), Jupiler Pro League and Supercup (Belgium), NFL and much more. |
+| 2026-11-30 07:00 UTC | 2026-11-30 07:35 UTC | No Emission | S1 — Mon 30-Nov, 07:00The best of international football and other premium content are in your home with DAZN. Exclusive broadcasts: Premier League, Champions League, LaLiga (Spain), Bundesliga (Germany), Jupiler Pro League and Supercup (Belgium), NFL and much more. |
+| 2026-11-30 07:35 UTC | 2026-11-30 08:10 UTC | No Emission | S1 — Mon 30-Nov, 07:35The best of international football and other premium content are in your home with DAZN. Exclusive broadcasts: Premier League, Champions League, LaLiga (Spain), Bundesliga (Germany), Jupiler Pro League and Supercup (Belgium), NFL and much more. |
+| 2026-11-30 08:10 UTC | 2026-11-30 08:45 UTC | No Emission | S1 — Mon 30-Nov, 08:10The best of international football and other premium content are in your home with DAZN. Exclusive broadcasts: Premier League, Champions League, LaLiga (Spain), Bundesliga (Germany), Jupiler Pro League and Supercup (Belgium), NFL and much more. |
+| 2026-11-30 08:45 UTC | 2026-11-30 09:20 UTC | No Emission | S1 — Mon 30-Nov, 08:45The best of international football and other premium content are in your home with DAZN. Exclusive broadcasts: Premier League, Champions League, LaLiga (Spain), Bundesliga (Germany), Jupiler Pro League and Supercup (Belgium), NFL and much more. |
+| 2026-11-30 09:20 UTC | 2026-11-30 09:55 UTC | No Emission | S1 — Mon 30-Nov, 09:20The best of international football and other premium content are in your home with DAZN. Exclusive broadcasts: Premier League, Champions League, LaLiga (Spain), Bundesliga (Germany), Jupiler Pro League and Supercup (Belgium), NFL and much more. |
+| 2026-11-30 09:55 UTC | 2026-11-30 10:25 UTC | No Emission | S1 — Mon 30-Nov, 09:55The best of international football and other premium content are in your home with DAZN. Exclusive broadcasts: Premier League, Champions League, LaLiga (Spain), Bundesliga (Germany), Jupiler Pro League and Supercup (Belgium), NFL and much more. |
+| 2026-11-30 10:25 UTC | 2026-11-30 11:00 UTC | No Emission | S1 — Mon 30-Nov, 10:25The best of international football and other premium content are in your home with DAZN. Exclusive broadcasts: Premier League, Champions League, LaLiga (Spain), Bundesliga (Germany), Jupiler Pro League and Supercup (Belgium), NFL and much more. |
+| 2026-11-30 11:00 UTC | 2026-11-30 11:35 UTC | No Emission | S1 — Mon 30-Nov, 11:00The best of international football and other premium content are in your home with DAZN. Exclusive broadcasts: Premier League, Champions League, LaLiga (Spain), Bundesliga (Germany), Jupiler Pro League and Supercup (Belgium), NFL and much more. |
+| 2026-11-30 11:35 UTC | 2026-11-30 12:10 UTC | No Emission | S1 — Mon 30-Nov, 11:35The best of international football and other premium content are in your home with DAZN. Exclusive broadcasts: Premier League, Champions League, LaLiga (Spain), Bundesliga (Germany), Jupiler Pro League and Supercup (Belgium), NFL and much more. |
+| 2026-11-30 12:10 UTC | 2026-11-30 12:45 UTC | No Emission | S1 — Mon 30-Nov, 12:10The best of international football and other premium content are in your home with DAZN. Exclusive broadcasts: Premier League, Champions League, LaLiga (Spain), Bundesliga (Germany), Jupiler Pro League and Supercup (Belgium), NFL and much more. |
+| 2026-11-30 12:45 UTC | 2026-11-30 13:20 UTC | No Emission | S1 — Mon 30-Nov, 12:45The best of international football and other premium content are in your home with DAZN. Exclusive broadcasts: Premier League, Champions League, LaLiga (Spain), Bundesliga (Germany), Jupiler Pro League and Supercup (Belgium), NFL and much more. |
+| 2026-11-30 13:20 UTC | 2026-11-30 13:55 UTC | No Emission | S1 — Mon 30-Nov, 13:20The best of international football and other premium content are in your home with DAZN. Exclusive broadcasts: Premier League, Champions League, LaLiga (Spain), Bundesliga (Germany), Jupiler Pro League and Supercup (Belgium), NFL and much more. |
+| 2026-11-30 13:55 UTC | 2026-11-30 14:30 UTC | No Emission | S1 — Mon 30-Nov, 13:55The best of international football and other premium content are in your home with DAZN. Exclusive broadcasts: Premier League, Champions League, LaLiga (Spain), Bundesliga (Germany), Jupiler Pro League and Supercup (Belgium), NFL and much more. |
+| 2026-11-30 14:30 UTC | 2026-11-30 15:00 UTC | No Emission | S1 — Mon 30-Nov, 14:30The best of international football and other premium content are in your home with DAZN. Exclusive broadcasts: Premier League, Champions League, LaLiga (Spain), Bundesliga (Germany), Jupiler Pro League and Supercup (Belgium), NFL and much more. |
+| 2026-11-30 15:00 UTC | 2026-11-30 15:35 UTC | No Emission | S1 — Mon 30-Nov, 15:00The best of international football and other premium content are in your home with DAZN. Exclusive broadcasts: Premier League, Champions League, LaLiga (Spain), Bundesliga (Germany), Jupiler Pro League and Supercup (Belgium), NFL and much more. |
+| 2026-11-30 15:35 UTC | 2026-11-30 16:10 UTC | No Emission | S1 — Mon 30-Nov, 15:35The best of international football and other premium content are in your home with DAZN. Exclusive broadcasts: Premier League, Champions League, LaLiga (Spain), Bundesliga (Germany), Jupiler Pro League and Supercup (Belgium), NFL and much more. |
+| 2026-11-30 16:10 UTC | 2026-11-30 16:45 UTC | No Emission | S1 — Mon 30-Nov, 16:10The best of international football and other premium content are in your home with DAZN. Exclusive broadcasts: Premier League, Champions League, LaLiga (Spain), Bundesliga (Germany), Jupiler Pro League and Supercup (Belgium), NFL and much more. |
+| 2026-11-30 16:45 UTC | 2026-11-30 17:20 UTC | No Emission | S1 — Mon 30-Nov, 16:45The best of international football and other premium content are in your home with DAZN. Exclusive broadcasts: Premier League, Champions League, LaLiga (Spain), Bundesliga (Germany), Jupiler Pro League and Supercup (Belgium), NFL and much more. |
+| 2026-11-30 17:20 UTC | 2026-11-30 17:55 UTC | No Emission | S1 — Mon 30-Nov, 17:20The best of international football and other premium content are in your home with DAZN. Exclusive broadcasts: Premier League, Champions League, LaLiga (Spain), Bundesliga (Germany), Jupiler Pro League and Supercup (Belgium), NFL and much more. |
+| 2026-11-30 17:55 UTC | 2026-11-30 18:25 UTC | No Emission | S1 — Mon 30-Nov, 17:55The best of international football and other premium content are in your home with DAZN. Exclusive broadcasts: Premier League, Champions League, LaLiga (Spain), Bundesliga (Germany), Jupiler Pro League and Supercup (Belgium), NFL and much more. |
+| 2026-11-30 18:25 UTC | 2026-11-30 19:00 UTC | No Emission | S1 — Mon 30-Nov, 18:25The best of international football and other premium content are in your home with DAZN. Exclusive broadcasts: Premier League, Champions League, LaLiga (Spain), Bundesliga (Germany), Jupiler Pro League and Supercup (Belgium), NFL and much more. |
+| 2026-11-30 19:00 UTC | 2026-11-30 19:35 UTC | No Emission | S1 — Mon 30-Nov, 19:00The best of international football and other premium content are in your home with DAZN. Exclusive broadcasts: Premier League, Champions League, LaLiga (Spain), Bundesliga (Germany), Jupiler Pro League and Supercup (Belgium), NFL and much more. |
+| 2026-11-30 19:35 UTC | 2026-11-30 20:10 UTC | No Emission | S1 — Mon 30-Nov, 19:35The best of international football and other premium content are in your home with DAZN. Exclusive broadcasts: Premier League, Champions League, LaLiga (Spain), Bundesliga (Germany), Jupiler Pro League and Supercup (Belgium), NFL and much more. |
+| 2026-11-30 20:10 UTC | 2026-11-30 20:45 UTC | No Emission | S1 — Mon 30-Nov, 20:10The best of international football and other premium content are in your home with DAZN. Exclusive broadcasts: Premier League, Champions League, LaLiga (Spain), Bundesliga (Germany), Jupiler Pro League and Supercup (Belgium), NFL and much more. |
+| 2026-11-30 20:45 UTC | 2026-11-30 21:20 UTC | No Emission | S1 — Mon 30-Nov, 20:45The best of international football and other premium content are in your home with DAZN. Exclusive broadcasts: Premier League, Champions League, LaLiga (Spain), Bundesliga (Germany), Jupiler Pro League and Supercup (Belgium), NFL and much more. |
+| 2026-11-30 21:20 UTC | 2026-11-30 21:55 UTC | No Emission | S1 — Mon 30-Nov, 21:20The best of international football and other premium content are in your home with DAZN. Exclusive broadcasts: Premier League, Champions League, LaLiga (Spain), Bundesliga (Germany), Jupiler Pro League and Supercup (Belgium), NFL and much more. |
+| 2026-11-30 21:55 UTC | 2026-11-30 22:25 UTC | No Emission | S1 — Mon 30-Nov, 21:55The best of international football and other premium content are in your home with DAZN. Exclusive broadcasts: Premier League, Champions League, LaLiga (Spain), Bundesliga (Germany), Jupiler Pro League and Supercup (Belgium), NFL and much more. |
+| 2026-11-30 22:25 UTC | 2026-11-30 23:00 UTC | No Emission | S1 — Mon 30-Nov, 22:25The best of international football and other premium content are in your home with DAZN. Exclusive broadcasts: Premier League, Champions League, LaLiga (Spain), Bundesliga (Germany), Jupiler Pro League and Supercup (Belgium), NFL and much more. |
+| 2026-11-30 23:00 UTC | 2026-11-30 23:35 UTC | No Emission | S1 — Mon 30-Nov, 23:00The best of international football and other premium content are in your home with DAZN. Exclusive broadcasts: Premier League, Champions League, LaLiga (Spain), Bundesliga (Germany), Jupiler Pro League and Supercup (Belgium), NFL and much more. |
+| 2026-11-30 23:35 UTC | 2026-12-01 00:10 UTC | No Emission | S1 — Mon 30-Nov, 23:35The best of international football and other premium content are in your home with DAZN. Exclusive broadcasts: Premier League, Champions League, LaLiga (Spain), Bundesliga (Germany), Jupiler Pro League and Supercup (Belgium), NFL and much more. |
+| 2026-12-01 00:10 UTC | 2026-12-01 00:45 UTC | No Emission | S1 — Tue 1-Dec, 00:10The best of international football and other premium content are in your home with DAZN. Exclusive broadcasts: Premier League, Champions League, LaLiga (Spain), Bundesliga (Germany), Jupiler Pro League and Supercup (Belgium), NFL and much more. |
+| 2026-12-01 00:45 UTC | 2026-12-01 01:20 UTC | No Emission | S1 — Tue 1-Dec, 00:45The best of international football and other premium content are in your home with DAZN. Exclusive broadcasts: Premier League, Champions League, LaLiga (Spain), Bundesliga (Germany), Jupiler Pro League and Supercup (Belgium), NFL and much more. |
+| 2026-12-01 01:20 UTC | 2026-12-01 01:55 UTC | No Emission | S1 — Tue 1-Dec, 01:20The best of international football and other premium content are in your home with DAZN. Exclusive broadcasts: Premier League, Champions League, LaLiga (Spain), Bundesliga (Germany), Jupiler Pro League and Supercup (Belgium), NFL and much more. |
+| 2026-12-01 01:55 UTC | 2026-12-01 02:30 UTC | No Emission | S1 — Tue 1-Dec, 01:55The best of international football and other premium content are in your home with DAZN. Exclusive broadcasts: Premier League, Champions League, LaLiga (Spain), Bundesliga (Germany), Jupiler Pro League and Supercup (Belgium), NFL and much more. |
+| 2026-12-01 02:30 UTC | 2026-12-01 03:00 UTC | No Emission | S1 — Tue 1-Dec, 02:30The best of international football and other premium content are in your home with DAZN. Exclusive broadcasts: Premier League, Champions League, LaLiga (Spain), Bundesliga (Germany), Jupiler Pro League and Supercup (Belgium), NFL and much more. |
+| 2026-12-01 03:00 UTC | 2026-12-01 03:35 UTC | No Emission | S1 — Tue 1-Dec, 03:00The best of international football and other premium content are in your home with DAZN. Exclusive broadcasts: Premier League, Champions League, LaLiga (Spain), Bundesliga (Germany), Jupiler Pro League and Supercup (Belgium), NFL and much more. |
+| 2026-12-01 03:35 UTC | 2026-12-01 04:10 UTC | No Emission | S1 — Tue 1-Dec, 03:35The best of international football and other premium content are in your home with DAZN. Exclusive broadcasts: Premier League, Champions League, LaLiga (Spain), Bundesliga (Germany), Jupiler Pro League and Supercup (Belgium), NFL and much more. |
+| 2026-12-01 04:10 UTC | 2026-12-01 04:45 UTC | No Emission | S1 — Tue 1-Dec, 04:10The best of international football and other premium content are in your home with DAZN. Exclusive broadcasts: Premier League, Champions League, LaLiga (Spain), Bundesliga (Germany), Jupiler Pro League and Supercup (Belgium), NFL and much more. |
+| 2026-12-01 04:45 UTC | 2026-12-01 05:20 UTC | No Emission | S1 — Tue 1-Dec, 04:45The best of international football and other premium content are in your home with DAZN. Exclusive broadcasts: Premier League, Champions League, LaLiga (Spain), Bundesliga (Germany), Jupiler Pro League and Supercup (Belgium), NFL and much more. |
+| 2026-12-01 05:20 UTC | 2026-12-01 05:55 UTC | No Emission | S1 — Tue 1-Dec, 05:20The best of international football and other premium content are in your home with DAZN. Exclusive broadcasts: Premier League, Champions League, LaLiga (Spain), Bundesliga (Germany), Jupiler Pro League and Supercup (Belgium), NFL and much more. |
+| 2026-12-01 05:55 UTC | 2026-12-01 06:30 UTC | No Emission | S1 — Tue 1-Dec, 05:55The best of international football and other premium content are in your home with DAZN. Exclusive broadcasts: Premier League, Champions League, LaLiga (Spain), Bundesliga (Germany), Jupiler Pro League and Supercup (Belgium), NFL and much more. |
+| 2026-12-01 06:30 UTC | 2026-12-01 07:00 UTC | No Emission | S1 — Tue 1-Dec, 06:30The best of international football and other premium content are in your home with DAZN. Exclusive broadcasts: Premier League, Champions League, LaLiga (Spain), Bundesliga (Germany), Jupiler Pro League and Supercup (Belgium), NFL and much more. |
+| 2026-12-01 07:00 UTC | 2026-12-01 07:35 UTC | No Emission | S1 — Tue 1-Dec, 07:00The best of international football and other premium content are in your home with DAZN. Exclusive broadcasts: Premier League, Champions League, LaLiga (Spain), Bundesliga (Germany), Jupiler Pro League and Supercup (Belgium), NFL and much more. |
+| 2026-12-01 07:35 UTC | 2026-12-01 08:10 UTC | No Emission | S1 — Tue 1-Dec, 07:35The best of international football and other premium content are in your home with DAZN. Exclusive broadcasts: Premier League, Champions League, LaLiga (Spain), Bundesliga (Germany), Jupiler Pro League and Supercup (Belgium), NFL and much more. |
+| 2026-12-01 08:10 UTC | 2026-12-01 08:45 UTC | No Emission | S1 — Tue 1-Dec, 08:10The best of international football and other premium content are in your home with DAZN. Exclusive broadcasts: Premier League, Champions League, LaLiga (Spain), Bundesliga (Germany), Jupiler Pro League and Supercup (Belgium), NFL and much more. |
 
-## KompasTV.id@SD (64 programmes)
+## KompasTV.id@SD (54 programmes)
 
 | Start (UTC) | Stop (UTC) | Title | Sub-title / Description |
 |---|---|---|---|
@@ -2084,10 +2084,7 @@
 | 2026-11-28 15:00 UTC | 2026-11-28 16:00 UTC | Rosi | Program bincang-bincang waktu perdana Indonesia yang dipandu oleh Rosianna Silalahi |
 | 2026-11-28 15:30 UTC | 2026-11-28 16:00 UTC | Kompas TV | Kompas TV, Stasiun Televisi Berita Indonesia Independen Terpercaya, menampilkan program acara seputar news, adventure & knowledge, serta entertainment yang mengedepankan kualitas. |
 | 2026-11-28 16:00 UTC | 2026-11-28 16:30 UTC | Berita Utama | Program berita reguler di Kompas TV yang dirancang untuk menyampaikan rentetan peristiwa paling penting dan terbaru dari seluruh penjuru Indonesia dan dunia |
-| 2026-11-28 16:00 UTC | 2026-11-28 16:30 UTC | Kompas TV | Kompas TV, Stasiun Televisi Berita Indonesia Independen Terpercaya, menampilkan program acara seputar news, adventure & knowledge, serta entertainment yang mengedepankan kualitas. |
 | 2026-11-28 16:30 UTC | 2026-11-28 17:00 UTC | Kilas Kompas | Program berita menyuguhkan perkembangan terbaru dan berbagai peristiwa penting yang terjadi di seluruh Indonesia. |
-| 2026-11-28 16:30 UTC | 2026-11-28 17:00 UTC | Kilas Kompas | Program berita menyuguhkan perkembangan terbaru dan berbagai peristiwa penting yang terjadi di seluruh Indonesia. |
-| 2026-11-28 16:30 UTC | 2026-11-28 17:00 UTC | Kompas TV | Kompas TV, Stasiun Televisi Berita Indonesia Independen Terpercaya, menampilkan program acara seputar news, adventure & knowledge, serta entertainment yang mengedepankan kualitas. |
 | 2026-11-28 17:00 UTC | 2026-11-28 17:30 UTC | Borgol | Acara yang menyuguhkan kumpulan berita - berita kriminal yang terjadi di Indonesia |
 | 2026-11-28 17:00 UTC | 2026-11-28 18:00 UTC | Kompas TV | Kompas TV, Stasiun Televisi Berita Indonesia Independen Terpercaya, menampilkan program acara seputar news, adventure & knowledge, serta entertainment yang mengedepankan kualitas. |
 | 2026-11-28 17:30 UTC | 2026-11-28 19:45 UTC | PSV Eindhoven vs Go Ahead Eagles : Eredivisie 2026/27 | Khusus pada jam tayang ini, program tidak mendapatkan rights untuk tayang di OTT, Pay TV dan platform digital lainnya (Program hanya tayang di FTA Kompas TV) |
@@ -2095,19 +2092,12 @@
 | 2026-11-28 19:30 UTC | 2026-11-28 20:00 UTC | Kompas TV | Kompas TV, Stasiun Televisi Berita Indonesia Independen Terpercaya, menampilkan program acara seputar news, adventure & knowledge, serta entertainment yang mengedepankan kualitas. |
 | 2026-11-28 19:45 UTC | 2026-11-28 20:00 UTC | Laporan Khusus | Laporan khusus seputar berbagai isu dan peristiwa yang berhasil menyedot perhatian masyarakat dalam sepekan terakhir |
 | 2026-11-28 20:00 UTC | 2026-11-28 21:00 UTC | Kompas Malam | Program berita penutup hari di Kompas TV yang menyajikan rangkuman peristiwa secara reflektif, tenang, namun tetap kritis. Program ini hadir untuk memberikan informasi penting yang terjadi sejak pagi hingga menjelang tengah malam |
-| 2026-11-28 20:00 UTC | 2026-11-28 21:00 UTC | Kompas TV | Kompas TV, Stasiun Televisi Berita Indonesia Independen Terpercaya, menampilkan program acara seputar news, adventure & knowledge, serta entertainment yang mengedepankan kualitas. |
 | 2026-11-28 21:00 UTC | 2026-11-28 21:30 UTC | Borgol | Acara yang menyuguhkan kumpulan berita - berita kriminal yang terjadi di Indonesia |
-| 2026-11-28 21:00 UTC | 2026-11-28 21:30 UTC | Kompas TV | Kompas TV, Stasiun Televisi Berita Indonesia Independen Terpercaya, menampilkan program acara seputar news, adventure & knowledge, serta entertainment yang mengedepankan kualitas. |
 | 2026-11-28 21:30 UTC | 2026-11-28 23:30 UTC | Kompas Pagi Akhir Pekan | Suguhan berita terkini dan peristiwa terhangat dari Indonesia dan mancanegara. |
-| 2026-11-28 21:30 UTC | 2026-11-28 23:30 UTC | Kompas TV | Kompas TV, Stasiun Televisi Berita Indonesia Independen Terpercaya, menampilkan program acara seputar news, adventure & knowledge, serta entertainment yang mengedepankan kualitas. |
 | 2026-11-28 23:30 UTC | 2026-11-29 00:00 UTC | Jurnal Nusantara | Program yang meliput berbagai peristiwa di beberapa daerah di Indonesia |
-| 2026-11-28 23:30 UTC | 2026-11-29 00:00 UTC | Kompas TV | Kompas TV, Stasiun Televisi Berita Indonesia Independen Terpercaya, menampilkan program acara seputar news, adventure & knowledge, serta entertainment yang mengedepankan kualitas. |
 | 2026-11-29 00:00 UTC | 2026-11-29 02:30 UTC | Sapa Indonesia Pagi | Berita dan laporan sejumlah peristiwa terhangat di berbagai belahan dunia |
-| 2026-11-29 00:00 UTC | 2026-11-29 02:30 UTC | Kompas TV | Kompas TV, Stasiun Televisi Berita Indonesia Independen Terpercaya, menampilkan program acara seputar news, adventure & knowledge, serta entertainment yang mengedepankan kualitas. |
 | 2026-11-29 02:30 UTC | 2026-11-29 03:30 UTC | Vvip | Program blocking |
-| 2026-11-29 02:30 UTC | 2026-11-29 03:30 UTC | Kompas TV | Kompas TV, Stasiun Televisi Berita Indonesia Independen Terpercaya, menampilkan program acara seputar news, adventure & knowledge, serta entertainment yang mengedepankan kualitas. |
 | 2026-11-29 03:30 UTC | 2026-11-29 04:00 UTC | Jalan - Jalan | Program yang mengajak pemirsa untuk mengeksplorasi kekayaan alam, budaya, dan kuliner Indonesia dengan gaya yang edukatif dan inspiratif |
-| 2026-11-29 03:30 UTC | 2026-11-29 04:00 UTC | Kompas TV | Kompas TV, Stasiun Televisi Berita Indonesia Independen Terpercaya, menampilkan program acara seputar news, adventure & knowledge, serta entertainment yang mengedepankan kualitas. |
 | 2026-11-29 04:00 UTC | 2026-11-29 05:00 UTC | Kompas Siang | Program berita di siang hari yang memberikan informasi krusial mengenai isu-isu yang sedang berkembang secara terkini |
 | 2026-11-29 04:00 UTC | 2026-11-29 06:00 UTC | Kompas TV | Kompas TV, Stasiun Televisi Berita Indonesia Independen Terpercaya, menampilkan program acara seputar news, adventure & knowledge, serta entertainment yang mengedepankan kualitas. |
 | 2026-11-29 05:00 UTC | 2026-11-29 05:30 UTC | Jurnal Nusantara | Program yang meliput berbagai peristiwa di beberapa daerah di Indonesia |
@@ -2173,7 +2163,7 @@
 | 2026-11-29 13:00 UTC | 2026-11-29 15:20 UTC | The Little Things |  |
 | 2026-11-29 15:20 UTC | 2026-11-29 17:00 UTC | War Dogs |  |
 
-## RCTI.id@SD (26 programmes)
+## RCTI.id@SD (25 programmes)
 
 | Start (UTC) | Stop (UTC) | Title | Sub-title / Description |
 |---|---|---|---|
@@ -2186,7 +2176,6 @@
 | 2026-11-28 20:00 UTC | 2026-11-28 20:30 UTC | Mujizat Itu Nyata | Acara kerohanian agama Kristen. |
 | 2026-11-28 20:30 UTC | 2026-11-28 21:00 UTC | Roman Picisan | Setelah lulus SMA, Roman (Arbani Yasiz) melanjutkan sekolahnya di Belanda dan terpaksa menjauh dari Wulan (Adinda Azani). Kisah asmara mereka mulai berubah saat gadis-gadis lain muncul dalam kehidupan Roman. |
 | 2026-11-28 21:00 UTC | 2026-11-28 22:45 UTC | Anak Jalanan | Boy, pemimpin geng motor, jatuh cinta pada Reva dan terkejut saat mengetahui bahwa ibu tiri Reva adalah mantan kekasihnya. Sementara itu, masa depan gengnya masih belum pasti. |
-| 2026-11-28 22:45 UTC | 2026-11-29 01:00 UTC | Upin & Ipin | Serial televisi animasi kartun anak-anak yang mengisahkan kehidupan Upin & Ipin, sepasang anak laki-laki kembar berusia 5 tahun yang tinggal bersama kakaknya bernama Kak Ros dan neneknya yang biasa dipanggil Opa di Kampung Durian Runtuh. |
 | 2026-11-28 22:45 UTC | 2026-11-29 01:00 UTC | Upin & Ipin | Serial televisi animasi kartun anak-anak yang mengisahkan kehidupan Upin & Ipin, sepasang anak laki-laki kembar berusia 5 tahun yang tinggal bersama kakaknya bernama Kak Ros dan neneknya yang biasa dipanggil Opa di Kampung Durian Runtuh. |
 | 2026-11-29 01:00 UTC | 2026-11-29 03:15 UTC | Entong | Animasi buatan Indonesia yang bercerita berdasarkan sinetron terkenal di MNCTV yaitu Si Entong yang ditayangkan pada tahun 2005 lalu. |
 | 2026-11-29 03:15 UTC | 2026-11-29 03:45 UTC | Kiko | Kiko, seekor anak ikan mas koki yang sangat mandiri, walaupun ia anak tunggal. Kiko selalu riang dan memiliki empat sahabat baik yaitu Lola si ikan diskus, Ting Ting si kepiting, Patino si ikan patin dan Poli si ikan cupang. Di sisi lain, sosok antagonis, Karkus si ikan lele dan Pupus si belut, selalu membuat ricuh kehidupan Kiko. |
@@ -2240,4 +2229,148 @@
 | 2026-11-29 14:30 UTC | 2026-11-29 15:00 UTC | CNN Indonesia Tech |  |
 | 2026-11-29 15:00 UTC | 2026-11-29 15:45 UTC | Redaksi Akhir Pekan |  |
 | 2026-11-29 15:45 UTC | 2026-11-29 17:15 UTC | Prime News |  |
+
+## MetroTV.id@SD (122 programmes)
+
+| Start (UTC) | Stop (UTC) | Title | Sub-title / Description |
+|---|---|---|---|
+| 2026-11-28 13:05 UTC | 2026-11-28 15:05 UTC | Top News |  |
+| 2026-11-28 13:05 UTC | 2026-11-28 13:30 UTC | Top News | Top News menyajikan berita dan peristiwa terhangat yang terjadi Indonesia dan beberapa mancanegara. |
+| 2026-11-28 13:30 UTC | 2026-11-28 14:00 UTC | Top News | Top News menyajikan berita dan peristiwa terhangat yang terjadi Indonesia dan beberapa mancanegara. |
+| 2026-11-28 14:00 UTC | 2026-11-28 14:05 UTC | Headline News | Headline News adalah program berita utama yang menyajikan rangkuman peristiwa terkini, baik nasional maupun internasional, dengan penyampaian yang cepat dan akurat. |
+| 2026-11-28 14:05 UTC | 2026-11-28 14:30 UTC | Top News | Top News menyajikan berita dan peristiwa terhangat yang terjadi Indonesia dan beberapa mancanegara. |
+| 2026-11-28 14:30 UTC | 2026-11-28 15:00 UTC | Top News | Top News menyajikan berita dan peristiwa terhangat yang terjadi Indonesia dan beberapa mancanegara. |
+| 2026-11-28 15:00 UTC | 2026-11-28 15:05 UTC | Headline News | Headline News adalah program berita utama yang menyajikan rangkuman peristiwa terkini, baik nasional maupun internasional, dengan penyampaian yang cepat dan akurat. |
+| 2026-11-28 15:05 UTC | 2026-11-28 15:30 UTC | Metro Sport |  |
+| 2026-11-28 15:30 UTC | 2026-11-28 16:05 UTC | Sehat No Debat |  |
+| 2026-11-28 15:30 UTC | 2026-11-28 16:00 UTC | Sehat No Debat | Program kesehatan Metro TV yang membahas berbagai topik kesehatan secara informatif dan interaktif. Program ini menghadirkan narasumber serta praktisi untuk memberikan wawasan, tips, dan solusi praktis seputar kesehatan dan pola hidup sehat. |
+| 2026-11-28 16:00 UTC | 2026-11-28 16:05 UTC | Headline News | Headline News adalah program berita utama yang menyajikan rangkuman peristiwa terkini, baik nasional maupun internasional, dengan penyampaian yang cepat dan akurat. |
+| 2026-11-28 16:05 UTC | 2026-11-28 17:05 UTC | Meet Nite Live |  |
+| 2026-11-28 16:05 UTC | 2026-11-28 16:30 UTC | Meet Nite Live | Dipandu oleh Valentinus Resa bersama co-host, acara ini dimulai dengan monolog pembuka tentang berbagai topik yang ramai diperbincangkan di masyarakat, kemudian dilanjutkan dengan wawancara narasumber, laporan langsung dari lapangan, serta obrolan santai mengenai berita-berita hangat. |
+| 2026-11-28 16:30 UTC | 2026-11-28 17:00 UTC | Meet Nite Live | Dipandu oleh Valentinus Resa bersama co-host, acara ini dimulai dengan monolog pembuka tentang berbagai topik yang ramai diperbincangkan di masyarakat, kemudian dilanjutkan dengan wawancara narasumber, laporan langsung dari lapangan, serta obrolan santai mengenai berita-berita hangat. |
+| 2026-11-28 17:00 UTC | 2026-11-28 17:05 UTC | Headline News | Headline News adalah program berita utama yang menyajikan rangkuman peristiwa terkini, baik nasional maupun internasional, dengan penyampaian yang cepat dan akurat. |
+| 2026-11-28 17:05 UTC | 2026-11-28 18:30 UTC | Primetime News |  |
+| 2026-11-28 17:05 UTC | 2026-11-28 17:30 UTC | Primetime News | Program berita utama malam hari yang menyajikan rangkuman peristiwa terkini dari Indonesia maupun dunia. |
+| 2026-11-28 17:30 UTC | 2026-11-28 18:00 UTC | Primetime News | Program berita utama malam hari yang menyajikan rangkuman peristiwa terkini dari Indonesia maupun dunia. |
+| 2026-11-28 18:00 UTC | 2026-11-28 18:05 UTC | Headline News | Headline News adalah program berita utama yang menyajikan rangkuman peristiwa terkini, baik nasional maupun internasional, dengan penyampaian yang cepat dan akurat. |
+| 2026-11-28 18:05 UTC | 2026-11-28 18:15 UTC | Primetime News | Program berita utama malam hari yang menyajikan rangkuman peristiwa terkini dari Indonesia maupun dunia. |
+| 2026-11-28 18:15 UTC | 2026-11-28 18:30 UTC | Primetime News | Program berita utama malam hari yang menyajikan rangkuman peristiwa terkini dari Indonesia maupun dunia. |
+| 2026-11-28 18:30 UTC | 2026-11-28 20:05 UTC | Metro Hari Ini |  |
+| 2026-11-28 18:30 UTC | 2026-11-28 19:00 UTC | Primetime News | Program berita utama malam hari yang menyajikan rangkuman peristiwa terkini dari Indonesia maupun dunia. |
+| 2026-11-28 19:00 UTC | 2026-11-28 19:05 UTC | Headline News | Headline News adalah program berita utama yang menyajikan rangkuman peristiwa terkini, baik nasional maupun internasional, dengan penyampaian yang cepat dan akurat. |
+| 2026-11-28 19:05 UTC | 2026-11-28 19:30 UTC | Metro Hari Ini | Program berita harian yang menyajikan rangkuman peristiwa terkini dari Indonesia maupun dunia. |
+| 2026-11-28 19:30 UTC | 2026-11-28 20:00 UTC | Metro Hari Ini | Program berita harian yang menyajikan rangkuman peristiwa terkini dari Indonesia maupun dunia. |
+| 2026-11-28 20:00 UTC | 2026-11-28 20:05 UTC | Headline News | Headline News adalah program berita utama yang menyajikan rangkuman peristiwa terkini, baik nasional maupun internasional, dengan penyampaian yang cepat dan akurat. |
+| 2026-11-28 20:05 UTC | 2026-11-28 21:05 UTC | Khazanah Islam |  |
+| 2026-11-28 20:05 UTC | 2026-11-28 20:30 UTC | Khazanah Islam | Khazanah Islam kembali hadir dengan nuansa baru yang lebih fresh namun tetap mendalam dan sarat akan pengetahuan serta keilmuan Islam. |
+| 2026-11-28 20:30 UTC | 2026-11-28 21:00 UTC | Khazanah Islam | Khazanah Islam kembali hadir dengan nuansa baru yang lebih fresh namun tetap mendalam dan sarat akan pengetahuan serta keilmuan Islam. |
+| 2026-11-28 21:00 UTC | 2026-11-28 21:05 UTC | Headline News | Headline News adalah program berita utama yang menyajikan rangkuman peristiwa terkini, baik nasional maupun internasional, dengan penyampaian yang cepat dan akurat. |
+| 2026-11-28 21:05 UTC | 2026-11-28 23:05 UTC | Top News |  |
+| 2026-11-28 21:05 UTC | 2026-11-28 21:30 UTC | Top News | Top News menyajikan berita dan peristiwa terhangat yang terjadi Indonesia dan beberapa mancanegara. |
+| 2026-11-28 21:30 UTC | 2026-11-28 22:00 UTC | Top News | Top News menyajikan berita dan peristiwa terhangat yang terjadi Indonesia dan beberapa mancanegara. |
+| 2026-11-28 22:00 UTC | 2026-11-28 22:05 UTC | Headline News | Headline News adalah program berita utama yang menyajikan rangkuman peristiwa terkini, baik nasional maupun internasional, dengan penyampaian yang cepat dan akurat. |
+| 2026-11-28 22:05 UTC | 2026-11-28 22:30 UTC | Top News | Top News menyajikan berita dan peristiwa terhangat yang terjadi Indonesia dan beberapa mancanegara. |
+| 2026-11-28 22:30 UTC | 2026-11-28 23:00 UTC | Top News | Top News menyajikan berita dan peristiwa terhangat yang terjadi Indonesia dan beberapa mancanegara. |
+| 2026-11-28 23:00 UTC | 2026-11-28 23:30 UTC | Metro Sport | Program berita dan liputan olahraga yang menghadirkan informasi terkini dari dunia olahraga, baik nasional maupun internasional. |
+| 2026-11-28 23:05 UTC | 2026-11-28 23:30 UTC | Metro Sport |  |
+| 2026-11-28 23:30 UTC | 2026-11-29 00:05 UTC | Inovator |  |
+| 2026-11-28 23:30 UTC | 2026-11-29 00:00 UTC | Inovator | Menayangkan sebuah laporan dari berita mancanegara yang aktual, fakta, dan terkini. |
+| 2026-11-29 00:00 UTC | 2026-11-29 00:05 UTC | Headline News | Headline News adalah program berita utama yang menyajikan rangkuman peristiwa terkini, baik nasional maupun internasional, dengan penyampaian yang cepat dan akurat. |
+| 2026-11-29 00:05 UTC | 2026-11-29 00:30 UTC | Menembus Batas |  |
+| 2026-11-29 00:30 UTC | 2026-11-29 02:30 UTC | Selamat Pagi Indonesia |  |
+| 2026-11-29 00:30 UTC | 2026-11-29 01:00 UTC | Selamat Pagi Indonesia | Selamat Pagi Indonesia adalah acara gelar wicara televisi Indonesia yang ditayangkan di MetroTV. Acara ini adalah peleburan dari dua acara gelar wicara yang pernah ditayangkan MetroTV yaitu 8-11 Show dan Bincang Pagi |
+| 2026-11-29 01:00 UTC | 2026-11-29 01:05 UTC | Headline News | Headline News adalah program berita utama yang menyajikan rangkuman peristiwa terkini, baik nasional maupun internasional, dengan penyampaian yang cepat dan akurat. |
+| 2026-11-29 01:05 UTC | 2026-11-29 01:30 UTC | Selamat Pagi Indonesia | Selamat Pagi Indonesia adalah acara gelar wicara televisi Indonesia yang ditayangkan di MetroTV. Acara ini adalah peleburan dari dua acara gelar wicara yang pernah ditayangkan MetroTV yaitu 8-11 Show dan Bincang Pagi |
+| 2026-11-29 01:30 UTC | 2026-11-29 02:00 UTC | Selamat Pagi Indonesia | Selamat Pagi Indonesia adalah acara gelar wicara televisi Indonesia yang ditayangkan di MetroTV. Acara ini adalah peleburan dari dua acara gelar wicara yang pernah ditayangkan MetroTV yaitu 8-11 Show dan Bincang Pagi |
+| 2026-11-29 02:00 UTC | 2026-11-29 02:05 UTC | Headline News | Headline News adalah program berita utama yang menyajikan rangkuman peristiwa terkini, baik nasional maupun internasional, dengan penyampaian yang cepat dan akurat. |
+| 2026-11-29 02:05 UTC | 2026-11-29 02:30 UTC | Selamat Pagi Indonesia | Selamat Pagi Indonesia adalah acara gelar wicara televisi Indonesia yang ditayangkan di MetroTV. Acara ini adalah peleburan dari dua acara gelar wicara yang pernah ditayangkan MetroTV yaitu 8-11 Show dan Bincang Pagi |
+| 2026-11-29 02:30 UTC | 2026-11-29 03:05 UTC | Go Healthy |  |
+| 2026-11-29 02:30 UTC | 2026-11-29 03:00 UTC | Go Healthy | Program Go Healthy di Metro TV adalah segmen tentang kesehatan dan gaya hidup sehat. |
+| 2026-11-29 03:00 UTC | 2026-11-29 03:05 UTC | Headline News | Headline News adalah program berita utama yang menyajikan rangkuman peristiwa terkini, baik nasional maupun internasional, dengan penyampaian yang cepat dan akurat. |
+| 2026-11-29 03:05 UTC | 2026-11-29 03:30 UTC | Melihat Indonesia |  |
+| 2026-11-29 03:30 UTC | 2026-11-29 04:05 UTC | Journey |  |
+| 2026-11-29 03:30 UTC | 2026-11-29 04:00 UTC | Journey | Journey adalah program Metro TV yang menyajkan tayangan pengetahuan tentang destinasi peninggalan atau destinasi wisata di seluruh Indonesia. |
+| 2026-11-29 04:00 UTC | 2026-11-29 04:05 UTC | Headline News | Headline News adalah program berita utama yang menyajikan rangkuman peristiwa terkini, baik nasional maupun internasional, dengan penyampaian yang cepat dan akurat. |
+| 2026-11-29 04:05 UTC | 2026-11-29 06:00 UTC | Metro Siang |  |
+| 2026-11-29 04:05 UTC | 2026-11-29 06:05 UTC | Metro Siang (L) | Program berita siang yang menyajikan rangkuman peristiwa terkini dari Indonesia dan di seluruh dunia. |
+| 2026-11-29 06:00 UTC | 2026-11-29 07:05 UTC | Showbizz |  |
+| 2026-11-29 06:05 UTC | 2026-11-29 06:30 UTC | Showbizz | Showbiz merupakan program dari televisi MetroTV. Program ini membahas berbagai trend dan info dari dunia hiburan. |
+| 2026-11-29 06:30 UTC | 2026-11-29 07:00 UTC | Showbizz | Showbiz merupakan program dari televisi MetroTV. Program ini membahas berbagai trend dan info dari dunia hiburan. |
+| 2026-11-29 07:00 UTC | 2026-11-29 07:05 UTC | Headline News | Headline News adalah program berita utama yang menyajikan rangkuman peristiwa terkini, baik nasional maupun internasional, dengan penyampaian yang cepat dan akurat. |
+| 2026-11-29 07:05 UTC | 2026-11-29 08:30 UTC | Metro Siang |  |
+| 2026-11-29 07:05 UTC | 2026-11-29 07:30 UTC | Metro Siang | Program berita siang yang menyajikan rangkuman peristiwa terkini dari Indonesia maupun dunia. |
+| 2026-11-29 07:30 UTC | 2026-11-29 08:00 UTC | Metro Siang | Program berita siang yang menyajikan rangkuman peristiwa terkini dari Indonesia maupun dunia. |
+| 2026-11-29 08:00 UTC | 2026-11-29 08:05 UTC | Headline News | Headline News adalah program berita utama yang menyajikan rangkuman peristiwa terkini, baik nasional maupun internasional, dengan penyampaian yang cepat dan akurat. |
+| 2026-11-29 08:05 UTC | 2026-11-29 08:30 UTC | Metro Siang | Program berita siang yang menyajikan rangkuman peristiwa terkini dari Indonesia maupun dunia. |
+| 2026-11-29 08:30 UTC | 2026-11-29 09:05 UTC | Realitas |  |
+| 2026-11-29 08:30 UTC | 2026-11-29 09:00 UTC | Realitas | Menyajikan berbagai berita dan peristiwa yang sedang hangat di Indonesia dan beberapa mancanegara. |
+| 2026-11-29 09:00 UTC | 2026-11-29 09:05 UTC | Headline News | Headline News adalah program berita utama yang menyajikan rangkuman peristiwa terkini, baik nasional maupun internasional, dengan penyampaian yang cepat dan akurat. |
+| 2026-11-29 09:05 UTC | 2026-11-29 10:30 UTC | Metro Hari Ini |  |
+| 2026-11-29 09:05 UTC | 2026-11-29 09:30 UTC | Metro Hari Ini | Program berita harian yang menyajikan rangkuman peristiwa terkini dari Indonesia maupun dunia. |
+| 2026-11-29 09:30 UTC | 2026-11-29 10:00 UTC | Metro Hari Ini | Program berita harian yang menyajikan rangkuman peristiwa terkini dari Indonesia maupun dunia. |
+| 2026-11-29 10:00 UTC | 2026-11-29 10:20 UTC | Metro Hari Ini | Program berita harian yang menyajikan rangkuman peristiwa terkini dari Indonesia maupun dunia. |
+| 2026-11-29 10:20 UTC | 2026-11-29 10:30 UTC | Metro Hari Ini | Program berita harian yang menyajikan rangkuman peristiwa terkini dari Indonesia maupun dunia. |
+| 2026-11-29 10:30 UTC | 2026-11-29 12:30 UTC | Primetime News |  |
+| 2026-11-29 10:30 UTC | 2026-11-29 11:00 UTC | Primetime News | Program berita utama malam hari yang menyajikan rangkuman peristiwa terkini dari Indonesia maupun dunia. |
+| 2026-11-29 11:00 UTC | 2026-11-29 11:30 UTC | Primetime News | Program berita utama malam hari yang menyajikan rangkuman peristiwa terkini dari Indonesia maupun dunia. |
+| 2026-11-29 11:30 UTC | 2026-11-29 12:00 UTC | Primetime News | Program berita utama malam hari yang menyajikan rangkuman peristiwa terkini dari Indonesia maupun dunia. |
+| 2026-11-29 12:00 UTC | 2026-11-29 12:05 UTC | Headline News | Headline News adalah program berita utama yang menyajikan rangkuman peristiwa terkini, baik nasional maupun internasional, dengan penyampaian yang cepat dan akurat. |
+| 2026-11-29 12:05 UTC | 2026-11-29 12:30 UTC | Primetime News | Program berita utama malam hari yang menyajikan rangkuman peristiwa terkini dari Indonesia maupun dunia. |
+| 2026-11-29 12:30 UTC | 2026-11-29 13:05 UTC | Metro This Week |  |
+| 2026-11-29 12:30 UTC | 2026-11-29 12:45 UTC | Metro This Week | Program berita mingguan yang merangkum peristiwa penting dan sorotan utama dari Indonesia maupun dunia selama sepekan terakhir. |
+| 2026-11-29 12:45 UTC | 2026-11-29 13:00 UTC | Metro This Week | Program berita mingguan yang merangkum peristiwa penting dan sorotan utama dari Indonesia maupun dunia selama sepekan terakhir. |
+| 2026-11-29 13:00 UTC | 2026-11-29 13:05 UTC | Headline News | Headline News adalah program berita utama yang menyajikan rangkuman peristiwa terkini, baik nasional maupun internasional, dengan penyampaian yang cepat dan akurat. |
+| 2026-11-29 13:05 UTC | 2026-11-29 14:05 UTC | Top News |  |
+| 2026-11-29 13:05 UTC | 2026-11-29 13:30 UTC | Top News | Top News menyajikan berita dan peristiwa terhangat yang terjadi Indonesia dan beberapa mancanegara. |
+| 2026-11-29 13:30 UTC | 2026-11-29 14:00 UTC | Top News | Top News menyajikan berita dan peristiwa terhangat yang terjadi Indonesia dan beberapa mancanegara. |
+| 2026-11-29 14:00 UTC | 2026-11-29 14:05 UTC | Headline News | Headline News adalah program berita utama yang menyajikan rangkuman peristiwa terkini, baik nasional maupun internasional, dengan penyampaian yang cepat dan akurat. |
+| 2026-11-29 14:05 UTC | 2026-11-29 15:05 UTC | Q & A |  |
+| 2026-11-29 14:05 UTC | 2026-11-29 14:30 UTC | Q&A | Q&A adalah sebuah acara gelar wicara yang ditayangkan oleh stasiun televisi Metro TV. Acara ini menampilkan narasumber utama yang akan menjawab dan mengklarifikasi isu-isu tertentu dari para panelis terpilih yang duduk di seberang narasumber. |
+| 2026-11-29 14:30 UTC | 2026-11-29 15:00 UTC | Q&A | Q&A adalah sebuah acara gelar wicara yang ditayangkan oleh stasiun televisi Metro TV. Acara ini menampilkan narasumber utama yang akan menjawab dan mengklarifikasi isu-isu tertentu dari para panelis terpilih yang duduk di seberang narasumber. |
+| 2026-11-29 15:00 UTC | 2026-11-29 15:05 UTC | Headline News | Headline News adalah program berita utama yang menyajikan rangkuman peristiwa terkini, baik nasional maupun internasional, dengan penyampaian yang cepat dan akurat. |
+| 2026-11-29 15:05 UTC | 2026-11-29 15:30 UTC | Metro Sport |  |
+| 2026-11-29 15:30 UTC | 2026-11-29 16:05 UTC | Metro This Week |  |
+| 2026-11-29 15:30 UTC | 2026-11-29 16:00 UTC | Metro This Week | Program berita mingguan yang merangkum peristiwa penting dan sorotan utama dari Indonesia maupun dunia selama sepekan terakhir. |
+| 2026-11-29 16:00 UTC | 2026-11-29 16:05 UTC | Headline News | Headline News adalah program berita utama yang menyajikan rangkuman peristiwa terkini, baik nasional maupun internasional, dengan penyampaian yang cepat dan akurat. |
+| 2026-11-29 16:05 UTC | 2026-11-29 17:05 UTC | Kick Andy |  |
+| 2026-11-29 16:05 UTC | 2026-11-29 16:30 UTC | Kick Andy | Kick Andy adalah sebuah acara televisi gelar wicara yang ditayangkan di MetroTV dan dipandu oleh Andy F. Noya.Tema wicara acara ini sangat beragam dan Andy F. Noya juga sering menampilkan narasumber dari tempat terpencil yang karya dan kisah hidupnya menjadi inspirasi banyak orang. Acara ini memiliki beberapa acara turunan, yaitu Kick Andy Heroes, Kick Andy Young Heroes, Kick Andy Hope, Kick Andy On Location dan Kick Andy Double Check. |
+| 2026-11-29 16:30 UTC | 2026-11-29 17:00 UTC | Kick Andy | Kick Andy adalah sebuah acara televisi gelar wicara yang ditayangkan di MetroTV dan dipandu oleh Andy F. Noya.Tema wicara acara ini sangat beragam dan Andy F. Noya juga sering menampilkan narasumber dari tempat terpencil yang karya dan kisah hidupnya menjadi inspirasi banyak orang. Acara ini memiliki beberapa acara turunan, yaitu Kick Andy Heroes, Kick Andy Young Heroes, Kick Andy Hope, Kick Andy On Location dan Kick Andy Double Check. |
+| 2026-11-29 17:00 UTC | 2026-11-29 17:05 UTC | Headline News | Headline News adalah program berita utama yang menyajikan rangkuman peristiwa terkini, baik nasional maupun internasional, dengan penyampaian yang cepat dan akurat. |
+| 2026-11-29 17:05 UTC | 2026-11-29 17:30 UTC | Primetime News | Program berita utama malam hari yang menyajikan rangkuman peristiwa terkini dari Indonesia maupun dunia. |
+| 2026-11-29 17:30 UTC | 2026-11-29 18:00 UTC | Primetime News | Program berita utama malam hari yang menyajikan rangkuman peristiwa terkini dari Indonesia maupun dunia. |
+| 2026-11-29 18:00 UTC | 2026-11-29 18:05 UTC | Headline News | Headline News adalah program berita utama yang menyajikan rangkuman peristiwa terkini, baik nasional maupun internasional, dengan penyampaian yang cepat dan akurat. |
+| 2026-11-29 18:05 UTC | 2026-11-29 18:15 UTC | Primetime News | Program berita utama malam hari yang menyajikan rangkuman peristiwa terkini dari Indonesia maupun dunia. |
+| 2026-11-29 18:15 UTC | 2026-11-29 18:30 UTC | Primetime News | Program berita utama malam hari yang menyajikan rangkuman peristiwa terkini dari Indonesia maupun dunia. |
+| 2026-11-29 18:30 UTC | 2026-11-29 19:00 UTC | Metro Hari Ini | Program berita harian yang menyajikan rangkuman peristiwa terkini dari Indonesia maupun dunia. |
+| 2026-11-29 19:00 UTC | 2026-11-29 19:05 UTC | Headline News | Headline News adalah program berita utama yang menyajikan rangkuman peristiwa terkini, baik nasional maupun internasional, dengan penyampaian yang cepat dan akurat. |
+| 2026-11-29 19:05 UTC | 2026-11-29 19:30 UTC | Metro Hari Ini | Program berita harian yang menyajikan rangkuman peristiwa terkini dari Indonesia maupun dunia. |
+| 2026-11-29 19:30 UTC | 2026-11-29 20:00 UTC | Metro Hari Ini | Program berita harian yang menyajikan rangkuman peristiwa terkini dari Indonesia maupun dunia. |
+| 2026-11-29 20:00 UTC | 2026-11-29 20:05 UTC | Headline News | Headline News adalah program berita utama yang menyajikan rangkuman peristiwa terkini, baik nasional maupun internasional, dengan penyampaian yang cepat dan akurat. |
+| 2026-11-29 20:05 UTC | 2026-11-29 20:30 UTC | Metro Hari Ini | Program berita harian yang menyajikan rangkuman peristiwa terkini dari Indonesia maupun dunia. |
+| 2026-11-29 20:30 UTC | 2026-11-29 21:00 UTC | Realitas | Menyajikan berbagai berita dan peristiwa yang sedang hangat di Indonesia dan beberapa mancanegara. |
+| 2026-11-29 21:00 UTC | 2026-11-29 21:05 UTC | Headline News | Headline News adalah program berita utama yang menyajikan rangkuman peristiwa terkini, baik nasional maupun internasional, dengan penyampaian yang cepat dan akurat. |
+| 2026-11-29 21:05 UTC | 2026-11-29 21:30 UTC | Showbizz | Showbiz merupakan program dari televisi MetroTV. Program ini membahas berbagai trend dan info dari dunia hiburan. |
+| 2026-11-29 21:30 UTC | 2026-11-29 22:00 UTC | Showbizz | Showbiz merupakan program dari televisi MetroTV. Program ini membahas berbagai trend dan info dari dunia hiburan. |
+| 2026-11-29 22:00 UTC | 2026-11-29 22:05 UTC | Headline News | Headline News adalah program berita utama yang menyajikan rangkuman peristiwa terkini, baik nasional maupun internasional, dengan penyampaian yang cepat dan akurat. |
+| 2026-11-29 22:05 UTC | 2026-11-29 22:30 UTC | Top News | Top News menyajikan berita dan peristiwa terhangat yang terjadi Indonesia dan beberapa mancanegara. |
+| 2026-11-29 22:30 UTC | 2026-11-29 23:00 UTC | Top News | Top News menyajikan berita dan peristiwa terhangat yang terjadi Indonesia dan beberapa mancanegara. |
+| 2026-11-29 23:00 UTC | 2026-11-29 23:30 UTC | Metro Sport | Program berita dan liputan olahraga yang menghadirkan informasi terkini dari dunia olahraga, baik nasional maupun internasional. |
+| 2026-11-29 23:30 UTC | 2026-11-30 00:00 UTC | Go Healthy | Program Go Healthy di Metro TV adalah segmen tentang kesehatan dan gaya hidup sehat. |
+
+## tvOne.id@SD (12 programmes)
+
+| Start (UTC) | Stop (UTC) | Title | Sub-title / Description |
+|---|---|---|---|
+| 2026-11-28 12:00 UTC | 2026-11-28 15:00 UTC | TVOne | TVOne Event |
+| 2026-11-28 15:00 UTC | 2026-11-28 18:00 UTC | TVOne | TVOne Event |
+| 2026-11-28 18:00 UTC | 2026-11-28 21:00 UTC | TVOne | TVOne Event |
+| 2026-11-28 21:00 UTC | 2026-11-29 00:00 UTC | TVOne | TVOne Event |
+| 2026-11-29 00:00 UTC | 2026-11-29 03:00 UTC | TVOne | TVOne Event |
+| 2026-11-29 03:00 UTC | 2026-11-29 06:00 UTC | TVOne | TVOne Event |
+| 2026-11-29 06:00 UTC | 2026-11-29 09:00 UTC | TVOne | TVOne Event |
+| 2026-11-29 09:00 UTC | 2026-11-29 12:00 UTC | TVOne | TVOne Event |
+| 2026-11-29 12:00 UTC | 2026-11-29 15:00 UTC | TVOne | TVOne Event |
+| 2026-11-29 15:00 UTC | 2026-11-29 18:00 UTC | TVOne | TVOne Event |
+| 2026-11-29 18:00 UTC | 2026-11-29 21:00 UTC | TVOne | TVOne Event |
+| 2026-11-29 21:00 UTC | 2026-11-30 00:00 UTC | TVOne | TVOne Event |
 
