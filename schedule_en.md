@@ -1,4 +1,4 @@
-# Translated & Merged EPG Schedule (39 Channels)
+# Translated & Merged EPG Schedule (40 Channels)
 
 ## Arena PREMIUM 1.rs (0 programmes)
 
@@ -2271,4 +2271,64 @@
 | 2026-12-07 19:25 UTC | 2026-12-07 21:20 UTC | Tears Of The Sun | Seorang komandan Operasi Khusus memimpin timnya ke hutan Nigeria untuk menyelamatkan seorang dokter yang hanya akan bergabung dengan mereka jika mereka setuju untuk menyelamatkan 70 pengungsi juga. |
 | 2026-12-07 21:20 UTC | 2026-12-07 23:05 UTC | Blumhouse's Fantasy Island | Saat pemilik sekaligus pengelola sebuah pulau mewah mengundang sejumlah tamu untuk menjalani kehidupan impian mereka di pulau terpencil, kekacauan pun segera terjadi. |
 | 2026-12-07 23:05 UTC | 2026-12-08 00:25 UTC | Venom | Seorang reporter yang gagal menjalin ikatan dengan sesosok alien, salah satu parasit yang menginvasi Bumi. Namun, makhluk tersebut menyukai Bumi dan memutuskan untuk melindunginya. |
+
+## CNBCIndonesia.id@SD (55 programmes)
+
+| Start (UTC) | Stop (UTC) | Title | Sub-title / Description |
+|---|---|---|---|
+| 2026-12-05 21:00 UTC | 2026-12-05 23:00 UTC | Sharia Money: BPR Syariah Awards 2026 |  |
+| 2026-12-05 23:00 UTC | 2026-12-05 23:30 UTC | Cuap Cuap Cuan |  |
+| 2026-12-05 23:30 UTC | 2026-12-06 00:00 UTC | Cuap Cuap Cuan |  |
+| 2026-12-06 00:00 UTC | 2026-12-06 00:30 UTC | Cuap Cuap Cuan |  |
+| 2026-12-06 00:30 UTC | 2026-12-06 01:00 UTC | Cuap Cuap Cuan |  |
+| 2026-12-06 01:00 UTC | 2026-12-06 01:30 UTC | Cuap Cuap Cuan |  |
+| 2026-12-06 01:30 UTC | 2026-12-06 02:00 UTC | Tech A Look |  |
+| 2026-12-06 02:00 UTC | 2026-12-06 02:30 UTC | Tech A Look |  |
+| 2026-12-06 02:30 UTC | 2026-12-06 03:00 UTC | Tech A Look |  |
+| 2026-12-06 03:00 UTC | 2026-12-06 03:30 UTC | Big Stories Of The Week |  |
+| 2026-12-06 03:30 UTC | 2026-12-06 04:00 UTC | Number's Bite |  |
+| 2026-12-06 04:00 UTC | 2026-12-06 04:30 UTC | Number's Bite |  |
+| 2026-12-06 04:30 UTC | 2026-12-06 05:00 UTC | Number's Bite |  |
+| 2026-12-06 05:00 UTC | 2026-12-06 05:30 UTC | Number's Bite |  |
+| 2026-12-06 05:30 UTC | 2026-12-06 06:00 UTC | Energy Corner |  |
+| 2026-12-06 06:00 UTC | 2026-12-06 06:30 UTC | Energy Corner |  |
+| 2026-12-06 06:30 UTC | 2026-12-06 07:00 UTC | Legal Money |  |
+| 2026-12-06 07:00 UTC | 2026-12-06 08:30 UTC | Road To CNBC Indonesia Awards 2026 |  |
+| 2026-12-06 08:30 UTC | 2026-12-06 10:00 UTC | Road To CNBC Indonesia Awards 2026 |  |
+| 2026-12-06 10:00 UTC | 2026-12-06 10:30 UTC | Big Stories Of The Week |  |
+| 2026-12-06 10:30 UTC | 2026-12-06 11:30 UTC | Big Stories Of The Week |  |
+| 2026-12-06 11:30 UTC | 2026-12-06 12:00 UTC | Cuap Cuap Cuan |  |
+| 2026-12-06 12:00 UTC | 2026-12-06 12:30 UTC | Cuap Cuap Cuan |  |
+| 2026-12-06 12:30 UTC | 2026-12-06 13:00 UTC | Cuap Cuap Cuan |  |
+| 2026-12-06 13:00 UTC | 2026-12-06 13:30 UTC | Big Stories Of The Week |  |
+| 2026-12-06 13:30 UTC | 2026-12-06 14:00 UTC | Big Stories Of The Week |  |
+| 2026-12-06 14:00 UTC | 2026-12-06 14:30 UTC | Cuap Cuap Cuan |  |
+| 2026-12-06 14:30 UTC | 2026-12-06 15:00 UTC | Number's Bite |  |
+| 2026-12-06 15:00 UTC | 2026-12-06 15:30 UTC | Number's Bite |  |
+| 2026-12-06 15:30 UTC | 2026-12-06 16:00 UTC | Number's Bite |  |
+| 2026-12-06 16:00 UTC | 2026-12-06 16:30 UTC | Cuap Cuap Cuan |  |
+| 2026-12-06 16:30 UTC | 2026-12-06 17:00 UTC | Cuap Cuap Cuan |  |
+| 2026-12-06 17:00 UTC | 2026-12-06 17:30 UTC | Tech A Look |  |
+| 2026-12-06 17:30 UTC | 2026-12-06 18:00 UTC | Tech A Look |  |
+| 2026-12-06 18:00 UTC | 2026-12-06 18:30 UTC | Tech A Look |  |
+| 2026-12-06 18:30 UTC | 2026-12-06 19:00 UTC | Energy Corner |  |
+| 2026-12-06 19:00 UTC | 2026-12-06 19:30 UTC | Energy Corner |  |
+| 2026-12-06 19:30 UTC | 2026-12-06 20:00 UTC | Legal Money |  |
+| 2026-12-06 20:00 UTC | 2026-12-06 21:30 UTC | Road To CNBC Indonesia Awards 2026 |  |
+| 2026-12-06 21:30 UTC | 2026-12-06 23:00 UTC | Road To CNBC Indonesia Awards 2026 |  |
+| 2026-12-06 23:00 UTC | 2026-12-06 23:30 UTC | Big Stories Of The Week |  |
+| 2026-12-06 23:30 UTC | 2026-12-07 00:00 UTC | Big Stories Of The Week |  |
+| 2026-12-07 00:00 UTC | 2026-12-07 00:30 UTC | Big Stories Of The Week |  |
+| 2026-12-07 00:30 UTC | 2026-12-07 01:00 UTC | Cuap Cuap Cuan |  |
+| 2026-12-07 01:00 UTC | 2026-12-07 03:00 UTC | Squawk Box - Live |  |
+| 2026-12-07 03:00 UTC | 2026-12-07 05:11 UTC | BRI Wealth Dialogues 2026 - Live |  |
+| 2026-12-07 05:11 UTC | 2026-12-07 06:30 UTC | Big Stories Of The Week |  |
+| 2026-12-07 06:30 UTC | 2026-12-07 07:35 UTC | BRI Wealth Dialogues 2026 - Live |  |
+| 2026-12-07 07:35 UTC | 2026-12-07 08:00 UTC | Big Stories Of The Week |  |
+| 2026-12-07 08:00 UTC | 2026-12-07 09:07 UTC | BRI Wealth Dialogues 2026 - Live |  |
+| 2026-12-07 09:07 UTC | 2026-12-07 09:45 UTC | Big Stories Of The Week |  |
+| 2026-12-07 09:45 UTC | 2026-12-07 11:30 UTC | Road To CNBC Indonesia Awards 2026 - Live |  |
+| 2026-12-07 11:30 UTC | 2026-12-07 12:00 UTC | Cuap Cuap Cuan |  |
+| 2026-12-07 12:00 UTC | 2026-12-07 14:00 UTC | Squawk Box |  |
+| 2026-12-07 14:00 UTC | 2026-12-07 18:30 UTC | BRI Wealth Dialogues 2026 |  |
 
