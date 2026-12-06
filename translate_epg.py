@@ -23,6 +23,7 @@ EXTRA_CHANNELS = [
     'MetroTV.id@SD',
     'tvOne.id@SD',
     'tvOne@SD',
+    'GalaxyPremium.id@SD',
 ]
 EXTRA_SET = set(EXTRA_CHANNELS)
 
