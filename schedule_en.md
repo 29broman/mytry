@@ -1,4 +1,4 @@
-# Translated & Merged EPG Schedule (40 Channels)
+# Translated & Merged EPG Schedule (44 Channels)
 
 ## Arena PREMIUM 1.rs (0 programmes)
 
@@ -2331,4 +2331,151 @@
 | 2026-12-07 11:30 UTC | 2026-12-07 12:00 UTC | Cuap Cuap Cuan |  |
 | 2026-12-07 12:00 UTC | 2026-12-07 14:00 UTC | Squawk Box |  |
 | 2026-12-07 14:00 UTC | 2026-12-07 18:30 UTC | BRI Wealth Dialogues 2026 |  |
+
+## MoviesNow.in@SD (31 programmes)
+
+| Start (UTC) | Stop (UTC) | Title | Sub-title / Description |
+|---|---|---|---|
+| 2026-12-06 03:59 UTC | 2026-12-06 05:41 UTC | Despicable Me 2 | When a new criminal arrives in town, the Anti-Villain League recruits Gru to stop him. Though he refuses at first, he agrees after his aide returns to her old evil ways. |
+| 2026-12-06 05:41 UTC | 2026-12-06 07:49 UTC | The Mummy Returns | The mummified body of Imhotep is shipped to a museum in London, where he once again wakes and begins his campaign of rage and terror |
+| 2026-12-06 07:49 UTC | 2026-12-06 09:56 UTC | Van Helsing | The notorious monster hunter is sent to Transylvania to stop Count Dracula who is using Dr. Frankenstein's research and a werewolf for some sinister purpose. |
+| 2026-12-06 09:56 UTC | 2026-12-06 11:27 UTC | Kung Fu Panda 2 | Po and his friends equipped with a deadly new weapon, fight to stop a peacock villain from conquering China. |
+| 2026-12-06 11:27 UTC | 2026-12-06 13:08 UTC | Freaky | After swapping bodies with a deranged serial killer, a high-school senior discovers that she has fewer than 24 hours before the change becomes permanent. |
+| 2026-12-06 13:08 UTC | 2026-12-06 15:15 UTC | Godzilla: King Of The Monsters | A legendary monster, King Ghidorah, awakens Rodan and other titans to destroy the world, forcing Monarch to rely on the mighty Godzilla to rise and stop them. |
+| 2026-12-06 15:15 UTC | 2026-12-06 16:46 UTC | Minions | Minions Stuart, Kevin, and Bob are recruited by Scarlet Overkill, a supervillain who, alongside her inventor husband Herb, hatches a plot to take over the world. |
+| 2026-12-06 16:46 UTC | 2026-12-06 18:52 UTC | White House Down | When a paramilitary group engineers a violent takeover of the White House, the president must try to hide from the attackers until he can be rescued. |
+| 2026-12-06 18:52 UTC | 2026-12-06 20:12 UTC | Vehicle 19 | In Johannesburg, an American parole breaker unknowingly picks up a rental car that will tie him to a web of corrupt local police. |
+| 2026-12-06 20:12 UTC | 2026-12-06 21:30 UTC | Mune | When a wicked magma demon snatches the sun, the new guardians must go on an epic quest to save both the sun and moon from disaster! |
+| 2026-12-06 21:30 UTC | 2026-12-06 21:38 UTC | Lll S03 Shruti Hassan | Shruti Haasan joins the lively comedy and entertainment show, sharing her personality, stories and humour in an engaging episode filled with conversations, fun moments and celebrity charm. |
+| 2026-12-06 21:38 UTC | 2026-12-06 21:48 UTC | Lll S03 Riteish & Genelia | The host engages in a candid conversation with celebrity guests who share intimate details about their personal and professional lives. |
+| 2026-12-06 21:48 UTC | 2026-12-06 23:05 UTC | Sinister 2 | Courtney and her sons face supernatural horrors in their haunted home. |
+| 2026-12-06 23:05 UTC | 2026-12-07 00:50 UTC | Kung Fu Yoga | An archaeology professor and his partner fight for India's lost treasure. |
+| 2026-12-07 00:50 UTC | 2026-12-07 02:33 UTC | Rogue Warfare | An elite multinational special forces squad launches a perilous covert mission behind enemy lines to rescue a scientist and stop a global terror plot. |
+| 2026-12-07 02:33 UTC | 2026-12-07 04:29 UTC | The Huntsman: Winter war | Eric and fellow warrior Sara, raised as members of ice Queen Freya's army, try to conceal their forbidden love as they fight to survive the wicked intentions of both Freya and her sister Ravenna. |
+| 2026-12-07 04:29 UTC | 2026-12-07 06:40 UTC | Spider-Man 2 (2004) | Peter Parker is beset with troubles in his failing personal life as he battles a brilliant scientist named Doctor Otto Octavius. |
+| 2026-12-07 06:40 UTC | 2026-12-07 08:42 UTC | Jumanji: Welcome To The Jungle | Four teenagers are sucked into a magical video game, and the only way they can escape is to work together to finish the game. |
+| 2026-12-07 08:42 UTC | 2026-12-07 11:00 UTC | The Amazing Spider-Man | After Peter Parker is bitten by a genetically altered spider, he gains newfound, spider-like powers and ventures out to save the city from the machinations of a mysterious reptilian foe. |
+| 2026-12-07 11:00 UTC | 2026-12-07 13:08 UTC | How To Train Your Dragon | A hapless young Viking who aspires to hunt dragons becomes the unlikely friend of a young dragon himself, and learns there may be more to the creatures than he assumed. |
+| 2026-12-07 13:08 UTC | 2026-12-07 15:15 UTC | Van Helsing | The notorious monster hunter is sent to Transylvania to stop Count Dracula who is using Dr. Frankenstein's research and a werewolf for some sinister purpose. |
+| 2026-12-07 15:15 UTC | 2026-12-07 16:45 UTC | Kung Fu Panda 2 | Po and his friends equipped with a deadly new weapon, fight to stop a peacock villain from conquering China. |
+| 2026-12-07 16:45 UTC | 2026-12-07 18:27 UTC | The Mummy ('17) | In 1940, the British Royal Air Force fights a desperate battle to prevent the Luftwaffe from gaining air superiority over the English Channel as a prelude to a possible Axis invasion of the U.K. |
+| 2026-12-07 18:27 UTC | 2026-12-07 19:58 UTC | Transporter Refueled | Former mercenary teams up with criminals to stop a Russian crime lord. |
+| 2026-12-07 19:58 UTC | 2026-12-07 21:26 UTC | Fallen | Homicide detective John Hobbes witnesses the execution of serial killer Edgar Reese. Soon after the execution, the killings start again, and they are very similar to Reese's style. |
+| 2026-12-07 21:26 UTC | 2026-12-07 21:30 UTC | LLL S03 ZAKIR KHAN | The host engages in a candid conversation with celebrity guests who share intimate details about their personal and professional lives. |
+| 2026-12-07 21:30 UTC | 2026-12-07 22:57 UTC | The Night Clerk | A voyeuristic hotel clerk becomes the subject of a murder investigation. |
+| 2026-12-07 22:57 UTC | 2026-12-08 00:29 UTC | Tactical Forces | A training exercise for the LAPD SWAT Team goes terribly wrong when they find themselves pitted against two rival gangs while trapped in an abandoned Hangar, armed with nothing but blanks. |
+| 2026-12-08 00:29 UTC | 2026-12-08 02:27 UTC | Nightcrawler | A petty thief desperate for work muscles into the world of crime journalism and becomes the star of his own story as he blurs the line between observer and participant. |
+| 2026-12-08 02:27 UTC | 2026-12-08 04:04 UTC | Transporter Refueled | Former mercenary teams up with criminals to stop a Russian crime lord. |
+| 2026-12-08 04:04 UTC | 2026-12-08 05:35 UTC | Shrek | A mean lord exiles fairytale creatures to the swamp of a grumpy ogre, who must go on a quest and rescue a princess for the lord in order to get his land back. |
+
+## MNX.in@SD (33 programmes)
+
+| Start (UTC) | Stop (UTC) | Title | Sub-title / Description |
+|---|---|---|---|
+| 2026-12-06 04:26 UTC | 2026-12-06 05:38 UTC | Piranha 3DD | Bloodthirsty piranhas invade newly opened waterpark after Lake Victoria. |
+| 2026-12-06 05:38 UTC | 2026-12-06 07:09 UTC | Johnny English | After a sudden attack on the MI5, Johnny English, Britain's most confident yet unintelligent spy, becomes Britain's only spy. |
+| 2026-12-06 07:09 UTC | 2026-12-06 08:48 UTC | Kung Fu Hustle | In 1940s Shanghai, a man wanted to join the Axe Gang, but the residents defended their turf with extraordinary powers. |
+| 2026-12-06 08:48 UTC | 2026-12-06 10:26 UTC | Rambo: First Blood Part II | ohn Rambo is released from prison by the government for a top-secret covert mission to the last place on Earth he'd want to return - the jungles of Vietnam. |
+| 2026-12-06 10:26 UTC | 2026-12-06 12:11 UTC | Ted | John Bennett's childhood wish brings his foul-mouthed teddy bear Ted to life, testing his adulthood and romance with Lori through outrageous comedy. |
+| 2026-12-06 12:11 UTC | 2026-12-06 14:04 UTC | Now You See Me | FBI and Interpol pursue illusionist bank robbers who reward audiences with stolen cash during shows. |
+| 2026-12-06 14:04 UTC | 2026-12-06 15:30 UTC | Gun | Angel is released from prison and is reunited with his friend Rich who helps him smuggle weapons in a gun-running ring. But Detroit police and the FBI have declared war on arms smuggling. |
+| 2026-12-06 15:30 UTC | 2026-12-06 17:08 UTC | Despicable Me | When a criminal mastermind uses a trio of orphan girls as pawns for a grand scheme, he finds their love is profoundly changing him for the better. |
+| 2026-12-06 17:08 UTC | 2026-12-06 19:04 UTC | Nightcrawler | A petty thief desperate for work muscles into the world of crime journalism and becomes the star of his own story as he blurs the line between observer and participant. |
+| 2026-12-06 19:04 UTC | 2026-12-06 20:39 UTC | Braven | Joe Braven, a logger, needs to fight a group of drug traffickers at a mountain cabin in order to protect his wife and his father. |
+| 2026-12-06 20:39 UTC | 2026-12-06 22:10 UTC | Superfast | A spoof on The Fast and the Furious 2001 and the following FandF movies. An undercover cop joins a gang of criminal street racers to get close to the LA crime kingpin. |
+| 2026-12-06 22:10 UTC | 2026-12-06 22:26 UTC | LLL S03 Benny Dayal | The host engages in a candid conversation with celebrity guests who share intimate details about their personal and professional lives |
+| 2026-12-06 22:26 UTC | 2026-12-06 22:37 UTC | LLL S03_MRUNAL THAKUR 04 | NA |
+| 2026-12-06 22:37 UTC | 2026-12-06 23:29 UTC | The Love Laugh Live Show - Season 3 | The host engages in a candid conversation with celebrity guests who share intimate details about their personal and professional lives. |
+| 2026-12-06 23:29 UTC | 2026-12-07 01:02 UTC | Backtrace | The lone surviving thief of a violent bank robbery is sprung from a high security facility and administered an experimental drug. |
+| 2026-12-07 01:02 UTC | 2026-12-07 02:43 UTC | Escape Plan 2: Hades | Ray Breslin, who once escaped an impossible prison, now runs a security team. When a teammate vanishes, Breslin must return to the prison he fled to save them. |
+| 2026-12-07 02:43 UTC | 2026-12-07 04:27 UTC | Recoil | Recoil is an intense action thriller that follows the story of a man seeking revenge, filled with suspense, action sequences, and a gripping narrative. |
+| 2026-12-07 04:27 UTC | 2026-12-07 06:51 UTC | The Hunger Games | Katniss volunteers for a deadly tournament to save her sister. With little training and fierce opponents, she must rely on instinct and heart to survive the brutal games. |
+| 2026-12-07 06:51 UTC | 2026-12-07 08:29 UTC | The Trust | Lusting for a mysterious safe guarded by a gang, two rogue cops find themselves in a life and death situation. |
+| 2026-12-07 08:29 UTC | 2026-12-07 10:32 UTC | Warcraft | As an Orc horde invades the planet Azeroth using a magic portal, a few human heroes and dissenting Orcs must attempt to stop the true evil behind this war. |
+| 2026-12-07 10:32 UTC | 2026-12-07 12:13 UTC | Force Of Execution | A crime boss who runs a southwestern town needs the help of his former hit-man to deal with a new threat to his empire. |
+| 2026-12-07 12:13 UTC | 2026-12-07 13:49 UTC | The Night Clerk | A voyeuristic hotel clerk becomes the subject of a murder investigation. |
+| 2026-12-07 13:49 UTC | 2026-12-07 15:30 UTC | The Angry Birds Movie 2 | The flightless birds and scheming green pigs take their feud to the next level. |
+| 2026-12-07 15:30 UTC | 2026-12-07 17:30 UTC | Hellboy II: The Golden Army | A prince of the mythical world starts a rebellion against humanity in order to rule the Earth. Hellboy and his team must fight to stop him from locating the all-powerful Golden Army. |
+| 2026-12-07 17:30 UTC | 2026-12-07 19:00 UTC | Johnny English | After a sudden attack on the MI5, Johnny English, Britain's most confident yet unintelligent spy, becomes Britain's only spy. |
+| 2026-12-07 19:00 UTC | 2026-12-07 20:31 UTC | Freelancers | The son of a slain NYPD officer joins the force, where he falls in with his father's former partner and a team of rogue cops. |
+| 2026-12-07 20:31 UTC | 2026-12-07 22:05 UTC | Maximum Conviction | Two former black ops operatives are required to transfer two female convicts to a prison. While on their way, unknown assailants attack them. |
+| 2026-12-07 22:05 UTC | 2026-12-07 22:16 UTC | LLL S03_MRUNAL THAKUR 04 | NA |
+| 2026-12-07 22:16 UTC | 2026-12-07 22:31 UTC | LLL S03 MALLIKA SHERAWAT 03 | The host engages in a candid conversation with celebrity guests who share intimate details about their personal and professional lives. |
+| 2026-12-07 22:31 UTC | 2026-12-08 00:21 UTC | Snowpiercer | In a future where a failed climate change experiment has killed all life except for the survivors who boarded the Snowpiercer a train that travels around the globe, a new class system emerges. |
+| 2026-12-08 00:21 UTC | 2026-12-08 02:05 UTC | Born To Fight | Deaw, a cop, becomes despondent after his partner is killed by General Yang, a notorious drug baron. When Yang takes a village as hostage, Deaw must save their lives. |
+| 2026-12-08 02:05 UTC | 2026-12-08 04:03 UTC | Now You See Me | FBI and Interpol pursue illusionist bank robbers who reward audiences with stolen cash during shows. |
+| 2026-12-08 04:03 UTC | 2026-12-08 06:07 UTC | Nightcrawler | A petty thief desperate for work muscles into the world of crime journalism and becomes the star of his own story as he blurs the line between observer and participant. |
+
+## RomedyNow.in@SD (34 programmes)
+
+| Start (UTC) | Stop (UTC) | Title | Sub-title / Description |
+|---|---|---|---|
+| 2026-12-06 03:29 UTC | 2026-12-06 05:21 UTC | Almost Christmas | A dysfunctional family gathers together for their first Christmas since their mom died. |
+| 2026-12-06 05:21 UTC | 2026-12-06 06:44 UTC | A Merry Christmas Miracle | A festive tale of hope and love unfolds during Christmas, where unexpected encounters and heartfelt moments bring joy and transformation. |
+| 2026-12-06 06:44 UTC | 2026-12-06 08:30 UTC | You, Me And Dupree | A pair of newlyweds finds their blissful peace shattered by the groom's best friend who overstays his welcome. |
+| 2026-12-06 08:30 UTC | 2026-12-06 10:01 UTC | Lady Bird | Christine 'Lady Bird' McPherson navigates friendships, family conflicts and dreams of independence while preparing to leave Sacramento for college. |
+| 2026-12-06 10:01 UTC | 2026-12-06 11:39 UTC | She's Out Of My League | A regular guy encounters his ideal match, but he is not, and outside opinions strain the relationship. |
+| 2026-12-06 11:39 UTC | 2026-12-06 13:30 UTC | Last Holiday (2006) | A heartwarming story about a woman who, believing her life is ending, embarks on a luxurious adventure that transforms her outlook and inspires those around her. |
+| 2026-12-06 13:30 UTC | 2026-12-06 15:30 UTC | Crazy Rich Asians | This contemporary romantic comedy based on a global bestseller follows native New Yorker Rachel Chu to Singapore to meet her boyfriend's family. |
+| 2026-12-06 15:30 UTC | 2026-12-06 17:04 UTC | The Croods: A New Age | The prehistoric family the Croods are challenged by a rival family the Bettermans, who claim to be better and more evolved. |
+| 2026-12-06 17:04 UTC | 2026-12-06 18:42 UTC | The Lake House | A lonely doctor who once occupied an unusual lakeside home begins exchanging love letters with its former resident, a frustrated architect. |
+| 2026-12-06 18:42 UTC | 2026-12-06 20:25 UTC | Last Christmas | Kate is a young woman subscribed to bad decisions. Working as an elf in a year-round Christmas store is not good for the wannabe singer. However, she meets Tom there. Her life takes a new turn--that seems too good to be true. |
+| 2026-12-06 20:25 UTC | 2026-12-06 21:51 UTC | Jennifer Lopez: Dance Again 3D | A documentary that chronicles Jennifer Lopez's life on- and off-stage during her first-ever world tour. |
+| 2026-12-06 21:51 UTC | 2026-12-06 22:05 UTC | LLL S03_MALLIKA SHERAWAT 03 | A celebrity chat segment features candid conversations, personal stories, and engaging moments, offering insights into the life, career, and experiences of the guest. |
+| 2026-12-06 22:05 UTC | 2026-12-06 23:30 UTC | Fallen | After witnessing Reese's execution, Detective Hobbes notices a new string of killings resembling Reese's methods. |
+| 2026-12-06 23:30 UTC | 2026-12-07 00:16 UTC | The Love Laugh Live Show | A cheerful show celebrating humor, life, and the joy of laughter in every moment. |
+| 2026-12-07 00:16 UTC | 2026-12-07 02:00 UTC | Zoey's Extraordinary Christmas | On her first holiday without her father, Zoey wants to create a magical Christmas for her family just like the ones Mitch used to do. |
+| 2026-12-07 02:00 UTC | 2026-12-07 03:54 UTC | The Best Man Holiday | When college friends reunite after 15 years over the Christmas, they discover just how easy it is for long-forgotten rivalries to be reignited. |
+| 2026-12-07 03:54 UTC | 2026-12-07 05:48 UTC | The Notebook | A couple proves that true love is strong enough to withstand the brutal tests of memory and time. |
+| 2026-12-07 05:48 UTC | 2026-12-07 07:17 UTC | Mr. Peabody & Sherman | The time-travelling adventures of an advanced canine and his adopted son, as they endeavor to fix a time rift they created. |
+| 2026-12-07 07:17 UTC | 2026-12-07 09:08 UTC | Definitely, Maybe | A political consultant tries to explain his impending divorce and past relationships to his young daughter. |
+| 2026-12-07 09:08 UTC | 2026-12-07 10:42 UTC | Cloudy With A Chance Of Meatballs 2 | In this animation movie, Flint returns to save his home after he learns that his food machine is producing food animals that are destroying his town. |
+| 2026-12-07 10:42 UTC | 2026-12-07 12:16 UTC | Shark Tale | When a son of a gangster shark boss is accidentally killed while on the hunt, his would-be prey and his vegetarian brother decide to use the incident to their own advantage. |
+| 2026-12-07 12:16 UTC | 2026-12-07 14:04 UTC | Barb And Star Go To Vista Del Mar | Lifelong friends Barb and Star embark on the adventure of a lifetime when they decide to leave their small Midwestern town for the first time - ever |
+| 2026-12-07 14:04 UTC | 2026-12-07 15:30 UTC | Captain Underpants | Captain Underpants follows two mischievous schoolboys who hypnotise their strict principal and turn him into the superhero Captain Underpants, leading to hilarious adventures. |
+| 2026-12-07 15:30 UTC | 2026-12-07 17:21 UTC | How To Lose A Guy In 10 Days | Benjamin bets he can make woman fall in love in 10 days. |
+| 2026-12-07 17:21 UTC | 2026-12-07 19:03 UTC | Yes Man | A man challenges himself to say 'yes' to everything for an entire year. |
+| 2026-12-07 19:03 UTC | 2026-12-07 20:47 UTC | Miss You Already | The friendship between two life-long girlfriends is put to the test when one starts a family and the other falls ill. |
+| 2026-12-07 20:47 UTC | 2026-12-07 21:30 UTC | The Love Laugh Live Show S03 | A Chat Show where Mandira Bedi unravels the Romedy side of celebrities. |
+| 2026-12-07 21:30 UTC | 2026-12-07 21:46 UTC | LLL S03_YASHRAJ MUKHATE 03 | The host engages in a candid conversation with celebrity guests who share intimate details about their personal and professional lives. |
+| 2026-12-07 21:46 UTC | 2026-12-07 22:34 UTC | The Love Laugh Live Show S03 | A Chat Show where Mandira Bedi unravels the Romedy side of celebrities. |
+| 2026-12-07 22:34 UTC | 2026-12-07 22:46 UTC | LLL S03_BENNY DAYAL 03 | The host engages in a candid conversation with celebrity guests who share intimate details about their personal and professional lives. |
+| 2026-12-07 22:46 UTC | 2026-12-07 23:38 UTC | The Love Laugh Live Show S03 | A Chat Show where Mandira Bedi unravels the Romedy side of celebrities. |
+| 2026-12-07 23:38 UTC | 2026-12-08 01:33 UTC | The Notebook | A couple proves that true love is strong enough to withstand the brutal tests of memory and time. |
+| 2026-12-08 01:33 UTC | 2026-12-08 03:18 UTC | You, Me And Dupree | A pair of newlyweds finds their blissful peace shattered by the groom's best friend who overstays his welcome. |
+| 2026-12-08 03:18 UTC | 2026-12-08 05:00 UTC | The Smurfs (2011) | When the evil wizard Gargamel chases the tiny blue Smurfs out of their village, they tumble from their magical world into New York City. |
+
+## MoviesNowPlus.in@SD (29 programmes)
+
+| Start (UTC) | Stop (UTC) | Title | Sub-title / Description |
+|---|---|---|---|
+| 2026-12-06 03:28 UTC | 2026-12-06 05:25 UTC | Spotlight (2015) | The true story of how the Boston Globe uncovered the massive scandal of child molestation and cover-up within the local Catholic Archdiocese, shaking the entire Catholic Church to its core. |
+| 2026-12-06 05:25 UTC | 2026-12-06 08:01 UTC | Ali | A biography of sports legend, Muhammad Ali, from his early days to his days in the ring. |
+| 2026-12-06 08:01 UTC | 2026-12-06 09:48 UTC | Charlie Countryman | While travelling abroad, a guy falls for a Romanian beauty whose unreachable heart has its origins in her violent, charismatic ex. |
+| 2026-12-06 09:48 UTC | 2026-12-06 11:38 UTC | Eternal Sunshine Of The Spotless Mind | When their relationship turns sour, a couple undergoes a procedure to have each other erased from their memories. |
+| 2026-12-06 11:38 UTC | 2026-12-06 13:53 UTC | Captain Phillips | Two U.S. Marines in World War II are assigned to protect Navajo Marines, who use their native language as an unbreakable radio cypher. |
+| 2026-12-06 13:53 UTC | 2026-12-06 15:30 UTC | Poseidon | On New Year's Eve, the luxury ocean liner, Poseidon, capsizes after being swamped by a rogue wave. The survivors are left to fight for survival as they attempt to escape the sinking ship |
+| 2026-12-06 15:30 UTC | 2026-12-06 17:31 UTC | The Social Network | Mark Zuckerberg creates the social networking site that would become known as FB, he's sued by the twins who claimed he stole their idea and by the co-founder who was later squeezed out of the business. |
+| 2026-12-06 17:31 UTC | 2026-12-06 18:59 UTC | Lady Bird | Christine 'Lady Bird' McPherson navigates friendships, family conflicts and dreams of independence while preparing to leave Sacramento for college. |
+| 2026-12-06 18:59 UTC | 2026-12-06 20:33 UTC | Stand Up Guys | After serving a 28-year sentence, a gangster reunites with his former partners. As the three reminisce crimes gone by, one, who has been assigned to kill another, must overcome his dilemma. |
+| 2026-12-06 20:33 UTC | 2026-12-06 22:30 UTC | The Company You Keep | Jim Grant, a member of an anti-Vietnam War militant group, is accused of bank robbery. He works as an attorney in New York and has eluded the FBI for 30 years. Then, a young reporter exposes him. |
+| 2026-12-06 22:30 UTC | 2026-12-06 22:42 UTC | Lll S03 Neha Dhupia | The host engages in a candid conversation with celebrity guests who share intimate details about their personal and professional lives. |
+| 2026-12-06 22:42 UTC | 2026-12-07 00:11 UTC | America's Sweethearts | A movie publicist deals with the messy public split of his movie's co-stars while keeping reporters at bay while a reclusive director. |
+| 2026-12-07 00:11 UTC | 2026-12-07 01:38 UTC | Mune | When an evil magma demon steals the sun, guardians of the sun and moon must embark on a dangerous quest to retrieve it, saving their world from destruction and preventing the moon's demise. |
+| 2026-12-07 01:38 UTC | 2026-12-07 03:48 UTC | La La Land | When Sebastian, a pianist, and Mia, an actress, follow their passion and achieve success in their respective fields, they find themselves torn between their love for each other and their careers. |
+| 2026-12-07 03:48 UTC | 2026-12-07 05:52 UTC | V For Vendetta | A shadowy freedom fighter known only as 'V' uses terrorist tactics to fight against his totalitarian society. |
+| 2026-12-07 05:52 UTC | 2026-12-07 07:58 UTC | Inferno (2016) | Robert Langdon, with amnesia, teams up with Sienna to thwart a global plot. |
+| 2026-12-07 07:58 UTC | 2026-12-07 09:49 UTC | Family Fang | A brother and sister return to their family home in search of their world famous parents who have disappeared. |
+| 2026-12-07 09:49 UTC | 2026-12-07 11:36 UTC | Boychoir | After his single mother dies, a young boy with an excellent voice is sent to a prestigious choir school and has trouble adapting to the culture of the school. |
+| 2026-12-07 11:36 UTC | 2026-12-07 13:21 UTC | Speed Kills | Millionaire Ben Aronoff races speedboats but faces blackmail and a police chase. |
+| 2026-12-07 13:21 UTC | 2026-12-07 15:30 UTC | Philadelphia | When a man with HIV is fired by his law firm because of his condition, he hires a homophobic small-time lawyer as the only willing advocate for a wrongful dismissal suit. |
+| 2026-12-07 15:30 UTC | 2026-12-07 17:38 UTC | Kill Bill: Volume 2 | The Bride continues her quest of vengeance against her former boss and lover Bill, the reclusive bouncer Budd, and the treacherous, one-eyed Elle. |
+| 2026-12-07 17:38 UTC | 2026-12-07 19:28 UTC | The Danish Girl | A fictitious love story loosely inspired by the lives of Danish artists Lili Elbe and Gerda Wegener. Lili and Gerda's marriage and work evolve as they navigate Lili's groundbreaking journey as a transgender pioneer. |
+| 2026-12-07 19:28 UTC | 2026-12-07 21:07 UTC | Maid In Manhattan | Single-mother hotel maid Marisa Ventura is mistaken for a wealthy socialite by charming senatorial candidate Christopher Marshall, sparking a New York romance. |
+| 2026-12-07 21:07 UTC | 2026-12-07 22:45 UTC | Wild For The Night | A loner in hunted by both sides of the law when he returns home to investigate his sister's murder. |
+| 2026-12-07 22:45 UTC | 2026-12-07 23:31 UTC | The Love Laugh Live Show | A prominent Indian news anchor interviews famous celebrities and brings out their fun side by talking about their life and love stories. |
+| 2026-12-07 23:31 UTC | 2026-12-08 00:11 UTC | LLL S03 MALLIKA SHERAWAT | The host engages in a candid conversation with celebrity guests who share intimate details about their personal and professional lives. |
+| 2026-12-08 00:11 UTC | 2026-12-08 01:55 UTC | Boychoir | After his single mother dies, a young boy with an excellent voice is sent to a prestigious choir school and has trouble adapting to the culture of the school. |
+| 2026-12-08 01:55 UTC | 2026-12-08 03:59 UTC | Pride And Prejudice | While the arrival of wealthy gentlemen sends her marriage-minded mother into a frenzy, willful and opinionated Elizabeth Bennet matches wits with haughty Mr. Darcy. |
+| 2026-12-08 03:59 UTC | 2026-12-08 05:29 UTC | Jennifer Lopez: Dance Again 3D | A documentary that chronicles Jennifer Lopez's life on- and off-stage during her first-ever world tour. |
 
