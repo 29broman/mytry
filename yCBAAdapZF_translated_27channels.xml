@@ -24,6 +24,7 @@
 <channel id="SkySportPremierLeague.de"><display-name>Sky Sport Premier League.de</display-name><icon src="https://images.open-epg.com/8096.png" /></channel>
 <channel id="NovasportsPremierLeague.gr"><display-name>Novasports Premier League.gr</display-name><icon src="https://images.open-epg.com/10130323.png" /></channel>
 <channel id="SkySportAustria1.at"><display-name>Sky Sport Austria 1.at</display-name><icon src="https://images.open-epg.com/nologo.png" /></channel>
+<channel id="CNBCIndonesia.id@SD"><display-name>CNBC Indonesia</display-name><icon src="https://upload.wikimedia.org/wikipedia/commons/5/51/CNBC_Indonesia_2025.svg" /></channel>
 <channel id="CNNIndonesia.id@SD"><display-name>CNN Indonesia</display-name><icon src="https://i.imgur.com/l0JyOrm.png" /></channel>
 <channel id="WarnerTVAsia.us@SD"><display-name>Warner TV</display-name><icon src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Warner2018LA.png/960px-Warner2018LA.png" /></channel>
 <channel id="KompasTV.id@SD"><display-name>Kompas TV</display-name><icon src="https://i.imgur.com/bD6UHeZ.png" /></channel>
@@ -1658,6 +1659,61 @@
 <programme start="20261207054500 +0000" stop="20261207061459 +0000" channel="DigiSport4.ro"><title>Champions League: Shop Episode 14</title><sub-title /><desc /><episode-num system="xmltv_ns" /></programme>
 <programme start="20261207061500 +0000" stop="20261207075959 +0000" channel="DigiSport4.ro"><title>Serie A: Lazio-Atalanta Stage 14</title><sub-title /><desc /><episode-num system="xmltv_ns" /></programme>
 <programme start="20261207080000 +0000" stop="20261207095959 +0000" channel="DigiSport4.ro"><title>Serie A: Juventus-Udinese Stage 14</title><sub-title /><desc /><episode-num system="xmltv_ns" /></programme>
+<programme start="20261205210000 +0000" stop="20261205230000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Sharia Money: BPR Syariah Awards 2026</title></programme>
+<programme start="20261205230000 +0000" stop="20261205233000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Cuap Cuap Cuan</title></programme>
+<programme start="20261205233000 +0000" stop="20261206000000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Cuap Cuap Cuan</title></programme>
+<programme start="20261206000000 +0000" stop="20261206003000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Cuap Cuap Cuan</title></programme>
+<programme start="20261206003000 +0000" stop="20261206010000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Cuap Cuap Cuan</title></programme>
+<programme start="20261206010000 +0000" stop="20261206013000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Cuap Cuap Cuan</title></programme>
+<programme start="20261206013000 +0000" stop="20261206020000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Tech A Look</title></programme>
+<programme start="20261206020000 +0000" stop="20261206023000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Tech A Look</title></programme>
+<programme start="20261206023000 +0000" stop="20261206030000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Tech A Look</title></programme>
+<programme start="20261206030000 +0000" stop="20261206033000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Big Stories Of The Week</title></programme>
+<programme start="20261206033000 +0000" stop="20261206040000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Number's Bite</title></programme>
+<programme start="20261206040000 +0000" stop="20261206043000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Number's Bite</title></programme>
+<programme start="20261206043000 +0000" stop="20261206050000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Number's Bite</title></programme>
+<programme start="20261206050000 +0000" stop="20261206053000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Number's Bite</title></programme>
+<programme start="20261206053000 +0000" stop="20261206060000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Energy Corner</title></programme>
+<programme start="20261206060000 +0000" stop="20261206063000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Energy Corner</title></programme>
+<programme start="20261206063000 +0000" stop="20261206070000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Legal Money</title></programme>
+<programme start="20261206070000 +0000" stop="20261206083000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Road To CNBC Indonesia Awards 2026</title></programme>
+<programme start="20261206083000 +0000" stop="20261206100000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Road To CNBC Indonesia Awards 2026</title></programme>
+<programme start="20261206100000 +0000" stop="20261206103000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Big Stories Of The Week</title></programme>
+<programme start="20261206103000 +0000" stop="20261206113000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Big Stories Of The Week</title></programme>
+<programme start="20261206113000 +0000" stop="20261206120000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Cuap Cuap Cuan</title></programme>
+<programme start="20261206120000 +0000" stop="20261206123000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Cuap Cuap Cuan</title></programme>
+<programme start="20261206123000 +0000" stop="20261206130000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Cuap Cuap Cuan</title></programme>
+<programme start="20261206130000 +0000" stop="20261206133000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Big Stories Of The Week</title></programme>
+<programme start="20261206133000 +0000" stop="20261206140000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Big Stories Of The Week</title></programme>
+<programme start="20261206140000 +0000" stop="20261206143000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Cuap Cuap Cuan</title></programme>
+<programme start="20261206143000 +0000" stop="20261206150000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Number's Bite</title></programme>
+<programme start="20261206150000 +0000" stop="20261206153000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Number's Bite</title></programme>
+<programme start="20261206153000 +0000" stop="20261206160000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Number's Bite</title></programme>
+<programme start="20261206160000 +0000" stop="20261206163000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Cuap Cuap Cuan</title></programme>
+<programme start="20261206163000 +0000" stop="20261206170000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Cuap Cuap Cuan</title></programme>
+<programme start="20261206170000 +0000" stop="20261206173000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Tech A Look</title></programme>
+<programme start="20261206173000 +0000" stop="20261206180000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Tech A Look</title></programme>
+<programme start="20261206180000 +0000" stop="20261206183000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Tech A Look</title></programme>
+<programme start="20261206183000 +0000" stop="20261206190000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Energy Corner</title></programme>
+<programme start="20261206190000 +0000" stop="20261206193000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Energy Corner</title></programme>
+<programme start="20261206193000 +0000" stop="20261206200000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Legal Money</title></programme>
+<programme start="20261206200000 +0000" stop="20261206213000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Road To CNBC Indonesia Awards 2026</title></programme>
+<programme start="20261206213000 +0000" stop="20261206230000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Road To CNBC Indonesia Awards 2026</title></programme>
+<programme start="20261206230000 +0000" stop="20261206233000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Big Stories Of The Week</title></programme>
+<programme start="20261206233000 +0000" stop="20261207000000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Big Stories Of The Week</title></programme>
+<programme start="20261207000000 +0000" stop="20261207003000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Big Stories Of The Week</title></programme>
+<programme start="20261207003000 +0000" stop="20261207010000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Cuap Cuap Cuan</title></programme>
+<programme start="20261207010000 +0000" stop="20261207030000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Squawk Box - Live</title></programme>
+<programme start="20261207030000 +0000" stop="20261207051100 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">BRI Wealth Dialogues 2026 - Live</title></programme>
+<programme start="20261207051100 +0000" stop="20261207063000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Big Stories Of The Week</title></programme>
+<programme start="20261207063000 +0000" stop="20261207073500 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">BRI Wealth Dialogues 2026 - Live</title></programme>
+<programme start="20261207073500 +0000" stop="20261207080000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Big Stories Of The Week</title></programme>
+<programme start="20261207080000 +0000" stop="20261207090700 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">BRI Wealth Dialogues 2026 - Live</title></programme>
+<programme start="20261207090700 +0000" stop="20261207094500 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Big Stories Of The Week</title></programme>
+<programme start="20261207094500 +0000" stop="20261207113000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Road To CNBC Indonesia Awards 2026 - Live</title></programme>
+<programme start="20261207113000 +0000" stop="20261207120000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Cuap Cuap Cuan</title></programme>
+<programme start="20261207120000 +0000" stop="20261207140000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Squawk Box</title></programme>
+<programme start="20261207140000 +0000" stop="20261207183000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">BRI Wealth Dialogues 2026</title></programme>
 <programme start="20261205223000 +0000" stop="20261205233000 +0000" channel="CNNIndonesia.id@SD"><title lang="id">Redaksi Pagi Akhir Pekan</title></programme>
 <programme start="20261205233000 +0000" stop="20261206003000 +0000" channel="CNNIndonesia.id@SD"><title lang="id">CNN Indonesia New Day</title></programme>
 <programme start="20261206003000 +0000" stop="20261206013000 +0000" channel="CNNIndonesia.id@SD"><title lang="id">Good Morning</title></programme>
