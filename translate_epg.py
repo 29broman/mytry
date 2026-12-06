@@ -25,6 +25,10 @@ EXTRA_CHANNELS = [
     'tvOne@SD',
     'GalaxyPremium.id@SD',
     'CNBCIndonesia.id@SD',
+    'MoviesNow.in@SD',
+    'MNX.in@SD',
+    'RomedyNow.in@SD',
+    'MoviesNowPlus.in@SD',
 ]
 EXTRA_SET = set(EXTRA_CHANNELS)
 
