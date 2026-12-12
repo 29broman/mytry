@@ -1721,37 +1721,10 @@
 | 2026-12-14 02:35 UTC | 2026-12-14 07:00 UTC | No Emission | NO EMISSION. |
 | 2026-12-14 07:00 UTC | 2026-12-14 13:00 UTC | No Emission | NO EMISSION. |
 
-## KompasTV.id@SD (57 programmes)
+## KompasTV.id@SD (52 programmes)
 
 | Start (UTC) | Stop (UTC) | Title | Sub-title / Description |
 |---|---|---|---|
-| 2026-12-10 21:30 UTC | 2026-12-10 23:30 UTC | Breaking News | Sidang Paripurna Pemilihan & Pelantikan Wakil Presiden |
-| 2026-12-10 23:30 UTC | 2026-12-11 00:00 UTC | Jurnal Nusantara | Program yang meliput berbagai peristiwa di beberapa daerah di Indonesia |
-| 2026-12-11 00:00 UTC | 2026-12-11 02:30 UTC | Sapa Indonesia Pagi | Berita dan laporan sejumlah peristiwa terhangat di berbagai belahan dunia |
-| 2026-12-11 02:30 UTC | 2026-12-11 03:30 UTC | Berita Utama | Program berita reguler di Kompas TV yang dirancang untuk menyampaikan rentetan peristiwa paling penting dan terbaru dari seluruh penjuru Indonesia dan dunia |
-| 2026-12-11 03:30 UTC | 2026-12-11 04:00 UTC | Borgol | Acara yang menyuguhkan kumpulan berita - berita kriminal yang terjadi di Indonesia |
-| 2026-12-11 04:00 UTC | 2026-12-11 06:00 UTC | Kompas Siang | Program berita di siang hari yang memberikan informasi krusial mengenai isu-isu yang sedang berkembang secara terkini |
-| 2026-12-11 06:00 UTC | 2026-12-11 07:00 UTC | Sapa Indonesia Siang | Program berita di siang hari yang memberikan informasi krusial mengenai isu-isu yang sedang berkembang secara terkini |
-| 2026-12-11 07:00 UTC | 2026-12-11 07:30 UTC | Kompas Sport | Acara yang menampilkan berita olahraga baik dalam negeri maupun mancanegara |
-| 2026-12-11 07:30 UTC | 2026-12-11 08:00 UTC | Jurnal Nusantara | Program yang meliput berbagai peristiwa di beberapa daerah di Indonesia |
-| 2026-12-11 08:00 UTC | 2026-12-11 08:30 UTC | Jurnal Merah Putih | Program yang membahas tentang kebijakan Pemerintahan Prabowo-Gibran |
-| 2026-12-11 08:30 UTC | 2026-12-11 09:00 UTC | Borgol | Acara yang menyuguhkan kumpulan berita - berita kriminal yang terjadi di Indonesia |
-| 2026-12-11 09:00 UTC | 2026-12-11 09:30 UTC | Kompas Petang | Program berita di Kompas TV yang ditayangkan setiap sore. Program ini menyajikan berita terkini seputar peristiwa, politik, hukum, kriminal, hingga humaniora. |
-| 2026-12-11 09:00 UTC | 2026-12-11 10:30 UTC | Kompas Petang | Salah satu program berita petang hari dari jaringan televisi Kompas TV. Asupan berita yang dikemas dengan tegas dan terarah serta menumbuhkan harapan hadir di jam istirahat jelang bergantinya hari untuk memenuhi kebutuhan akan berita yang tak hanya informatif namun juga menjunjung etika jurnalistik. |
-| 2026-12-11 09:30 UTC | 2026-12-11 12:00 UTC | Sidang Paripurna Pemilihan dan Pelantikan Wakil Presiden |  |
-| 2026-12-11 10:30 UTC | 2026-12-11 12:00 UTC | Sapa Indonesia Malam | Sapa Indonesia adalah perpaduan program berita dan talkshow yang ditayangkan di Kompas TV, menampilkan tentang berbagai isu terkini yang ada di Indonesia dan luar negeri. |
-| 2026-12-11 12:00 UTC | 2026-12-11 13:30 UTC | Berita Utama | Informasi terhangat yang berkaitan dengan isu-isu politik dan ekonomi |
-| 2026-12-11 13:30 UTC | 2026-12-11 15:00 UTC | Bola Liar | Program diskusi bersama beberapa narasumber yang membahas tema tertentu secara mendalam |
-| 2026-12-11 15:00 UTC | 2026-12-11 16:00 UTC | Kompas Malam | Program berita penutup hari di Kompas TV yang menyajikan rangkuman peristiwa secara reflektif, tenang, namun tetap kritis. Program ini hadir untuk memberikan informasi penting yang terjadi sejak pagi hingga menjelang tengah malam |
-| 2026-12-11 16:00 UTC | 2026-12-11 16:30 UTC | Kompas Sport | Acara yang menampilkan berita olahraga baik dalam negeri maupun mancanegara |
-| 2026-12-11 16:30 UTC | 2026-12-11 16:59 UTC | Kilas Kompas | Program berita menyuguhkan perkembangan terbaru dan berbagai peristiwa penting yang terjadi di seluruh Indonesia. |
-| 2026-12-11 16:30 UTC | 2026-12-11 17:00 UTC | Kilas Kompas | Berita kilas hari ini berisi politik, pendidikan, ekonomi, dan masyarakat yang diliput secara akurat, lengkap, dan terpercaya. |
-| 2026-12-11 17:00 UTC | 2026-12-11 18:00 UTC | Dipo Investigasi | Program investigasi secara mendalam yang dipandu oleh Dipo |
-| 2026-12-11 18:00 UTC | 2026-12-11 18:30 UTC | Berkas Kompas | Mengulas seputar isu-isu terkini, skandal publik, berbagai ketidakadilan dan ketimpangan, kemiskinan, hingga kasus-kasus kejahatan yang tengah menjadi perbincangan hangat di tengah masyarakat. |
-| 2026-12-11 18:30 UTC | 2026-12-11 19:00 UTC | Laporan Khusus | Laporan khusus seputar berbagai isu dan peristiwa yang berhasil menyedot perhatian masyarakat dalam sepekan terakhir |
-| 2026-12-11 19:00 UTC | 2026-12-11 20:00 UTC | Kompas Malam | Program berita penutup hari di Kompas TV yang menyajikan rangkuman peristiwa secara reflektif, tenang, namun tetap kritis. Program ini hadir untuk memberikan informasi penting yang terjadi sejak pagi hingga menjelang tengah malam |
-| 2026-12-11 20:00 UTC | 2026-12-11 21:00 UTC | Kalam Hati | Program religi yang menghadirkan dialog spiritual secara mendalam namun tetap ringan dan menyejukkan |
-| 2026-12-11 21:00 UTC | 2026-12-11 21:30 UTC | Kompas Sport | Acara yang menyuguhkan kumpulan berita - berita kriminal yang terjadi di Indonesia |
 | 2026-12-11 21:30 UTC | 2026-12-11 23:30 UTC | Kompas Pagi Akhir Pekan | Suguhan berita terkini dan peristiwa terhangat dari Indonesia dan mancanegara. |
 | 2026-12-11 23:30 UTC | 2026-12-12 00:00 UTC | Jurnal Nusantara | Program yang meliput berbagai peristiwa di beberapa daerah di Indonesia |
 | 2026-12-12 00:00 UTC | 2026-12-12 02:00 UTC | Sapa Indonesia Pagi | Berita dan laporan sejumlah peristiwa terhangat di berbagai belahan dunia |
@@ -1775,54 +1748,40 @@
 | 2026-12-12 15:00 UTC | 2026-12-12 16:00 UTC | Rosi | Program bincang-bincang waktu perdana Indonesia yang dipandu oleh Rosianna Silalahi |
 | 2026-12-12 16:00 UTC | 2026-12-12 16:30 UTC | Berita Utama | Program berita reguler di Kompas TV yang dirancang untuk menyampaikan rentetan peristiwa paling penting dan terbaru dari seluruh penjuru Indonesia dan dunia |
 | 2026-12-12 16:30 UTC | 2026-12-12 17:00 UTC | Kilas Kompas | Program berita menyuguhkan perkembangan terbaru dan berbagai peristiwa penting yang terjadi di seluruh Indonesia. |
-| 2026-12-12 17:00 UTC | 2026-12-12 18:00 UTC | Dipo Investigasi | Program investigatif yang ditayangkan di Kompas TV, dengan fokus pada pengungkapan berbagai isu sosial, politik, dan ekonomi yang relevan di Indonesia. |
-| 2026-12-12 18:00 UTC | 2026-12-12 19:00 UTC | Satu Meja The Forum | Perbincangan hangat yang membahas isu yang jadi polemik di tengah masyarakat. Ada perdebatan, adu gagasan. Berbeda tapi saling menguatkan. |
-| 2026-12-12 19:00 UTC | 2026-12-12 20:00 UTC | Berita Utama | Tayangan berita menyajikan seputar berita peristiwa, politik, hukum, kriminal, humaniora, hingga kabar terbaru. |
-| 2026-12-12 20:00 UTC | 2026-12-12 21:00 UTC | Kompas Malam | Kompas Malam adalah salah satu program berita malam dari jaringan televisi Kompas TV. Asupan berita yang dikemas dengan tegas dan terarah serta menumbuhkan harapan hadir di jam istirahat jelang bergantinya hari untuk memenuhi kebutuhan akan berita yang tak hanya informatif namun juga menjunjung etika jurnalistik. |
-| 2026-12-12 21:00 UTC | 2026-12-12 21:30 UTC | Borgol | Program yang menyuguhkan tayangan mengenai upaya menangani aksi kriminal, pengejaran menegangkan, fakta lapangan, dan proses hukum yang tidak terelakkan. |
-| 2026-12-12 21:30 UTC | 2026-12-12 23:30 UTC | Kompas Pagi Akhir Pekan | Salah satu program berita pagi hari dari jaringan televisi Kompas TV. Asupan berita yang dikemas dengan tegas dan terarah serta menumbuhkan harapan hadir di tiap pagi akhir pekan. |
-| 2026-12-12 23:30 UTC | 2026-12-13 00:00 UTC | Jurnal Nusantara | Jurnal Nusantara siap menemani pagi Anda dengan sajian berita yang aktual dan faktual dari berbagai provinsi di Indonesia. |
+| 2026-12-12 17:00 UTC | 2026-12-12 18:00 UTC | Dipo Investigasi | Program investigasi secara mendalam yang dipandu oleh Dipo |
+| 2026-12-12 18:00 UTC | 2026-12-12 19:00 UTC | Satu Meja The Forum | Bincang-bincang bersama para tokoh terkemuka Indonesia seputar berbagai isu dan topik menarik yang tengah menjadi sorotan di tanah air. |
+| 2026-12-12 19:00 UTC | 2026-12-12 20:00 UTC | Berita Utama | Program berita reguler di Kompas TV yang dirancang untuk menyampaikan rentetan peristiwa paling penting dan terbaru dari seluruh penjuru Indonesia dan dunia |
+| 2026-12-12 20:00 UTC | 2026-12-12 21:00 UTC | Kompas Malam | Program berita penutup hari di Kompas TV yang menyajikan rangkuman peristiwa secara reflektif, tenang, namun tetap kritis. Program ini hadir untuk memberikan informasi penting yang terjadi sejak pagi hingga menjelang tengah malam |
+| 2026-12-12 21:00 UTC | 2026-12-12 21:30 UTC | Borgol | Acara yang menyuguhkan kumpulan berita - berita kriminal yang terjadi di Indonesia |
+| 2026-12-12 21:30 UTC | 2026-12-12 23:30 UTC | Kompas Pagi Akhir Pekan | Suguhan berita terkini dan peristiwa terhangat dari Indonesia dan mancanegara. |
+| 2026-12-12 23:30 UTC | 2026-12-13 00:00 UTC | Jurnal Nusantara | Program yang meliput berbagai peristiwa di beberapa daerah di Indonesia |
+| 2026-12-13 00:00 UTC | 2026-12-13 02:30 UTC | Sapa Indonesia Pagi | Berita dan laporan sejumlah peristiwa terhangat di berbagai belahan dunia |
+| 2026-12-13 02:30 UTC | 2026-12-13 03:30 UTC | Berita Utama | Program berita reguler di Kompas TV yang dirancang untuk menyampaikan rentetan peristiwa paling penting dan terbaru dari seluruh penjuru Indonesia dan dunia |
+| 2026-12-13 03:30 UTC | 2026-12-13 04:00 UTC | Jalan - Jalan | Program yang mengajak pemirsa untuk mengeksplorasi kekayaan alam, budaya, dan kuliner Indonesia dengan gaya yang edukatif dan inspiratif |
+| 2026-12-13 04:00 UTC | 2026-12-13 05:00 UTC | Kompas Siang | Program berita di siang hari yang memberikan informasi krusial mengenai isu-isu yang sedang berkembang secara terkini |
+| 2026-12-13 05:00 UTC | 2026-12-13 05:30 UTC | Jurnal Nusantara | Program yang meliput berbagai peristiwa di beberapa daerah di Indonesia |
+| 2026-12-13 05:30 UTC | 2026-12-13 06:00 UTC | Borgol | Acara yang menyuguhkan kumpulan berita - berita kriminal yang terjadi di Indonesia |
+| 2026-12-13 06:00 UTC | 2026-12-13 07:00 UTC | Kalam Hati | Program religi yang menghadirkan dialog spiritual secara mendalam namun tetap ringan dan menyejukkan |
+| 2026-12-13 07:00 UTC | 2026-12-13 08:00 UTC | Vvip | Program blocking |
+| 2026-12-13 08:00 UTC | 2026-12-13 08:30 UTC | Laporan Khusus | Laporan khusus seputar berbagai isu dan peristiwa yang berhasil menyedot perhatian masyarakat dalam sepekan terakhir |
+| 2026-12-13 08:30 UTC | 2026-12-13 09:00 UTC | Borgol | Acara yang menyuguhkan kumpulan berita - berita kriminal yang terjadi di Indonesia |
+| 2026-12-13 09:00 UTC | 2026-12-13 10:30 UTC | Kompas Petang | Program berita di Kompas TV yang ditayangkan setiap sore. Program ini menyajikan berita terkini seputar peristiwa, politik, hukum, kriminal, hingga humaniora. |
+| 2026-12-13 10:30 UTC | 2026-12-13 11:00 UTC | Kompas Sepekan | Program yang berisikan kumpulan berita selama sepekan |
+| 2026-12-13 11:00 UTC | 2026-12-13 12:00 UTC | 60 Menit Spesial Report | Program laporan khusus yang membahas tema tertentu |
+| 2026-12-13 12:00 UTC | 2026-12-13 13:00 UTC | Sapa Indonesia Malam | Informasi terkini seputar dunia politik, ekonomi, kriminal, olahraga, serta hiburan dari dalam dan luar negeri. |
+| 2026-12-13 13:00 UTC | 2026-12-13 14:00 UTC | Berita Utama | Program berita reguler di Kompas TV yang dirancang untuk menyampaikan rentetan peristiwa paling penting dan terbaru dari seluruh penjuru Indonesia dan dunia |
+| 2026-12-13 14:00 UTC | 2026-12-13 15:00 UTC | Kompas Malam | Program berita penutup hari di Kompas TV yang menyajikan rangkuman peristiwa secara reflektif, tenang, namun tetap kritis. Program ini hadir untuk memberikan informasi penting yang terjadi sejak pagi hingga menjelang tengah malam |
+| 2026-12-13 15:00 UTC | 2026-12-13 17:00 UTC | Bola Liar | Program diskusi bersama beberapa narasumber yang membahas tema tertentu secara mendalam |
+| 2026-12-13 17:00 UTC | 2026-12-13 18:45 UTC | Eredivisie 2026/27 | Eredivisie 2026/27 merupakan kompetisi sepak bola kasta tertinggi Netherlands yang mempertemukan klub-klub terbaik untuk memperebutkan gelar juara liga. |
+| 2026-12-13 18:45 UTC | 2026-12-13 21:00 UTC | Eredivisie 2026/27 | Eredivisie 2026/27 merupakan kompetisi sepak bola kasta tertinggi Netherlands yang mempertemukan klub-klub terbaik untuk memperebutkan gelar juara liga. |
+| 2026-12-13 21:00 UTC | 2026-12-13 21:30 UTC | Borgol | Program yang menyuguhkan tayangan mengenai upaya menangani aksi kriminal, pengejaran menegangkan, fakta lapangan, dan proses hukum yang tidak terelakkan. |
+| 2026-12-13 21:30 UTC | 2026-12-13 23:30 UTC | Kompas Pagi | Salah satu program berita pagi hari dari jaringan televisi Kompas TV. Asupan berita yang dikemas dengan tegas dan terarah serta menumbuhkan harapan hadir di jam istirahat jelang bergantinya hari untuk memenuhi kebutuhan akan berita yang tak hanya informatif namun juga menjunjung etika jurnalistik. |
+| 2026-12-13 23:30 UTC | 2026-12-14 00:00 UTC | Jurnal Nusantara | Jurnal Nusantara siap menemani pagi Anda dengan sajian berita yang aktual dan faktual dari berbagai provinsi di Indonesia. |
 
-## WarnerTVAsia.us@SD (56 programmes)
+## WarnerTVAsia.us@SD (49 programmes)
 
 | Start (UTC) | Stop (UTC) | Title | Sub-title / Description |
 |---|---|---|---|
-| 2026-12-10 22:50 UTC | 2026-12-10 23:40 UTC | World's Dumbest S16, Ep. 10 |  |
-| 2026-12-10 23:40 UTC | 2026-12-11 00:30 UTC | Smallville S1, Ep. 5 |  |
-| 2026-12-11 00:30 UTC | 2026-12-11 01:20 UTC | World's Dumbest S15, Ep. 3 |  |
-| 2026-12-11 01:20 UTC | 2026-12-11 01:45 UTC | Georgie & Mandy's First Marriage S1, Ep. 7 |  |
-| 2026-12-11 01:45 UTC | 2026-12-11 02:10 UTC | Georgie & Mandy's First Marriage S1, Ep. 8 |  |
-| 2026-12-11 02:10 UTC | 2026-12-11 03:00 UTC | Dodgeball Thunderdome S1, Ep. 6 |  |
-| 2026-12-11 03:00 UTC | 2026-12-11 03:25 UTC | The Carbonaro Effect S5, Ep. 1 |  |
-| 2026-12-11 03:25 UTC | 2026-12-11 03:50 UTC | Hack My Life S3, Ep. 14 |  |
-| 2026-12-11 03:50 UTC | 2026-12-11 04:40 UTC | Smallville S1, Ep. 5 |  |
-| 2026-12-11 04:40 UTC | 2026-12-11 05:30 UTC | World's Dumbest S15, Ep. 3 |  |
-| 2026-12-11 05:30 UTC | 2026-12-11 05:55 UTC | The Big Bang Theory S8, Ep. 16 |  |
-| 2026-12-11 05:55 UTC | 2026-12-11 06:20 UTC | Friends S7, Ep. 19 |  |
-| 2026-12-11 06:20 UTC | 2026-12-11 07:10 UTC | World's Dumbest S16, Ep. 10 |  |
-| 2026-12-11 07:10 UTC | 2026-12-11 08:00 UTC | Dodgeball Thunderdome S1, Ep. 6 |  |
-| 2026-12-11 08:00 UTC | 2026-12-11 08:25 UTC | The Big Bang Theory S8, Ep. 16 |  |
-| 2026-12-11 08:25 UTC | 2026-12-11 08:50 UTC | Friends S7, Ep. 19 |  |
-| 2026-12-11 08:50 UTC | 2026-12-11 09:40 UTC | World's Dumbest S15, Ep. 3 |  |
-| 2026-12-11 09:40 UTC | 2026-12-11 10:30 UTC | Smallville S1, Ep. 5 |  |
-| 2026-12-11 10:30 UTC | 2026-12-11 10:55 UTC | Georgie & Mandy's First Marriage S1, Ep. 7 |  |
-| 2026-12-11 10:55 UTC | 2026-12-11 11:20 UTC | Georgie & Mandy's First Marriage S1, Ep. 8 |  |
-| 2026-12-11 11:20 UTC | 2026-12-11 11:45 UTC | The Big Bang Theory S8, Ep. 17 |  |
-| 2026-12-11 11:45 UTC | 2026-12-11 12:10 UTC | Friends S7, Ep. 20 |  |
-| 2026-12-11 12:10 UTC | 2026-12-11 12:35 UTC | The Carbonaro Effect S5, Ep. 1 |  |
-| 2026-12-11 12:35 UTC | 2026-12-11 13:00 UTC | Hack My Life S3, Ep. 14 |  |
-| 2026-12-11 13:00 UTC | 2026-12-11 15:00 UTC | The Conjuring: The Devil Made Me Do It |  |
-| 2026-12-11 15:00 UTC | 2026-12-11 17:00 UTC | The Way Back |  |
-| 2026-12-11 17:00 UTC | 2026-12-11 17:25 UTC | Georgie & Mandy's First Marriage S1, Ep. 7 |  |
-| 2026-12-11 17:25 UTC | 2026-12-11 17:50 UTC | Georgie & Mandy's First Marriage S1, Ep. 8 |  |
-| 2026-12-11 17:50 UTC | 2026-12-11 18:35 UTC | World's Dumbest S16, Ep. 10 |  |
-| 2026-12-11 18:35 UTC | 2026-12-11 19:25 UTC | Smallville S1, Ep. 5 |  |
-| 2026-12-11 19:25 UTC | 2026-12-11 20:05 UTC | World's Dumbest S15, Ep. 3 |  |
-| 2026-12-11 20:05 UTC | 2026-12-11 20:55 UTC | Dodgeball Thunderdome S1, Ep. 6 |  |
-| 2026-12-11 20:55 UTC | 2026-12-11 21:35 UTC | World's Dumbest S16, Ep. 10 |  |
-| 2026-12-11 21:35 UTC | 2026-12-11 22:00 UTC | Hack My Life S3, Ep. 14 |  |
-| 2026-12-11 22:00 UTC | 2026-12-11 22:25 UTC | Dirty Money, Ep. 7 |  |
-| 2026-12-11 22:25 UTC | 2026-12-11 22:50 UTC | Dirty Money, Ep. 8 |  |
 | 2026-12-11 22:50 UTC | 2026-12-11 23:15 UTC | Dirty Money, Ep. 9 |  |
 | 2026-12-11 23:15 UTC | 2026-12-11 23:40 UTC | Dirty Money, Ep. 10 |  |
 | 2026-12-11 23:40 UTC | 2026-12-12 00:05 UTC | Dirty Money, Ep. 11 |  |
@@ -1843,33 +1802,51 @@
 | 2026-12-12 11:00 UTC | 2026-12-12 13:00 UTC | Jack the Giant Slayer |  |
 | 2026-12-12 13:00 UTC | 2026-12-12 15:10 UTC | The Town |  |
 | 2026-12-12 15:10 UTC | 2026-12-12 17:00 UTC | Shazam! |  |
+| 2026-12-12 17:00 UTC | 2026-12-12 17:30 UTC | Shazam! |  |
+| 2026-12-12 17:30 UTC | 2026-12-12 18:20 UTC | Chuck S1, Ep. 10 |  |
+| 2026-12-12 18:20 UTC | 2026-12-12 18:45 UTC | Friends S7, Ep. 20 |  |
+| 2026-12-12 18:45 UTC | 2026-12-12 19:30 UTC | World's Dumbest S15, Ep. 3 |  |
+| 2026-12-12 19:30 UTC | 2026-12-12 20:20 UTC | World's Dumbest S16, Ep. 8 |  |
+| 2026-12-12 20:20 UTC | 2026-12-12 21:10 UTC | World's Dumbest S16, Ep. 9 |  |
+| 2026-12-12 21:10 UTC | 2026-12-12 22:00 UTC | World's Dumbest S16, Ep. 10 |  |
+| 2026-12-12 22:00 UTC | 2026-12-12 22:25 UTC | The Carbonaro Effect S4, Ep. 23 |  |
+| 2026-12-12 22:25 UTC | 2026-12-12 22:50 UTC | The Carbonaro Effect S4, Ep. 24 |  |
+| 2026-12-12 22:50 UTC | 2026-12-12 23:15 UTC | The Carbonaro Effect S4, Ep. 25 |  |
+| 2026-12-12 23:15 UTC | 2026-12-12 23:40 UTC | The Carbonaro Effect S4, Ep. 26 |  |
+| 2026-12-12 23:40 UTC | 2026-12-13 00:05 UTC | Hack My Life S3, Ep. 10 |  |
+| 2026-12-13 00:05 UTC | 2026-12-13 00:30 UTC | Hack My Life S3, Ep. 11 |  |
+| 2026-12-13 00:30 UTC | 2026-12-13 00:55 UTC | Hack My Life S3, Ep. 12 |  |
+| 2026-12-13 00:55 UTC | 2026-12-13 01:20 UTC | Hack My Life S3, Ep. 13 |  |
+| 2026-12-13 01:20 UTC | 2026-12-13 01:45 UTC | Hack My Life S3, Ep. 14 |  |
+| 2026-12-13 01:45 UTC | 2026-12-13 02:10 UTC | Friends S7, Ep. 16 |  |
+| 2026-12-13 02:10 UTC | 2026-12-13 02:40 UTC | Friends S7, Ep. 17 |  |
+| 2026-12-13 02:40 UTC | 2026-12-13 03:30 UTC | Chuck S1, Ep. 10 |  |
+| 2026-12-13 03:30 UTC | 2026-12-13 05:15 UTC | Cellular |  |
+| 2026-12-13 05:15 UTC | 2026-12-13 07:55 UTC | In the Heights |  |
+| 2026-12-13 07:55 UTC | 2026-12-13 08:20 UTC | The Big Bang Theory S8, Ep. 13 |  |
+| 2026-12-13 08:20 UTC | 2026-12-13 08:45 UTC | The Big Bang Theory S8, Ep. 14 |  |
+| 2026-12-13 08:45 UTC | 2026-12-13 09:10 UTC | The Big Bang Theory S8, Ep. 15 |  |
+| 2026-12-13 09:10 UTC | 2026-12-13 09:35 UTC | The Big Bang Theory S8, Ep. 16 |  |
+| 2026-12-13 09:35 UTC | 2026-12-13 11:10 UTC | Into the Storm |  |
+| 2026-12-13 11:10 UTC | 2026-12-13 13:00 UTC | Inkheart |  |
+| 2026-12-13 13:00 UTC | 2026-12-13 15:00 UTC | Reminiscence |  |
+| 2026-12-13 15:00 UTC | 2026-12-13 17:00 UTC | King Richard |  |
 
-## RCTI.id@SD (30 programmes)
+## RCTI.id@SD (32 programmes)
 
 | Start (UTC) | Stop (UTC) | Title | Sub-title / Description |
 |---|---|---|---|
-| 2026-12-10 22:45 UTC | 2026-12-11 00:00 UTC | Layar Drama Indonesia Pagi : Preman Pensiun Deui (Rr) | Pensiunnya Bahar (pemimpin preman) dan kekacauan yang terjadi di wilayah kekuasaannya setelah ia menyerahkan urusan pada tangan kanannya, Muslihat, yang kemudian mencoba mengambil alih, memicu konflik dengan anak buah seperti Jamal dan Komar, memaksa Bahar turun tangan lagi untuk menyelesaikan masalah dan mengembalikan ketertiban, seperti kasus tanah di kampung dan penahanan Jamal. |
-| 2026-12-11 00:00 UTC | 2026-12-11 01:15 UTC | Microdrama : Kalau Cinta Jangan Gengsi | Davina, gadis pintar dan percaya diri yang berasal dari keluarga sederhana, harus menghadapi perundungan di kampusnya karena fisik dan latar belakangnya. Namun, sebuah taruhan dua mahasiswa populer bernama Mario dan Bima justru memicu kisah cinta yang tak terduga, membuka rahasia besar tentang asal - usul abby. Ini juga mengguncang status sosial dan emosional dari semua karakter yang terlibat. |
-| 2026-12-11 01:15 UTC | 2026-12-11 03:15 UTC | Layar Drama Indonesia Pagi - Terbaik Itu Kamu Serazi | Sera, putri pemilik perusahaan kosmetik Novelle Beauty, dijebak sebagai pembunuh Bram oleh tunangannya sendiri, Marvin, dan mantan kekasih Marvin, Clara. Akibat kesaksian palsu mereka, Sera dipenjara selama lima tahun dan kehilangan ayahnya, sementara sang adik, Wilda, membencinya karena percaya Sera telah membunuh kekasihnya. Setelah bebas, Sera kembali untuk membersihkan nama baiknya dan merebut kembali hidup yang telah direnggut darinya. Dalam penyamarannya untuk mencari bukti, Sera bertemu kembali dengan Kenzi, pria yang tanpa sengaja terlibat dalam kasus yang membuatnya dipenjara dan kini diam-diam berusaha melindunginya. Di tengah perebutan kekuasaan, rahasia masa lalu yang terpendam, dan dendam yang belum padam, benih cinta tumbuh di antara Sera dan Kenzi. Namun ketika kebenaran mulai terungkap, Sera harus memilih antara mempertahankan dendam atau membuka hatinya demi mendapatkan keadilan dan kebahagiaan yang selama ini hilang. |
-| 2026-12-11 03:15 UTC | 2026-12-11 03:45 UTC | Go Spot Eksklusif | Program yang menayangkan Film dari berbagai genre seperti romansa dan komedi yang seru dan menghibur untuk disaksikan selama moment liburan. |
-| 2026-12-11 03:45 UTC | 2026-12-11 05:00 UTC | Layar Drama Indonesia Siang - Terikat Janji Selamanya | Davina Rosalia Kusuma, putri pengusaha, tampak hidup sempurna namun menyimpan luka sejak ibunya meninggal dan ayahnya menikah lagi. Ia merasa terasing, terlebih setelah cinta pertamanya, Ryan, menghilang. Sepuluh tahun kemudian, pertunangannya dengan Dipa hancur karena perselingkuhan dengan adik tirinya, Jihan. Di tengah keterpurukan, Davina bertemu Sena, penjual ketoprak yang ternyata polisi intel yang menyelidiki Dipa. Davina meminta Sena berpura-pura menjadi pacarnya, namun hubungan palsu itu berubah menjadi nyata. Tanpa ia tahu, Sena juga mencari kebenaran tentang hilangnya Ryanmembawa mereka pada rahasia, balas dendam, dan perasaan yang tak terduga. |
-| 2026-12-11 05:00 UTC | 2026-12-11 10:30 UTC | Layar Drama Indonesia Siang - Ikatan Cinta Aldebaran & Andin | Mengisahkan dua saudara perempuan bernama Andien dan Elsa. Keduanya tidak menyadari bahwa mereka sama-sama mencintai pria yang sama, yaitu Nino. Hubungan yang sudah renggang di antara mereka semakin memburuk setelah Elsa mengetahui bahwa Nino berencana menikahi Andien. Setelah menikah, Elsa memfitnah Andien hingga diceraikan Nino. Ditengah luka tersebut Andien bertemu dengan Aldebaran yang sengaja mendekati Andien untuk membalas dendam adiknya. Namun dengan kebaikan hati Andien, perlahan Aldebaran melihat kebenaran dan mulai jatuh cinta pada Andien |
-| 2026-12-11 10:30 UTC | 2026-12-11 12:00 UTC | Layar Drama Indonesia : Tertulis Untuk Kita | Kencana menyelidiki pembunuhan ayahnya yang ternyata melibatkan Hardiman, pengusaha sukses yang ternyata juga memiliki hubungan dengannya. Dalam prosesnya, Kencana bekerja sama dengan Glen, yang juga menyimpan dendam terhadap Hardiman atas kematian kakaknya dan pencurian desainnya. Keduanya berusaha membongkar kejahatan Hardiman, di tengah konflik keluarga, persaingan bisnis, dan kisah cinta yang tumbuh di antara mereka. |
-| 2026-12-11 12:00 UTC | 2026-12-11 13:30 UTC | Layar Drama Indonesia : Terikat Janji | Davina Rosalia Kusuma, putri pengusaha, tampak hidup sempurna namun menyimpan luka sejak ibunya meninggal dan ayahnya menikah lagi. Ia merasa terasing, terlebih setelah cinta pertamanya, Ryan, menghilang. Sepuluh tahun kemudian, pertunangannya dengan Dipa hancur karena perselingkuhan dengan adik tirinya, Jihan. Di tengah keterpurukan, Davina bertemu Sena, penjual ketoprak yang ternyata polisi intel yang menyelidiki Dipa. Davina meminta Sena berpura-pura menjadi pacarnya, namun hubungan palsu itu berubah menjadi nyata. Tanpa ia tahu, Sena juga mencari kebenaran tentang hilangnya Ryanmembawa mereka pada rahasia, balas dendam, dan perasaan yang tak terduga. |
-| 2026-12-11 13:30 UTC | 2026-12-11 15:00 UTC | Layar Drama Indonesia : Terbaik Itu Kamu | Sera, putri pemilik perusahaan kosmetik Novelle Beauty, dijebak sebagai pembunuh Bram oleh tunangannya sendiri, Marvin, dan mantan kekasih Marvin, Clara. Akibat kesaksian palsu mereka, Sera dipenjara selama lima tahun dan kehilangan ayahnya, sementara sang adik, Wilda, membencinya karena percaya Sera telah membunuh kekasihnya. Setelah bebas, Sera kembali untuk membersihkan nama baiknya dan merebut kembali hidup yang telah direnggut darinya. Dalam penyamarannya untuk mencari bukti, Sera bertemu kembali dengan Kenzi, pria yang tanpa sengaja terlibat dalam kasus yang membuatnya dipenjara dan kini diam-diam berusaha melindunginya. Di tengah perebutan kekuasaan, rahasia masa lalu yang terpendam, dan dendam yang belum padam, benih cinta tumbuh di antara Sera dan Kenzi. Namun ketika kebenaran mulai terungkap, Sera harus memilih antara mempertahankan dendam atau membuka hatinya demi mendapatkan keadilan dan kebahagiaan yang selama ini hilang. |
-| 2026-12-11 15:00 UTC | 2026-12-11 16:30 UTC | Layar Drama Indonesia Malam : Terbelenggu Rindu Amira | Amira, seorang wanita berhati baik yang hidup bahagia bersama suami dan anaknya, harus menghadapi tragedi setelah Aditya berselingkuh. Suami dan putranya tewas dalam sebuah kecelakaan, begitu pula bayinya. Amira pun terpuruk dalam duka yang mendalam. |
-| 2026-12-11 16:30 UTC | 2026-12-11 17:00 UTC | Layar Drama RCTI - Terikat Takdir (Bhootu) | Pihu, arwah seorang anak perempuan berusia tujuh tahun, berusaha melindungi ibunya, Anandita, dari segala bahaya dengan bantuan teman sekaligus anak baptisnya, Krishna. |
-| 2026-12-11 17:00 UTC | 2026-12-11 19:15 UTC | Jangan Bercerai Bunda | Nabilla, seorang ibu dan pengusaha yang memiliki tiga orang anak. Dalam perjalanan rumah tangganya bersama Arga sang suami, lika-liku pun hadir menghampiri. Terungkapnya kejadian bahwa Arga berselingkuh bersama wanita lain membuat Nabilla terdesak dalam kondisi penuh pilihan. |
-| 2026-12-11 19:15 UTC | 2026-12-11 21:30 UTC | RCTI | RCTI menawarkan beragam program termasuk serial drama, film box office, acara olahraga, pencarian bakat, reality show dan musik, program ulang tahun dan penghargaan, serta berbagai infotainment. |
-| 2026-12-11 21:30 UTC | 2026-12-11 22:45 UTC | Roman Picisan | Setelah lulus SMA, Roman (Arbani Yasiz) melanjutkan sekolahnya di Belanda dan terpaksa menjauh dari Wulan (Adinda Azani). Kisah asmara mereka mulai berubah saat gadis-gadis lain muncul dalam kehidupan Roman. |
-| 2026-12-11 22:45 UTC | 2026-12-12 01:00 UTC | Upin & Ipin | Serial televisi animasi kartun anak-anak yang mengisahkan kehidupan Upin & Ipin, sepasang anak laki-laki kembar berusia 5 tahun yang tinggal bersama kakaknya bernama Kak Ros dan neneknya yang biasa dipanggil Opa di Kampung Durian Runtuh. |
-| 2026-12-12 01:00 UTC | 2026-12-12 03:15 UTC | Entong | Animasi buatan Indonesia yang bercerita berdasarkan sinetron terkenal di MNCTV yaitu Si Entong yang ditayangkan pada tahun 2005 lalu. |
-| 2026-12-12 03:15 UTC | 2026-12-12 03:45 UTC | Titus The Detective | Seorang detektif tikus bersama teman-teman kelinci dan kadalnya di Steamburg. Mereka akan bersama-sama mengungkap kejahatan salah satu musuh terbesar mereka, seekor kucing bernama Bulpan. Berawal dari seorang pencopet, Bulpan bekerja keras hingga menjadi penjahat yang sangat terampil. |
+| 2026-12-11 22:45 UTC | 2026-12-12 01:00 UTC | Dunia Anak - Upin Ipin |  |
+| 2026-12-12 01:00 UTC | 2026-12-12 03:15 UTC | Dunia Anak - Entong |  |
+| 2026-12-12 03:15 UTC | 2026-12-12 03:45 UTC | Dunia Anak - Titus The Detective |  |
+| 2026-12-12 03:45 UTC | 2026-12-12 09:30 UTC | Layar Drama Indonesia Siang - Ikatan Cinta Aldebaran & Andin |  |
 | 2026-12-12 03:45 UTC | 2026-12-12 10:30 UTC | Ikatan Cinta Aldebaran & Andin | Kompilasi perjalanan cinta Aldebaran dan Andin yang penuh lika-liku, mulai dari kesalahpahaman, pengorbanan, hingga perjuangan mempertahankan keluarga. |
-| 2026-12-12 10:30 UTC | 2026-12-12 12:00 UTC | Tertulis Untuk Kita (RCTI) | Ketika dua hati dipertemukan, sementara masa lalu belum usai dan masa depan penuh akan tanda tanya. Ada rahasia yang tersimpan, luka yang terpendam, dan takdir yang tak bisa dihindari. Akankah pertemuan mereka membawa kebahagiaan atau justru menghadirkan luka baru? |
-| 2026-12-12 12:00 UTC | 2026-12-12 13:30 UTC | Terikat Janji (RCTI) | Davina terluka karena pengkhianatan cinta dan hidupnya hancur. Ia kemudian menjalin hubungan pura-pura dengan Sena. Seiring berjalannya waktu, keduanya benar-benar jatuh cinta, namun harus menghadapi rahasia dan konflik keluarga yang rumit. |
-| 2026-12-12 13:30 UTC | 2026-12-12 15:00 UTC | Terbaik Itu Kamu (RCTI) | Sera harus menanggung kesalahan yang tidak pernah ia perbuat, sementara Kenzi menyimpan rasa bersalah atas kejadian yang mengubah hidup Sera. Saat kebenaran mulai terungkap, apakah semuanya masih bisa diperbaiki? |
-| 2026-12-12 15:00 UTC | 2026-12-12 16:00 UTC | Dia Tak Pernah Pergi | Tayangan microdrama yang menyajikan kisah seputar cinta, keluarga, hubungan, dan lika-liku kehidupan yang berjudul "Dia Tak Pernah Pergi". |
+| 2026-12-12 09:30 UTC | 2026-12-12 10:30 UTC | Oke Chef |  |
+| 2026-12-12 10:30 UTC | 2026-12-12 12:00 UTC | Layar Drama Indonesia : Tertulis Untuk Kita |  |
+| 2026-12-12 12:00 UTC | 2026-12-12 13:30 UTC | Layar Drama Indonesia : Terikat Janji |  |
+| 2026-12-12 13:30 UTC | 2026-12-12 15:00 UTC | Layar Drama Indonesia : Terbaik Itu Kamu |  |
+| 2026-12-12 15:00 UTC | 2026-12-12 16:00 UTC | Microdrama + : Hati Sebening Emas (Heart Of Gold) |  |
+| 2026-12-12 16:00 UTC | 2026-12-12 17:00 UTC | Layar Drama RCTI - Tiger & Crane |  |
 | 2026-12-12 16:00 UTC | 2026-12-12 17:15 UTC | Tiger & Crane | Huzi, seorang yatim piatu yang ceria, tanpa sengaja menelan Mutiara Merah yang sakti dan bertemu Qi Xiaoxuan, seorang pemburu siluman yang disiplin. Bersama teman-teman mereka, keduanya mengungkap konspirasi besar dan menghadapi ancaman dari dunia siluman demi menyelamatkan umat manusia. |
 | 2026-12-12 17:15 UTC | 2026-12-12 19:00 UTC | RCTI | RCTI menawarkan beragam program termasuk serial drama, film box office, acara olahraga, pencarian bakat, reality show dan musik, program ulang tahun dan penghargaan, serta berbagai infotainment. |
 | 2026-12-12 19:00 UTC | 2026-12-12 19:30 UTC | RCTI | RCTI menawarkan beragam program termasuk serial drama, film box office, acara olahraga, pencarian bakat, reality show dan musik, program ulang tahun dan penghargaan, serta berbagai infotainment. |
@@ -1878,42 +1855,24 @@
 | 2026-12-12 20:30 UTC | 2026-12-12 21:00 UTC | Roman Picisan | Setelah lulus SMA, Roman (Arbani Yasiz) melanjutkan sekolahnya di Belanda dan terpaksa menjauh dari Wulan (Adinda Azani). Kisah asmara mereka mulai berubah saat gadis-gadis lain muncul dalam kehidupan Roman. |
 | 2026-12-12 21:00 UTC | 2026-12-12 22:45 UTC | Roman Picisan | Setelah lulus SMA, Roman (Arbani Yasiz) melanjutkan sekolahnya di Belanda dan terpaksa menjauh dari Wulan (Adinda Azani). Kisah asmara mereka mulai berubah saat gadis-gadis lain muncul dalam kehidupan Roman. |
 | 2026-12-12 22:45 UTC | 2026-12-13 01:00 UTC | Upin & Ipin | Serial televisi animasi kartun anak-anak yang mengisahkan kehidupan Upin & Ipin, sepasang anak laki-laki kembar berusia 5 tahun yang tinggal bersama kakaknya bernama Kak Ros dan neneknya yang biasa dipanggil Opa di Kampung Durian Runtuh. |
+| 2026-12-13 01:00 UTC | 2026-12-13 03:15 UTC | Entong | Animasi buatan Indonesia yang bercerita berdasarkan sinetron terkenal di MNCTV yaitu Si Entong yang ditayangkan pada tahun 2005 lalu. |
+| 2026-12-13 03:15 UTC | 2026-12-13 03:45 UTC | Kiko | Kiko, seekor anak ikan mas koki yang sangat mandiri, walaupun ia anak tunggal. Kiko selalu riang dan memiliki empat sahabat baik yaitu Lola si ikan diskus, Ting Ting si kepiting, Patino si ikan patin dan Poli si ikan cupang. Di sisi lain, sosok antagonis, Karkus si ikan lele dan Pupus si belut, selalu membuat ricuh kehidupan Kiko. |
+| 2026-12-13 03:45 UTC | 2026-12-13 10:30 UTC | Ikatan Cinta Aldebaran & Andin | Kompilasi perjalanan cinta Aldebaran dan Andin yang penuh lika-liku, mulai dari kesalahpahaman, pengorbanan, hingga perjuangan mempertahankan keluarga. |
+| 2026-12-13 10:30 UTC | 2026-12-13 12:00 UTC | Tertulis Untuk Kita (RCTI) | Ketika dua hati dipertemukan, sementara masa lalu belum usai dan masa depan penuh akan tanda tanya. Ada rahasia yang tersimpan, luka yang terpendam, dan takdir yang tak bisa dihindari. Akankah pertemuan mereka membawa kebahagiaan atau justru menghadirkan luka baru? |
+| 2026-12-13 12:00 UTC | 2026-12-13 13:30 UTC | Terikat Janji (RCTI) | Davina terluka karena pengkhianatan cinta dan hidupnya hancur. Ia kemudian menjalin hubungan pura-pura dengan Sena. Seiring berjalannya waktu, keduanya benar-benar jatuh cinta, namun harus menghadapi rahasia dan konflik keluarga yang rumit. |
+| 2026-12-13 13:30 UTC | 2026-12-13 15:00 UTC | Terbaik Itu Kamu (RCTI) | Sera harus menanggung kesalahan yang tidak pernah ia perbuat, sementara Kenzi menyimpan rasa bersalah atas kejadian yang mengubah hidup Sera. Saat kebenaran mulai terungkap, apakah semuanya masih bisa diperbaiki? |
+| 2026-12-13 15:00 UTC | 2026-12-13 16:00 UTC | Ketika Hujan Pergi Dari Musim... | Kirana dipaksa menikah dengan Dirga demi ambisi ibunya dan harus meninggalkan Raindra, cinta sejatinya. Di tengah kekerasan dan pengkhianatan, ia berjuang melawan penyakit hingga akhirnya menemukan kebahagiaan bersama Raindra, meski waktunya terbatas. |
+| 2026-12-13 16:00 UTC | 2026-12-13 17:00 UTC | Terikat Takdir (Bhootu) | Bhootu adalah hantu kecil yang ceria dan senang membantu orang lain. Meski niat baiknya sering menimbulkan kejadian lucu dan masalah tak terduga, ia selalu membawa kebahagiaan bagi orang-orang di sekitarnya. |
+| 2026-12-13 17:00 UTC | 2026-12-13 19:00 UTC | Jangan Bercerai Bunda | Nabilla, seorang ibu dan pengusaha yang memiliki tiga orang anak. Dalam perjalanan rumah tangganya bersama Arga sang suami, lika-liku pun hadir menghampiri. Terungkapnya kejadian bahwa Arga berselingkuh bersama wanita lain membuat Nabilla terdesak dalam kondisi penuh pilihan. |
+| 2026-12-13 19:00 UTC | 2026-12-13 21:00 UTC | Roman Picisan | Setelah lulus SMA, Roman (Arbani Yasiz) melanjutkan sekolahnya di Belanda dan terpaksa menjauh dari Wulan (Adinda Azani). Kisah asmara mereka mulai berubah saat gadis-gadis lain muncul dalam kehidupan Roman. |
+| 2026-12-13 21:00 UTC | 2026-12-13 22:15 UTC | Roman Picisan | Setelah lulus SMA, Roman (Arbani Yasiz) melanjutkan sekolahnya di Belanda dan terpaksa menjauh dari Wulan (Adinda Azani). Kisah asmara mereka mulai berubah saat gadis-gadis lain muncul dalam kehidupan Roman. |
+| 2026-12-13 22:15 UTC | 2026-12-13 22:45 UTC | Seputar iNews | Seputar iNews menyajikan berita terkini dari dalam dan luar negeri, meliputi politik, ekonomi, hukum, sosial, olahraga, dan peristiwa penting. Dikemas secara cepat, akurat, dan mendalam untuk memberikan informasi terpercaya kepada pemirsa. |
+| 2026-12-13 22:45 UTC | 2026-12-14 00:00 UTC | Preman Pensiun Deui |  |
 
-## CNNIndonesia.id@SD (53 programmes)
+## CNNIndonesia.id@SD (48 programmes)
 
 | Start (UTC) | Stop (UTC) | Title | Sub-title / Description |
 |---|---|---|---|
-| 2026-12-10 22:30 UTC | 2026-12-10 23:30 UTC | Redaksi Pagi |  |
-| 2026-12-10 23:30 UTC | 2026-12-11 00:30 UTC | CNN Indonesia New Day |  |
-| 2026-12-11 00:30 UTC | 2026-12-11 01:30 UTC | Good Morning |  |
-| 2026-12-11 01:30 UTC | 2026-12-11 02:00 UTC | Redaksi Pagi |  |
-| 2026-12-11 02:00 UTC | 2026-12-11 02:30 UTC | Lacak Kriminal |  |
-| 2026-12-11 02:30 UTC | 2026-12-11 03:00 UTC | CNN Indonesia Today |  |
-| 2026-12-11 03:00 UTC | 2026-12-11 04:00 UTC | CNN Indonesia Business |  |
-| 2026-12-11 04:00 UTC | 2026-12-11 05:30 UTC | CNN Indonesia News Hour |  |
-| 2026-12-11 05:30 UTC | 2026-12-11 06:00 UTC | World Now |  |
-| 2026-12-11 06:00 UTC | 2026-12-11 06:45 UTC | CNN Indonesia New Day |  |
-| 2026-12-11 06:45 UTC | 2026-12-11 07:15 UTC | CNN Indonesia Today |  |
-| 2026-12-11 07:15 UTC | 2026-12-11 07:45 UTC | Redaksi |  |
-| 2026-12-11 07:45 UTC | 2026-12-11 08:30 UTC | Lacak Kriminal |  |
-| 2026-12-11 08:30 UTC | 2026-12-11 09:00 UTC | World Now |  |
-| 2026-12-11 09:00 UTC | 2026-12-11 09:30 UTC | CNN Indonesia News Update |  |
-| 2026-12-11 09:30 UTC | 2026-12-11 11:15 UTC | CNN Indonesia Newsroom |  |
-| 2026-12-11 11:15 UTC | 2026-12-11 11:45 UTC | Redaksi |  |
-| 2026-12-11 11:45 UTC | 2026-12-11 12:00 UTC | CNN Indonesia News Update |  |
-| 2026-12-11 12:00 UTC | 2026-12-11 13:30 UTC | Prime News |  |
-| 2026-12-11 13:30 UTC | 2026-12-11 14:00 UTC | Redaksi Malam |  |
-| 2026-12-11 14:00 UTC | 2026-12-11 14:45 UTC | Lacak Kriminal |  |
-| 2026-12-11 14:45 UTC | 2026-12-11 15:15 UTC | CNN Indonesia News Update |  |
-| 2026-12-11 15:15 UTC | 2026-12-11 15:45 UTC | Redaksi |  |
-| 2026-12-11 15:45 UTC | 2026-12-11 17:15 UTC | Prime News |  |
-| 2026-12-11 17:15 UTC | 2026-12-11 17:45 UTC | Redaksi Malam |  |
-| 2026-12-11 17:45 UTC | 2026-12-11 19:00 UTC | CNN Indonesia News Hour |  |
-| 2026-12-11 19:00 UTC | 2026-12-11 20:15 UTC | CNN Indonesia Newsroom |  |
-| 2026-12-11 20:15 UTC | 2026-12-11 20:45 UTC | Redaksi Malam |  |
-| 2026-12-11 20:45 UTC | 2026-12-11 21:15 UTC | CNN Indonesia News Update |  |
-| 2026-12-11 21:15 UTC | 2026-12-11 21:45 UTC | Redaksi |  |
-| 2026-12-11 21:45 UTC | 2026-12-11 22:30 UTC | Gapai Kemuliaan |  |
 | 2026-12-11 22:30 UTC | 2026-12-11 23:30 UTC | Redaksi Pagi Akhir Pekan |  |
 | 2026-12-11 23:30 UTC | 2026-12-12 00:30 UTC | CNN Indonesia New Day |  |
 | 2026-12-12 00:30 UTC | 2026-12-12 01:30 UTC | Good Morning |  |
@@ -1936,107 +1895,40 @@
 | 2026-12-12 14:30 UTC | 2026-12-12 15:00 UTC | CNN Indonesia Drive |  |
 | 2026-12-12 15:00 UTC | 2026-12-12 15:45 UTC | Redaksi Akhir Pekan |  |
 | 2026-12-12 15:45 UTC | 2026-12-12 17:15 UTC | Prime News |  |
+| 2026-12-12 17:15 UTC | 2026-12-12 17:45 UTC | Redaksi Malam |  |
+| 2026-12-12 17:45 UTC | 2026-12-12 19:45 UTC | CNN Indonesia Newsroom |  |
+| 2026-12-12 19:45 UTC | 2026-12-12 21:15 UTC | Prime News |  |
+| 2026-12-12 21:15 UTC | 2026-12-12 21:45 UTC | Redaksi |  |
+| 2026-12-12 21:45 UTC | 2026-12-12 22:30 UTC | Gapai Kemuliaan |  |
+| 2026-12-12 22:30 UTC | 2026-12-12 23:30 UTC | Redaksi Pagi Akhir Pekan |  |
+| 2026-12-12 23:30 UTC | 2026-12-13 00:30 UTC | CNN Indonesia New Day |  |
+| 2026-12-13 00:30 UTC | 2026-12-13 01:30 UTC | Good Morning |  |
+| 2026-12-13 01:30 UTC | 2026-12-13 02:00 UTC | Redaksi Pagi Akhir Pekan |  |
+| 2026-12-13 02:00 UTC | 2026-12-13 02:30 UTC | CNN Indonesia Heroes |  |
+| 2026-12-13 02:30 UTC | 2026-12-13 03:00 UTC | CNN Indonesia Today |  |
+| 2026-12-13 03:00 UTC | 2026-12-13 04:00 UTC | Talk Is Fun |  |
+| 2026-12-13 04:00 UTC | 2026-12-13 05:30 UTC | CNN Indonesia News Hour |  |
+| 2026-12-13 05:30 UTC | 2026-12-13 06:00 UTC | CNN Indonesia Sports |  |
+| 2026-12-13 06:00 UTC | 2026-12-13 07:00 UTC | CNN Indonesia New Day |  |
+| 2026-12-13 07:00 UTC | 2026-12-13 07:15 UTC | CNN Indonesia Today |  |
+| 2026-12-13 07:15 UTC | 2026-12-13 08:15 UTC | Redaksi Akhir Pekan |  |
+| 2026-12-13 08:15 UTC | 2026-12-13 09:00 UTC | Lacak Kriminal |  |
+| 2026-12-13 09:00 UTC | 2026-12-13 11:15 UTC | CNN Indonesia Newsroom |  |
+| 2026-12-13 11:15 UTC | 2026-12-13 12:00 UTC | Redaksi Akhir Pekan |  |
+| 2026-12-13 12:00 UTC | 2026-12-13 13:30 UTC | Prime News |  |
+| 2026-12-13 13:30 UTC | 2026-12-13 14:00 UTC | Redaksi Malam |  |
+| 2026-12-13 14:00 UTC | 2026-12-13 14:30 UTC | Lacak Kriminal |  |
+| 2026-12-13 14:30 UTC | 2026-12-13 15:00 UTC | CNN Indonesia Tech |  |
+| 2026-12-13 15:00 UTC | 2026-12-13 15:45 UTC | Redaksi Akhir Pekan |  |
+| 2026-12-13 15:45 UTC | 2026-12-13 17:15 UTC | Prime News |  |
 
-## MetroTV.id@SD (185 programmes)
+## MetroTV.id@SD (188 programmes)
 
 | Start (UTC) | Stop (UTC) | Title | Sub-title / Description |
 |---|---|---|---|
-| 2026-12-10 22:05 UTC | 2026-12-10 23:05 UTC | Top News |  |
-| 2026-12-10 23:05 UTC | 2026-12-10 23:30 UTC | Metro Sport |  |
-| 2026-12-10 23:30 UTC | 2026-12-11 00:05 UTC | Go Healthy |  |
-| 2026-12-11 00:00 UTC | 2026-12-11 00:05 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
-| 2026-12-11 00:05 UTC | 2026-12-11 00:30 UTC | Editorial Media Indonesia |  |
-| 2026-12-11 00:30 UTC | 2026-12-11 03:05 UTC | Selamat Pagi Indonesia |  |
-| 2026-12-11 00:30 UTC | 2026-12-11 01:00 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
-| 2026-12-11 01:00 UTC | 2026-12-11 01:05 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
-| 2026-12-11 01:05 UTC | 2026-12-11 01:30 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
-| 2026-12-11 01:30 UTC | 2026-12-11 01:55 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
-| 2026-12-11 01:55 UTC | 2026-12-11 02:00 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
-| 2026-12-11 02:00 UTC | 2026-12-11 02:05 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
-| 2026-12-11 02:05 UTC | 2026-12-11 02:30 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
-| 2026-12-11 02:30 UTC | 2026-12-11 03:00 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
-| 2026-12-11 03:00 UTC | 2026-12-11 03:05 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
-| 2026-12-11 03:05 UTC | 2026-12-11 04:05 UTC | Zona Bisnis |  |
-| 2026-12-11 03:05 UTC | 2026-12-11 03:30 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
-| 2026-12-11 03:30 UTC | 2026-12-11 04:00 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
-| 2026-12-11 04:00 UTC | 2026-12-11 04:05 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
-| 2026-12-11 04:05 UTC | 2026-12-11 06:00 UTC | Metro Siang |  |
-| 2026-12-11 04:05 UTC | 2026-12-11 04:30 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
-| 2026-12-11 04:30 UTC | 2026-12-11 05:00 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
-| 2026-12-11 05:00 UTC | 2026-12-11 05:30 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
-| 2026-12-11 05:30 UTC | 2026-12-11 05:55 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
-| 2026-12-11 05:55 UTC | 2026-12-11 06:00 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
-| 2026-12-11 06:00 UTC | 2026-12-11 07:05 UTC | Kontroversi |  |
-| 2026-12-11 06:00 UTC | 2026-12-11 06:25 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
-| 2026-12-11 06:25 UTC | 2026-12-11 06:30 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
-| 2026-12-11 06:30 UTC | 2026-12-11 06:55 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
-| 2026-12-11 06:55 UTC | 2026-12-11 07:00 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
-| 2026-12-11 07:00 UTC | 2026-12-11 07:05 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
-| 2026-12-11 07:05 UTC | 2026-12-11 08:30 UTC | Metro Siang |  |
-| 2026-12-11 07:05 UTC | 2026-12-11 07:25 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
-| 2026-12-11 07:25 UTC | 2026-12-11 07:30 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
-| 2026-12-11 07:30 UTC | 2026-12-11 07:55 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
-| 2026-12-11 07:55 UTC | 2026-12-11 08:00 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
-| 2026-12-11 08:00 UTC | 2026-12-11 08:05 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
-| 2026-12-11 08:05 UTC | 2026-12-11 08:25 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
-| 2026-12-11 08:25 UTC | 2026-12-11 08:30 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
-| 2026-12-11 08:30 UTC | 2026-12-11 09:00 UTC | Prioritas Indonesia |  |
-| 2026-12-11 09:00 UTC | 2026-12-11 12:30 UTC | Sidang Paripurna Pemilihan dan Pelantikan Wakil Presiden |  |
-| 2026-12-11 09:00 UTC | 2026-12-11 09:05 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
-| 2026-12-11 09:05 UTC | 2026-12-11 09:30 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
-| 2026-12-11 09:30 UTC | 2026-12-11 10:00 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
-| 2026-12-11 10:00 UTC | 2026-12-11 10:30 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
-| 2026-12-11 10:30 UTC | 2026-12-11 11:00 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
-| 2026-12-11 11:00 UTC | 2026-12-11 11:30 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
-| 2026-12-11 11:30 UTC | 2026-12-11 12:00 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
-| 2026-12-11 12:00 UTC | 2026-12-11 12:05 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
-| 2026-12-11 12:05 UTC | 2026-12-11 12:30 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
-| 2026-12-11 12:30 UTC | 2026-12-11 13:05 UTC | Primetime News |  |
-| 2026-12-11 12:30 UTC | 2026-12-11 12:45 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
-| 2026-12-11 12:45 UTC | 2026-12-11 13:00 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
-| 2026-12-11 13:00 UTC | 2026-12-11 13:05 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
-| 2026-12-11 13:05 UTC | 2026-12-11 14:05 UTC | Top News |  |
-| 2026-12-11 13:05 UTC | 2026-12-11 13:30 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
-| 2026-12-11 13:30 UTC | 2026-12-11 14:00 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
-| 2026-12-11 14:00 UTC | 2026-12-11 14:05 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
-| 2026-12-11 14:05 UTC | 2026-12-11 15:05 UTC | Meet Nite Live |  |
-| 2026-12-11 14:05 UTC | 2026-12-11 15:00 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
-| 2026-12-11 15:00 UTC | 2026-12-11 15:05 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
-| 2026-12-11 15:05 UTC | 2026-12-11 15:30 UTC | Metro Xinwen |  |
-| 2026-12-11 15:30 UTC | 2026-12-11 16:05 UTC | Metro Sport |  |
-| 2026-12-11 15:30 UTC | 2026-12-11 16:00 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
-| 2026-12-11 16:00 UTC | 2026-12-11 16:05 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
-| 2026-12-11 16:05 UTC | 2026-12-11 16:30 UTC | Go Healthy |  |
-| 2026-12-11 16:30 UTC | 2026-12-11 17:05 UTC | Primetime News |  |
-| 2026-12-11 16:30 UTC | 2026-12-11 17:00 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
-| 2026-12-11 17:00 UTC | 2026-12-11 17:05 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
-| 2026-12-11 17:05 UTC | 2026-12-11 19:05 UTC | Primetime News |  |
-| 2026-12-11 17:05 UTC | 2026-12-11 17:30 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
-| 2026-12-11 17:30 UTC | 2026-12-11 18:00 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
-| 2026-12-11 18:00 UTC | 2026-12-11 18:05 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
-| 2026-12-11 18:05 UTC | 2026-12-11 18:30 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
-| 2026-12-11 18:30 UTC | 2026-12-11 18:45 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
-| 2026-12-11 18:45 UTC | 2026-12-11 19:00 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
-| 2026-12-11 19:00 UTC | 2026-12-11 19:05 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
-| 2026-12-11 19:05 UTC | 2026-12-11 20:05 UTC | Zona Bisnis |  |
-| 2026-12-11 19:05 UTC | 2026-12-11 19:30 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
-| 2026-12-11 19:30 UTC | 2026-12-11 20:00 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
-| 2026-12-11 20:00 UTC | 2026-12-11 20:05 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
-| 2026-12-11 20:05 UTC | 2026-12-11 21:30 UTC | Metro Hari Ini |  |
-| 2026-12-11 20:05 UTC | 2026-12-11 20:30 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
-| 2026-12-11 20:30 UTC | 2026-12-11 21:00 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
-| 2026-12-11 21:00 UTC | 2026-12-11 21:05 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
-| 2026-12-11 21:05 UTC | 2026-12-11 21:30 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
-| 2026-12-11 21:30 UTC | 2026-12-11 22:05 UTC | Prioritas Indonesia |  |
-| 2026-12-11 21:30 UTC | 2026-12-11 22:00 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
-| 2026-12-11 22:00 UTC | 2026-12-11 22:05 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
 | 2026-12-11 22:05 UTC | 2026-12-11 23:05 UTC | Top News |  |
-| 2026-12-11 22:05 UTC | 2026-12-11 22:30 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
-| 2026-12-11 22:30 UTC | 2026-12-11 23:00 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
-| 2026-12-11 23:00 UTC | 2026-12-11 23:05 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
 | 2026-12-11 23:05 UTC | 2026-12-11 23:30 UTC | Metro Sport |  |
 | 2026-12-11 23:30 UTC | 2026-12-12 00:05 UTC | Euromaxx |  |
-| 2026-12-11 23:30 UTC | 2026-12-12 00:00 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
 | 2026-12-12 00:00 UTC | 2026-12-12 00:05 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
 | 2026-12-12 00:05 UTC | 2026-12-12 00:30 UTC | Her |  |
 | 2026-12-12 00:30 UTC | 2026-12-12 02:30 UTC | Selamat Pagi Indonesia |  |
@@ -2105,63 +1997,128 @@
 | 2026-12-12 16:05 UTC | 2026-12-12 16:30 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
 | 2026-12-12 16:30 UTC | 2026-12-12 17:00 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
 | 2026-12-12 17:00 UTC | 2026-12-12 17:05 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
+| 2026-12-12 17:05 UTC | 2026-12-12 18:30 UTC | Primetime News |  |
 | 2026-12-12 17:05 UTC | 2026-12-12 17:30 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
 | 2026-12-12 17:30 UTC | 2026-12-12 18:00 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
 | 2026-12-12 18:00 UTC | 2026-12-12 18:05 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
 | 2026-12-12 18:05 UTC | 2026-12-12 18:30 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
+| 2026-12-12 18:30 UTC | 2026-12-12 19:30 UTC | Khazanah Islam |  |
 | 2026-12-12 18:30 UTC | 2026-12-12 18:45 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
 | 2026-12-12 18:45 UTC | 2026-12-12 19:00 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
 | 2026-12-12 19:00 UTC | 2026-12-12 19:05 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
 | 2026-12-12 19:05 UTC | 2026-12-12 19:30 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
+| 2026-12-12 19:30 UTC | 2026-12-12 21:05 UTC | Metro Hari Ini |  |
 | 2026-12-12 19:30 UTC | 2026-12-12 20:00 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
 | 2026-12-12 20:00 UTC | 2026-12-12 20:05 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
 | 2026-12-12 20:05 UTC | 2026-12-12 20:30 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
 | 2026-12-12 20:30 UTC | 2026-12-12 21:00 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
 | 2026-12-12 21:00 UTC | 2026-12-12 21:05 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
+| 2026-12-12 21:05 UTC | 2026-12-12 23:05 UTC | Top News |  |
 | 2026-12-12 21:05 UTC | 2026-12-12 21:30 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
 | 2026-12-12 21:30 UTC | 2026-12-12 22:00 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
 | 2026-12-12 22:00 UTC | 2026-12-12 22:05 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
 | 2026-12-12 22:05 UTC | 2026-12-12 22:30 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
 | 2026-12-12 22:30 UTC | 2026-12-12 23:00 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
 | 2026-12-12 23:00 UTC | 2026-12-12 23:05 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
-| 2026-12-12 23:05 UTC | 2026-12-12 23:30 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
+| 2026-12-12 23:05 UTC | 2026-12-12 23:30 UTC | Metro Sport |  |
+| 2026-12-12 23:30 UTC | 2026-12-13 00:05 UTC | Inovator |  |
 | 2026-12-12 23:30 UTC | 2026-12-13 00:00 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
+| 2026-12-13 00:00 UTC | 2026-12-13 00:05 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
+| 2026-12-13 00:05 UTC | 2026-12-13 00:30 UTC | Menembus Batas |  |
+| 2026-12-13 00:30 UTC | 2026-12-13 02:30 UTC | Selamat Pagi Indonesia |  |
+| 2026-12-13 00:30 UTC | 2026-12-13 01:00 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
+| 2026-12-13 01:00 UTC | 2026-12-13 01:05 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
+| 2026-12-13 01:05 UTC | 2026-12-13 01:30 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
+| 2026-12-13 01:30 UTC | 2026-12-13 01:55 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
+| 2026-12-13 01:55 UTC | 2026-12-13 02:00 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
+| 2026-12-13 02:00 UTC | 2026-12-13 02:05 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
+| 2026-12-13 02:05 UTC | 2026-12-13 02:30 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
+| 2026-12-13 02:30 UTC | 2026-12-13 03:05 UTC | Go Healthy |  |
+| 2026-12-13 02:30 UTC | 2026-12-13 03:00 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
+| 2026-12-13 03:00 UTC | 2026-12-13 03:05 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
+| 2026-12-13 03:05 UTC | 2026-12-13 03:30 UTC | Melihat Indonesia |  |
+| 2026-12-13 03:30 UTC | 2026-12-13 04:05 UTC | Journey |  |
+| 2026-12-13 03:30 UTC | 2026-12-13 04:00 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
+| 2026-12-13 04:00 UTC | 2026-12-13 04:05 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
+| 2026-12-13 04:05 UTC | 2026-12-13 06:00 UTC | Metro Siang |  |
+| 2026-12-13 04:05 UTC | 2026-12-13 04:30 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
+| 2026-12-13 04:30 UTC | 2026-12-13 05:00 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
+| 2026-12-13 05:00 UTC | 2026-12-13 05:30 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
+| 2026-12-13 05:30 UTC | 2026-12-13 05:55 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
+| 2026-12-13 05:55 UTC | 2026-12-13 06:00 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
+| 2026-12-13 06:00 UTC | 2026-12-13 07:05 UTC | Showbizz |  |
+| 2026-12-13 06:00 UTC | 2026-12-13 06:25 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
+| 2026-12-13 06:25 UTC | 2026-12-13 06:30 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
+| 2026-12-13 06:30 UTC | 2026-12-13 06:55 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
+| 2026-12-13 06:55 UTC | 2026-12-13 07:00 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
+| 2026-12-13 07:00 UTC | 2026-12-13 07:05 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
+| 2026-12-13 07:05 UTC | 2026-12-13 08:30 UTC | Metro Siang |  |
+| 2026-12-13 07:05 UTC | 2026-12-13 07:25 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
+| 2026-12-13 07:25 UTC | 2026-12-13 07:30 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
+| 2026-12-13 07:30 UTC | 2026-12-13 07:55 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
+| 2026-12-13 07:55 UTC | 2026-12-13 08:00 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
+| 2026-12-13 08:00 UTC | 2026-12-13 08:05 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
+| 2026-12-13 08:05 UTC | 2026-12-13 08:25 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
+| 2026-12-13 08:25 UTC | 2026-12-13 08:30 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
+| 2026-12-13 08:30 UTC | 2026-12-13 09:05 UTC | Realitas |  |
+| 2026-12-13 08:30 UTC | 2026-12-13 09:00 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
+| 2026-12-13 09:00 UTC | 2026-12-13 09:05 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
+| 2026-12-13 09:05 UTC | 2026-12-13 10:30 UTC | Metro Hari Ini |  |
+| 2026-12-13 09:05 UTC | 2026-12-13 09:30 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
+| 2026-12-13 09:30 UTC | 2026-12-13 10:00 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
+| 2026-12-13 10:00 UTC | 2026-12-13 10:30 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
+| 2026-12-13 10:30 UTC | 2026-12-13 12:30 UTC | Primetime News |  |
+| 2026-12-13 10:30 UTC | 2026-12-13 11:00 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
+| 2026-12-13 11:00 UTC | 2026-12-13 11:30 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
+| 2026-12-13 11:30 UTC | 2026-12-13 12:00 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
+| 2026-12-13 12:00 UTC | 2026-12-13 12:05 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
+| 2026-12-13 12:05 UTC | 2026-12-13 12:30 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
+| 2026-12-13 12:30 UTC | 2026-12-13 13:05 UTC | Metro This Week |  |
+| 2026-12-13 12:30 UTC | 2026-12-13 12:45 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
+| 2026-12-13 12:45 UTC | 2026-12-13 13:00 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
+| 2026-12-13 13:00 UTC | 2026-12-13 13:05 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
+| 2026-12-13 13:05 UTC | 2026-12-13 14:05 UTC | Top News |  |
+| 2026-12-13 13:05 UTC | 2026-12-13 13:30 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
+| 2026-12-13 13:30 UTC | 2026-12-13 14:00 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
+| 2026-12-13 14:00 UTC | 2026-12-13 14:05 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
+| 2026-12-13 14:05 UTC | 2026-12-13 15:05 UTC | Q & A |  |
+| 2026-12-13 14:05 UTC | 2026-12-13 14:30 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
+| 2026-12-13 14:30 UTC | 2026-12-13 15:00 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
+| 2026-12-13 15:00 UTC | 2026-12-13 15:05 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
+| 2026-12-13 15:05 UTC | 2026-12-13 15:30 UTC | Metro Sport |  |
+| 2026-12-13 15:30 UTC | 2026-12-13 16:05 UTC | Metro This Week |  |
+| 2026-12-13 15:30 UTC | 2026-12-13 16:00 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
+| 2026-12-13 16:00 UTC | 2026-12-13 16:05 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
+| 2026-12-13 16:05 UTC | 2026-12-13 17:05 UTC | Kick Andy |  |
+| 2026-12-13 16:05 UTC | 2026-12-13 16:30 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
+| 2026-12-13 16:30 UTC | 2026-12-13 17:00 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
+| 2026-12-13 17:00 UTC | 2026-12-13 17:05 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
+| 2026-12-13 17:05 UTC | 2026-12-13 17:30 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
+| 2026-12-13 17:30 UTC | 2026-12-13 18:00 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
+| 2026-12-13 18:00 UTC | 2026-12-13 18:05 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
+| 2026-12-13 18:05 UTC | 2026-12-13 18:30 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
+| 2026-12-13 18:30 UTC | 2026-12-13 18:45 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
+| 2026-12-13 18:45 UTC | 2026-12-13 19:00 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
+| 2026-12-13 19:00 UTC | 2026-12-13 19:05 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
+| 2026-12-13 19:05 UTC | 2026-12-13 19:30 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
+| 2026-12-13 19:30 UTC | 2026-12-13 20:00 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
+| 2026-12-13 20:00 UTC | 2026-12-13 20:05 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
+| 2026-12-13 20:05 UTC | 2026-12-13 20:30 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
+| 2026-12-13 20:30 UTC | 2026-12-13 21:00 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
+| 2026-12-13 21:00 UTC | 2026-12-13 21:05 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
+| 2026-12-13 21:05 UTC | 2026-12-13 21:30 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
+| 2026-12-13 21:30 UTC | 2026-12-13 22:00 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
+| 2026-12-13 22:00 UTC | 2026-12-13 22:05 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
+| 2026-12-13 22:05 UTC | 2026-12-13 22:30 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
+| 2026-12-13 22:30 UTC | 2026-12-13 23:00 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
+| 2026-12-13 23:00 UTC | 2026-12-13 23:05 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
+| 2026-12-13 23:05 UTC | 2026-12-13 23:30 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
+| 2026-12-13 23:30 UTC | 2026-12-14 00:00 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
 
-## tvOne.id@SD (58 programmes)
+## tvOne.id@SD (50 programmes)
 
 | Start (UTC) | Stop (UTC) | Title | Sub-title / Description |
 |---|---|---|---|
-| 2026-12-10 23:00 UTC | 2026-12-10 23:30 UTC | Kabar Arena Pagi |  |
-| 2026-12-10 23:30 UTC | 2026-12-11 01:30 UTC | Apa Kabar Indonesia Pagi |  |
-| 2026-12-10 23:30 UTC | 2026-12-11 00:30 UTC | Apa Kabar Indonesia Pagi | Apa Kabar Indonesia adalah sebuah acara berita dan gelar wicara yang ditayangkan di stasiun televisi tvOne. |
-| 2026-12-11 00:30 UTC | 2026-12-11 04:00 UTC | Kabar Khusus | Program berita yang memberi kabar/informasi terkini dan sifatnya khusus, yang diulas secara mendalam, akurat serta terpercaya. |
-| 2026-12-11 01:30 UTC | 2026-12-11 02:00 UTC | Hidup Sehat |  |
-| 2026-12-11 02:00 UTC | 2026-12-11 02:30 UTC | Inspirasi Pagi |  |
-| 2026-12-11 02:30 UTC | 2026-12-11 03:00 UTC | Kabar Arena Pagi |  |
-| 2026-12-11 03:00 UTC | 2026-12-11 04:00 UTC | Kabar Utama |  |
-| 2026-12-11 04:00 UTC | 2026-12-11 05:30 UTC | Kabar Siang |  |
-| 2026-12-11 04:00 UTC | 2026-12-11 06:00 UTC | Kabar Siang (L) | Suguhan beragam berita siang dan laporan seputar perkembangan berbagai peristiwa terkini yang terjadi di Indonesia dan juga mancanegara. |
-| 2026-12-11 05:30 UTC | 2026-12-11 07:00 UTC | Apa Kabar Indonesia Siang |  |
-| 2026-12-11 06:00 UTC | 2026-12-11 09:00 UTC | Kabar Khusus | Program berita yang memberi kabar/informasi terkini dan sifatnya khusus, yang diulas secara mendalam, akurat serta terpercaya. |
-| 2026-12-11 07:00 UTC | 2026-12-11 07:30 UTC | Hidup Sehat |  |
-| 2026-12-11 07:30 UTC | 2026-12-11 08:00 UTC | Indonesia Plus |  |
-| 2026-12-11 08:00 UTC | 2026-12-11 09:00 UTC | Kabar Merah Putih |  |
-| 2026-12-11 09:00 UTC | 2026-12-11 12:00 UTC | Sidang Paripurna Pemilihan dan Pelantikan Wakil Presiden |  |
-| 2026-12-11 09:00 UTC | 2026-12-11 11:00 UTC | Kabar Petang | Program Acara yang menyajikan kabar berita terkini & terbaru. |
-| 2026-12-11 11:00 UTC | 2026-12-11 13:00 UTC | Apa Kabar Indonesia Malam | Apa Kabar Indonesia adalah sebuah acara berita dan gelar wicara yang ditayangkan di stasiun televisi tvOne. |
-| 2026-12-11 12:00 UTC | 2026-12-11 13:00 UTC | Apa Kabar Indonesia Malam |  |
-| 2026-12-11 13:00 UTC | 2026-12-11 14:00 UTC | Kabar Utama |  |
-| 2026-12-11 13:00 UTC | 2026-12-11 14:30 UTC | Jejak Perubahan Terpilih Wapres | Program yang mengulas perjalanan, rekam jejak, dan perubahan yang diharapkan dari sosok Wakil Presiden terpilih dalam menjalankan tugas serta tanggung jawabnya bagi Indonesia. |
-| 2026-12-11 14:00 UTC | 2026-12-11 15:00 UTC | One On One |  |
-| 2026-12-11 14:30 UTC | 2026-12-11 15:30 UTC | Kabar Utama 2 | Program Acara yang menyajikan kabar berita terkini & terbaru. |
-| 2026-12-11 15:00 UTC | 2026-12-11 15:30 UTC | Kabar Arena Malam |  |
-| 2026-12-11 15:30 UTC | 2026-12-11 16:30 UTC | Kabar Utama |  |
-| 2026-12-11 16:30 UTC | 2026-12-11 17:00 UTC | Kabar Petang |  |
-| 2026-12-11 17:00 UTC | 2026-12-11 18:30 UTC | Kabar Petang |  |
-| 2026-12-11 18:30 UTC | 2026-12-11 19:30 UTC | Apa Kabar Indonesia Malam |  |
-| 2026-12-11 19:30 UTC | 2026-12-11 20:00 UTC | Kabar Utama 2 |  |
-| 2026-12-11 20:00 UTC | 2026-12-11 20:30 UTC | Kabar Merah Putih |  |
-| 2026-12-11 20:30 UTC | 2026-12-11 21:00 UTC | Kabar Arena Pagi 2 |  |
 | 2026-12-11 21:00 UTC | 2026-12-11 23:00 UTC | Kabar Pagi |  |
 | 2026-12-11 23:00 UTC | 2026-12-11 23:30 UTC | Kabar Arena Pagi 2 |  |
 | 2026-12-11 23:30 UTC | 2026-12-12 01:00 UTC | Apa Kabar Indonesia Pagi |  |
@@ -2182,32 +2139,41 @@
 | 2026-12-12 14:30 UTC | 2026-12-12 15:30 UTC | Kabar Utama 2 |  |
 | 2026-12-12 15:30 UTC | 2026-12-12 16:30 UTC | One Pride MMA Best Of The Best (Tap Sport) |  |
 | 2026-12-12 16:30 UTC | 2026-12-12 17:00 UTC | Kabar Utama 2 |  |
-| 2026-12-12 17:00 UTC | 2026-12-12 18:30 UTC | Kabar Petang | Program Acara yang menyajikan kabar berita terkini & terbaru. |
-| 2026-12-12 18:30 UTC | 2026-12-12 20:00 UTC | Apa Kabar Indonesia Malam | Apa Kabar Indonesia adalah sebuah acara berita dan gelar wicara yang ditayangkan di stasiun televisi tvOne. |
-| 2026-12-12 20:00 UTC | 2026-12-12 20:30 UTC | Kabar Utama 2 | Program Acara yang menyajikan kabar berita terkini & terbaru. |
-| 2026-12-12 20:30 UTC | 2026-12-12 21:00 UTC | Kabar Arena Pagi 2 | Program berita dan laporan informasi terkini seputar arena kompetisi berbagai cabang olahraga dari Indonesia dan seluruh dunia. |
-| 2026-12-12 21:00 UTC | 2026-12-12 23:00 UTC | Kabar Pagi | Program menyajikan kabar berita terkini & terbaru yang diulas secara mendalam, akurat serta terpercaya. |
-| 2026-12-12 23:00 UTC | 2026-12-12 23:30 UTC | Kabar Arena Pagi 2 | Program berita dan laporan informasi terkini seputar arena kompetisi berbagai cabang olahraga dari Indonesia dan seluruh dunia. |
-| 2026-12-12 23:30 UTC | 2026-12-13 01:00 UTC | Apa Kabar Indonesia Pagi | Apa Kabar Indonesia adalah sebuah acara berita dan gelar wicara yang ditayangkan di stasiun televisi tvOne. |
+| 2026-12-12 17:00 UTC | 2026-12-12 18:30 UTC | Kabar Petang |  |
+| 2026-12-12 18:30 UTC | 2026-12-12 20:00 UTC | Apa Kabar Indonesia Malam |  |
+| 2026-12-12 20:00 UTC | 2026-12-12 20:30 UTC | Kabar Utama 2 |  |
+| 2026-12-12 20:30 UTC | 2026-12-12 21:00 UTC | Kabar Arena Pagi 2 |  |
+| 2026-12-12 21:00 UTC | 2026-12-12 23:00 UTC | Kabar Pagi |  |
+| 2026-12-12 23:00 UTC | 2026-12-12 23:30 UTC | Kabar Arena Pagi 2 |  |
+| 2026-12-12 23:30 UTC | 2026-12-13 01:00 UTC | Apa Kabar Indonesia Pagi |  |
+| 2026-12-13 01:00 UTC | 2026-12-13 01:30 UTC | Inspirasi Pagi |  |
+| 2026-12-13 01:30 UTC | 2026-12-13 02:00 UTC | Inspirasi Pagi |  |
+| 2026-12-13 01:30 UTC | 2026-12-13 03:00 UTC | Inspirasi Pagi | Pembawa acara hadir berbincang-bincang hangat mengulas seputar berbagai topik inspiratif dari berbagai bidang, bersama para bintang tamu. |
+| 2026-12-13 02:00 UTC | 2026-12-13 03:00 UTC | Apa Kabar Indonesia Pagi |  |
+| 2026-12-13 03:00 UTC | 2026-12-13 03:30 UTC | Indonesia Plus |  |
+| 2026-12-13 03:30 UTC | 2026-12-13 04:00 UTC | Dunia Dalam Kamera |  |
+| 2026-12-13 04:00 UTC | 2026-12-13 05:30 UTC | Kabar Siang |  |
+| 2026-12-13 05:30 UTC | 2026-12-13 07:00 UTC | Damai Indonesiaku |  |
+| 2026-12-13 07:00 UTC | 2026-12-13 08:00 UTC | Benang Merah |  |
+| 2026-12-13 08:00 UTC | 2026-12-13 09:00 UTC | Apa Kabar Indonesia Akhir Pekan |  |
+| 2026-12-13 09:00 UTC | 2026-12-13 11:00 UTC | Kabar Petang |  |
+| 2026-12-13 11:00 UTC | 2026-12-13 13:00 UTC | Apa Kabar Indonesia Malam |  |
+| 2026-12-13 13:00 UTC | 2026-12-13 14:00 UTC | Kabar Utama 2 |  |
+| 2026-12-13 14:00 UTC | 2026-12-13 15:00 UTC | One On One |  |
+| 2026-12-13 15:00 UTC | 2026-12-13 16:00 UTC | One Pride MMA Best Of The Best |  |
+| 2026-12-13 16:00 UTC | 2026-12-13 17:00 UTC | Kabar Utama 2 |  |
+| 2026-12-13 17:00 UTC | 2026-12-13 18:30 UTC | Kabar Petang | Program Acara yang menyajikan kabar berita terkini & terbaru. |
+| 2026-12-13 18:30 UTC | 2026-12-13 20:00 UTC | Apa Kabar Indonesia Malam | Apa Kabar Indonesia adalah sebuah acara berita dan gelar wicara yang ditayangkan di stasiun televisi tvOne. |
+| 2026-12-13 20:00 UTC | 2026-12-13 20:30 UTC | Kabar Utama 2 | Program Acara yang menyajikan kabar berita terkini & terbaru. |
+| 2026-12-13 20:30 UTC | 2026-12-13 21:00 UTC | Kabar Arena Pagi 2 | Program berita dan laporan informasi terkini seputar arena kompetisi berbagai cabang olahraga dari Indonesia dan seluruh dunia. |
+| 2026-12-13 21:00 UTC | 2026-12-13 23:00 UTC | Kabar Pagi | Program menyajikan kabar berita terkini & terbaru yang diulas secara mendalam, akurat serta terpercaya. |
+| 2026-12-13 23:00 UTC | 2026-12-13 23:30 UTC | Kabar Arena Pagi 2 | Program berita dan laporan informasi terkini seputar arena kompetisi berbagai cabang olahraga dari Indonesia dan seluruh dunia. |
+| 2026-12-13 23:30 UTC | 2026-12-14 01:30 UTC | Apa Kabar Indonesia Pagi | Apa Kabar Indonesia adalah sebuah acara berita dan gelar wicara yang ditayangkan di stasiun televisi tvOne. |
 
 ## GalaxyPremium.id@SD (29 programmes)
 
 | Start (UTC) | Stop (UTC) | Title | Sub-title / Description |
 |---|---|---|---|
-| 2026-12-10 23:10 UTC | 2026-12-11 00:30 UTC | Patient Zero |  |
-| 2026-12-11 00:30 UTC | 2026-12-11 02:15 UTC | Life | Sebuah tim ilmuwan yang tiba di Stasiun Luar Angkasa Internasional menemukan kehidupan nan berkembang pesat yang menyebabkan kepunahan di Mars dan kini mengancam kehidupan semua makhluk di muka Bumi. |
-| 2026-12-11 02:15 UTC | 2026-12-11 04:25 UTC | The Legend Of Zorro | Meskipun berusaha untuk menjaga agar tindakannya tidak berlebihan, ancaman terhadap status negara bagian California yang tertunda membuat Don Alejandro de la Vega yang menyukai petualangan dan istrinya, Elena, harus bertindak. |
-| 2026-12-11 04:25 UTC | 2026-12-11 05:55 UTC | I Spy | Seorang atlet profesional harus membantu agen pemerintah AS menemukan jet yang hilang. |
-| 2026-12-11 05:55 UTC | 2026-12-11 07:20 UTC | Proud Mary | Mary adalah seorang pembunuh bayaran yang bekerja untuk sebuah keluarga kejahatan terorganisir di Boston, yang hidupnya berubah total ketika dia bertemu dengan seorang anak laki-laki yang secara tak sengaja berpapasan dengannya saat sebuah misi pembunuhan profesional gagal. |
-| 2026-12-11 07:20 UTC | 2026-12-11 08:55 UTC | Monster Hunter | Ketika Kapten Artemis dan para prajuritnya yang setia dipindahkan ke dunia baru, mereka terlibat dalam pertempuran sengit untuk bertahan hidup melawan musuh-musuh besar dengan kekuatan yang luar biasa. Film berdasarkan video game buatan Capcom. |
-| 2026-12-11 08:55 UTC | 2026-12-11 10:50 UTC | Passengers (Galaxy Premium) | Kerusakan pada satu kapsul tidur di sebuah pesawat menuju sebuah planet koloni nan jauh membangunkan seorang penumpang 90 tahun lebih awal. |
-| 2026-12-11 10:50 UTC | 2026-12-11 12:35 UTC | Click |  |
-| 2026-12-11 12:35 UTC | 2026-12-11 14:00 UTC | Armored (Galaxy Premium) | Seorang petugas keamanan baru di perusahaan truk lapis baja dipaksa oleh rekan kerjanya yang lebih berpengalaman untuk mencuri sebuah truk berisi 42 juta dolar AS. Namun, sebuah celah dalam rencana mereka yang dianggap sempurna memecah belah kelompok tersebut, yang berpotensi berujung pada situasi yang mematikan. |
-| 2026-12-11 14:00 UTC | 2026-12-11 15:55 UTC | The International (Galaxy Premium) | Seorang agen Interpol dan seorang jaksa AS bekerja sama untuk menghentikan pendanaan terorisme oleh sebuah bank. |
-| 2026-12-11 15:55 UTC | 2026-12-11 17:50 UTC | Chappie | Film ini menceritakan tentang sebuah robot nan dilengkapi dengan kecerdasan buatan yang dicuri oleh dua gangster lokal. Mereka ingin menggunakannya untuk sejumlah tujuan jahat. |
-| 2026-12-11 17:50 UTC | 2026-12-11 19:25 UTC | Punisher: War Zone | Frank Castle, yang dikenal sebagai Punisher, tanpa ampun membasmi kejahatan terorganisir, tetapi hal itu justru memicu perang yang lebih besar. |
-| 2026-12-11 19:25 UTC | 2026-12-11 21:30 UTC | Total Recall | Kehidupan seorang pekerja pabrik, Douglas Quaid, berubah drastis saat ia menjadi buronan setelah mengunjungi Rekall, sebuah perusahaan yang menanamkan memori buatan pada klien-kliennya. |
-| 2026-12-11 21:30 UTC | 2026-12-11 23:30 UTC | The Social Network | Saat mahasiswa Harvard, Mark Zuckerberg, membuat situs jejaring sosial yang kemudian dikenal sebagai Facebook, ia dituntut secara hukum oleh sepasang saudara kembar yang mengklaim bahwa Mark telah mencuri ide mereka. |
 | 2026-12-11 23:30 UTC | 2026-12-12 01:05 UTC | Resident Evil: Vendetta | Chris Redfield meminta bantuan Leon S. Kennedy dan Rebecca Chambers untuk menghentikan seorang pedagang kematian yang menyebarkan virus mematikan di New York. |
 | 2026-12-12 01:05 UTC | 2026-12-12 02:40 UTC | Legion | Sekelompok orang asing di sebuah restoran tiba-tiba mendapati diri mereka dikelilingi oleh iblis. Satu-satunya harapan mereka terletak pada Michael, seorang malaikat agung, yang ingin melindungi anak yang belum lahir dari pelayan restoran tersebut. |
 | 2026-12-12 02:40 UTC | 2026-12-12 04:05 UTC | The Craft: Legacy |  |
@@ -2223,177 +2189,254 @@
 | 2026-12-12 19:20 UTC | 2026-12-12 21:15 UTC | Passengers | Kerusakan pada satu kapsul tidur di sebuah pesawat menuju sebuah planet koloni nan jauh membangunkan seorang penumpang 90 tahun lebih awal. |
 | 2026-12-12 21:15 UTC | 2026-12-12 23:00 UTC | Click |  |
 | 2026-12-12 23:00 UTC | 2026-12-13 00:45 UTC | The Other Guys | Dua detektif mendapat kesempatan untuk beraksi seperti polisi terkenal yang selalu mereka kagumi, tetapi situasi tidak selalu berjalan seperti yang direncanakan. |
+| 2026-12-13 00:45 UTC | 2026-12-13 02:10 UTC | Armored | Seorang petugas keamanan baru di perusahaan truk lapis baja dipaksa oleh rekan kerjanya yang lebih berpengalaman untuk mencuri sebuah truk berisi 42 juta dolar AS. Namun, sebuah celah dalam rencana mereka yang dianggap sempurna memecah belah kelompok tersebut, yang berpotensi berujung pada situasi yang mematikan. |
+| 2026-12-13 02:10 UTC | 2026-12-13 03:30 UTC | Patient Zero |  |
+| 2026-12-13 03:30 UTC | 2026-12-13 05:15 UTC | Life | Sebuah tim ilmuwan yang tiba di Stasiun Luar Angkasa Internasional menemukan kehidupan nan berkembang pesat yang menyebabkan kepunahan di Mars dan kini mengancam kehidupan semua makhluk di muka Bumi. |
+| 2026-12-13 05:15 UTC | 2026-12-13 07:25 UTC | The Legend Of Zorro | Meskipun berusaha untuk menjaga agar tindakannya tidak berlebihan, ancaman terhadap status negara bagian California yang tertunda membuat Don Alejandro de la Vega yang menyukai petualangan dan istrinya, Elena, harus bertindak. |
+| 2026-12-13 07:25 UTC | 2026-12-13 08:55 UTC | I Spy | Seorang atlet profesional harus membantu agen pemerintah AS menemukan jet yang hilang. |
+| 2026-12-13 08:55 UTC | 2026-12-13 11:10 UTC | The Good Shepherd | Sejarah awal Central Intelligence Agency yang penuh gejolak dilihat melalui sudut pandang kehidupan seorang pria. |
+| 2026-12-13 11:10 UTC | 2026-12-13 12:35 UTC | Proud Mary (Galaxy Premium) | Mary adalah seorang pembunuh bayaran yang bekerja untuk sebuah keluarga kejahatan terorganisir di Boston, yang hidupnya berubah total ketika dia bertemu dengan seorang anak laki-laki yang secara tak sengaja berpapasan dengannya saat sebuah misi pembunuhan profesional gagal. |
+| 2026-12-13 12:35 UTC | 2026-12-13 14:00 UTC | National Security (Galaxy Premium) | Sebuah departemen kepolisian menolak dan mantan polisi yang dipermalukan bekerja sama sebagai penjaga keamanan-dan mereka tersandung ke dalam jaringan penyelundupan kriminal. |
+| 2026-12-13 14:00 UTC | 2026-12-13 16:00 UTC | Ghost Rider (Galaxy Premium) | Johnny Blaze menjual jiwanya pada Mephistopheles demi menyelamatkan ayahnya, sekaligus kehilangan cintanya, Roxanne. Bertahun kemudian, ia jadi Ghost Rider untuk menebus jiwanya dan menghadapi takdirnya. |
+| 2026-12-13 16:00 UTC | 2026-12-13 17:55 UTC | S.W.A.T. | Gembong narkoba yang dipenjara menawarkan hadiah uang tunai dalam jumlah besar bagi siapa saja yang dapat membebaskannya dari tahanan polisi, dan hanya tim Senjata dan Taktik Khusus L.A.P.D. yang dapat mencegahnya. |
+| 2026-12-13 17:55 UTC | 2026-12-13 19:30 UTC | Zathura: A Space Adventure | Dua bersaudara ditarik ke dalam petualangan intergalaksi ketika rumah mereka terlempar ke luar angkasa oleh permainan papan ajaib yang mereka mainkan. |
+| 2026-12-13 19:30 UTC | 2026-12-13 21:15 UTC | Superbad | Dua siswa SMA harus mengatasi kegelisahan mereka akan perpisahan setelah rencana mereka untuk mengadakan sebuah pesta berakhir berantakan. |
+| 2026-12-13 21:15 UTC | 2026-12-13 22:50 UTC | The Fog |  |
+| 2026-12-13 22:50 UTC | 2026-12-14 00:30 UTC | The Rundown | Seorang calon koki yang tangguh disewa untuk membawa pulang putra seorang mafia dari Amazon, tetapi malah terlibat dalam perjuangan melawan penguasa kota yang menindas dan pencarian harta karun legendaris. |
 
-## CNBCIndonesia.id@SD (37 programmes)
+## CNBCIndonesia.id@SD (60 programmes)
 
 | Start (UTC) | Stop (UTC) | Title | Sub-title / Description |
 |---|---|---|---|
-| 2026-12-10 23:00 UTC | 2026-12-11 00:30 UTC | Evening Up |  |
-| 2026-12-11 00:30 UTC | 2026-12-11 01:00 UTC | Cuap Cuap Cuan |  |
-| 2026-12-11 01:00 UTC | 2026-12-11 03:00 UTC | Memilih Wapres Baru Prabowo - Live |  |
-| 2026-12-11 03:00 UTC | 2026-12-11 05:00 UTC | Memilih Wapres Baru Prabowo - Live |  |
-| 2026-12-11 05:00 UTC | 2026-12-11 05:50 UTC | BRI Wealth Dialogues 2026 |  |
-| 2026-12-11 05:50 UTC | 2026-12-11 07:00 UTC | Power Lunch - Live |  |
-| 2026-12-11 07:00 UTC | 2026-12-11 07:30 UTC | Foodagri Insight |  |
-| 2026-12-11 07:30 UTC | 2026-12-11 08:00 UTC | Foodagri Insight |  |
-| 2026-12-11 08:00 UTC | 2026-12-11 10:00 UTC | Memilih Wapres Baru Prabowo - Live |  |
-| 2026-12-11 10:00 UTC | 2026-12-11 11:30 UTC | Memilih Wapres Baru Prabowo - Live |  |
-| 2026-12-11 11:30 UTC | 2026-12-11 12:00 UTC | Cuap Cuap Cuan |  |
-| 2026-12-11 12:00 UTC | 2026-12-11 12:30 UTC | Foodagri Insight |  |
-| 2026-12-11 12:30 UTC | 2026-12-11 13:00 UTC | Foodagri Insight |  |
-| 2026-12-11 13:00 UTC | 2026-12-11 14:00 UTC | BRI Wealth Dialogues 2026 |  |
-| 2026-12-11 14:00 UTC | 2026-12-11 16:00 UTC | Memilih Wapres Baru Prabowo |  |
-| 2026-12-11 16:00 UTC | 2026-12-11 18:00 UTC | Memilih Wapres Baru Prabowo |  |
-| 2026-12-11 18:00 UTC | 2026-12-11 20:00 UTC | Memilih Wapres Baru Prabowo |  |
-| 2026-12-11 20:00 UTC | 2026-12-11 21:30 UTC | Memilih Wapres Baru Prabowo |  |
-| 2026-12-11 21:30 UTC | 2026-12-11 22:30 UTC | Cuap Cuap Cuan |  |
 | 2026-12-11 22:30 UTC | 2026-12-11 23:00 UTC | Cuap Cuap Cuan |  |
-| 2026-12-11 23:00 UTC | 2026-12-12 00:00 UTC | Evening Up |  |
+| 2026-12-11 23:00 UTC | 2026-12-11 23:30 UTC | Cuap Cuap Cuan |  |
+| 2026-12-11 23:30 UTC | 2026-12-12 00:00 UTC | Cuap Cuap Cuan |  |
 | 2026-12-12 00:00 UTC | 2026-12-12 00:30 UTC | Cuap Cuap Cuan |  |
 | 2026-12-12 00:30 UTC | 2026-12-12 01:00 UTC | Cuap Cuap Cuan |  |
-| 2026-12-12 01:00 UTC | 2026-12-12 03:00 UTC | Squawk Box - Live |  |
-| 2026-12-12 03:00 UTC | 2026-12-12 04:00 UTC | Profit - Live |  |
-| 2026-12-12 04:00 UTC | 2026-12-12 04:55 UTC | Big Stories Of The Week |  |
-| 2026-12-12 04:55 UTC | 2026-12-12 07:00 UTC | Power Lunch - Live |  |
-| 2026-12-12 07:00 UTC | 2026-12-12 07:30 UTC | Foodagri Insight |  |
-| 2026-12-12 07:30 UTC | 2026-12-12 08:00 UTC | Foodagri Insight |  |
-| 2026-12-12 08:00 UTC | 2026-12-12 08:30 UTC | Big Stories Of The Week |  |
-| 2026-12-12 08:30 UTC | 2026-12-12 09:00 UTC | Big Stories Of The Week |  |
-| 2026-12-12 09:00 UTC | 2026-12-12 10:00 UTC | Closing Bell - Live |  |
-| 2026-12-12 10:00 UTC | 2026-12-12 11:30 UTC | Evening Up - Live |  |
+| 2026-12-12 01:00 UTC | 2026-12-12 03:00 UTC | Memilih Wapres Baru Prabowo |  |
+| 2026-12-12 03:00 UTC | 2026-12-12 05:00 UTC | Memilih Wapres Baru Prabowo |  |
+| 2026-12-12 05:00 UTC | 2026-12-12 06:30 UTC | Power Lunch |  |
+| 2026-12-12 06:30 UTC | 2026-12-12 08:30 UTC | Memilih Wapres Baru Prabowo |  |
+| 2026-12-12 08:30 UTC | 2026-12-12 10:00 UTC | Memilih Wapres Baru Prabowo |  |
+| 2026-12-12 10:00 UTC | 2026-12-12 10:30 UTC | Big Stories Of The Week |  |
+| 2026-12-12 10:30 UTC | 2026-12-12 11:00 UTC | Big Stories Of The Week |  |
+| 2026-12-12 11:00 UTC | 2026-12-12 11:30 UTC | Big Stories Of The Week |  |
 | 2026-12-12 11:30 UTC | 2026-12-12 12:00 UTC | Cuap Cuap Cuan |  |
-| 2026-12-12 12:00 UTC | 2026-12-12 14:00 UTC | Squawk Box |  |
-| 2026-12-12 14:00 UTC | 2026-12-12 15:00 UTC | Profit |  |
-| 2026-12-12 15:00 UTC | 2026-12-12 17:00 UTC | Power Lunch |  |
+| 2026-12-12 12:00 UTC | 2026-12-12 12:30 UTC | Cuap Cuap Cuan |  |
+| 2026-12-12 12:30 UTC | 2026-12-12 13:00 UTC | Cuap Cuap Cuan |  |
+| 2026-12-12 13:00 UTC | 2026-12-12 13:30 UTC | Big Stories Of The Week |  |
+| 2026-12-12 13:30 UTC | 2026-12-12 14:00 UTC | Big Stories Of The Week |  |
+| 2026-12-12 14:00 UTC | 2026-12-12 14:30 UTC | Cuap Cuap Cuan |  |
+| 2026-12-12 14:30 UTC | 2026-12-12 15:00 UTC | Number's Bite |  |
+| 2026-12-12 15:00 UTC | 2026-12-12 15:30 UTC | Number's Bite |  |
+| 2026-12-12 15:30 UTC | 2026-12-12 16:00 UTC | Number's Bite |  |
+| 2026-12-12 16:00 UTC | 2026-12-12 16:30 UTC | Cuap Cuap Cuan |  |
+| 2026-12-12 16:30 UTC | 2026-12-12 17:00 UTC | Cuap Cuap Cuan |  |
+| 2026-12-12 17:00 UTC | 2026-12-12 17:30 UTC | Insight |  |
+| 2026-12-12 17:30 UTC | 2026-12-12 18:00 UTC | Insight |  |
+| 2026-12-12 18:00 UTC | 2026-12-12 18:30 UTC | Insight |  |
+| 2026-12-12 18:30 UTC | 2026-12-12 19:00 UTC | Insight |  |
+| 2026-12-12 19:00 UTC | 2026-12-12 20:00 UTC | Insight |  |
+| 2026-12-12 20:00 UTC | 2026-12-12 20:30 UTC | Big Stories Of The Week |  |
+| 2026-12-12 20:30 UTC | 2026-12-12 21:00 UTC | Big Stories Of The Week |  |
+| 2026-12-12 21:00 UTC | 2026-12-12 21:30 UTC | Big Stories Of The Week |  |
+| 2026-12-12 21:30 UTC | 2026-12-12 22:00 UTC | Big Stories Of The Week |  |
+| 2026-12-12 22:00 UTC | 2026-12-12 22:30 UTC | Big Stories Of The Week |  |
+| 2026-12-12 22:30 UTC | 2026-12-12 23:00 UTC | Big Stories Of The Week |  |
+| 2026-12-12 23:00 UTC | 2026-12-12 23:30 UTC | Foodagri Insight |  |
+| 2026-12-12 23:30 UTC | 2026-12-13 00:00 UTC | Foodagri Insight |  |
+| 2026-12-13 00:00 UTC | 2026-12-13 00:30 UTC | Foodagri Insight |  |
+| 2026-12-13 00:30 UTC | 2026-12-13 01:00 UTC | Foodagri Insight |  |
+| 2026-12-13 01:00 UTC | 2026-12-13 01:30 UTC | Money Talks |  |
+| 2026-12-13 01:30 UTC | 2026-12-13 02:00 UTC | Money Talks |  |
+| 2026-12-13 02:00 UTC | 2026-12-13 02:30 UTC | Money Talks |  |
+| 2026-12-13 02:30 UTC | 2026-12-13 06:30 UTC | BRI Wealth Dialogues 2026 |  |
+| 2026-12-13 06:30 UTC | 2026-12-13 07:30 UTC | BRI Wealth Dialogues 2026 |  |
+| 2026-12-13 07:30 UTC | 2026-12-13 08:30 UTC | Special Dialogue 2026 |  |
+| 2026-12-13 08:30 UTC | 2026-12-13 10:00 UTC | CNBC Indonesia Awards 2026 |  |
+| 2026-12-13 10:00 UTC | 2026-12-13 10:30 UTC | Big Stories Of The Week |  |
+| 2026-12-13 10:30 UTC | 2026-12-13 11:00 UTC | Foodagri Insight |  |
+| 2026-12-13 11:00 UTC | 2026-12-13 11:30 UTC | Foodagri Insight |  |
+| 2026-12-13 11:30 UTC | 2026-12-13 12:00 UTC | Cuap Cuap Cuan |  |
+| 2026-12-13 12:00 UTC | 2026-12-13 12:30 UTC | Cuap Cuap Cuan |  |
+| 2026-12-13 12:30 UTC | 2026-12-13 13:00 UTC | Cuap Cuap Cuan |  |
+| 2026-12-13 13:00 UTC | 2026-12-13 13:30 UTC | Big Stories Of The Week |  |
+| 2026-12-13 13:30 UTC | 2026-12-13 14:00 UTC | Big Stories Of The Week |  |
+| 2026-12-13 14:00 UTC | 2026-12-13 14:30 UTC | Cuap Cuap Cuan |  |
+| 2026-12-13 14:30 UTC | 2026-12-13 15:00 UTC | Number's Bite |  |
+| 2026-12-13 15:00 UTC | 2026-12-13 15:30 UTC | Number's Bite |  |
+| 2026-12-13 15:30 UTC | 2026-12-13 16:00 UTC | Number's Bite |  |
+| 2026-12-13 16:00 UTC | 2026-12-13 16:30 UTC | Cuap Cuap Cuan |  |
+| 2026-12-13 16:30 UTC | 2026-12-13 17:00 UTC | Cuap Cuap Cuan |  |
 
-## MoviesNow.in@SD (20 programmes)
-
-| Start (UTC) | Stop (UTC) | Title | Sub-title / Description |
-|---|---|---|---|
-| 2026-12-11 03:45 UTC | 2026-12-11 05:50 UTC | Spider-Man 2 (2004) | Peter Parker is beset with troubles in his failing personal life as he battles a brilliant scientist named Doctor Otto Octavius. |
-| 2026-12-11 05:50 UTC | 2026-12-11 07:50 UTC | Godzilla 2014 | The world is beset by the appearance of monstrous creatures, but one of them may be the only one who can save humanity. |
-| 2026-12-11 07:50 UTC | 2026-12-11 10:00 UTC | The Amazing Spider-Man | After Peter Parker is bitten by a genetically altered spider, he gains newfound, spider-like powers and ventures out to save the city from the machinations of a mysterious reptilian foe. |
-| 2026-12-11 10:00 UTC | 2026-12-11 11:55 UTC | Jumanji: Welcome To The Jungle | Four teenagers are sucked into a magical video game, and the only way they can escape is to work together to finish the game. |
-| 2026-12-11 11:55 UTC | 2026-12-11 13:25 UTC | Minions | Minions Stuart, Kevin, and Bob are recruited by Scarlet Overkill, a supervillain who, alongside her inventor husband Herb, hatches a plot to take over the world. |
-| 2026-12-11 13:25 UTC | 2026-12-11 15:15 UTC | The Huntsman: Winter war | Eric and fellow warrior Sara, raised as members of ice Queen Freya's army, try to conceal their forbidden love as they fight to survive the wicked intentions of both Freya and her sister Ravenna. |
-| 2026-12-11 15:15 UTC | 2026-12-11 17:20 UTC | The Mummy Returns | The mummified body of Imhotep is shipped to a museum in London, where he once again wakes and begins his campaign of rage and terror |
-| 2026-12-11 17:20 UTC | 2026-12-11 19:25 UTC | Top Gun: Maverick | Maverick, a top naval aviator, faces past ghosts as he guides TOP GUN's elite graduates on a mission requiring ultimate sacrifice. |
-| 2026-12-11 19:25 UTC | 2026-12-11 21:30 UTC | Nightcrawler | A petty thief desperate for work muscles into the world of crime journalism and becomes the star of his own story as he blurs the line between observer and participant. |
-| 2026-12-11 21:30 UTC | 2026-12-12 00:30 UTC | Movie | The movie name is yet to be announced by the channel. |
-| 2026-12-12 00:30 UTC | 2026-12-12 03:30 UTC | Movie | The movie name is yet to be announced by the channel. |
-| 2026-12-12 03:30 UTC | 2026-12-12 06:30 UTC | Movie | The movie name is yet to be announced by the channel. |
-| 2026-12-12 06:30 UTC | 2026-12-12 09:30 UTC | Movie | The movie name is yet to be announced by the channel. |
-| 2026-12-12 09:30 UTC | 2026-12-12 12:30 UTC | Movie | The movie name is yet to be announced by the channel. |
-| 2026-12-12 12:30 UTC | 2026-12-12 15:30 UTC | Movie | The movie name is yet to be announced by the channel. |
-| 2026-12-12 15:30 UTC | 2026-12-12 18:30 UTC | Movie | The movie name is yet to be announced by the channel. |
-| 2026-12-12 18:30 UTC | 2026-12-12 21:30 UTC | Movie | The movie name is yet to be announced by the channel. |
-| 2026-12-12 21:30 UTC | 2026-12-13 00:30 UTC | Movie | The movie name is yet to be announced by the channel. |
-| 2026-12-13 00:30 UTC | 2026-12-13 03:30 UTC | Movie | The movie name is yet to be announced by the channel. |
-| 2026-12-13 03:30 UTC | 2026-12-13 06:30 UTC | Movie | The movie name is yet to be announced by the channel. |
-
-## MNX.in@SD (21 programmes)
-
-| Start (UTC) | Stop (UTC) | Title | Sub-title / Description |
-|---|---|---|---|
-| 2026-12-11 03:35 UTC | 2026-12-11 05:25 UTC | Now You See Me | FBI and Interpol pursue illusionist bank robbers who reward audiences with stolen cash during shows. |
-| 2026-12-11 05:25 UTC | 2026-12-11 07:00 UTC | Force Of Execution | A crime boss who runs a southwestern town needs the help of his former hit-man to deal with a new threat to his empire. |
-| 2026-12-11 07:00 UTC | 2026-12-11 08:35 UTC | The Night Clerk | A voyeuristic hotel clerk becomes the subject of a murder investigation. |
-| 2026-12-11 08:35 UTC | 2026-12-11 10:10 UTC | The Angry Birds Movie 2 | The flightless birds and scheming green pigs take their feud to the next level. |
-| 2026-12-11 10:10 UTC | 2026-12-11 12:35 UTC | Aquaman | Arthur Curry, the human-born heir to the underwater kingdom of Atlantis, goes on a quest to prevent a war between the worlds of ocean and land. |
-| 2026-12-11 12:35 UTC | 2026-12-11 14:00 UTC | Johnny English | After a sudden attack on the MI5, Johnny English, Britain's most confident yet unintelligent spy, becomes Britain's only spy. |
-| 2026-12-11 14:00 UTC | 2026-12-11 15:30 UTC | Shrek The Third | When his father-in-law falls gravely ill, Shrek becomes the reluctant heir to the kingdom. Hoping to avoid the throne, he embarks on a journey to find Arthur Pendragon as his successor. |
-| 2026-12-11 15:30 UTC | 2026-12-11 17:05 UTC | Rambo: First Blood Part II | ohn Rambo is released from prison by the government for a top-secret covert mission to the last place on Earth he'd want to return - the jungles of Vietnam. |
-| 2026-12-11 17:05 UTC | 2026-12-11 19:25 UTC | The Amazing Spider-Man 2 | When New York is put under siege by Oscorp, it is up to Spider-Man to save the city he swore to protect as well as his loved ones. |
-| 2026-12-11 19:25 UTC | 2026-12-11 21:30 UTC | Snowpiercer | In a future where a failed climate change experiment has killed all life except for the survivors who boarded the Snowpiercer a train that travels around the globe, a new class system emerges. |
-| 2026-12-11 21:30 UTC | 2026-12-12 00:30 UTC | Movie | The movie name is yet to be announced by the channel. |
-| 2026-12-12 00:30 UTC | 2026-12-12 03:30 UTC | Movie | The movie name is yet to be announced by the channel. |
-| 2026-12-12 03:30 UTC | 2026-12-12 06:30 UTC | Movie | The movie name is yet to be announced by the channel. |
-| 2026-12-12 06:30 UTC | 2026-12-12 09:30 UTC | Movie | The movie name is yet to be announced by the channel. |
-| 2026-12-12 09:30 UTC | 2026-12-12 12:30 UTC | Movie | The movie name is yet to be announced by the channel. |
-| 2026-12-12 12:30 UTC | 2026-12-12 15:30 UTC | Movie | The movie name is yet to be announced by the channel. |
-| 2026-12-12 15:30 UTC | 2026-12-12 18:30 UTC | Movie | The movie name is yet to be announced by the channel. |
-| 2026-12-12 18:30 UTC | 2026-12-12 21:30 UTC | Movie | The movie name is yet to be announced by the channel. |
-| 2026-12-12 21:30 UTC | 2026-12-13 00:30 UTC | Movie | The movie name is yet to be announced by the channel. |
-| 2026-12-13 00:30 UTC | 2026-12-13 03:30 UTC | Movie | The movie name is yet to be announced by the channel. |
-| 2026-12-13 03:30 UTC | 2026-12-13 06:30 UTC | Movie | The movie name is yet to be announced by the channel. |
-
-## RomedyNow.in@SD (20 programmes)
+## MoviesNow.in@SD (33 programmes)
 
 | Start (UTC) | Stop (UTC) | Title | Sub-title / Description |
 |---|---|---|---|
-| 2026-12-11 04:22 UTC | 2026-12-11 06:23 UTC | Valentine's Day | Intertwining couples and singles in Los Angeles break-up and make-up based on the pressures and expectations of Valentine's Day. |
-| 2026-12-11 06:23 UTC | 2026-12-11 08:21 UTC | New Year's Eve | The lives of several couples and singles in New York intertwine over the course of New Year's Eve. |
-| 2026-12-11 08:21 UTC | 2026-12-11 10:16 UTC | Pitch Perfect 2 | After a humiliating command performance at The Kennedy Center, the Barden Bellas enter an international competition that no American group has ever won in order to regain their status and right to per |
-| 2026-12-11 10:16 UTC | 2026-12-11 11:49 UTC | Laws of Attraction | Amidst a sea of litigation, two New York City divorce lawyers find love. |
-| 2026-12-11 11:49 UTC | 2026-12-11 13:26 UTC | Failure To Launch | A thirty-something is still living with his parents until they hire an interventionist to help him graduate out of the house. That's when the fun begins. |
-| 2026-12-11 13:26 UTC | 2026-12-11 15:30 UTC | P.S. I Love You | A heartfelt story of love, loss, and letters that keep emotions alive through time. |
-| 2026-12-11 15:30 UTC | 2026-12-11 17:23 UTC | It's Complicated | The divorced parents of a student find their mutual attraction reignited when they both attend his college graduation. |
-| 2026-12-11 17:23 UTC | 2026-12-11 19:10 UTC | Crazy, Stupid, Love | A straight-laced man tries to play the field, but discovers that his heart will always be with his wife. |
-| 2026-12-11 19:10 UTC | 2026-12-11 21:30 UTC | America's Sweethearts | A film publicist has to get two big-screen American stars back together, but things don't always happen as planned! |
-| 2026-12-11 21:30 UTC | 2026-12-12 00:30 UTC | Movie | The movie name is yet to be announced by the channel. |
-| 2026-12-12 00:30 UTC | 2026-12-12 03:30 UTC | Movie | The movie name is yet to be announced by the channel. |
-| 2026-12-12 03:30 UTC | 2026-12-12 06:30 UTC | Movie | The movie name is yet to be announced by the channel. |
-| 2026-12-12 06:30 UTC | 2026-12-12 09:30 UTC | Movie | The movie name is yet to be announced by the channel. |
-| 2026-12-12 09:30 UTC | 2026-12-12 12:30 UTC | Movie | The movie name is yet to be announced by the channel. |
-| 2026-12-12 12:30 UTC | 2026-12-12 15:30 UTC | Movie | The movie name is yet to be announced by the channel. |
-| 2026-12-12 15:30 UTC | 2026-12-12 18:30 UTC | Movie | The movie name is yet to be announced by the channel. |
-| 2026-12-12 18:30 UTC | 2026-12-12 21:30 UTC | Movie | The movie name is yet to be announced by the channel. |
-| 2026-12-12 21:30 UTC | 2026-12-13 00:30 UTC | Movie | The movie name is yet to be announced by the channel. |
-| 2026-12-13 00:30 UTC | 2026-12-13 03:30 UTC | Movie | The movie name is yet to be announced by the channel. |
-| 2026-12-13 03:30 UTC | 2026-12-13 06:30 UTC | Movie | The movie name is yet to be announced by the channel. |
+| 2026-12-12 03:42 UTC | 2026-12-12 05:21 UTC | Maximum Conviction | Two former black ops operatives are required to transfer two female convicts to a prison. While on their way, unknown assailants attack them. |
+| 2026-12-12 05:21 UTC | 2026-12-12 06:31 UTC | Piranha 3-D | Underwater tremor releases prehistoric man-eating fish, a group of strangers must band together to survive against these razor-toothed creatures threatening the area. |
+| 2026-12-12 06:31 UTC | 2026-12-12 08:08 UTC | The Angry Birds Movie | When an island populated by happy, flightless birds is visited by mysterious green piggies, it's up to three unlikely outcasts - Red, Chuck and Bomb - to figure out what the pigs are up to. |
+| 2026-12-12 08:08 UTC | 2026-12-12 10:23 UTC | The Karate Kid(2010) | Work causes a single mother to move to China with her young son; in his new home, the 12-year-old boy embraces Kung Fu, taught to him by a master. |
+| 2026-12-12 10:23 UTC | 2026-12-12 12:13 UTC | Apocalypto | As the Mayan kingdom faces its decline, a young man is taken on a perilous journey to a world ruled by fear and oppression. |
+| 2026-12-12 12:13 UTC | 2026-12-12 13:44 UTC | The Scorpion King | A desert warrior rises up against the evil army that is destroying his homeland. He captures the enemy's key sorcerer, takes her deep into the desert and prepares for a final showdown. |
+| 2026-12-12 13:44 UTC | 2026-12-12 15:15 UTC | Rambo: First Blood | Green Beret veteran Rambo takes on a Pacific Northwest sheriff and the National Guard. |
+| 2026-12-12 15:15 UTC | 2026-12-12 17:04 UTC | Baby Driver | After being coerced into working for a crime boss, a young getaway driver finds himself taking part in a heist doomed to fail. |
+| 2026-12-12 17:04 UTC | 2026-12-12 18:31 UTC | Shrek 2 | Princess Fiona's parents invite her and Shrek to dinner to celebrate her marriage. If only they knew the newlyweds were both ogres. |
+| 2026-12-12 18:31 UTC | 2026-12-12 19:59 UTC | I Am Wrath | Stanley Hill opens a can of brutal vengeance on the thugs who murdered his wife and the corrupt cops who are protecting them. |
+| 2026-12-12 19:59 UTC | 2026-12-12 21:30 UTC | Hunt To Kill | Jim Rhodes, a U.S. Border Patrol agent, stays with his rebellious daughter Kim, in the mountains of Montana. But what happens, when they both are taken hostage by a crew of insane thugs? |
+| 2026-12-12 21:30 UTC | 2026-12-12 21:41 UTC | LLL S03_NEHA DHUPIA 03 | The host engages in a candid conversation with celebrity guests who share intimate details about their personal and professional lives. |
+| 2026-12-12 21:41 UTC | 2026-12-12 22:25 UTC | The Love Laugh Live Show - Season 3 | A Chat Show where Mandira Bedi unravels the Romedy side of celebrities . |
+| 2026-12-12 22:25 UTC | 2026-12-13 00:07 UTC | Sabotage | Members of an elite DEA task force find themselves being taken down one by one after they rob a drug cartel safe house. |
+| 2026-12-13 00:07 UTC | 2026-12-13 01:48 UTC | No Escape | An American family, residing abroad, becomes entangled in a coup, forcing them to desperately seek safe passage amidst the targeted execution of foreigners. |
+| 2026-12-13 01:48 UTC | 2026-12-13 03:24 UTC | Rambo: First Blood | Green Beret veteran Rambo takes on a Pacific Northwest sheriff and the National Guard. |
+| 2026-12-13 03:24 UTC | 2026-12-13 05:38 UTC | The Hulk | Bruce Banner, a genetics researcher with a tragic past, suffers a lab accident that makes him transform into a raging, giant green monster when angered, making him a target of forces seeking to abuse |
+| 2026-12-13 05:38 UTC | 2026-12-13 07:34 UTC | Kong: Skull Island | After the Vietnam war, a team of scientists explores an uncharted island in the Pacific, venturing into the domain of the mighty Kong and must fight to escape a primal Eden |
+| 2026-12-13 07:34 UTC | 2026-12-13 09:51 UTC | Terminator 2: Judgement Day | A cyborg, identical to the one who failed to kill Sarah Connor, must now protect her ten year old son John from an even more advanced and powerful cyborg. |
+| 2026-12-13 09:51 UTC | 2026-12-13 11:19 UTC | Despicable Me 3 | Gru meets his charming, cheerful and more successful twin brother Dru who proposes a final criminal heist together. |
+| 2026-12-13 11:19 UTC | 2026-12-13 13:26 UTC | Godzilla: King Of The Monsters | A legendary monster, King Ghidorah, awakens Rodan and other titans to destroy the world, forcing Monarch to rely on the mighty Godzilla to rise and stop them. |
+| 2026-12-13 13:26 UTC | 2026-12-13 15:15 UTC | Nun II | 1956 in France, a priest is horribly murdered. An evil is spreading. Once again, Sister Irene comes face-to-face with Valak, the demon nun. |
+| 2026-12-13 15:15 UTC | 2026-12-13 16:44 UTC | Kung Fu Panda 3 | Continuing his 'legendary adventures of awesomeness', Po must face two hugely epic, but different threats: one supernatural and the other a little closer to home. |
+| 2026-12-13 16:44 UTC | 2026-12-13 18:11 UTC | Krampus | Lack of festive spirit during Christmas unleashes the wrath of Krampus, an ancient demonic force intent on punishing non-believers. |
+| 2026-12-13 18:11 UTC | 2026-12-13 19:46 UTC | Braven | Joe Braven, a logger, needs to fight a group of drug traffickers at a mountain cabin in order to protect his wife and his father. |
+| 2026-12-13 19:46 UTC | 2026-12-13 21:19 UTC | Superfast | A spoof on The Fast and the Furious 2001 and the following FandF movies. An undercover cop joins a gang of criminal street racers to get close to the LA crime kingpin. |
+| 2026-12-13 21:19 UTC | 2026-12-13 21:30 UTC | LLL S03_MAANVI & KRITI 02 | The host engages in a candid conversation with celebrity guests who share intimate details about their personal and professional lives |
+| 2026-12-13 21:30 UTC | 2026-12-13 21:35 UTC | Lll S03 Maanvi & Kriti | The host engages in a candid conversation with celebrity guests who share intimate details about their personal and professional lives |
+| 2026-12-13 21:35 UTC | 2026-12-13 23:09 UTC | Final Score | After deadly terrorists abduct his niece at a soccer match, an ex-soldier with lethal fighting skills wages a one-man war to save her and prevent mass destruction. |
+| 2026-12-13 23:09 UTC | 2026-12-14 00:39 UTC | Backtrace | When the man behind the heist he could never solve has become an amnesiac, a retired sheriff attempts to crack the case at all costs. |
+| 2026-12-14 00:39 UTC | 2026-12-14 02:13 UTC | Escape Plan 2: Hades | Years after he fought his way out of an inescapable prison, Ray Breslin has organized a new top-notch security force. But when one of his team members goes missing, Breslin must return to the hell he |
+| 2026-12-14 02:13 UTC | 2026-12-14 04:07 UTC | American Made | The story of Barry Seal, an American pilot who became a drug-runner for the CIA in the 1980s in a clandestine operation that would be exposed as the Iran-Contra Affair. |
+| 2026-12-14 04:07 UTC | 2026-12-14 06:09 UTC | Gods Of Egypt | Mortal hero Bek teams up with the god Horus to defeat Set, the god of darkness, who has taken Egypt's throne and plunged the nation into chaos. Together, they battle to restore order and peace. |
 
-## MoviesNowPlus.in@SD (19 programmes)
-
-| Start (UTC) | Stop (UTC) | Title | Sub-title / Description |
-|---|---|---|---|
-| 2026-12-11 04:51 UTC | 2026-12-11 07:00 UTC | Pride And Prejudice | While the arrival of wealthy gentlemen sends her marriage-minded mother into a frenzy, willful and opinionated Elizabeth Bennet matches wits with haughty Mr. Darcy. |
-| 2026-12-11 07:00 UTC | 2026-12-11 09:00 UTC | Nightcrawler | A petty thief desperate for work muscles into the world of crime journalism and becomes the star of his own story as he blurs the line between observer and participant. |
-| 2026-12-11 09:00 UTC | 2026-12-11 11:07 UTC | Philadelphia | When a man with HIV is fired by his law firm because of his condition, he hires a homophobic small-time lawyer as the only willing advocate for a wrongful dismissal suit. |
-| 2026-12-11 11:07 UTC | 2026-12-11 13:43 UTC | Elvis (2022) | The life of American music icon Elvis Presley, from his childhood to becoming a rock and movie star in the 1950s while maintaining a complex relationship with his manager, Colonel Tom Parker. |
-| 2026-12-11 13:43 UTC | 2026-12-11 15:30 UTC | Boychoir | After his single mother dies, a young boy with an excellent voice is sent to a prestigious choir school and has trouble adapting to the culture of the school. |
-| 2026-12-11 15:30 UTC | 2026-12-11 17:42 UTC | Captain Phillips | Two U.S. Marines in World War II are assigned to protect Navajo Marines, who use their native language as an unbreakable radio cypher. |
-| 2026-12-11 17:42 UTC | 2026-12-11 19:45 UTC | Steve Jobs | Steve Jobs takes us behind the scenes of the digital revolution, to paint a portrait of the man at its epicenter. The story unfolds backstage at three iconic product launches, ending in 1998 with the unveiling of the iMac. |
-| 2026-12-11 19:45 UTC | 2026-12-11 21:30 UTC | Stand Up Guys | After serving a 28-year sentence, a gangster reunites with his former partners. As the three reminisce crimes gone by, one, who has been assigned to kill another, must overcome his dilemma. |
-| 2026-12-11 21:30 UTC | 2026-12-12 00:30 UTC | Movie | The movie name is yet to be announced by the channel. |
-| 2026-12-12 00:30 UTC | 2026-12-12 03:30 UTC | Movie | The movie name is yet to be announced by the channel. |
-| 2026-12-12 03:30 UTC | 2026-12-12 06:30 UTC | Movie | The movie name is yet to be announced by the channel. |
-| 2026-12-12 06:30 UTC | 2026-12-12 09:30 UTC | Movie | The movie name is yet to be announced by the channel. |
-| 2026-12-12 09:30 UTC | 2026-12-12 12:30 UTC | Movie | The movie name is yet to be announced by the channel. |
-| 2026-12-12 12:30 UTC | 2026-12-12 15:30 UTC | Movie | The movie name is yet to be announced by the channel. |
-| 2026-12-12 15:30 UTC | 2026-12-12 18:30 UTC | Movie | The movie name is yet to be announced by the channel. |
-| 2026-12-12 18:30 UTC | 2026-12-12 21:30 UTC | Movie | The movie name is yet to be announced by the channel. |
-| 2026-12-12 21:30 UTC | 2026-12-13 00:30 UTC | Movie | The movie name is yet to be announced by the channel. |
-| 2026-12-13 00:30 UTC | 2026-12-13 03:30 UTC | Movie | The movie name is yet to be announced by the channel. |
-| 2026-12-13 03:30 UTC | 2026-12-13 06:30 UTC | Movie | The movie name is yet to be announced by the channel. |
-
-## DiscoveryAsia.sg@SD (26 programmes)
+## MNX.in@SD (31 programmes)
 
 | Start (UTC) | Stop (UTC) | Title | Sub-title / Description |
 |---|---|---|---|
-| 2026-12-10 22:50 UTC | 2026-12-10 23:40 UTC | Between Heaven And Earth S1 - Eps.1 | Serial yang mengeksplorasi hubungan manusia dengan alam dan spiritualitas di berbagai wilayah Asia. Menghadirkan kisah kehidupan, tradisi, dan kepercayaan yang berada di antara dunia modern dan nilai leluhur. |
-| 2026-12-10 23:40 UTC | 2026-12-11 00:05 UTC | Master Class Taiwan S1 - Eps.2 | Di antara semua bentuk opera tradisional yang kini berkembang pesat di Taiwan, opera Taiwan adalah satu-satunya yang berasal dari Taiwan. |
-| 2026-12-11 00:05 UTC | 2026-12-11 00:31 UTC | Under The Hakka Liugdui Sun S1 - Eps.3 | Episode ini menelusuri 300 tahun kearifan hidrologi dan ketangguhan budaya. |
-| 2026-12-11 00:31 UTC | 2026-12-11 01:20 UTC | Master Of Savours S1 - Eps.5 | Serial kuliner yang memperkenalkan para ahli rasa dalam mengolah bahan dan menciptakan hidangan bercita rasa khas. Kisah mereka mengungkap teknik, tradisi, serta filosofi di balik makanan. |
-| 2026-12-11 01:20 UTC | 2026-12-11 02:10 UTC | The Incredible Story Of Kimchi S1 - Eps.1 | Seluruh dunia sedang digemparkan oleh alunan musik K-pop, kecanduan drama Korea, serta karya-karya film dan televisi Korea yang sangat dihargai di seluruh dunia. |
-| 2026-12-11 02:10 UTC | 2026-12-11 03:00 UTC | Awesome Backpackers S2 - Eps.3 | Musim kedua mengikuti para backpacker menjelajahi destinasi unik di Asia. Menampilkan pengalaman perjalanan hemat, interaksi budaya lokal, serta petualangan seru di tempat-tempat tak biasa. |
-| 2026-12-11 03:00 UTC | 2026-12-11 03:50 UTC | Wild Oman: Wonders Of Arabia S1 - Eps.2 | Jelajahi pemandangan alam Oman, serta keanekaragaman makhluk-makhluk uniknya. |
-| 2026-12-11 03:50 UTC | 2026-12-11 04:40 UTC | Between Heaven And Earth S1 - Eps.1 | Serial yang mengeksplorasi hubungan manusia dengan alam dan spiritualitas di berbagai wilayah Asia. Menghadirkan kisah kehidupan, tradisi, dan kepercayaan yang berada di antara dunia modern dan nilai leluhur. |
-| 2026-12-11 04:40 UTC | 2026-12-11 05:05 UTC | Master Class Taiwan S1 - Eps.2 | Di antara semua bentuk opera tradisional yang kini berkembang pesat di Taiwan, opera Taiwan adalah satu-satunya yang berasal dari Taiwan. |
-| 2026-12-11 05:05 UTC | 2026-12-11 05:31 UTC | Under The Hakka Liugdui Sun S1 - Eps.3 | Episode ini menelusuri 300 tahun kearifan hidrologi dan ketangguhan budaya. |
-| 2026-12-11 05:31 UTC | 2026-12-11 06:20 UTC | Master Of Savours S1 - Eps.4 | Serial kuliner yang memperkenalkan para ahli rasa dalam mengolah bahan dan menciptakan hidangan bercita rasa khas. Kisah mereka mengungkap teknik, tradisi, serta filosofi di balik makanan. |
-| 2026-12-11 06:20 UTC | 2026-12-11 07:10 UTC | Master Of Savours S1 - Eps.5 | Serial kuliner yang memperkenalkan para ahli rasa dalam mengolah bahan dan menciptakan hidangan bercita rasa khas. Kisah mereka mengungkap teknik, tradisi, serta filosofi di balik makanan. |
-| 2026-12-11 07:10 UTC | 2026-12-11 07:35 UTC | Chefs Uncut S1 - Eps.5 | Serial intim yang mengikuti keseharian para koki ternama di balik layar restoran, menampilkan kreativitas, tekanan dapur profesional, serta cerita personal di balik setiap hidangan. |
-| 2026-12-11 07:35 UTC | 2026-12-11 08:00 UTC | Chefs Uncut S1 - Eps.6 | Serial intim yang mengikuti keseharian para koki ternama di balik layar restoran, menampilkan kreativitas, tekanan dapur profesional, serta cerita personal di balik setiap hidangan. |
-| 2026-12-11 08:00 UTC | 2026-12-11 08:50 UTC | The Incredible Story Of Kimchi S1 - Eps.1 | Seluruh dunia sedang digemparkan oleh alunan musik K-pop, kecanduan drama Korea, serta karya-karya film dan televisi Korea yang sangat dihargai di seluruh dunia. |
-| 2026-12-11 08:50 UTC | 2026-12-11 09:40 UTC | Awesome Backpackers S2 - Eps.2 | Musim kedua mengikuti para backpacker menjelajahi destinasi unik di Asia. Menampilkan pengalaman perjalanan hemat, interaksi budaya lokal, serta petualangan seru di tempat-tempat tak biasa. |
-| 2026-12-11 09:40 UTC | 2026-12-11 10:30 UTC | Awesome Backpackers S2 - Eps.3 | Musim kedua mengikuti para backpacker menjelajahi destinasi unik di Asia. Menampilkan pengalaman perjalanan hemat, interaksi budaya lokal, serta petualangan seru di tempat-tempat tak biasa. |
-| 2026-12-11 10:30 UTC | 2026-12-11 10:55 UTC | The New Locals S2 - Eps.6 | Mulai dari belajar bahasa Tamil di pasar-pasar lokal hingga jatuh cinta pada dosa, sebuah komunitas warga Korea Selatan yang terus berkembang sedang membangun kehidupan baru jauh dari tanah air. |
-| 2026-12-11 10:55 UTC | 2026-12-11 11:20 UTC | The New Locals S1 - Eps.6 | Menyimak kisah pendatang yang membangun hidup baru di kota asing, beradaptasi dengan budaya berbeda sambil menciptakan komunitas dan peluang usaha dari nol. |
-| 2026-12-11 11:20 UTC | 2026-12-11 12:10 UTC | Unusual Weddings S1 - Eps.7 | Mengangkat kisah pernikahan unik dari berbagai budaya, memperlihatkan tradisi tak biasa, kreativitas pasangan, dan makna cinta yang beragam. |
-| 2026-12-11 12:10 UTC | 2026-12-11 13:00 UTC | Beyond Seoul: The Natural Wonders Of South Korea S1 - Eps.2 | Menampilkan sisi alam Korea Selatan di luar Seoul, mengungkap taman nasional, pegunungan, dan pesisir yang kaya keindahan serta nilai ekologi. |
-| 2026-12-11 13:00 UTC | 2026-12-11 13:50 UTC | Heavyweight: Japan's Female Sumo Wrestlers - Eps.0 | Mengangkat kisah pegulat sumo wanita di Jepang yang menantang norma tradisional, memperlihatkan dedikasi, perjuangan, dan semangat mereka di dunia yang didominasi pria. |
-| 2026-12-11 13:50 UTC | 2026-12-11 14:40 UTC | Unusual Weddings S1 - Eps.8 | Mengangkat kisah pernikahan unik dari berbagai budaya, memperlihatkan tradisi tak biasa, kreativitas pasangan, dan makna cinta yang beragam. |
-| 2026-12-11 14:40 UTC | 2026-12-11 15:30 UTC | Japan: Sense Of Seasons S1 - Eps.1 | Jepang memang terkenal dengan pergantian musimnya yang unik, tetapi masih banyak hal lain yang bisa dijelajahi. |
-| 2026-12-11 15:30 UTC | 2026-12-11 16:20 UTC | Heavyweight: Japan's Female Sumo Wrestlers - Eps.0 | Mengangkat kisah pegulat sumo wanita di Jepang yang menantang norma tradisional, memperlihatkan dedikasi, perjuangan, dan semangat mereka di dunia yang didominasi pria. |
-| 2026-12-11 16:20 UTC | 2026-12-11 17:10 UTC | Unusual Weddings S1 - Eps.8 | Mengangkat kisah pernikahan unik dari berbagai budaya, memperlihatkan tradisi tak biasa, kreativitas pasangan, dan makna cinta yang beragam. |
+| 2026-12-12 03:10 UTC | 2026-12-12 04:53 UTC | No Escape | An American family abroad faces a harrowing coup, forcing them to desperately seek safe passage amidst the escalating violence and targeted executions of foreigners. |
+| 2026-12-12 04:53 UTC | 2026-12-12 06:44 UTC | The Lost City | A reclusive romance novelist on a book tour with her cover model gets swept up in a kidnapping attempt that lands them both in a cutthroat jungle adventure. |
+| 2026-12-12 06:44 UTC | 2026-12-12 08:23 UTC | Transporter Refueled | Frank Martin, a former special ops mercenary, finds himself caught in a high-stakes game of revenge with a femme fatale and her sidekicks as they target a ruthless Russian kingpin. |
+| 2026-12-12 08:23 UTC | 2026-12-12 10:13 UTC | Godzilla Vs. Kong | When Godzilla resurfaces causing mayhem, King Kong is freed from containment. Humans enlist his help to journey into Hollow Earth and seek a way to subdue the mighty monster. |
+| 2026-12-12 10:13 UTC | 2026-12-12 11:56 UTC | Rambo 3 | Loner Rambo leaves a Buddhist monastery to free his Green Beret mentor from Soviets in Afghanistan. |
+| 2026-12-12 11:56 UTC | 2026-12-12 13:45 UTC | Ted 2 | Newlywed couple Ted and Tami-Lynn want to have a baby, but in order to qualify to be a parent, Ted will have to prove he's a person in a court of law. |
+| 2026-12-12 13:45 UTC | 2026-12-12 15:30 UTC | My Soul To Take | A serial killer returns to his hometown to stalk seven children who share the same birthday as the date he was allegedly put to rest. |
+| 2026-12-12 15:30 UTC | 2026-12-12 17:01 UTC | A Quiet Place Part II | In a post-apocalyptic world Regan and her family discover that alien predators can be defeated with high-frequency audio. Armed with this knowledge they set out to find other survivors and fight back. |
+| 2026-12-12 17:01 UTC | 2026-12-12 19:33 UTC | Dune (2021) | Timothee Chalamet , Zendaya , Rebecca Ferguson , Jason Momoa , Josh Brolin |
+| 2026-12-12 19:33 UTC | 2026-12-12 21:08 UTC | The Trust | Lusting for a mysterious safe guarded by a gang, two rogue cops find themselves in a life and death situation. |
+| 2026-12-12 21:08 UTC | 2026-12-12 22:50 UTC | Rogue Warfare I | A group of the best military personnel from the U.S., Russia, UK, China and France join forces to fight an underground terrorist network. |
+| 2026-12-12 22:50 UTC | 2026-12-12 23:01 UTC | LLL S03_SHAAN 01 | The host engages in a candid conversation with celebrity guests who share intimate details about their personal and professional lives. |
+| 2026-12-12 23:01 UTC | 2026-12-12 23:14 UTC | LLL S03_SHRUTI HASSAN 04 | The host engages in a candid conversation with celebrity guests who share intimate details about their personal and professional lives |
+| 2026-12-12 23:14 UTC | 2026-12-13 00:41 UTC | Mune | Guardians must retrieve stolen sun to save their world from disaster. |
+| 2026-12-13 00:41 UTC | 2026-12-13 02:19 UTC | Born To Fight | Deaw, a cop, becomes despondent after his partner is killed by General Yang, a notorious drug baron. When Yang takes a village as hostage, Deaw must save their lives. |
+| 2026-12-13 02:19 UTC | 2026-12-13 04:41 UTC | The Hunger Games: Catching Fire | Katniss Everdeen and Peeta Mellark become targets of the Capitol after their victory in the 74th Hunger Games sparks a rebellion in the Districts of Panem. |
+| 2026-12-13 04:41 UTC | 2026-12-13 06:29 UTC | Snowpiercer | In a future where a failed climate change experiment has killed all life except for the survivors who boarded the Snowpiercer a train that travels around the globe, a new class system emerges. |
+| 2026-12-13 06:29 UTC | 2026-12-13 07:59 UTC | Johnny English Strikes Again | After a cyber-attack reveals the identity of all of the active undercover agents in Britain, Johnny English is forced to come out of retirement to find the mastermind hacker. |
+| 2026-12-13 07:59 UTC | 2026-12-13 09:45 UTC | The Mummy (2017) | An ancient Egyptian princess is awakened from her crypt beneath the desert, bringing with her malevolence grown over millennia, and terrors that defy human comprehension. |
+| 2026-12-13 09:45 UTC | 2026-12-13 11:52 UTC | Spider-Man 2 | Peter Parker is beset with troubles in his failing personal life as he battles a brilliant scientist named Doctor Otto Octavius. |
+| 2026-12-13 11:52 UTC | 2026-12-13 13:58 UTC | Now You See Me 2 | The Four Horsemen reunite for an impossible heist with a tech genius. |
+| 2026-12-13 13:58 UTC | 2026-12-13 15:30 UTC | Shrek Forever After | Rumpelstiltskin tricks a mid-life crisis burdened Shrek into allowing himself to be erased from existence and cast in a dark alternate timeline where Rumpelstiltskin rules supreme. |
+| 2026-12-13 15:30 UTC | 2026-12-13 17:08 UTC | Doom | Space Marines are sent to investigate strange events at a research facility on Mars but find themselves at the mercy of genetically enhanced killing machines. |
+| 2026-12-13 17:08 UTC | 2026-12-13 19:16 UTC | White House Down | While on a tour of the White House with his young daughter, a Capitol policeman springs into action to save his child and protect the president from a heavily armed group of paramilitary invaders. |
+| 2026-12-13 19:16 UTC | 2026-12-13 20:52 UTC | Alex Cross | The show follows Alex Cross, a skilled D.C. detective and forensic psychologist, as he and his partner hunt a cunning serial killer while facing personal and professional challenges. |
+| 2026-12-13 20:52 UTC | 2026-12-13 22:50 UTC | Southpaw | A champion boxer fights to get his daughter back from child protective services as well as revive his professional career, after a fatal incident sends him on a rampant path of destruction. |
+| 2026-12-13 22:50 UTC | 2026-12-13 23:01 UTC | LLL S03_RITEISH & GENELIA 02 | The host engages in a candid conversation with celebrity guests who share intimate details about their personal and professional lives |
+| 2026-12-13 23:01 UTC | 2026-12-14 00:36 UTC | Absolute Deception | A widowed reporter recruits the help of a federal agent to investigate her late husband's secrets, but the two become the target of unknown attackers. |
+| 2026-12-14 00:36 UTC | 2026-12-14 01:54 UTC | The Starving Games | A Bangkok drug smuggler is forced into violent revenge when his ruthless mother orders him to avenge his brother's murder. |
+| 2026-12-14 01:54 UTC | 2026-12-14 03:34 UTC | Superfast | A spoof on The Fast and the Furious 2001 and the following FandF movies. An undercover cop joins a gang of criminal street racers to get close to the LA crime kingpin. |
+| 2026-12-14 03:34 UTC | 2026-12-14 05:45 UTC | White House Down | While on a tour of the White House with his young daughter, a Capitol policeman springs into action to save his child and protect the president from a heavily armed group of paramilitary invaders. |
+
+## RomedyNow.in@SD (31 programmes)
+
+| Start (UTC) | Stop (UTC) | Title | Sub-title / Description |
+|---|---|---|---|
+| 2026-12-12 03:34 UTC | 2026-12-12 05:07 UTC | Mr. Peabody & Sherman | The time-travelling adventures of an advanced canine and his adopted son, as they endeavor to fix a time rift they created. |
+| 2026-12-12 05:07 UTC | 2026-12-12 06:36 UTC | Four Christmases | When their plans of vacationing abroad get foiled, Brad and Kate are forced to visit their dysfunctional families for Christmas. |
+| 2026-12-12 06:36 UTC | 2026-12-12 08:04 UTC | Mune | When a magma demon steals the sun, guardians of the sun and moon must save their world from disaster by retrieving it. |
+| 2026-12-12 08:04 UTC | 2026-12-12 09:56 UTC | Nanny Mcphee Returns | Nanny McPhee helps a harried mother who is trying to run the family farm while her husband is away at war. She uses her magic to teach the children. |
+| 2026-12-12 09:56 UTC | 2026-12-12 11:56 UTC | Mamma Mia: Here We Go Again! | Five years after the events of Mamma Mia! 2008, Sophie prepares for the grand reopening of the Hotel Bella Donna as she learns more about her mother's past. |
+| 2026-12-12 11:56 UTC | 2026-12-12 13:47 UTC | What Men Want | A woman gains an edge over male professional sports agents by hearing men's thoughts. |
+| 2026-12-12 13:47 UTC | 2026-12-12 15:30 UTC | Monster-In-Law | A woman engaged to marry her dream man has second thoughts after meeting his overbearing mother. |
+| 2026-12-12 15:30 UTC | 2026-12-12 17:37 UTC | What Women Want | A romantic comedy where a man discovers the secret to understanding women's hearts and minds. |
+| 2026-12-12 17:37 UTC | 2026-12-12 19:06 UTC | Liar, Liar | A fast-track lawyer can't lie for 24 hours due to his son's birthday wish after he disappoints his son for the last time. |
+| 2026-12-12 19:06 UTC | 2026-12-12 21:01 UTC | Blended | After a bad blind date, a man and woman find themselves stuck together at a resort for families, where their attraction grows as their respective kids benefit from the burgeoning relationship. |
+| 2026-12-12 21:01 UTC | 2026-12-12 21:45 UTC | The Love Laugh Live Show - Season 3 | A Chat Show where Mandira Bedi unravels the Romedy side of celebrities . |
+| 2026-12-12 21:45 UTC | 2026-12-12 23:20 UTC | America's Sweethearts | A film publicist has to get two big-screen American stars back together, but things don't always happen as planned! |
+| 2026-12-12 23:20 UTC | 2026-12-13 01:04 UTC | Maid In Manhattan | Senatorial candidate falls for hotel maid, mistaking her for a socialite trying on a wealthy woman's dress. |
+| 2026-12-13 01:04 UTC | 2026-12-13 01:50 UTC | The Love Laugh Live Show - Season 3 | A Chat Show where Mandira Bedi unravels the Romedy side of celebrities . |
+| 2026-12-13 01:50 UTC | 2026-12-13 02:35 UTC | The Love Laugh Live Show - Season 3 | A Chat Show where Mandira Bedi unravels the Romedy side of celebrities . |
+| 2026-12-13 02:35 UTC | 2026-12-13 04:15 UTC | Bridget Jones's Diary | A witty diary of romance and confusion as Bridget navigates love, career, and self-acceptance. |
+| 2026-12-13 04:15 UTC | 2026-12-13 06:15 UTC | Instant Family | A couple find themselves in over their heads when they foster three children. |
+| 2026-12-13 06:15 UTC | 2026-12-13 07:54 UTC | Forgetting Sarah Marshall | Peter takes a vacation to deal with the recent break-up with his girlfriend, Sarah. But Sarah's traveling to the same resort with her new boyfriend. |
+| 2026-12-13 07:54 UTC | 2026-12-13 09:46 UTC | Definitely, Maybe | A political consultant tries to explain his impending divorce and past relationships to his young daughter. |
+| 2026-12-13 09:46 UTC | 2026-12-13 11:38 UTC | What's Love Got To Do With It (2022) | Filmmaker Zoe Stevenson documents best friend Kazim's arranged marriage with Maymouna and matchmaker Mo's help, questioning her own ideas about love and commitment. |
+| 2026-12-13 11:38 UTC | 2026-12-13 13:34 UTC | Miss Congeniality 2: Armed & Fabulous | After Cheryl Frasier and Stan Fields are kidnapped, Gracie goes undercover in Las Vegas to find them. |
+| 2026-12-13 13:34 UTC | 2026-12-13 15:30 UTC | New Year's Eve | The lives of several couples and singles in New York intertwine over the course of New Year's Eve. |
+| 2026-12-13 15:30 UTC | 2026-12-13 17:21 UTC | How To Lose A Guy In 10 Days | Benjamin bets he can make woman fall in love in 10 days. |
+| 2026-12-13 17:21 UTC | 2026-12-13 19:10 UTC | Monte Carlo | Three young women on a Paris vacation end up in Monte Carlo when one is mistaken for a British heiress. |
+| 2026-12-13 19:10 UTC | 2026-12-13 20:41 UTC | No Strings Attached | A couple initially aims for a purely physical connection but soon realizes they desire a deeper relationship. |
+| 2026-12-13 20:41 UTC | 2026-12-13 22:10 UTC | Failure To Launch | A thirty-something is still living with his parents until they hire an interventionist to help him graduate out of the house. That's when the fun begins. |
+| 2026-12-13 22:10 UTC | 2026-12-13 22:50 UTC | LLL S03-BHUVAN BAM 01 | The host engages in a candid conversation with celebrity guests who share intimate details about their personal and professional lives. |
+| 2026-12-13 22:50 UTC | 2026-12-14 00:45 UTC | P.S. I Love You | A heartfelt story of love, loss, and letters that keep emotions alive through time. |
+| 2026-12-14 00:45 UTC | 2026-12-14 02:35 UTC | Meet The Parents | Male nurse Greg Focker meets his girlfriend's parents before proposing, but her suspicious father is every date's worst nightmare. |
+| 2026-12-14 02:35 UTC | 2026-12-14 04:25 UTC | Pitch Perfect 2 | After a humiliating command performance at The Kennedy Center, the Barden Bellas enter an international competition that no American group has ever won in order to regain their status and right to per |
+| 2026-12-14 04:25 UTC | 2026-12-14 06:45 UTC | Sex And The City 2 | Carrie, Miranda, and Charlotte join Samantha for a trip to Abu Dhabi, United Arab Emirates, where Samantha's ex is filming a new movie. |
+
+## MoviesNowPlus.in@SD (28 programmes)
+
+| Start (UTC) | Stop (UTC) | Title | Sub-title / Description |
+|---|---|---|---|
+| 2026-12-12 03:16 UTC | 2026-12-12 05:01 UTC | Boychoir | After his single mother dies, a young boy with an excellent voice is sent to a prestigious choir school and has trouble adapting to the culture of the school. |
+| 2026-12-12 05:01 UTC | 2026-12-12 07:35 UTC | The Pianist | During WWII, acclaimed Polish musician Wladyslaw faces various struggles as he loses contact with his family. As the situation worsens, he hides in the ruins of Warsaw in order to survive. |
+| 2026-12-12 07:35 UTC | 2026-12-12 09:26 UTC | The Woman In Gold | Elderly Maria battles Austria to reclaim her family's stolen artwork. It's personal! |
+| 2026-12-12 09:26 UTC | 2026-12-12 11:22 UTC | Spotlight (2015) | The true story of how the Boston Globe uncovered the massive scandal of child molestation and cover-up within the local Catholic Archdiocese, shaking the entire Catholic Church to its core. |
+| 2026-12-12 11:22 UTC | 2026-12-12 13:28 UTC | Julie & Julia | Julia Child's story of her start in the cooking profession is intertwined with blogger Julie Powell's 2002 challenge to cook all the recipes in Child's first book. |
+| 2026-12-12 13:28 UTC | 2026-12-12 15:30 UTC | Inferno (2016) | Robert Langdon, with amnesia, teams up with Sienna to thwart a global plot. |
+| 2026-12-12 15:30 UTC | 2026-12-12 17:40 UTC | Knives Out | A detective investigates the death of the patriarch of an eccentric, combative family. |
+| 2026-12-12 17:40 UTC | 2026-12-12 19:40 UTC | Southpaw | A champion boxer fights to get his daughter back from child protective services as well as revive his professional career, after a fatal incident sends him on a rampant path of destruction. |
+| 2026-12-12 19:40 UTC | 2026-12-12 21:22 UTC | Charlie Countryman | While travelling abroad, a guy falls for a Romanian beauty whose unreachable heart has its origins in her violent, charismatic ex. |
+| 2026-12-12 21:22 UTC | 2026-12-12 21:30 UTC | Lll S03_Shreya Dhanwantry 04 | The host engages in a candid conversation with celebrity guests who share intimate details about their personal and professional lives |
+| 2026-12-12 21:30 UTC | 2026-12-12 23:24 UTC | Spotlight (2015) | The true story of how the Boston Globe uncovered the massive scandal of child molestation and cover-up within the local Catholic Archdiocese, shaking the entire Catholic Church to its core. |
+| 2026-12-12 23:24 UTC | 2026-12-13 01:09 UTC | Boychoir | After his single mother dies, a young boy with an excellent voice is sent to a prestigious choir school and has trouble adapting to the culture of the school. |
+| 2026-12-13 01:09 UTC | 2026-12-13 03:15 UTC | Philadelphia | When a man with HIV is fired by his law firm because of his condition, he hires a homophobic small-time lawyer as the only willing advocate for a wrongful dismissal suit. |
+| 2026-12-13 03:15 UTC | 2026-12-13 05:21 UTC | Kill Bill: Volume 2 | The Bride continues her quest of vengeance against her former boss and lover Bill, the reclusive bouncer Budd, and the treacherous, one-eyed Elle. |
+| 2026-12-13 05:21 UTC | 2026-12-13 07:16 UTC | The Danish Girl | A fictitious love story loosely inspired by the lives of Danish artists Lili Elbe and Gerda Wegener. Lili and Gerda's marriage and work evolve as they navigate Lili's groundbreaking journey as a transgender pioneer. |
+| 2026-12-13 07:16 UTC | 2026-12-13 09:23 UTC | Pride And Prejudice | While the arrival of wealthy gentlemen sends her marriage-minded mother into a frenzy, willful and opinionated Elizabeth Bennet matches wits with haughty Mr. Darcy. |
+| 2026-12-13 09:23 UTC | 2026-12-13 10:54 UTC | Jennifer Lopez: Dance Again 3D | A documentary that chronicles Jennifer Lopez's life on- and off-stage during her first-ever world tour. |
+| 2026-12-13 10:54 UTC | 2026-12-13 13:31 UTC | Gangs of New York | In 1863, Amsterdam Vallon returns to the Five Points area of New York City seeking revenge against Bill the Butcher, his father's killer. |
+| 2026-12-13 13:31 UTC | 2026-12-13 15:30 UTC | Silver Linings Playbook | After a stint at a mental institution, Pat tries to reconcile with his ex-wife. Things get complicated when he meets the mysterious Tiffany. |
+| 2026-12-13 15:30 UTC | 2026-12-13 17:13 UTC | Speed Kills | Millionaire Ben Aronoff races speedboats but faces blackmail and a police chase. |
+| 2026-12-13 17:13 UTC | 2026-12-13 19:16 UTC | La La Land | When Sebastian, a pianist, and Mia, an actress, follow their passion and achieve success in their respective fields, they find themselves torn between their love for each other and their careers. |
+| 2026-12-13 19:16 UTC | 2026-12-13 20:46 UTC | America's Sweethearts | A movie publicist deals with the messy public split of his movie's co-stars while keeping reporters at bay while a reclusive director. |
+| 2026-12-13 20:46 UTC | 2026-12-13 22:25 UTC | Family Fang | A brother and sister return to their family home in search of their world famous parents who have disappeared. |
+| 2026-12-13 22:25 UTC | 2026-12-13 22:35 UTC | LLL S03_RITEISH & GENELIA 03 | The host engages in a candid conversation with celebrity guests who share intimate details about their personal and professional lives |
+| 2026-12-13 22:35 UTC | 2026-12-13 23:20 UTC | The Love Laugh Live Show | A prominent Indian news anchor interviews famous celebrities and brings out their fun side by talking about their life and love stories. |
+| 2026-12-13 23:20 UTC | 2026-12-14 01:05 UTC | Wild For The Night | A loner in hunted by both sides of the law when he returns home to investigate his sister's murder. |
+| 2026-12-14 01:05 UTC | 2026-12-14 03:40 UTC | Ali | A biography of sports legend, Muhammad Ali, from his early days to his days in the ring. |
+| 2026-12-14 03:40 UTC | 2026-12-14 05:40 UTC | Nightcrawler | A petty thief desperate for work muscles into the world of crime journalism and becomes the star of his own story as he blurs the line between observer and participant. |
+
+## DiscoveryAsia.sg@SD (23 programmes)
+
+| Start (UTC) | Stop (UTC) | Title | Sub-title / Description |
+|---|---|---|---|
+| 2026-12-11 22:50 UTC | 2026-12-11 23:40 UTC | The Incredible Story Of Kimchi S1 - Eps.1 | Seluruh dunia sedang digemparkan oleh alunan musik K-pop, kecanduan drama Korea, serta karya-karya film dan televisi Korea yang sangat dihargai di seluruh dunia. |
+| 2026-12-11 23:40 UTC | 2026-12-12 00:30 UTC | Awesome Backpackers S2 - Eps.3 | Musim kedua mengikuti para backpacker menjelajahi destinasi unik di Asia. Menampilkan pengalaman perjalanan hemat, interaksi budaya lokal, serta petualangan seru di tempat-tempat tak biasa. |
+| 2026-12-12 00:30 UTC | 2026-12-12 01:20 UTC | Heavyweight: Japan's Female Sumo Wrestlers - Eps.0 | Mengangkat kisah pegulat sumo wanita di Jepang yang menantang norma tradisional, memperlihatkan dedikasi, perjuangan, dan semangat mereka di dunia yang didominasi pria. |
+| 2026-12-12 01:20 UTC | 2026-12-12 02:10 UTC | Unusual Weddings S1 - Eps.8 | Mengangkat kisah pernikahan unik dari berbagai budaya, memperlihatkan tradisi tak biasa, kreativitas pasangan, dan makna cinta yang beragam. |
+| 2026-12-12 02:10 UTC | 2026-12-12 03:00 UTC | Japan: Sense Of Seasons S1 - Eps.1 | Jepang memang terkenal dengan pergantian musimnya yang unik, tetapi masih banyak hal lain yang bisa dijelajahi. |
+| 2026-12-12 03:00 UTC | 2026-12-12 03:50 UTC | Master Of Savours S1 - Eps.5 | Serial kuliner yang memperkenalkan para ahli rasa dalam mengolah bahan dan menciptakan hidangan bercita rasa khas. Kisah mereka mengungkap teknik, tradisi, serta filosofi di balik makanan. |
+| 2026-12-12 03:50 UTC | 2026-12-12 04:40 UTC | The Incredible Story Of Kimchi S1 - Eps.1 | Seluruh dunia sedang digemparkan oleh alunan musik K-pop, kecanduan drama Korea, serta karya-karya film dan televisi Korea yang sangat dihargai di seluruh dunia. |
+| 2026-12-12 04:40 UTC | 2026-12-12 05:30 UTC | Awesome Backpackers S2 - Eps.3 | Musim kedua mengikuti para backpacker menjelajahi destinasi unik di Asia. Menampilkan pengalaman perjalanan hemat, interaksi budaya lokal, serta petualangan seru di tempat-tempat tak biasa. |
+| 2026-12-12 05:30 UTC | 2026-12-12 05:55 UTC | The New Locals S2 - Eps.6 | Mulai dari belajar bahasa Tamil di pasar-pasar lokal hingga jatuh cinta pada dosa, sebuah komunitas warga Korea Selatan yang terus berkembang sedang membangun kehidupan baru jauh dari tanah air. |
+| 2026-12-12 05:55 UTC | 2026-12-12 06:20 UTC | The New Locals S1 - Eps.6 | Menyimak kisah pendatang yang membangun hidup baru di kota asing, beradaptasi dengan budaya berbeda sambil menciptakan komunitas dan peluang usaha dari nol. |
+| 2026-12-12 06:20 UTC | 2026-12-12 07:10 UTC | Heavyweight: Japan's Female Sumo Wrestlers - Eps.0 | Mengangkat kisah pegulat sumo wanita di Jepang yang menantang norma tradisional, memperlihatkan dedikasi, perjuangan, dan semangat mereka di dunia yang didominasi pria. |
+| 2026-12-12 07:10 UTC | 2026-12-12 08:00 UTC | Unusual Weddings S1 - Eps.7 | Mengangkat kisah pernikahan unik dari berbagai budaya, memperlihatkan tradisi tak biasa, kreativitas pasangan, dan makna cinta yang beragam. |
+| 2026-12-12 08:00 UTC | 2026-12-12 08:50 UTC | Unusual Weddings S1 - Eps.8 | Mengangkat kisah pernikahan unik dari berbagai budaya, memperlihatkan tradisi tak biasa, kreativitas pasangan, dan makna cinta yang beragam. |
+| 2026-12-12 08:50 UTC | 2026-12-12 09:40 UTC | Beyond Seoul: The Natural Wonders Of South Korea S1 - Eps.2 | Menampilkan sisi alam Korea Selatan di luar Seoul, mengungkap taman nasional, pegunungan, dan pesisir yang kaya keindahan serta nilai ekologi. |
+| 2026-12-12 09:40 UTC | 2026-12-12 10:30 UTC | Japan: Sense Of Seasons S1 - Eps.1 | Jepang memang terkenal dengan pergantian musimnya yang unik, tetapi masih banyak hal lain yang bisa dijelajahi. |
+| 2026-12-12 10:30 UTC | 2026-12-12 11:20 UTC | Arabia's Best Kept Secrets With Clive Standen S1 - Eps.2 | Bintang film aksi Hollywood, Clive Standen, memulai perjalanan melintasi Semenanjung Arab untuk mengungkap rahasia-rahasia paling luar biasa di sana, mulai dari keajaiban kuno hingga kehebatan modern. |
+| 2026-12-12 11:20 UTC | 2026-12-12 12:10 UTC | Expedition Borderlands with Levison Wood and Ash Bhardwaj S1 - Eps.1 | Serial ekspedisi yang menjelajahi wilayah perbatasan terpencil dunia, menampilkan tantangan geopolitik, budaya lokal, dan perjalanan ekstrem penuh risiko. |
+| 2026-12-12 12:10 UTC | 2026-12-12 13:00 UTC | Do Big Things: Let's Go Kayaking S1 - Eps.1 | Program yang mengajak pemirsa bertualang melalui olahraga kayak. Dengan panorama indah dan tantangan alam, serial ini menginspirasi keberanian sekaligus semangat menjelajah. |
+| 2026-12-12 13:00 UTC | 2026-12-12 13:50 UTC | Arabia's Best Kept Secrets With Clive Standen S1 - Eps.3 | Bintang film aksi Hollywood, Clive Standen, memulai perjalanan melintasi Semenanjung Arab untuk mengungkap rahasia-rahasia paling luar biasa di sana, mulai dari keajaiban kuno hingga kehebatan modern. |
+| 2026-12-12 13:50 UTC | 2026-12-12 14:40 UTC | Expedition Borderlands with Levison Wood and Ash Bhardwaj S1 - Eps.2 | Serial ekspedisi yang menjelajahi wilayah perbatasan terpencil dunia, menampilkan tantangan geopolitik, budaya lokal, dan perjalanan ekstrem penuh risiko. |
+| 2026-12-12 14:40 UTC | 2026-12-12 15:30 UTC | Do Big Things: Let's Go Kayaking S1 - Eps.2 | Program yang mengajak pemirsa bertualang melalui olahraga kayak. Dengan panorama indah dan tantangan alam, serial ini menginspirasi keberanian sekaligus semangat menjelajah. |
+| 2026-12-12 15:30 UTC | 2026-12-12 16:20 UTC | Arabia's Best Kept Secrets With Clive Standen S1 - Eps.3 | Bintang film aksi Hollywood, Clive Standen, memulai perjalanan melintasi Semenanjung Arab untuk mengungkap rahasia-rahasia paling luar biasa di sana, mulai dari keajaiban kuno hingga kehebatan modern. |
+| 2026-12-12 16:20 UTC | 2026-12-12 17:10 UTC | Expedition Borderlands with Levison Wood and Ash Bhardwaj S1 - Eps.2 | Serial ekspedisi yang menjelajahi wilayah perbatasan terpencil dunia, menampilkan tantangan geopolitik, budaya lokal, dan perjalanan ekstrem penuh risiko. |
 
