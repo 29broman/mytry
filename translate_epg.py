@@ -1,8 +1,10 @@
 import argparse
 import base64
+import gzip
 import json
 import os
 import sys
+import time
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -82,21 +84,36 @@ def get_lang_for_channel(ch: str) -> str:
             return lang
     return 'auto'
 
-def download_file(url: str, dest: str):
-    print(f'Downloading fresh EPG from {url} ...')
-    req = urllib.request.Request(
-        url,
-        headers={
-            'User-Agent': 'Mozilla/5.0',
-            'Cache-Control': 'no-cache, no-store, must-revalidate',
-            'Pragma': 'no-cache',
-        },
-    )
-    with urllib.request.urlopen(req, timeout=60) as resp:
-        data = resp.read()
-    with open(dest, 'wb') as f:
-        f.write(data)
-    print(f'Saved {len(data)} bytes to {dest}')
+def download_file(url: str, dest: str, retries: int = 3):
+    last_err = None
+    for attempt in range(1, retries + 1):
+        try:
+            print(f'Downloading fresh EPG from {url} (attempt {attempt}/{retries}) ...')
+            req = urllib.request.Request(
+                url,
+                headers={
+                    'User-Agent': 'Mozilla/5.0',
+                    'Accept-Encoding': 'gzip',
+                    'Cache-Control': 'no-cache, no-store, must-revalidate',
+                    'Pragma': 'no-cache',
+                },
+            )
+            with urllib.request.urlopen(req, timeout=90) as resp:
+                raw = resp.read()
+                if resp.headers.get('Content-Encoding', '').lower() == 'gzip' or raw[:2] == b'\x1f\x8b':
+                    data = gzip.decompress(raw)
+                else:
+                    data = raw
+            with open(dest, 'wb') as f:
+                f.write(data)
+            print(f'Saved {len(data)} bytes to {dest}')
+            return
+        except Exception as e:
+            last_err = e
+            print(f'Download attempt {attempt} failed: {e}')
+            if attempt < retries:
+                time.sleep(3)
+    raise last_err
 
 def translate_text(text: str, sl: str = 'auto') -> str:
     url = (
