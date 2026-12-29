@@ -15,7 +15,7 @@ from datetime import datetime
 sys.stdout.reconfigure(encoding='utf-8')
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
-EPG_URL = 'https://www.open-epg.com/generate/yCBAAdapZF.xml'
+EPG_URL = 'https://www.open-epg.com/generate/yCBAAdapZF.xml.gz'
 EXTRA_EPG_URL = 'https://raw.githubusercontent.com/apistech/project/refs/heads/main/epgs/guide.xml'
 EXTRA_CHANNELS = [
     'KompasTV.id@SD',
