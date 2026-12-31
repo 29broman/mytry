@@ -25,40 +25,15 @@
 | Start (UTC) | Stop (UTC) | Title | Sub-title / Description |
 |---|---|---|---|
 
-## ZiggoSport.nl (100 programmes)
+## ZiggoSport.nl (102 programmes)
 
 | Start (UTC) | Stop (UTC) | Title | Sub-title / Description |
 |---|---|---|---|
-| 2026-12-29 22:45 UTC | 2026-12-29 23:45 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
-| 2026-12-29 23:45 UTC | 2026-12-30 01:15 UTC | Stan Wawrinka farewell night: One last backhand | On December 19, 2026, Stan Wawrinka will end his tennis career. |
-| 2026-12-30 01:15 UTC | 2026-12-30 03:00 UTC | Liga Portugal: Benfica - Sporting CP | Report of the match Benfica - Sporting CP, played in the Portuguese Primeira Liga. |
-| 2026-12-30 03:00 UTC | 2026-12-30 04:30 UTC | Golf: TGL Golf League | Replay of Boston Common Golf - Motor City Golf Club match, played in the TGL Golf Competition. |
-| 2026-12-30 06:00 UTC | 2026-12-30 06:30 UTC | The rising | About the achievements of black athletes, who have brought about change in sports. |
-| 2026-12-30 06:30 UTC | 2026-12-30 07:00 UTC | The iconic | Reports on the most iconic moments in sports. |
-| 2026-12-30 07:00 UTC | 2026-12-30 07:30 UTC | 50+ years of sports | With attention to the sports year 2007. |
-| 2026-12-30 07:30 UTC | 2026-12-30 08:40 UTC | Between the posts | Wytse van de Goot speaks to an ex-football player or coach about their football career. |
-| 2026-12-30 08:40 UTC | 2026-12-30 10:00 UTC | Ziggo Sport wrapped moments | Special sporting moments from the past year. |
-| 2026-12-30 10:00 UTC | 2026-12-30 11:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
-| 2026-12-30 11:00 UTC | 2026-12-30 12:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
-| 2026-12-30 12:00 UTC | 2026-12-30 13:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
-| 2026-12-30 13:00 UTC | 2026-12-30 14:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
-| 2026-12-30 14:00 UTC | 2026-12-30 14:30 UTC | The rising | About the achievements of black athletes, who have brought about change in sports. |
-| 2026-12-30 14:30 UTC | 2026-12-30 15:00 UTC | The iconic | Reports on the most iconic moments in sports. |
-| 2026-12-30 15:00 UTC | 2026-12-30 15:30 UTC | 50+ years of sports | The highlights and notable sports achievements from a specific year. |
-| 2026-12-30 15:30 UTC | 2026-12-30 16:30 UTC | Ziggo Sport wrapped moments | Special sporting moments from the past year. |
-| 2026-12-30 16:30 UTC | 2026-12-30 17:00 UTC | Ziggo Sport wrapped moments | Special sporting moments from the past year. |
-| 2026-12-30 17:00 UTC | 2026-12-30 18:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
-| 2026-12-30 18:00 UTC | 2026-12-30 19:00 UTC | Podcast: Wes And Raf | Wytse van der Goot and Noa Vahle discuss football topics with Wesley Sneijder and Rafael van der Vaart. |
-| 2026-12-30 19:00 UTC | 2026-12-30 20:00 UTC | Ziggo Sport wrapped moments | Special sporting moments from the past year. |
-| 2026-12-30 20:00 UTC | 2026-12-30 21:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
-| 2026-12-30 21:00 UTC | 2026-12-30 21:30 UTC | Ziggo Sport wrapped moments | Special sporting moments from the past year. |
-| 2026-12-30 21:30 UTC | 2026-12-30 22:00 UTC | Ziggo Sport wrapped moments | Special sporting moments from the past year. |
-| 2026-12-30 22:00 UTC | 2026-12-30 22:30 UTC | Ziggo Sport wrapped moments | Special sporting moments from the past year. |
 | 2026-12-30 22:30 UTC | 2026-12-30 23:30 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
 | 2026-12-30 23:30 UTC | 2026-12-31 01:00 UTC | Golf: Solheim Cup | Report and highlights of the Solheim Cup. |
 | 2026-12-31 01:00 UTC | 2026-12-31 02:30 UTC | Golf: European Tour - KLM Open | Report of the last and decisive day of the KLM Open, played in the European Tour. |
 | 2026-12-31 02:30 UTC | 2026-12-31 04:15 UTC | UEFA Champions League | Live coverage of a UEFA Champions League match, the most prestigious club football competition in the world... |
-| 2026-12-31 04:15 UTC | 2026-12-31 06:00 UTC | UEFA Champions League | Report of the UEFA Champions League final: Paris Saint-Germain - Arsenal. |
+| 2026-12-31 05:45 UTC | 2026-12-31 06:00 UTC | Ziggo Sports top 14 | Compilation of sports clips. |
 | 2026-12-31 06:00 UTC | 2026-12-31 06:30 UTC | The rising | About the achievements of black athletes, who have brought about change in sports. |
 | 2026-12-31 06:30 UTC | 2026-12-31 07:00 UTC | The iconic | Reports on the most iconic moments in sports. |
 | 2026-12-31 07:00 UTC | 2026-12-31 07:30 UTC | 50+ years of sports | With attention to the sports year 2008. |
@@ -68,9 +43,10 @@
 | 2026-12-31 08:00 UTC | 2026-12-31 09:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
 | 2026-12-31 09:00 UTC | 2026-12-31 10:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
 | 2026-12-31 10:00 UTC | 2026-12-31 11:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
-| 2026-12-31 11:00 UTC | 2026-12-31 12:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
-| 2026-12-31 12:00 UTC | 2026-12-31 13:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
-| 2026-12-31 13:00 UTC | 2026-12-31 14:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
+| 2026-12-31 11:00 UTC | 2026-12-31 11:55 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
+| 2026-12-31 11:55 UTC | 2026-12-31 12:55 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
+| 2026-12-31 12:55 UTC | 2026-12-31 13:50 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
+| 2026-12-31 13:50 UTC | 2026-12-31 14:00 UTC | Ziggo Sports top 14 | Compilation of sports clips. |
 | 2026-12-31 14:00 UTC | 2026-12-31 14:30 UTC | The rising | About the achievements of black athletes, who have brought about change in sports. |
 | 2026-12-31 14:30 UTC | 2026-12-31 15:00 UTC | The iconic | Reports on the most iconic moments in sports. |
 | 2026-12-31 15:00 UTC | 2026-12-31 15:30 UTC | 50+ years of sports | The highlights and notable sports achievements from a specific year. |
@@ -85,18 +61,19 @@
 | 2026-12-31 23:00 UTC | 2026-12-31 23:10 UTC | Ziggo Sports top 14 | Compilation of sports clips. |
 | 2026-12-31 23:10 UTC | 2026-12-31 23:20 UTC | Ziggo Sports top 14 | Compilation of sports clips. |
 | 2026-12-31 23:20 UTC | 2026-12-31 23:30 UTC | Ziggo Sports top 14 | Compilation of sports clips. |
-| 2026-12-31 23:30 UTC | 2026-12-31 23:40 UTC | Ziggo Sports top 14 | Compilation of sports clips. |
-| 2026-12-31 23:40 UTC | 2026-12-31 23:50 UTC | Ziggo Sports top 14 | Compilation of sports clips. |
+| 2026-12-31 23:30 UTC | 2026-12-31 23:45 UTC | Ziggo Sports top 14 | Compilation of sports clips. |
+| 2026-12-31 23:45 UTC | 2026-12-31 23:50 UTC | Ziggo Sports top 14 | Compilation of sports clips. |
 | 2026-12-31 23:50 UTC | 2027-01-01 00:00 UTC | Ziggo Sports top 14 | Compilation of sports clips. |
-| 2027-01-01 00:00 UTC | 2027-01-01 00:10 UTC | Ziggo Sports top 14 | Compilation of sports clips. |
-| 2027-01-01 00:10 UTC | 2027-01-01 00:20 UTC | Ziggo Sports top 14 | Compilation of sports clips. |
-| 2027-01-01 00:20 UTC | 2027-01-01 00:30 UTC | Ziggo Sports top 14 | Compilation of sports clips. |
-| 2027-01-01 00:30 UTC | 2027-01-01 01:40 UTC | Between the posts | Wytse van de Goot speaks to an ex-football player or coach about their football career. |
-| 2027-01-01 01:40 UTC | 2027-01-01 02:50 UTC | Between the posts | Wytse van de Goot speaks to an ex-football player or coach about their football career. |
+| 2027-01-01 00:00 UTC | 2027-01-01 00:15 UTC | Ziggo Sports top 14 | Compilation of sports clips. |
+| 2027-01-01 00:15 UTC | 2027-01-01 00:25 UTC | Ziggo Sports top 14 | Compilation of sports clips. |
+| 2027-01-01 00:25 UTC | 2027-01-01 00:40 UTC | Ziggo Sports top 14 | Compilation of sports clips. |
+| 2027-01-01 00:40 UTC | 2027-01-01 01:45 UTC | Between the posts | Wytse van de Goot speaks to an ex-football player or coach about their football career. |
+| 2027-01-01 01:45 UTC | 2027-01-01 02:50 UTC | Between the posts | Wytse van de Goot speaks to an ex-football player or coach about their football career. |
 | 2027-01-01 02:50 UTC | 2027-01-01 04:00 UTC | Between the posts | Wytse van de Goot speaks to an ex-football player or coach about their football career. |
-| 2027-01-01 04:00 UTC | 2027-01-01 05:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
-| 2027-01-01 05:00 UTC | 2027-01-01 06:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
-| 2027-01-01 05:30 UTC | 2027-01-01 06:00 UTC | Racing history | Attention to the history of racing. |
+| 2027-01-01 04:00 UTC | 2027-01-01 04:55 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
+| 2027-01-01 04:55 UTC | 2027-01-01 05:45 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
+| 2027-01-01 05:10 UTC | 2027-01-01 05:40 UTC | Racing history | Attention to the history of racing. |
+| 2027-01-01 05:40 UTC | 2027-01-01 06:00 UTC | Ziggo Sports top 14 | Compilation of sports clips. |
 | 2027-01-01 06:00 UTC | 2027-01-01 06:30 UTC | The rising | About the achievements of black athletes, who have brought about change in sports. |
 | 2027-01-01 06:30 UTC | 2027-01-01 07:00 UTC | The iconic | Reports on the most iconic moments in sports. |
 | 2027-01-01 07:00 UTC | 2027-01-01 07:30 UTC | 50+ years of sports | With attention to the sports year 2009. |
@@ -111,113 +88,115 @@
 | 2027-01-01 14:30 UTC | 2027-01-01 15:00 UTC | The iconic | Reports on the most iconic moments in sports. |
 | 2027-01-01 15:00 UTC | 2027-01-01 15:30 UTC | 50+ years of sports | The highlights and notable sports achievements from a specific year. |
 | 2027-01-01 15:30 UTC | 2027-01-01 16:30 UTC | Ziggo Sport wrapped moments | Special sporting moments from the past year. |
-| 2027-01-01 16:30 UTC | 2027-01-01 17:30 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
-| 2027-01-01 17:30 UTC | 2027-01-01 18:30 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
-| 2027-01-01 18:30 UTC | 2027-01-01 19:30 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
-| 2027-01-01 19:30 UTC | 2027-01-01 20:00 UTC | Ziggo Sport wrapped moments | Special sporting moments from the past year. |
-| 2027-01-01 20:00 UTC | 2027-01-01 20:55 UTC | Podcast: Wes And Raf | Wytse van der Goot and Noa Vahle discuss football topics with Wesley Sneijder and Rafael van der Vaart. |
-| 2027-01-01 20:55 UTC | 2027-01-01 21:10 UTC | Ziggo Sport wrapped moments | Special sporting moments from the past year. |
-| 2027-01-01 21:10 UTC | 2027-01-01 21:30 UTC | Ziggo Sport wrapped moments | Special sporting moments from the past year. |
-| 2027-01-01 21:30 UTC | 2027-01-01 22:00 UTC | Ziggo Sport wrapped moments | Special sporting moments from the past year. |
-| 2027-01-01 22:00 UTC | 2027-01-01 22:30 UTC | Ziggo Sport wrapped moments | Special sporting moments from the past year. |
-| 2027-01-01 22:30 UTC | 2027-01-01 23:25 UTC | Podcast: Wes And Raf | Wytse van der Goot and Noa Vahle discuss football topics with Wesley Sneijder and Rafael van der Vaart. |
-| 2027-01-01 23:25 UTC | 2027-01-02 00:25 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
-| 2027-01-02 00:25 UTC | 2027-01-02 01:30 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
-| 2027-01-02 01:30 UTC | 2027-01-02 02:30 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
-| 2027-01-02 02:30 UTC | 2027-01-02 03:30 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
-| 2027-01-02 03:30 UTC | 2027-01-02 05:30 UTC | MotoGP: GP van Assen | Liveverslag van de race van de MotoGP van Assen, gereden op het TT Circuit Assen. |
+| 2027-01-01 16:30 UTC | 2027-01-01 17:25 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
+| 2027-01-01 17:25 UTC | 2027-01-01 18:25 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
+| 2027-01-01 18:25 UTC | 2027-01-01 19:25 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
+| 2027-01-01 19:25 UTC | 2027-01-01 19:55 UTC | Ziggo Sport wrapped moments | Special sporting moments from the past year. |
+| 2027-01-01 19:55 UTC | 2027-01-01 20:55 UTC | Podcast: Wes And Raf | Wytse van der Goot and Noa Vahle discuss football topics with Wesley Sneijder and Rafael van der Vaart. |
+| 2027-01-01 20:55 UTC | 2027-01-01 21:15 UTC | Ziggo Sport wrapped moments | Special sporting moments from the past year. |
+| 2027-01-01 21:15 UTC | 2027-01-01 21:35 UTC | Ziggo Sport wrapped moments | Special sporting moments from the past year. |
+| 2027-01-01 21:35 UTC | 2027-01-01 22:05 UTC | Ziggo Sport wrapped moments | Special sporting moments from the past year. |
+| 2027-01-01 22:05 UTC | 2027-01-01 22:35 UTC | Ziggo Sport wrapped moments | Special sporting moments from the past year. |
+| 2027-01-01 22:35 UTC | 2027-01-01 23:30 UTC | Podcast: Wes And Raf | Wytse van der Goot and Noa Vahle discuss football topics with Wesley Sneijder and Rafael van der Vaart. |
+| 2027-01-01 23:30 UTC | 2027-01-02 00:30 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
+| 2027-01-02 00:30 UTC | 2027-01-02 01:25 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
+| 2027-01-02 01:25 UTC | 2027-01-02 02:20 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
+| 2027-01-02 02:20 UTC | 2027-01-02 03:15 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
+| 2027-01-02 03:15 UTC | 2027-01-02 05:10 UTC | MotoGP: GP van Assen | Liveverslag van de race van de MotoGP van Assen, gereden op het TT Circuit Assen. |
 | 2027-01-02 06:00 UTC | 2027-01-02 06:30 UTC | The rising | About the achievements of black athletes, who have brought about change in sports. |
 | 2027-01-02 06:30 UTC | 2027-01-02 07:00 UTC | The iconic | Reports on the most iconic moments in sports. |
 | 2027-01-02 07:00 UTC | 2027-01-02 07:30 UTC | 50+ years of sports | The highlights and notable sports achievements from a specific year. |
+| 2027-01-02 07:30 UTC | 2027-01-02 07:55 UTC | Kick it with on tour | Jefferson Osei and Armin Shah discuss topics from the world of football and entertainment. |
+| 2027-01-02 07:55 UTC | 2027-01-02 09:15 UTC | Rondo | Football talk show in which Wytse van der Goot with guests Ruud Gullit, Wesley Sneijder, Youri Mulder and other prominent figures... |
+| 2027-01-02 09:15 UTC | 2027-01-02 10:35 UTC | Ziggo Sport wrapped moments | Special sporting moments from the past year. |
+| 2027-01-02 10:35 UTC | 2027-01-02 11:55 UTC | Rondo | Football talk show in which Wytse van der Goot with guests Ruud Gullit, Wesley Sneijder, Youri Mulder and other prominent figures... |
+| 2027-01-02 11:55 UTC | 2027-01-02 12:55 UTC | Podcast: Wes And Raf | Wytse van der Goot and Noa Vahle discuss football topics with Wesley Sneijder and Rafael van der Vaart. |
+| 2027-01-02 12:55 UTC | 2027-01-02 15:00 UTC | LaLiga: Rayo Vallecano - Atlético Madrid | Report of the match Rayo Vallecano - Atlético Madrid, played in the Spanish LaLiga. |
+| 2027-01-02 15:00 UTC | 2027-01-02 16:00 UTC | Serie A: Fiorentina - Lazio | Report of the match Fiorentina - Lazio, played in the Italian Serie A. |
+| 2027-01-02 16:00 UTC | 2027-01-02 16:10 UTC | Ziggo Sports top 14 | Compilation of sports clips. |
+| 2027-01-02 16:10 UTC | 2027-01-02 16:30 UTC | Ziggo Sport wrapped moments | Special sporting moments from the past year. |
+| 2027-01-02 16:30 UTC | 2027-01-02 16:55 UTC | Matchday studio | Preview and analysis of today's matches. |
+| 2027-01-02 16:55 UTC | 2027-01-02 19:00 UTC | Serie A: AS Roma - Frosinone | Report of the match AS Roma - Frosinone Calcio, played in the Italian Serie A. |
+| 2027-01-02 19:00 UTC | 2027-01-02 19:30 UTC | LaLiga: Real Sociedad - Osasuna | Report of the match Real Sociedad - Osasuna, played in the Spanish LaLiga. |
+| 2027-01-02 19:30 UTC | 2027-01-02 19:55 UTC | LaLiga match day | Preview and analysis of the matches in the Spanish LaLiga. |
+| 2027-01-02 19:55 UTC | 2027-01-02 22:10 UTC | LaLiga: Espanyol - FC Barcelona | Report of the match RCD Espanyol - FC Barcelona, played in the Spanish LaLiga. |
+| 2027-01-02 22:10 UTC | 2027-01-02 23:10 UTC | Ziggo Sport wrapped moments | Special sporting moments from the past year. |
+| 2027-01-02 23:10 UTC | 2027-01-02 23:40 UTC | Round up | All highlights of the matches played in the Spanish LaLiga, Italian Serie A, French Ligue 1 and Belgian... |
+| 2027-01-02 23:40 UTC | 2027-01-03 00:40 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
+| 2027-01-03 00:40 UTC | 2027-01-03 01:35 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
+| 2027-01-03 01:35 UTC | 2027-01-03 02:25 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
+| 2027-01-03 02:25 UTC | 2027-01-03 04:10 UTC | LaLiga: Espanyol - FC Barcelona | Report of the match RCD Espanyol - FC Barcelona, played in the Spanish LaLiga. |
+| 2027-01-03 04:10 UTC | 2027-01-03 06:00 UTC | Serie A: AS Roma - Frosinone | Report of the match AS Roma - Frosinone Calcio, played in the Italian Serie A. |
+| 2027-01-03 05:30 UTC | 2027-01-03 06:00 UTC | Tennis: ATP 250 - Hong Kong Open | Coverage of the Hong Kong Open, played in the ATP Tour 250 in Hong Kong, China. |
+| 2027-01-03 06:00 UTC | 2027-01-03 06:30 UTC | The rising | About the achievements of black athletes, who have brought about change in sports. |
+| 2027-01-03 06:30 UTC | 2027-01-03 07:00 UTC | The iconic | Reports on the most iconic moments in sports. |
+| 2027-01-03 07:00 UTC | 2027-01-03 07:30 UTC | 50+ years of sports | The highlights and notable sports achievements from a specific year. |
 
-## ZiggoSport2.nl (52 programmes)
+## ZiggoSport2.nl (56 programmes)
 
 | Start (UTC) | Stop (UTC) | Title | Sub-title / Description |
 |---|---|---|---|
-| 2026-12-29 22:50 UTC | 2026-12-30 01:00 UTC | Football: UEFA finals | Report of the European Cup I final of May 25, 1988 between PSV and Benfica, played in the Mercedes-Benz Arena in... |
-| 2026-12-30 01:00 UTC | 2026-12-30 02:45 UTC | Football: UEFA finals | Report of the European Cup I final of May 18, 1994 between AC Milan and FC Barcelona, played in the Olympic Stadium... |
-| 2026-12-30 02:45 UTC | 2026-12-30 04:45 UTC | Football: UEFA finals | Report of a football match. |
-| 2026-12-30 06:00 UTC | 2026-12-30 07:10 UTC | Rondo | Football talk show in which Wytse van der Goot with guests Ruud Gullit, Wesley Sneijder, Youri Mulder and other prominent figures... |
-| 2026-12-30 07:10 UTC | 2026-12-30 08:00 UTC | Podcast: Wes And Raf | Wytse van der Goot and Noa Vahle discuss football topics with Wesley Sneijder and Rafael van der Vaart. |
-| 2026-12-30 08:00 UTC | 2026-12-30 08:25 UTC | Ziggo Sport wrapped moments | Special sporting moments from the past year. |
-| 2026-12-30 08:25 UTC | 2026-12-30 09:55 UTC | Between the posts | Wytse van de Goot speaks to an ex-football player or coach about their football career. |
-| 2026-12-30 09:55 UTC | 2026-12-30 11:50 UTC | Football: UEFA finals | Report of a football match. |
-| 2026-12-30 11:50 UTC | 2026-12-30 12:20 UTC | Ziggo Sport wrapped moments | Special sporting moments from the past year. |
-| 2026-12-30 12:20 UTC | 2026-12-30 13:30 UTC | Rondo | Football talk show in which Wytse van der Goot with guests Ruud Gullit, Wesley Sneijder, Youri Mulder and other prominent figures... |
-| 2026-12-30 13:30 UTC | 2026-12-30 14:20 UTC | Podcast: Wes And Raf | Wytse van der Goot and Noa Vahle discuss football topics with Wesley Sneijder and Rafael van der Vaart. |
-| 2026-12-30 14:20 UTC | 2026-12-30 14:45 UTC | Ziggo Sport wrapped moments | Special sporting moments from the past year. |
-| 2026-12-30 14:45 UTC | 2026-12-30 16:15 UTC | Between the posts | Wytse van de Goot speaks to an ex-football player or coach about their football career. |
-| 2026-12-30 16:15 UTC | 2026-12-30 18:00 UTC | Football: UEFA finals | Report of a football match. |
-| 2026-12-30 18:00 UTC | 2026-12-30 18:30 UTC | Ziggo Sport wrapped moments | Special sporting moments from the past year. |
-| 2026-12-30 18:30 UTC | 2026-12-30 19:40 UTC | Rondo | Football talk show in which Wytse van der Goot with guests Ruud Gullit, Wesley Sneijder, Youri Mulder and other prominent figures... |
-| 2026-12-30 19:40 UTC | 2026-12-30 20:30 UTC | Podcast: Wes And Raf | Wytse van der Goot and Noa Vahle discuss football topics with Wesley Sneijder and Rafael van der Vaart. |
-| 2026-12-30 20:30 UTC | 2026-12-30 22:00 UTC | Between the posts | Wytse van de Goot speaks to an ex-football player or coach about their football career. |
-| 2026-12-30 22:00 UTC | 2026-12-30 23:50 UTC | Football: UEFA finals | Report of a football match. |
-| 2026-12-30 23:50 UTC | 2026-12-31 01:40 UTC | Football: UEFA finals | Report of a football match. |
-| 2026-12-31 01:40 UTC | 2026-12-31 03:30 UTC | Football: UEFA finals | Report of a football match. |
-| 2026-12-31 03:30 UTC | 2026-12-31 06:00 UTC | Football: UEFA finals | Report of a football match. |
-| 2026-12-31 04:45 UTC | 2026-12-31 06:00 UTC | Rondo | Football talk show in which Wytse van der Goot with guests Ruud Gullit, Wesley Sneijder, Youri Mulder and other prominent figures... |
-| 2026-12-31 06:00 UTC | 2026-12-31 07:40 UTC | UEFA Champions League | Report of the match Feyenoord - Como, played in the second round of the UEFA Champions League. |
-| 2026-12-31 07:40 UTC | 2026-12-31 09:25 UTC | UEFA Champions League | Live coverage of a UEFA Champions League match, the most prestigious club football competition in the world... |
-| 2026-12-31 09:25 UTC | 2026-12-31 11:10 UTC | UEFA Champions League | Report of the match Real Madrid - PSV, played in the fifth round of the UEFA Champions League. |
-| 2026-12-31 11:10 UTC | 2026-12-31 12:55 UTC | UEFA Champions League | Live coverage of a UEFA Champions League match, the most prestigious club football competition in the world... |
-| 2026-12-31 12:55 UTC | 2026-12-31 14:40 UTC | UEFA Champions League | Report of the match PSV - Atlético Madrid, played in the sixth round of the UEFA Champions League. |
-| 2026-12-31 14:40 UTC | 2026-12-31 16:25 UTC | UEFA Champions League | Live coverage of a UEFA Champions League match, the most prestigious club football competition in the world... |
-| 2026-12-31 16:25 UTC | 2026-12-31 18:05 UTC | UEFA Champions League | Live coverage of a UEFA Champions League match, the most prestigious club football competition in the world... |
-| 2026-12-31 18:05 UTC | 2026-12-31 19:50 UTC | UEFA Champions League | Report of the match Manchester City - Paris Saint-Germain, played in the second round of the UEFA... |
-| 2026-12-31 19:50 UTC | 2026-12-31 21:30 UTC | UEFA Champions League | Report of the match FC Porto - PSV, played in the third round of the UEFA Champions League. |
-| 2026-12-31 21:30 UTC | 2026-12-31 23:00 UTC | Between the posts | Wytse van de Goot speaks to an ex-football player or coach about their football career. |
-| 2026-12-31 23:00 UTC | 2027-01-01 00:45 UTC | UEFA Champions League | Live coverage of a UEFA Champions League match, the most prestigious club football competition in the world... |
-| 2027-01-01 00:45 UTC | 2027-01-01 02:30 UTC | UEFA Champions League | Report of the match Fenerbahçe - Liverpool, played on the fourth matchday of the UEFA Champions League. |
-| 2027-01-01 02:30 UTC | 2027-01-01 04:15 UTC | UEFA Champions League | Report of the match Feyenoord - FC Porto, played in the fifth round of the UEFA Champions League. |
+| 2026-12-30 22:10 UTC | 2026-12-31 00:05 UTC | Football: UEFA finals | Report of a football match. |
+| 2026-12-31 00:05 UTC | 2026-12-31 01:55 UTC | Football: UEFA finals | Report of a football match. |
+| 2026-12-31 01:55 UTC | 2026-12-31 03:45 UTC | Football: UEFA finals | Report of a football match. |
+| 2026-12-31 03:45 UTC | 2026-12-31 06:00 UTC | Football: UEFA finals | Report of a football match. |
+| 2026-12-31 06:00 UTC | 2026-12-31 07:45 UTC | UEFA Champions League | Report of the match Feyenoord - Como, played in the second round of the UEFA Champions League. |
+| 2026-12-31 07:45 UTC | 2026-12-31 09:30 UTC | UEFA Champions League | Live coverage of a UEFA Champions League match, the most prestigious club football competition in the world... |
+| 2026-12-31 09:30 UTC | 2026-12-31 11:15 UTC | UEFA Champions League | Report of the match Real Madrid - PSV, played in the fifth round of the UEFA Champions League. |
+| 2026-12-31 11:15 UTC | 2026-12-31 13:00 UTC | UEFA Champions League | Live coverage of a UEFA Champions League match, the most prestigious club football competition in the world... |
+| 2026-12-31 13:00 UTC | 2026-12-31 14:45 UTC | UEFA Champions League | Report of the match PSV - Atlético Madrid, played in the sixth round of the UEFA Champions League. |
+| 2026-12-31 14:45 UTC | 2026-12-31 16:30 UTC | UEFA Champions League | Live coverage of a UEFA Champions League match, the most prestigious club football competition in the world... |
+| 2026-12-31 16:30 UTC | 2026-12-31 18:15 UTC | UEFA Champions League | Live coverage of a UEFA Champions League match, the most prestigious club football competition in the world... |
+| 2026-12-31 18:15 UTC | 2026-12-31 20:00 UTC | UEFA Champions League | Report of the match Manchester City - Paris Saint-Germain, played in the second round of the UEFA... |
+| 2026-12-31 20:00 UTC | 2026-12-31 21:45 UTC | UEFA Champions League | Report of the match FC Porto - PSV, played in the third round of the UEFA Champions League. |
+| 2026-12-31 21:45 UTC | 2026-12-31 22:50 UTC | Between the posts | Wytse van de Goot speaks to an ex-football player or coach about their football career. |
+| 2026-12-31 22:50 UTC | 2027-01-01 00:35 UTC | UEFA Champions League | Live coverage of a UEFA Champions League match, the most prestigious club football competition in the world... |
+| 2027-01-01 00:35 UTC | 2027-01-01 02:20 UTC | UEFA Champions League | Report of the match Fenerbahçe - Liverpool, played on the fourth matchday of the UEFA Champions League. |
+| 2027-01-01 02:20 UTC | 2027-01-01 04:10 UTC | UEFA Champions League | Report of the match Feyenoord - FC Porto, played in the fifth round of the UEFA Champions League. |
 | 2027-01-01 06:00 UTC | 2027-01-01 07:45 UTC | Football: UEFA Europa League | Report of the match AZ - Hapoel Beër Sheva, played in the second round of the UEFA Europa League. |
-| 2027-01-01 07:45 UTC | 2027-01-01 09:25 UTC | Football: UEFA Europa League | Verslag van de wedstrijd Dinamo Zagreb - N.E.C. |
-| 2027-01-01 09:25 UTC | 2027-01-01 11:05 UTC | Football: UEFA Europa League | Liveverslag van een wedstrijd in de UEFA Europa League. |
-| 2027-01-01 11:05 UTC | 2027-01-01 12:50 UTC | Football: UEFA Europa League | Verslag van de wedstrijd N.E.C. |
-| 2027-01-01 12:50 UTC | 2027-01-01 14:35 UTC | UEFA Europa Conference League | Verslag van de wedstrijd FC Twente - Thun, gespeeld in de eerste speelronde van de UEFA Conference League. |
-| 2027-01-01 14:35 UTC | 2027-01-01 16:20 UTC | UEFA Europa Conference League | Verslag van de wedstrijd Ajax - Atalanta, gespeeld in de tweede speelronde van de UEFA Conference League. |
-| 2027-01-01 16:20 UTC | 2027-01-01 18:00 UTC | UEFA Europa Conference League | Verslag van een wedstrijd in de UEFA Europa Conference League. |
-| 2027-01-01 18:00 UTC | 2027-01-01 19:40 UTC | UEFA Europa Conference League | Verslag van de wedstrijd Midtjylland - Ajax, gespeeld op de derde speeldag van de UEFA Conference League. |
-| 2027-01-01 19:40 UTC | 2027-01-01 21:25 UTC | UEFA Europa Conference League | Verslag van een wedstrijd in de UEFA Europa Conference League. |
-| 2027-01-01 21:25 UTC | 2027-01-01 23:05 UTC | UEFA Europa Conference League | Verslag van de wedstrijd Ajax - FC Thun, gespeeld in de vierde speelronde van de UEFA Conference League. |
-| 2027-01-01 23:05 UTC | 2027-01-02 00:50 UTC | Football: UEFA Europa League | Report of the match AZ - Hapoel Beër Sheva, played in the second round of the UEFA Europa League. |
-| 2027-01-02 00:50 UTC | 2027-01-02 02:30 UTC | Football: UEFA Europa League | Verslag van de wedstrijd Dinamo Zagreb - N.E.C. |
-| 2027-01-02 02:30 UTC | 2027-01-02 04:30 UTC | Football: UEFA Europa League | Liveverslag van een wedstrijd in de UEFA Europa League. |
-| 2027-01-02 04:15 UTC | 2027-01-02 06:00 UTC | UEFA Champions League | Report of the match PSV - Atlético Madrid, played in the sixth round of the UEFA Champions League. |
+| 2027-01-01 07:45 UTC | 2027-01-01 09:30 UTC | Football: UEFA Europa League | Verslag van de wedstrijd Dinamo Zagreb - N.E.C. |
+| 2027-01-01 09:30 UTC | 2027-01-01 11:15 UTC | Football: UEFA Europa League | Liveverslag van een wedstrijd in de UEFA Europa League. |
+| 2027-01-01 11:15 UTC | 2027-01-01 13:00 UTC | Football: UEFA Europa League | Verslag van de wedstrijd N.E.C. |
+| 2027-01-01 13:00 UTC | 2027-01-01 14:45 UTC | UEFA Europa Conference League | Verslag van de wedstrijd FC Twente - Thun, gespeeld in de eerste speelronde van de UEFA Conference League. |
+| 2027-01-01 14:45 UTC | 2027-01-01 16:30 UTC | UEFA Europa Conference League | Verslag van de wedstrijd Ajax - Atalanta, gespeeld in de tweede speelronde van de UEFA Conference League. |
+| 2027-01-01 16:30 UTC | 2027-01-01 18:15 UTC | UEFA Europa Conference League | Verslag van een wedstrijd in de UEFA Europa Conference League. |
+| 2027-01-01 18:15 UTC | 2027-01-01 20:00 UTC | UEFA Europa Conference League | Verslag van de wedstrijd Midtjylland - Ajax, gespeeld op de derde speeldag van de UEFA Conference League. |
+| 2027-01-01 20:00 UTC | 2027-01-01 21:45 UTC | UEFA Europa Conference League | Verslag van een wedstrijd in de UEFA Europa Conference League. |
+| 2027-01-01 21:45 UTC | 2027-01-01 23:30 UTC | UEFA Europa Conference League | Verslag van de wedstrijd Ajax - FC Thun, gespeeld in de vierde speelronde van de UEFA Conference League. |
+| 2027-01-01 23:30 UTC | 2027-01-02 01:15 UTC | Football: UEFA Europa League | Report of the match AZ - Hapoel Beër Sheva, played in the second round of the UEFA Europa League. |
+| 2027-01-02 01:15 UTC | 2027-01-02 03:00 UTC | Football: UEFA Europa League | Verslag van de wedstrijd Dinamo Zagreb - N.E.C. |
+| 2027-01-02 03:00 UTC | 2027-01-02 04:50 UTC | Football: UEFA Europa League | Liveverslag van een wedstrijd in de UEFA Europa League. |
+| 2027-01-02 04:10 UTC | 2027-01-02 06:00 UTC | UEFA Champions League | Report of the match PSV - Atlético Madrid, played in the sixth round of the UEFA Champions League. |
+| 2027-01-02 05:15 UTC | 2027-01-02 05:45 UTC | La Liga preview show | Preview of this weekend's football matches in the Spanish LaLiga. |
+| 2027-01-02 05:45 UTC | 2027-01-02 06:00 UTC | Kick it with on tour | Jefferson Osei and Armin Shah discuss topics from the world of football and entertainment. |
 | 2027-01-02 06:00 UTC | 2027-01-02 07:10 UTC | Rondo | Football talk show in which Wytse van der Goot with guests Ruud Gullit, Wesley Sneijder, Youri Mulder and other prominent figures... |
-| 2027-01-02 07:10 UTC | 2027-01-02 08:20 UTC | Sports stories | A look back at the careers of successful athletes and stories about the sports world. |
+| 2027-01-02 07:10 UTC | 2027-01-02 08:35 UTC | Sports stories | A look back at the careers of successful athletes and stories about the sports world. |
+| 2027-01-02 08:35 UTC | 2027-01-02 09:05 UTC | La Liga preview show | Preview of this weekend's football matches in the Spanish LaLiga. |
+| 2027-01-02 09:05 UTC | 2027-01-02 09:20 UTC | Inside Series A | Preview of the football matches in the Italian Serie A. |
+| 2027-01-02 09:20 UTC | 2027-01-02 09:30 UTC | Inside Ajax | A look behind the scenes at Ajax football club. |
+| 2027-01-02 09:30 UTC | 2027-01-02 11:00 UTC | Between the posts | Wytse van de Goot speaks to an ex-football player or coach about their football career. |
+| 2027-01-02 11:00 UTC | 2027-01-02 11:25 UTC | Ziggo Sport wrapped moments | Special sporting moments from the past year. |
+| 2027-01-02 11:25 UTC | 2027-01-02 13:30 UTC | Serie A: Cagliari - Genoa | Report of the match Cagliari - Genoa, played in the Italian Serie A. |
+| 2027-01-02 13:30 UTC | 2027-01-02 13:55 UTC | Kick it with on tour | Jefferson Osei and Armin Shah discuss topics from the world of football and entertainment. |
+| 2027-01-02 13:55 UTC | 2027-01-02 16:00 UTC | Serie A: Fiorentina - Lazio | Report of the match Fiorentina - Lazio, played in the Italian Serie A. |
+| 2027-01-02 16:00 UTC | 2027-01-02 16:55 UTC | Podcast: Wes And Raf | Wytse van der Goot and Noa Vahle discuss football topics with Wesley Sneijder and Rafael van der Vaart. |
+| 2027-01-02 16:55 UTC | 2027-01-02 17:25 UTC | Kick it with on tour | Jefferson Osei and Armin Shah discuss topics from the world of football and entertainment. |
+| 2027-01-02 17:25 UTC | 2027-01-02 19:30 UTC | LaLiga: Real Sociedad - Osasuna | Report of the match Real Sociedad - Osasuna, played in the Spanish LaLiga. |
+| 2027-01-02 19:30 UTC | 2027-01-02 19:40 UTC | Kick it with on tour | Jefferson Osei and Armin Shah discuss topics from the world of football and entertainment. |
+| 2027-01-02 19:40 UTC | 2027-01-02 21:45 UTC | Serie A: Monza - AC Milan | Report of the match Monza - AC Milan, played in the Italian Serie A. |
+| 2027-01-02 21:45 UTC | 2027-01-02 22:35 UTC | Podcast: Wes And Raf | Wytse van der Goot and Noa Vahle discuss football topics with Wesley Sneijder and Rafael van der Vaart. |
+| 2027-01-02 22:35 UTC | 2027-01-02 23:00 UTC | Kick it with on tour | Jefferson Osei and Armin Shah discuss topics from the world of football and entertainment. |
+| 2027-01-02 23:00 UTC | 2027-01-03 00:45 UTC | Serie A: Fiorentina - Lazio | Report of the match Fiorentina - Lazio, played in the Italian Serie A. |
+| 2027-01-03 00:45 UTC | 2027-01-03 02:30 UTC | Football: LaLiga | Report of the match Rayo Vallecano - Atlético Madrid, played in the Spanish LaLiga. |
+| 2027-01-03 02:30 UTC | 2027-01-03 04:15 UTC | Serie A: Monza - AC Milan | Report of the match Monza - AC Milan, played in the Italian Serie A. |
+| 2027-01-03 04:50 UTC | 2027-01-03 05:15 UTC | Inside Series A | Preview of the football matches in the Italian Serie A. |
+| 2027-01-03 06:00 UTC | 2027-01-03 07:10 UTC | Rondo | Football talk show in which Wytse van der Goot with guests Ruud Gullit, Wesley Sneijder, Youri Mulder and other prominent figures... |
+| 2027-01-03 07:10 UTC | 2027-01-03 07:55 UTC | Sports stories | A look back at the careers of successful athletes and stories about the sports world. |
 
-## ZiggoSport3.nl (67 programmes)
+## ZiggoSport3.nl (68 programmes)
 
 | Start (UTC) | Stop (UTC) | Title | Sub-title / Description |
 |---|---|---|---|
-| 2026-12-29 22:45 UTC | 2026-12-29 23:45 UTC | NASCAR Cup Series Highlights | Annual review 2026 |
-| 2026-12-29 23:45 UTC | 2026-12-30 00:45 UTC | MotoGP Highlights | Annual review 2026 |
-| 2026-12-30 00:45 UTC | 2026-12-30 01:35 UTC | MotoGP Highlights | Moto 2And3: Annual Review 2026 |
-| 2026-12-30 01:35 UTC | 2026-12-30 02:25 UTC | IndyCar Highlights | Annual review 2026 |
-| 2026-12-30 02:25 UTC | 2026-12-30 03:20 UTC | Along the Guardrails | Gijs van Lennep |
-| 2026-12-30 03:20 UTC | 2026-12-30 04:15 UTC | Ziggo Sport Wrapped Moment | Rick Winkelman |
-| 2026-12-30 04:15 UTC | 2026-12-30 05:15 UTC | Ziggo Sport Race Café |  |
-| 2026-12-30 05:15 UTC | 2026-12-30 06:00 UTC | King of the Roads | Highlights 2026 |
-| 2026-12-30 06:00 UTC | 2026-12-30 06:55 UTC | IndyCar Highlights | Annual review 2026 |
-| 2026-12-30 06:55 UTC | 2026-12-30 07:50 UTC | Along the Guardrails | Wilco Zeelenberg |
-| 2026-12-30 07:50 UTC | 2026-12-30 08:20 UTC | Ziggo Sport Wrapped Moment | Chris Zegers |
-| 2026-12-30 08:20 UTC | 2026-12-30 09:20 UTC | MotoGP Highlights | Annual review 2026 |
-| 2026-12-30 09:20 UTC | 2026-12-30 10:20 UTC | MotoGP Highlights | Moto 2And3: Annual Review 2026 |
-| 2026-12-30 10:20 UTC | 2026-12-30 11:20 UTC | NASCAR Cup Series Highlights | Annual review 2026 |
-| 2026-12-30 11:20 UTC | 2026-12-30 12:20 UTC | Ziggo Sport Race Café |  |
-| 2026-12-30 12:20 UTC | 2026-12-30 13:15 UTC | IndyCar Highlights | Annual review 2026 |
-| 2026-12-30 13:15 UTC | 2026-12-30 14:10 UTC | Along the Guardrails | Jan Lammers |
-| 2026-12-30 14:10 UTC | 2026-12-30 14:40 UTC | Ziggo Sport Wrapped Moment | Rob van Gameren |
-| 2026-12-30 14:40 UTC | 2026-12-30 15:10 UTC | Belgian Rally Championship Highlights | Season Review Show |
-| 2026-12-30 15:10 UTC | 2026-12-30 16:10 UTC | MotoGP Highlights | Annual review 2026 |
-| 2026-12-30 16:10 UTC | 2026-12-30 17:10 UTC | MotoGP Highlights | Moto 2And3: Annual Review 2026 |
-| 2026-12-30 17:10 UTC | 2026-12-30 17:40 UTC | The Inside Line |  |
-| 2026-12-30 17:40 UTC | 2026-12-30 18:40 UTC | NASCAR Cup Series Highlights | Annual review 2026 |
-| 2026-12-30 18:40 UTC | 2026-12-30 19:40 UTC | Ziggo Sport Race Café |  |
-| 2026-12-30 19:40 UTC | 2026-12-30 20:35 UTC | IndyCar Highlights | Annual review 2026 |
-| 2026-12-30 20:35 UTC | 2026-12-30 21:30 UTC | Along the Guardrails | Emerson Fittipaldi |
-| 2026-12-30 21:30 UTC | 2026-12-30 22:05 UTC | Ziggo Sport Wrapped Moment | Chris Zegers |
 | 2026-12-30 22:05 UTC | 2026-12-30 23:05 UTC | MotoGP Highlights | Annual review 2026 |
 | 2026-12-30 23:05 UTC | 2026-12-31 00:05 UTC | MotoGP Highlights | Moto 2And3: Annual Review 2026 |
 | 2026-12-31 00:05 UTC | 2026-12-31 00:35 UTC | The Inside Line |  |
@@ -225,22 +204,24 @@
 | 2026-12-31 01:05 UTC | 2026-12-31 02:00 UTC | King of the Roads | Highlights 2026 |
 | 2026-12-31 02:00 UTC | 2026-12-31 02:50 UTC | IndyCar Highlights | Annual review 2026 |
 | 2026-12-31 02:50 UTC | 2026-12-31 03:45 UTC | Along the Guardrails | Arie Luyendyk |
-| 2026-12-31 03:45 UTC | 2026-12-31 04:45 UTC | MotoGP Highlights | Annual review 2026 |
-| 2026-12-31 04:45 UTC | 2026-12-31 05:40 UTC | MotoGP Highlights | Moto 2And3: Annual Review 2026 |
+| 2026-12-31 03:45 UTC | 2026-12-31 04:40 UTC | MotoGP Highlights | Annual review 2026 |
+| 2026-12-31 04:40 UTC | 2026-12-31 05:30 UTC | MotoGP Highlights | Moto 2And3: Annual Review 2026 |
+| 2026-12-31 05:30 UTC | 2026-12-31 05:40 UTC | Ziggo Sport Wrapped Moment | Rob van Gameren |
 | 2026-12-31 05:40 UTC | 2026-12-31 06:00 UTC | Ziggo Sport Wrapped Moment | Rob van Gameren |
 | 2026-12-31 06:00 UTC | 2026-12-31 07:55 UTC | MotoGP | Thai GP: Race |
-| 2026-12-31 07:55 UTC | 2026-12-31 09:45 UTC | MotoGP | Brazilian GP: Race |
-| 2026-12-31 09:45 UTC | 2026-12-31 11:40 UTC | MotoGP | United States GP: Race |
-| 2026-12-31 11:40 UTC | 2026-12-31 13:40 UTC | MotoGP | GP of Spain: Race |
-| 2026-12-31 13:40 UTC | 2026-12-31 15:40 UTC | MotoGP | French GP: Race |
-| 2026-12-31 15:40 UTC | 2026-12-31 17:40 UTC | MotoGP | GP of Catalonia: Race |
-| 2026-12-31 17:40 UTC | 2026-12-31 19:40 UTC | MotoGP | Italian GP: Race |
-| 2026-12-31 19:40 UTC | 2026-12-31 21:40 UTC | MotoGP | Hungarian GP: Race |
-| 2026-12-31 21:40 UTC | 2026-12-31 23:40 UTC | MotoGP | Czech Republic GP: Race |
-| 2026-12-31 23:40 UTC | 2027-01-01 01:40 UTC | MotoGP | GP of the Netherlands: Race |
-| 2027-01-01 01:40 UTC | 2027-01-01 03:40 UTC | MotoGP | German GP: Race |
-| 2027-01-01 03:40 UTC | 2027-01-01 05:35 UTC | MotoGP | British GP: Race |
-| 2027-01-01 05:35 UTC | 2027-01-01 05:55 UTC | The Inside Line |  |
+| 2026-12-31 07:55 UTC | 2026-12-31 09:40 UTC | MotoGP | Brazilian GP: Race |
+| 2026-12-31 09:40 UTC | 2026-12-31 11:35 UTC | MotoGP | United States GP: Race |
+| 2026-12-31 11:35 UTC | 2026-12-31 13:35 UTC | MotoGP | GP of Spain: Race |
+| 2026-12-31 13:35 UTC | 2026-12-31 15:35 UTC | MotoGP | French GP: Race |
+| 2026-12-31 15:35 UTC | 2026-12-31 17:35 UTC | MotoGP | GP of Catalonia: Race |
+| 2026-12-31 17:35 UTC | 2026-12-31 19:35 UTC | MotoGP | Italian GP: Race |
+| 2026-12-31 19:35 UTC | 2026-12-31 21:35 UTC | MotoGP | Hungarian GP: Race |
+| 2026-12-31 21:35 UTC | 2026-12-31 23:35 UTC | MotoGP | Czech Republic GP: Race |
+| 2026-12-31 23:35 UTC | 2027-01-01 01:30 UTC | MotoGP | GP of the Netherlands: Race |
+| 2027-01-01 01:30 UTC | 2027-01-01 03:30 UTC | MotoGP | German GP: Race |
+| 2027-01-01 03:30 UTC | 2027-01-01 05:25 UTC | MotoGP | British GP: Race |
+| 2027-01-01 05:25 UTC | 2027-01-01 05:50 UTC | The Inside Line |  |
+| 2027-01-01 05:50 UTC | 2027-01-01 05:55 UTC | Bagnaia and Martin - From Teammates to Rivals (Summary) | Bagnaia and Martin - From Teammates to Rivals |
 | 2027-01-01 05:55 UTC | 2027-01-01 06:00 UTC | Bagnaia and Martin - From Teammates to Rivals (Summary) | Bagnaia and Martin - From Teammates to Rivals |
 | 2027-01-01 06:00 UTC | 2027-01-01 08:00 UTC | MotoGP | GP of Aragon: Race |
 | 2027-01-01 08:00 UTC | 2027-01-01 10:00 UTC | MotoGP | GP van San Marino: Race |
@@ -251,46 +232,49 @@
 | 2027-01-01 17:55 UTC | 2027-01-01 19:55 UTC | MotoGP | Qatar GP: Race |
 | 2027-01-01 19:55 UTC | 2027-01-01 21:55 UTC | MotoGP | GP of Portugal: Race |
 | 2027-01-01 21:55 UTC | 2027-01-01 23:55 UTC | MotoGP | GP of Valencia: Race |
-| 2027-01-01 23:55 UTC | 2027-01-02 01:50 UTC | MotoGP | Thai GP: Race |
-| 2027-01-02 01:50 UTC | 2027-01-02 03:35 UTC | MotoGP | Brazilian GP: Race |
-| 2027-01-02 03:35 UTC | 2027-01-02 05:30 UTC | MotoGP | United States GP: Race |
-| 2027-01-02 05:30 UTC | 2027-01-02 05:45 UTC | Belgian Rally Championship Highlights | Season Review Show |
+| 2027-01-01 23:55 UTC | 2027-01-02 01:45 UTC | MotoGP | Thai GP: Race |
+| 2027-01-02 01:45 UTC | 2027-01-02 03:25 UTC | MotoGP | Brazilian GP: Race |
+| 2027-01-02 03:25 UTC | 2027-01-02 05:15 UTC | MotoGP | United States GP: Race |
+| 2027-01-02 05:15 UTC | 2027-01-02 05:45 UTC | Belgian Rally Championship Highlights | Season Review Show |
 | 2027-01-02 05:45 UTC | 2027-01-02 06:00 UTC | Netherlands Autosportland |  |
 | 2027-01-02 06:00 UTC | 2027-01-02 07:00 UTC | Ziggo Sport Race Café |  |
 | 2027-01-02 07:00 UTC | 2027-01-02 08:00 UTC | MotoGP Highlights | Annual review 2026 |
+| 2027-01-02 08:00 UTC | 2027-01-02 09:00 UTC | MotoGP Highlights | Moto 2And3: Annual Review 2026 |
+| 2027-01-02 09:00 UTC | 2027-01-02 10:00 UTC | Ziggo Sport Wrapped Moment | Rick Winkelman |
+| 2027-01-02 10:00 UTC | 2027-01-02 11:00 UTC | NASCAR Cup Series Highlights | Annual review 2026 |
+| 2027-01-02 11:00 UTC | 2027-01-02 12:00 UTC | Ziggo Sport Race Café |  |
+| 2027-01-02 12:00 UTC | 2027-01-02 12:50 UTC | King of the Roads | Highlights 2026 |
+| 2027-01-02 12:50 UTC | 2027-01-02 13:25 UTC | Belgian Rally Championship Highlights | Season Review Show |
+| 2027-01-02 13:25 UTC | 2027-01-02 14:15 UTC | Macau Grand Prix Highlights |  |
+| 2027-01-02 14:15 UTC | 2027-01-02 15:10 UTC | Ziggo Sport Wrapped | Monaco Grand Prix Historique |
+| 2027-01-02 15:10 UTC | 2027-01-02 17:15 UTC | Levante UD - Valencia CF |  |
+| 2027-01-02 17:15 UTC | 2027-01-02 17:45 UTC | Ziggo Sport Wrapped Moment | Chris Zegers |
+| 2027-01-02 17:45 UTC | 2027-01-02 18:45 UTC | MotoGP Highlights | Moto 2And3: Annual Review 2026 |
+| 2027-01-02 18:45 UTC | 2027-01-02 19:40 UTC | IndyCar Highlights | Annual review 2026 |
+| 2027-01-02 19:40 UTC | 2027-01-02 20:40 UTC | NASCAR Cup Series Highlights | Annual review 2026 |
+| 2027-01-02 20:40 UTC | 2027-01-02 21:30 UTC | King of the Roads | Highlights 2026 |
+| 2027-01-02 21:30 UTC | 2027-01-02 22:05 UTC | Grand Prix Insights |  |
+| 2027-01-02 22:05 UTC | 2027-01-02 22:55 UTC | Macau Grand Prix Highlights |  |
+| 2027-01-02 22:55 UTC | 2027-01-02 23:45 UTC | Ziggo Sport Wrapped | Monaco Grand Prix Historique |
+| 2027-01-02 23:45 UTC | 2027-01-03 00:35 UTC | Ziggo Sport Wrapped | Monaco Grand Prix Historique |
+| 2027-01-03 00:35 UTC | 2027-01-03 01:30 UTC | Along the Guardrails | Arie Luyendyk |
+| 2027-01-03 01:30 UTC | 2027-01-03 02:25 UTC | Ziggo Sport Race Café |  |
+| 2027-01-03 02:25 UTC | 2027-01-03 03:20 UTC | MotoGP Highlights | Annual review 2026 |
+| 2027-01-03 03:20 UTC | 2027-01-03 04:15 UTC | MotoGP Highlights | Moto 2And3: Annual Review 2026 |
+| 2027-01-03 04:15 UTC | 2027-01-03 05:55 UTC | The Magic of the TT - 100 years of TT |  |
+| 2027-01-03 05:55 UTC | 2027-01-03 06:00 UTC | Alex Rins - Unstoppable |  |
+| 2027-01-03 06:00 UTC | 2027-01-03 07:00 UTC | NASCAR Cup Series Highlights | Annual review 2026 |
+| 2027-01-03 07:00 UTC | 2027-01-03 08:00 UTC | Ziggo Sport Race Café |  |
 
 ## ZiggoSport4.nl (79 programmes)
 
 | Start (UTC) | Stop (UTC) | Title | Sub-title / Description |
 |---|---|---|---|
-| 2026-12-29 22:00 UTC | 2026-12-29 23:30 UTC | Tennis: ATP 250 - Stockholm Open | Report of a tennis tournament. |
-| 2026-12-29 23:30 UTC | 2026-12-30 01:00 UTC | Tennis: Qatar Open | Report of a tennis tournament. |
-| 2026-12-30 01:00 UTC | 2026-12-30 02:25 UTC | Tennis: Paris Masters | Report of a tennis tournament. |
-| 2026-12-30 02:25 UTC | 2026-12-30 03:20 UTC | Legends | ... |
-| 2026-12-30 03:20 UTC | 2026-12-30 04:10 UTC | ATP 1000: Rolex Monte-Carlo Masters (highlights) | Highlights of the Rolex Monte-Carlo Masters, played in the ATP Tour 1000. |
-| 2026-12-30 05:05 UTC | 2026-12-30 05:30 UTC | Classic Match | ... |
-| 2026-12-30 05:30 UTC | 2026-12-30 06:00 UTC | Classic Match | ... |
-| 2026-12-30 06:00 UTC | 2026-12-30 07:30 UTC | ATP 250: Chengdu Open | Report of the Chengdu Open, played in the ATP Tour 250 in Chengdu, China. |
-| 2026-12-30 07:30 UTC | 2026-12-30 09:00 UTC | Tennis: ATP 500 - Rio Open | Report of a tennis tournament. |
-| 2026-12-30 09:00 UTC | 2026-12-30 10:30 UTC | Tennis: ATP Masters 1000 - Shanghai Masters | Report of the Shanghai Masters, played in the ATP Tour 1000 in Shanghai, China. |
-| 2026-12-30 10:30 UTC | 2026-12-30 11:30 UTC | ATP 500: Basel (highlights) | Highlights of the Swiss Indoors Basel, played in the ATP Tour 500. |
-| 2026-12-30 11:30 UTC | 2026-12-30 12:25 UTC | Tennis: Nitto ATP Finals highlights | Highlights from the Nitto ATP Finals, played in Turin, Italy. |
-| 2026-12-30 12:25 UTC | 2026-12-30 13:55 UTC | ATP 250: Chengdu Open | Report of the Chengdu Open, played in the ATP Tour 250 in Chengdu, China. |
-| 2026-12-30 13:55 UTC | 2026-12-30 14:55 UTC | Legends | ... |
-| 2026-12-30 14:55 UTC | 2026-12-30 16:05 UTC | ATP 1000: Miami Open (highlights) | Highlights of the Miami Open, played in the ATP Tour 1000. |
-| 2026-12-30 16:05 UTC | 2026-12-30 17:00 UTC | Tennis ATP 500: Halle Open (highlights) | Highlights of the Noventi Open, played in the ATP Tour 500. |
-| 2026-12-30 17:00 UTC | 2026-12-30 17:30 UTC | Classic Match | ... |
-| 2026-12-30 17:30 UTC | 2026-12-30 18:00 UTC | Classic Match | ... |
-| 2026-12-30 18:00 UTC | 2026-12-30 19:00 UTC | Wimbledon Official Film 2021 | All the highlights of Wimbledon 2021 can be seen in this film. |
-| 2026-12-30 19:00 UTC | 2026-12-30 20:30 UTC | Tennis: ATP 250 - Libéma Open | Report of the Libéma Open, played in the ATP Tour 250. |
-| 2026-12-30 20:30 UTC | 2026-12-30 21:00 UTC | Classic Match | ... |
-| 2026-12-30 21:00 UTC | 2026-12-30 22:00 UTC | ABN Amro World Tennis Tournament highlights | The highlights of the ABN Amro World Tennis Tournament, played in Rotterdam Ahoy. |
 | 2026-12-30 22:00 UTC | 2026-12-30 23:30 UTC | ATP 250: Chengdu Open | Report of the Chengdu Open, played in the ATP Tour 250 in Chengdu, China. |
 | 2026-12-30 23:30 UTC | 2026-12-31 01:00 UTC | Tennis: ATP 500 - Rio Open | Report of a tennis tournament. |
 | 2026-12-31 01:00 UTC | 2026-12-31 02:25 UTC | Tennis: ATP Masters 1000 - Shanghai Masters | Report of the Shanghai Masters, played in the ATP Tour 1000 in Shanghai, China. |
 | 2026-12-31 02:25 UTC | 2026-12-31 03:20 UTC | Legends | ... |
 | 2026-12-31 03:20 UTC | 2026-12-31 04:10 UTC | ATP 1000: Miami Open (highlights) | Highlights of the Miami Open, played in the ATP Tour 1000. |
-| 2026-12-31 04:10 UTC | 2026-12-31 05:05 UTC | ATP 500: Hamburg European Open (highlights) | Highlights of the Hamburg European Open, played in the ATP Tour 500. |
 | 2026-12-31 05:05 UTC | 2026-12-31 05:30 UTC | Classic Match | ... |
 | 2026-12-31 05:30 UTC | 2026-12-31 06:00 UTC | Classic Match | ... |
 | 2026-12-31 06:00 UTC | 2026-12-31 07:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
@@ -301,19 +285,19 @@
 | 2026-12-31 11:00 UTC | 2026-12-31 12:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
 | 2026-12-31 12:00 UTC | 2026-12-31 13:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
 | 2026-12-31 13:00 UTC | 2026-12-31 14:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
-| 2026-12-31 14:00 UTC | 2026-12-31 15:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
-| 2026-12-31 15:00 UTC | 2026-12-31 16:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
-| 2026-12-31 16:00 UTC | 2026-12-31 17:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
-| 2026-12-31 17:00 UTC | 2026-12-31 18:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
+| 2026-12-31 14:00 UTC | 2026-12-31 15:05 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
+| 2026-12-31 15:05 UTC | 2026-12-31 16:05 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
+| 2026-12-31 16:05 UTC | 2026-12-31 17:05 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
+| 2026-12-31 17:05 UTC | 2026-12-31 18:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
 | 2026-12-31 18:00 UTC | 2026-12-31 19:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
 | 2026-12-31 19:00 UTC | 2026-12-31 20:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
 | 2026-12-31 20:00 UTC | 2026-12-31 21:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
 | 2026-12-31 21:00 UTC | 2026-12-31 22:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
-| 2026-12-31 22:00 UTC | 2026-12-31 23:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
-| 2026-12-31 23:00 UTC | 2027-01-01 00:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
-| 2027-01-01 00:00 UTC | 2027-01-01 01:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
-| 2027-01-01 01:00 UTC | 2027-01-01 02:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
-| 2027-01-01 02:00 UTC | 2027-01-01 03:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
+| 2026-12-31 22:00 UTC | 2026-12-31 22:55 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
+| 2026-12-31 22:55 UTC | 2026-12-31 23:55 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
+| 2026-12-31 23:55 UTC | 2027-01-01 01:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
+| 2027-01-01 01:00 UTC | 2027-01-01 01:55 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
+| 2027-01-01 01:55 UTC | 2027-01-01 03:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
 | 2027-01-01 03:00 UTC | 2027-01-01 04:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
 | 2027-01-01 04:10 UTC | 2027-01-01 05:05 UTC | Tennis ATP 500: Halle Open (highlights) | Highlights of the Noventi Open, played in the ATP Tour 500. |
 | 2027-01-01 06:00 UTC | 2027-01-01 07:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
@@ -325,12 +309,12 @@
 | 2027-01-01 12:00 UTC | 2027-01-01 13:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
 | 2027-01-01 13:00 UTC | 2027-01-01 14:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
 | 2027-01-01 14:00 UTC | 2027-01-01 15:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
-| 2027-01-01 15:00 UTC | 2027-01-01 16:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
-| 2027-01-01 16:00 UTC | 2027-01-01 17:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
-| 2027-01-01 17:00 UTC | 2027-01-01 18:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
-| 2027-01-01 18:00 UTC | 2027-01-01 19:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
-| 2027-01-01 19:00 UTC | 2027-01-01 20:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
-| 2027-01-01 20:00 UTC | 2027-01-01 21:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
+| 2027-01-01 15:00 UTC | 2027-01-01 16:05 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
+| 2027-01-01 16:05 UTC | 2027-01-01 17:05 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
+| 2027-01-01 17:05 UTC | 2027-01-01 18:05 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
+| 2027-01-01 18:05 UTC | 2027-01-01 19:05 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
+| 2027-01-01 19:05 UTC | 2027-01-01 20:05 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
+| 2027-01-01 20:05 UTC | 2027-01-01 21:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
 | 2027-01-01 21:00 UTC | 2027-01-01 22:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
 | 2027-01-01 22:00 UTC | 2027-01-01 23:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
 | 2027-01-01 23:00 UTC | 2027-01-02 00:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
@@ -340,72 +324,36 @@
 | 2027-01-02 03:00 UTC | 2027-01-02 04:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
 | 2027-01-02 04:00 UTC | 2027-01-02 05:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
 | 2027-01-02 05:00 UTC | 2027-01-02 06:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
-| 2027-01-02 06:00 UTC | 2027-01-02 07:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
-| 2027-01-02 07:00 UTC | 2027-01-02 08:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
+| 2027-01-02 06:00 UTC | 2027-01-02 07:05 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
+| 2027-01-02 07:05 UTC | 2027-01-02 08:05 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
+| 2027-01-02 08:05 UTC | 2027-01-02 09:05 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
+| 2027-01-02 09:05 UTC | 2027-01-02 10:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
+| 2027-01-02 10:00 UTC | 2027-01-02 11:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
+| 2027-01-02 11:00 UTC | 2027-01-02 12:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
+| 2027-01-02 12:00 UTC | 2027-01-02 13:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
+| 2027-01-02 13:00 UTC | 2027-01-02 14:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
+| 2027-01-02 14:00 UTC | 2027-01-02 15:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
+| 2027-01-02 15:00 UTC | 2027-01-02 16:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
+| 2027-01-02 16:00 UTC | 2027-01-02 16:55 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
+| 2027-01-02 16:55 UTC | 2027-01-02 17:55 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
+| 2027-01-02 17:55 UTC | 2027-01-02 18:55 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
+| 2027-01-02 18:55 UTC | 2027-01-02 19:55 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
+| 2027-01-02 19:55 UTC | 2027-01-02 20:55 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
+| 2027-01-02 20:55 UTC | 2027-01-02 22:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
+| 2027-01-02 22:00 UTC | 2027-01-02 23:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
+| 2027-01-02 23:00 UTC | 2027-01-03 00:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
+| 2027-01-03 00:00 UTC | 2027-01-03 01:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
+| 2027-01-03 01:00 UTC | 2027-01-03 02:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
+| 2027-01-03 02:00 UTC | 2027-01-03 03:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
+| 2027-01-03 03:00 UTC | 2027-01-03 04:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
+| 2027-01-03 04:00 UTC | 2027-01-03 05:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
+| 2027-01-03 05:00 UTC | 2027-01-03 06:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
+| 2027-01-03 06:00 UTC | 2027-01-03 08:00 UTC | Tennis ATP 250: Brisbane International | Coverage of the Brisbane International, played in the ATP Tour 250 in Brisbane, Australia. |
 
 ## ZiggoSport5.nl (205 programmes)
 
 | Start (UTC) | Stop (UTC) | Title | Sub-title / Description |
 |---|---|---|---|
-| 2026-12-29 22:45 UTC | 2026-12-29 23:10 UTC | 50+ years of sports | The highlights and notable sports achievements from a specific year. |
-| 2026-12-29 23:10 UTC | 2026-12-29 23:25 UTC | Together we walk | A look behind the scenes at the New Zealand All Blacks rugby team. |
-| 2026-12-29 23:25 UTC | 2026-12-29 23:50 UTC | Heroines | Documentary series about the world of women's sports. |
-| 2026-12-29 23:50 UTC | 2026-12-30 00:15 UTC | Heroines | Documentary series about the world of women's sports. |
-| 2026-12-30 00:15 UTC | 2026-12-30 00:40 UTC | La Liga nations | A look back at the best foreign players to grace the La Liga pitches throughout the history of this Spanish... |
-| 2026-12-30 00:40 UTC | 2026-12-30 01:05 UTC | La Liga nations | A look back at the best foreign players to grace the La Liga pitches throughout the history of this Spanish... |
-| 2026-12-30 01:05 UTC | 2026-12-30 01:35 UTC | La Liga nations | A look back at the best foreign players to grace the La Liga pitches throughout the history of this Spanish... |
-| 2026-12-30 01:35 UTC | 2026-12-30 01:55 UTC | The Evolution of Sports | Evolution of Sport is a series that explores the impact of change and how athletes, coaches and... |
-| 2026-12-30 01:55 UTC | 2026-12-30 02:20 UTC | The Evolution of Sports | Evolution of Sport is a series that explores the impact of change and how athletes, coaches and... |
-| 2026-12-30 02:20 UTC | 2026-12-30 02:45 UTC | The iconic | Reports on the most iconic moments in sports. |
-| 2026-12-30 02:45 UTC | 2026-12-30 03:10 UTC | The iconic | Reports on the most iconic moments in sports. |
-| 2026-12-30 03:10 UTC | 2026-12-30 03:35 UTC | Heroines | Documentary series about the world of women's sports. |
-| 2026-12-30 03:35 UTC | 2026-12-30 03:55 UTC | Heroines | Documentary series about the world of women's sports. |
-| 2026-12-30 03:55 UTC | 2026-12-30 04:20 UTC | The rising | About the achievements of black athletes, who have brought about change in sports. |
-| 2026-12-30 05:10 UTC | 2026-12-30 05:30 UTC | The Evolution of Sports | Evolution of Sport is a series that explores the impact of change and how athletes, coaches and... |
-| 2026-12-30 05:30 UTC | 2026-12-30 06:00 UTC | Ziggo Sport Totaal Information | ... |
-| 2026-12-30 06:00 UTC | 2026-12-30 06:20 UTC | The rising | About the achievements of black athletes, who have brought about change in sports. |
-| 2026-12-30 06:20 UTC | 2026-12-30 06:45 UTC | The rising | About the achievements of black athletes, who have brought about change in sports. |
-| 2026-12-30 06:45 UTC | 2026-12-30 07:10 UTC | The iconic | Reports on the most iconic moments in sports. |
-| 2026-12-30 07:10 UTC | 2026-12-30 07:35 UTC | The iconic | Reports on the most iconic moments in sports. |
-| 2026-12-30 07:35 UTC | 2026-12-30 08:00 UTC | Heroines | Documentary series about the world of women's sports. |
-| 2026-12-30 08:00 UTC | 2026-12-30 08:20 UTC | Heroines | Documentary series about the world of women's sports. |
-| 2026-12-30 08:20 UTC | 2026-12-30 08:45 UTC | The front row | Attention to the strategies and secrets of Formula 1 teams. |
-| 2026-12-30 08:45 UTC | 2026-12-30 09:10 UTC | The front row | Attention to the strategies and secrets of Formula 1 teams. |
-| 2026-12-30 09:10 UTC | 2026-12-30 09:35 UTC | Football's greatest stage | Reports about legendary football players and teams. |
-| 2026-12-30 09:35 UTC | 2026-12-30 10:00 UTC | Football's greatest stage | Reports about legendary football players and teams. |
-| 2026-12-30 10:00 UTC | 2026-12-30 10:20 UTC | Football nations | Report series about influential football countries. |
-| 2026-12-30 10:20 UTC | 2026-12-30 10:45 UTC | Football nations | Report series about influential football countries. |
-| 2026-12-30 10:45 UTC | 2026-12-30 11:15 UTC | All Blacks in their own words | Documentary series about the New Zealand rugby team. |
-| 2026-12-30 11:15 UTC | 2026-12-30 11:25 UTC | Behind the fern - Black Ferns | The Black Ferns, the female version of the All Blacks, are followed during the Rugby World Cup season... |
-| 2026-12-30 11:25 UTC | 2026-12-30 11:35 UTC | Behind the fern - Black Ferns | The Black Ferns, the female version of the All Blacks, are followed during the Rugby World Cup season... |
-| 2026-12-30 11:35 UTC | 2026-12-30 11:55 UTC | Together we walk | A look behind the scenes at the New Zealand All Blacks rugby team. |
-| 2026-12-30 11:55 UTC | 2026-12-30 12:20 UTC | Heroines | Documentary series about the world of women's sports. |
-| 2026-12-30 12:20 UTC | 2026-12-30 12:45 UTC | Heroines | Documentary series about the world of women's sports. |
-| 2026-12-30 12:45 UTC | 2026-12-30 13:15 UTC | La Liga nations | A look back at the best Argentine players to grace the LaLiga pitches throughout the competition's history. |
-| 2026-12-30 13:15 UTC | 2026-12-30 13:40 UTC | La Liga nations | A look back at the best foreign players to grace the La Liga pitches throughout the history of this Spanish... |
-| 2026-12-30 13:40 UTC | 2026-12-30 14:05 UTC | La Liga nations | A look back at the best foreign players to grace the La Liga pitches throughout the history of this Spanish... |
-| 2026-12-30 14:05 UTC | 2026-12-30 14:30 UTC | The Evolution of Sports | Evolution of Sport is a series that explores the impact of change and how athletes, coaches and... |
-| 2026-12-30 14:30 UTC | 2026-12-30 14:50 UTC | The Evolution of Sports | Evolution of Sport is a series that explores the impact of change and how athletes, coaches and... |
-| 2026-12-30 14:50 UTC | 2026-12-30 15:15 UTC | The iconic | Reports on the most iconic moments in sports. |
-| 2026-12-30 15:15 UTC | 2026-12-30 15:40 UTC | The iconic | Reports on the most iconic moments in sports. |
-| 2026-12-30 15:40 UTC | 2026-12-30 16:05 UTC | Heroines | Documentary series about the world of women's sports. |
-| 2026-12-30 16:05 UTC | 2026-12-30 16:30 UTC | Heroines | Documentary series about the world of women's sports. |
-| 2026-12-30 16:30 UTC | 2026-12-30 16:50 UTC | The rising | About the achievements of black athletes, who have brought about change in sports. |
-| 2026-12-30 16:50 UTC | 2026-12-30 17:15 UTC | The front row | Attention to the strategies and secrets of Formula 1 teams. |
-| 2026-12-30 17:15 UTC | 2026-12-30 17:40 UTC | The front row | Attention to the strategies and secrets of Formula 1 teams. |
-| 2026-12-30 17:40 UTC | 2026-12-30 18:05 UTC | The Evolution of Sports | Evolution of Sport is a series that explores the impact of change and how athletes, coaches and... |
-| 2026-12-30 18:05 UTC | 2026-12-30 18:30 UTC | The Evolution of Sports | Evolution of Sport is a series that explores the impact of change and how athletes, coaches and... |
-| 2026-12-30 18:30 UTC | 2026-12-30 18:50 UTC | Football's greatest stage | Reports about legendary football players and teams. |
-| 2026-12-30 18:50 UTC | 2026-12-30 19:15 UTC | LaLiga legends | With attention to defender Roberto Carlos of Real Madrid. |
-| 2026-12-30 19:15 UTC | 2026-12-30 19:40 UTC | La Liga nations | A look back at the best foreign players to grace the La Liga pitches throughout the history of this Spanish... |
-| 2026-12-30 19:40 UTC | 2026-12-30 20:05 UTC | The iconic | Reports on the most iconic moments in sports. |
-| 2026-12-30 20:05 UTC | 2026-12-30 20:30 UTC | The iconic | Reports on the most iconic moments in sports. |
-| 2026-12-30 20:30 UTC | 2026-12-30 20:55 UTC | The Evolution of Sports | Evolution of Sport is a series that explores the impact of change and how athletes, coaches and... |
-| 2026-12-30 20:55 UTC | 2026-12-30 21:20 UTC | The Evolution of Sports | Evolution of Sport is a series that explores the impact of change and how athletes, coaches and... |
-| 2026-12-30 21:20 UTC | 2026-12-30 21:45 UTC | The Evolution of Sports | Evolution of Sport is a series that explores the impact of change and how athletes, coaches and... |
-| 2026-12-30 21:45 UTC | 2026-12-30 21:55 UTC | Behind the fern - Black Ferns | The Black Ferns, the female version of the All Blacks, are followed during the Rugby World Cup season... |
-| 2026-12-30 21:55 UTC | 2026-12-30 22:10 UTC | Together we walk | A look behind the scenes at the New Zealand All Blacks rugby team. |
-| 2026-12-30 22:10 UTC | 2026-12-30 22:35 UTC | The iconic | Reports on the most iconic moments in sports. |
 | 2026-12-30 22:35 UTC | 2026-12-30 23:00 UTC | The iconic | Reports on the most iconic moments in sports. |
 | 2026-12-30 23:00 UTC | 2026-12-30 23:20 UTC | The front row | Attention to the strategies and secrets of Formula 1 teams. |
 | 2026-12-30 23:20 UTC | 2026-12-30 23:45 UTC | The front row | Attention to the strategies and secrets of Formula 1 teams. |
@@ -420,8 +368,6 @@
 | 2026-12-31 03:00 UTC | 2026-12-31 03:20 UTC | The front row | Attention to the strategies and secrets of Formula 1 teams. |
 | 2026-12-31 03:20 UTC | 2026-12-31 03:45 UTC | The front row | Attention to the strategies and secrets of Formula 1 teams. |
 | 2026-12-31 03:45 UTC | 2026-12-31 04:10 UTC | Football's greatest stage | Reports about legendary football players and teams. |
-| 2026-12-31 04:20 UTC | 2026-12-31 04:45 UTC | The front row | Attention to the strategies and secrets of Formula 1 teams. |
-| 2026-12-31 04:45 UTC | 2026-12-31 05:10 UTC | The front row | Attention to the strategies and secrets of Formula 1 teams. |
 | 2026-12-31 05:20 UTC | 2026-12-31 05:45 UTC | Football's greatest stage | Reports about legendary football players and teams. |
 | 2026-12-31 05:45 UTC | 2026-12-31 06:00 UTC | Ziggo Sport Totaal Information | ... |
 | 2026-12-31 06:00 UTC | 2026-12-31 06:20 UTC | The rising | This series focuses on the achievements of black athletes who have driven change inside and outside the lines... |
@@ -552,37 +498,78 @@
 | 2027-01-02 06:20 UTC | 2027-01-02 06:45 UTC | The rising | About the achievements of black athletes, who have brought about change in sports. |
 | 2027-01-02 06:45 UTC | 2027-01-02 07:10 UTC | The iconic | Reports on the most iconic moments in sports. |
 | 2027-01-02 07:10 UTC | 2027-01-02 07:35 UTC | The iconic | Reports on the most iconic moments in sports. |
+| 2027-01-02 07:35 UTC | 2027-01-02 08:00 UTC | Heroines | Documentary series about the world of women's sports. |
+| 2027-01-02 08:00 UTC | 2027-01-02 08:20 UTC | Heroines | Documentary series about the world of women's sports. |
+| 2027-01-02 08:20 UTC | 2027-01-02 08:45 UTC | The front row | Attention to the strategies and secrets of Formula 1 teams. |
+| 2027-01-02 08:45 UTC | 2027-01-02 09:10 UTC | The front row | Attention to the strategies and secrets of Formula 1 teams. |
+| 2027-01-02 09:10 UTC | 2027-01-02 09:35 UTC | Football's greatest stage | Reports about legendary football players and teams. |
+| 2027-01-02 09:35 UTC | 2027-01-02 10:00 UTC | Football's greatest stage | Reports about legendary football players and teams. |
+| 2027-01-02 10:00 UTC | 2027-01-02 10:20 UTC | Football nations | Report series about influential football countries. |
+| 2027-01-02 10:20 UTC | 2027-01-02 10:45 UTC | Football nations | Report series about influential football countries. |
+| 2027-01-02 10:45 UTC | 2027-01-02 11:15 UTC | All Blacks in their own words | Documentary series about the New Zealand rugby team. |
+| 2027-01-02 11:15 UTC | 2027-01-02 11:30 UTC | Behind the fern - Black Ferns | The Black Ferns, the female version of the All Blacks, are followed during the Rugby World Cup season... |
+| 2027-01-02 11:30 UTC | 2027-01-02 11:40 UTC | Together we walk | A look behind the scenes at the New Zealand All Blacks rugby team. |
+| 2027-01-02 11:40 UTC | 2027-01-02 11:55 UTC | Together we walk | A look behind the scenes at the New Zealand All Blacks rugby team. |
+| 2027-01-02 11:55 UTC | 2027-01-02 12:20 UTC | Heroines | Documentary series about the world of women's sports. |
+| 2027-01-02 12:20 UTC | 2027-01-02 12:45 UTC | Heroines | Documentary series about the world of women's sports. |
+| 2027-01-02 12:45 UTC | 2027-01-02 13:15 UTC | La Liga nations | A look back at the best foreign players to grace the La Liga pitches throughout the history of this Spanish... |
+| 2027-01-02 13:15 UTC | 2027-01-02 13:40 UTC | La Liga nations | A look back at the best foreign players to grace the La Liga pitches throughout the history of this Spanish... |
+| 2027-01-02 13:40 UTC | 2027-01-02 14:05 UTC | LaLiga clubs | About the various Spanish football clubs and their history. |
+| 2027-01-02 14:05 UTC | 2027-01-02 14:25 UTC | The Evolution of Sports | Evolution of Sport is a series that explores the impact of change and how athletes, coaches and... |
+| 2027-01-02 14:25 UTC | 2027-01-02 14:50 UTC | The Evolution of Sports | Evolution of Sport is a series that explores the impact of change and how athletes, coaches and... |
+| 2027-01-02 14:50 UTC | 2027-01-02 15:15 UTC | The iconic | Reports on the most iconic moments in sports. |
+| 2027-01-02 15:15 UTC | 2027-01-02 15:40 UTC | The iconic | Reports on the most iconic moments in sports. |
+| 2027-01-02 15:40 UTC | 2027-01-02 16:05 UTC | Heroines | Documentary series about the world of women's sports. |
+| 2027-01-02 16:05 UTC | 2027-01-02 16:25 UTC | Heroines | Documentary series about the world of women's sports. |
+| 2027-01-02 16:25 UTC | 2027-01-02 16:50 UTC | The rising | About the achievements of black athletes, who have brought about change in sports. |
+| 2027-01-02 16:50 UTC | 2027-01-02 17:15 UTC | The front row | Attention to the strategies and secrets of Formula 1 teams. |
+| 2027-01-02 17:15 UTC | 2027-01-02 17:40 UTC | The Evolution of Sports | Evolution of Sport is a series that explores the impact of change and how athletes, coaches and... |
+| 2027-01-02 17:40 UTC | 2027-01-02 18:00 UTC | The Evolution of Sports | Evolution of Sport is a series that explores the impact of change and how athletes, coaches and... |
+| 2027-01-02 18:00 UTC | 2027-01-02 18:25 UTC | The Evolution of Sports | Evolution of Sport is a series that explores the impact of change and how athletes, coaches and... |
+| 2027-01-02 18:25 UTC | 2027-01-02 18:50 UTC | Football's greatest stage | Reports about legendary football players and teams. |
+| 2027-01-02 18:50 UTC | 2027-01-02 19:20 UTC | LaLiga legends | A look back at the career of Julen Guerrero. |
+| 2027-01-02 19:20 UTC | 2027-01-02 19:45 UTC | La Liga nations | A look back at the best Mexican players to grace the LaLiga pitches throughout the competition's history. |
+| 2027-01-02 19:45 UTC | 2027-01-02 20:10 UTC | The iconic | Reports on the most iconic moments in sports. |
+| 2027-01-02 20:10 UTC | 2027-01-02 20:35 UTC | The iconic | Reports on the most iconic moments in sports. |
+| 2027-01-02 20:35 UTC | 2027-01-02 21:00 UTC | The Evolution of Sports | Evolution of Sport is a series that explores the impact of change and how athletes, coaches and... |
+| 2027-01-02 21:00 UTC | 2027-01-02 21:20 UTC | The Evolution of Sports | Evolution of Sport is a series that explores the impact of change and how athletes, coaches and... |
+| 2027-01-02 21:20 UTC | 2027-01-02 21:35 UTC | Behind the fern - Black Ferns | The Black Ferns, the female version of the All Blacks, are followed during the Rugby World Cup season... |
+| 2027-01-02 21:35 UTC | 2027-01-02 21:45 UTC | Behind the fern - Black Ferns | The Black Ferns, the female version of the All Blacks, are followed during the Rugby World Cup season... |
+| 2027-01-02 21:45 UTC | 2027-01-02 22:05 UTC | Together we walk | A look behind the scenes at the New Zealand All Blacks rugby team. |
+| 2027-01-02 22:05 UTC | 2027-01-02 22:30 UTC | The iconic | Reports on the most iconic moments in sports. |
+| 2027-01-02 22:30 UTC | 2027-01-02 22:50 UTC | The front row | Attention to the strategies and secrets of Formula 1 teams. |
+| 2027-01-02 22:50 UTC | 2027-01-02 23:15 UTC | The front row | Attention to the strategies and secrets of Formula 1 teams. |
+| 2027-01-02 23:15 UTC | 2027-01-02 23:40 UTC | The front row | Attention to the strategies and secrets of Formula 1 teams. |
+| 2027-01-02 23:40 UTC | 2027-01-03 00:05 UTC | The rising | This series focuses on the achievements of black athletes who have driven change inside and outside the lines... |
+| 2027-01-03 00:05 UTC | 2027-01-03 00:25 UTC | The rising | About the achievements of black athletes, who have brought about change in sports. |
+| 2027-01-03 00:25 UTC | 2027-01-03 00:50 UTC | The rising | This series focuses on the achievements of black athletes who have driven change inside and outside the lines... |
+| 2027-01-03 00:50 UTC | 2027-01-03 01:15 UTC | The rising | About the achievements of black athletes, who have brought about change in sports. |
+| 2027-01-03 01:15 UTC | 2027-01-03 01:40 UTC | The iconic | Reports on the most iconic moments in sports. |
+| 2027-01-03 01:40 UTC | 2027-01-03 02:05 UTC | The iconic | Reports on the most iconic moments in sports. |
+| 2027-01-03 02:05 UTC | 2027-01-03 02:25 UTC | Heroines | Documentary series about the world of women's sports. |
+| 2027-01-03 02:25 UTC | 2027-01-03 02:50 UTC | Heroines | Documentary series about the world of women's sports. |
+| 2027-01-03 02:50 UTC | 2027-01-03 03:15 UTC | The front row | Attention to the strategies and secrets of Formula 1 teams. |
+| 2027-01-03 03:15 UTC | 2027-01-03 03:40 UTC | The front row | Attention to the strategies and secrets of Formula 1 teams. |
+| 2027-01-03 03:40 UTC | 2027-01-03 04:00 UTC | Football's greatest stage | Reports about legendary football players and teams. |
+| 2027-01-03 04:00 UTC | 2027-01-03 04:25 UTC | Football's greatest stage | Reports about legendary football players and teams. |
+| 2027-01-03 04:25 UTC | 2027-01-03 04:50 UTC | Football nations | Report series about influential football countries. |
+| 2027-01-03 04:50 UTC | 2027-01-03 05:15 UTC | Football nations | Report series about influential football countries. |
+| 2027-01-03 05:15 UTC | 2027-01-03 06:00 UTC | Ziggo Sport Totaal Information | ... |
+| 2027-01-03 06:00 UTC | 2027-01-03 06:20 UTC | The rising | This series focuses on the achievements of black athletes who have driven change inside and outside the lines... |
+| 2027-01-03 06:20 UTC | 2027-01-03 06:45 UTC | The rising | About the achievements of black athletes, who have brought about change in sports. |
+| 2027-01-03 06:45 UTC | 2027-01-03 07:10 UTC | The iconic | Reports on the most iconic moments in sports. |
+| 2027-01-03 07:10 UTC | 2027-01-03 07:35 UTC | The iconic | Reports on the most iconic moments in sports. |
 
-## ZiggoSport6.nl (78 programmes)
+## ZiggoSport6.nl (86 programmes)
 
 | Start (UTC) | Stop (UTC) | Title | Sub-title / Description |
 |---|---|---|---|
-| 2026-12-29 20:55 UTC | 2026-12-29 23:05 UTC | Golf: The Genesis Invitational | Report of a golf tournament. |
-| 2026-12-29 23:05 UTC | 2026-12-30 01:05 UTC | WTGL Golf League | Replay of New York Golf Club - Motor City Golf Club match, played in the WTGL Golf Competition. |
-| 2026-12-30 01:05 UTC | 2026-12-30 01:30 UTC | European Tour highlights | Summary of a golf tournament. |
-| 2026-12-30 01:30 UTC | 2026-12-30 02:05 UTC | European Tour highlights | Summary of a golf tournament. |
-| 2026-12-30 02:05 UTC | 2026-12-30 02:55 UTC | Golf: Asian Tour Highlights | All highlights of the Singapore Open, played on the Asian Tour. |
-| 2026-12-30 02:55 UTC | 2026-12-30 03:50 UTC | Korn Ferry Tour | All highlights from the Simmons Bank Open for Snedeker Foundation, played on the Korn Ferry Tour. |
-| 2026-12-30 03:50 UTC | 2026-12-30 04:40 UTC | PGA Champions Tour highlights | Highlights from last weekend's PGA Champions Tour. |
-| 2026-12-30 05:35 UTC | 2026-12-30 06:00 UTC | Golf: Grappige momenten | ... |
-| 2026-12-30 06:00 UTC | 2026-12-30 09:00 UTC | Golf: The Masters | Report of a golf tournament. |
-| 2026-12-30 09:00 UTC | 2026-12-30 12:00 UTC | Golf: US PGA - Wyndham Championship | Report of a golf tournament. |
-| 2026-12-30 12:00 UTC | 2026-12-30 13:30 UTC | Golf: TGL Golf League | Replay of match Jupiter Links Golf Club - Los Angeles Golf Club, played in the TGL Golf Competition. |
-| 2026-12-30 13:30 UTC | 2026-12-30 15:30 UTC | Golf Ladies European Tour: Aramco Korea Championship | Replay of the fourth and decisive day at the Aramco Korea Championship, played in the Ladies European Tour of... |
-| 2026-12-30 15:30 UTC | 2026-12-30 16:30 UTC | Golf: PGA Tour highlights | PGA Tour golf coverage. |
-| 2026-12-30 16:30 UTC | 2026-12-30 17:25 UTC | Golf: New Zealand Open (Highlights) | All highlights of the 105th New Zealand Open presented by Millbrook Resort, played in the Asian Tour. |
-| 2026-12-30 17:25 UTC | 2026-12-30 18:35 UTC | Korn Ferry Tour | All the highlights of the The Bahamas Golf Classic, played on the Korn Ferry Tour. |
-| 2026-12-30 18:35 UTC | 2026-12-30 19:30 UTC | Golf: PGA Tour Champions | Highlights from last weekend's PGA Tour Champions. |
-| 2026-12-30 19:30 UTC | 2026-12-30 20:25 UTC | PGA Tour highlights | The highlights of a golf tournament. |
-| 2026-12-30 20:25 UTC | 2026-12-30 21:00 UTC | Golf: European Tour | Report and highlights of the European Tour. |
-| 2026-12-30 21:00 UTC | 2026-12-30 21:30 UTC | European Tour highlights | Summary of a golf tournament. |
 | 2026-12-30 21:30 UTC | 2026-12-30 23:30 UTC | Golf PGA Tour: Phoenix Open | Replay of the last and decisive day of the WM Phoenix Open, played on the USA PGA Tour. |
 | 2026-12-30 23:30 UTC | 2026-12-31 01:00 UTC | Golf: TGL Golf League | Replay of match Jupiter Links Golf Club - Los Angeles Golf Club, played in the TGL Golf Competition. |
 | 2026-12-31 01:00 UTC | 2026-12-31 01:25 UTC | Golf: European Tour | Report and highlights of the European Tour. |
 | 2026-12-31 01:25 UTC | 2026-12-31 02:05 UTC | European Tour highlights | Summary of a golf tournament. |
 | 2026-12-31 02:05 UTC | 2026-12-31 03:00 UTC | Golf: New Zealand Open (Highlights) | All highlights of the 105th New Zealand Open presented by Millbrook Resort, played in the Asian Tour. |
 | 2026-12-31 03:00 UTC | 2026-12-31 04:00 UTC | Korn Ferry Tour | All the highlights of the The Bahamas Golf Classic, played on the Korn Ferry Tour. |
-| 2026-12-31 04:40 UTC | 2026-12-31 05:35 UTC | PGA Tour highlights | The highlights of a golf tournament. |
 | 2026-12-31 05:05 UTC | 2026-12-31 06:00 UTC | PGA Tour highlights | The highlights of a golf tournament. |
 | 2026-12-31 06:00 UTC | 2026-12-31 06:30 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
 | 2026-12-31 06:30 UTC | 2026-12-31 07:30 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
@@ -594,67 +581,80 @@
 | 2026-12-31 12:30 UTC | 2026-12-31 13:30 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
 | 2026-12-31 13:30 UTC | 2026-12-31 14:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
 | 2026-12-31 14:00 UTC | 2026-12-31 15:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
-| 2026-12-31 15:00 UTC | 2026-12-31 16:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
-| 2026-12-31 16:00 UTC | 2026-12-31 17:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
-| 2026-12-31 17:00 UTC | 2026-12-31 18:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
-| 2026-12-31 18:00 UTC | 2026-12-31 19:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
-| 2026-12-31 19:00 UTC | 2026-12-31 20:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
-| 2026-12-31 20:00 UTC | 2026-12-31 21:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
-| 2026-12-31 21:00 UTC | 2026-12-31 22:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
-| 2026-12-31 22:00 UTC | 2026-12-31 23:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
-| 2026-12-31 23:00 UTC | 2027-01-01 00:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
+| 2026-12-31 15:00 UTC | 2026-12-31 16:05 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
+| 2026-12-31 16:05 UTC | 2026-12-31 17:05 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
+| 2026-12-31 17:05 UTC | 2026-12-31 17:55 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
+| 2026-12-31 17:55 UTC | 2026-12-31 18:55 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
+| 2026-12-31 18:55 UTC | 2026-12-31 19:55 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
+| 2026-12-31 19:55 UTC | 2026-12-31 21:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
+| 2026-12-31 21:00 UTC | 2026-12-31 21:55 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
+| 2026-12-31 21:55 UTC | 2026-12-31 22:55 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
+| 2026-12-31 22:55 UTC | 2027-01-01 00:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
 | 2027-01-01 00:00 UTC | 2027-01-01 01:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
 | 2027-01-01 01:00 UTC | 2027-01-01 02:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
-| 2027-01-01 02:00 UTC | 2027-01-01 03:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
-| 2027-01-01 03:00 UTC | 2027-01-01 04:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
+| 2027-01-01 02:00 UTC | 2027-01-01 02:55 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
+| 2027-01-01 02:55 UTC | 2027-01-01 04:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
 | 2027-01-01 04:00 UTC | 2027-01-01 05:05 UTC | Golf: PGA Tour Champions | Highlights from last weekend's PGA Tour Champions. |
-| 2027-01-01 06:00 UTC | 2027-01-01 07:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
-| 2027-01-01 07:00 UTC | 2027-01-01 08:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
-| 2027-01-01 08:00 UTC | 2027-01-01 09:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
-| 2027-01-01 09:00 UTC | 2027-01-01 10:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
+| 2027-01-01 06:00 UTC | 2027-01-01 07:05 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
+| 2027-01-01 07:05 UTC | 2027-01-01 08:05 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
+| 2027-01-01 08:05 UTC | 2027-01-01 09:05 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
+| 2027-01-01 09:05 UTC | 2027-01-01 10:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
 | 2027-01-01 10:00 UTC | 2027-01-01 10:30 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
 | 2027-01-01 10:30 UTC | 2027-01-01 11:30 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
-| 2027-01-01 11:30 UTC | 2027-01-01 12:30 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
-| 2027-01-01 12:30 UTC | 2027-01-01 13:30 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
-| 2027-01-01 13:30 UTC | 2027-01-01 14:30 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
-| 2027-01-01 14:30 UTC | 2027-01-01 15:30 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
-| 2027-01-01 15:30 UTC | 2027-01-01 16:30 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
-| 2027-01-01 16:30 UTC | 2027-01-01 17:30 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
-| 2027-01-01 17:30 UTC | 2027-01-01 18:30 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
-| 2027-01-01 18:30 UTC | 2027-01-01 19:30 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
-| 2027-01-01 19:30 UTC | 2027-01-01 20:30 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
-| 2027-01-01 20:30 UTC | 2027-01-01 21:30 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
-| 2027-01-01 21:30 UTC | 2027-01-01 22:30 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
+| 2027-01-01 11:30 UTC | 2027-01-01 12:35 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
+| 2027-01-01 12:35 UTC | 2027-01-01 13:35 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
+| 2027-01-01 13:35 UTC | 2027-01-01 14:25 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
+| 2027-01-01 14:25 UTC | 2027-01-01 15:25 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
+| 2027-01-01 15:25 UTC | 2027-01-01 16:25 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
+| 2027-01-01 16:25 UTC | 2027-01-01 17:30 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
+| 2027-01-01 17:30 UTC | 2027-01-01 18:20 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
+| 2027-01-01 18:20 UTC | 2027-01-01 19:35 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
+| 2027-01-01 19:35 UTC | 2027-01-01 20:25 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
+| 2027-01-01 20:25 UTC | 2027-01-01 21:25 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
+| 2027-01-01 21:25 UTC | 2027-01-01 22:30 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
 | 2027-01-01 22:30 UTC | 2027-01-01 23:30 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
 | 2027-01-01 23:30 UTC | 2027-01-02 00:30 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
 | 2027-01-02 00:30 UTC | 2027-01-02 01:30 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
 | 2027-01-02 01:30 UTC | 2027-01-02 02:30 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
-| 2027-01-02 02:30 UTC | 2027-01-02 03:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
-| 2027-01-02 03:00 UTC | 2027-01-02 04:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
+| 2027-01-02 02:30 UTC | 2027-01-02 03:05 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
+| 2027-01-02 03:05 UTC | 2027-01-02 04:05 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
 | 2027-01-02 04:00 UTC | 2027-01-02 05:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
 | 2027-01-02 05:00 UTC | 2027-01-02 06:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
-| 2027-01-02 06:00 UTC | 2027-01-02 07:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
-| 2027-01-02 07:00 UTC | 2027-01-02 08:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
+| 2027-01-02 06:00 UTC | 2027-01-02 07:05 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
+| 2027-01-02 07:05 UTC | 2027-01-02 08:05 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
+| 2027-01-02 08:05 UTC | 2027-01-02 09:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
+| 2027-01-02 09:00 UTC | 2027-01-02 10:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
+| 2027-01-02 10:00 UTC | 2027-01-02 11:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
+| 2027-01-02 11:00 UTC | 2027-01-02 12:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
+| 2027-01-02 12:00 UTC | 2027-01-02 13:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
+| 2027-01-02 13:00 UTC | 2027-01-02 14:05 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
+| 2027-01-02 14:05 UTC | 2027-01-02 15:05 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
+| 2027-01-02 15:05 UTC | 2027-01-02 15:30 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
+| 2027-01-02 15:30 UTC | 2027-01-02 16:30 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
+| 2027-01-02 16:30 UTC | 2027-01-02 17:25 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
+| 2027-01-02 17:25 UTC | 2027-01-02 18:25 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
+| 2027-01-02 18:25 UTC | 2027-01-02 18:55 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
+| 2027-01-02 18:55 UTC | 2027-01-02 19:55 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
+| 2027-01-02 19:55 UTC | 2027-01-02 21:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
+| 2027-01-02 21:00 UTC | 2027-01-02 22:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
+| 2027-01-02 22:00 UTC | 2027-01-02 23:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
+| 2027-01-02 23:00 UTC | 2027-01-03 00:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
+| 2027-01-03 00:00 UTC | 2027-01-03 01:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
+| 2027-01-03 01:00 UTC | 2027-01-03 01:55 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
+| 2027-01-03 01:55 UTC | 2027-01-03 02:25 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
+| 2027-01-03 02:25 UTC | 2027-01-03 03:20 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
+| 2027-01-03 03:20 UTC | 2027-01-03 03:45 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
+| 2027-01-03 03:45 UTC | 2027-01-03 04:35 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
+| 2027-01-03 04:05 UTC | 2027-01-03 04:50 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
+| 2027-01-03 04:50 UTC | 2027-01-03 06:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
+| 2027-01-03 05:35 UTC | 2027-01-03 06:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
+| 2027-01-03 06:00 UTC | 2027-01-03 06:30 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
+| 2027-01-03 06:30 UTC | 2027-01-03 07:30 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
 
-## Arenasport1.hr (53 programmes)
+## Arenasport1.hr (54 programmes)
 
 | Start (UTC) | Stop (UTC) | Title | Sub-title / Description |
 |---|---|---|---|
-| 2026-12-30 00:00 UTC | 2026-12-30 01:00 UTC | CHAMPIONS LEAGUE: SUMMARY, football |  |
-| 2026-12-30 01:00 UTC | 2026-12-30 04:00 UTC | NFL: KANSAS CITY - SAN FRANCISCO, američki nogomet |  |
-| 2026-12-30 04:00 UTC | 2026-12-30 06:00 UTC | CHAMPIONS LEAGUE: VIKING - FEYENOORD, football |  |
-| 2026-12-30 06:00 UTC | 2026-12-30 06:30 UTC | Sport without borders |  |
-| 2026-12-30 06:30 UTC | 2026-12-30 07:00 UTC | Red Bull: Skate Tales, Detroit, reality show |  |
-| 2026-12-30 07:00 UTC | 2026-12-30 08:30 UTC | ABA LIGA: SLOVAN - CRVENA ZVEZDA, basketball |  |
-| 2026-12-30 08:30 UTC | 2026-12-30 10:00 UTC | EUROPEAN CHAMPIONSHIP WOMEN: FINALS, handball |  |
-| 2026-12-30 10:00 UTC | 2026-12-30 12:00 UTC | FRENCH LEAGUE: ANGERS - STRASBOURG, football |  |
-| 2026-12-30 12:00 UTC | 2026-12-30 14:10 UTC | PREMIER LEAGUE: TOTTENHAM - BRIGHTON, football |  |
-| 2026-12-30 14:10 UTC | 2026-12-30 17:00 UTC | LIVE: SPENGLER CUP: SEMI-FINALS 1, ice hockey |  |
-| 2026-12-30 17:00 UTC | 2026-12-30 19:00 UTC | LIVE: ABA2 LEAGUE: PODGORICA - TFT SKOPJE, basketball |  |
-| 2026-12-30 19:00 UTC | 2026-12-30 19:30 UTC | We live for basketball |  |
-| 2026-12-30 19:30 UTC | 2026-12-30 21:30 UTC | LIVE: PREMIER LEAGUE: FULHAM - ARSENAL, football |  |
-| 2026-12-30 21:30 UTC | 2026-12-30 22:00 UTC | Red Bull: Skate Tales, Peter Hewitt - legenda undergrounda u San Diegu, reality show |  |
-| 2026-12-30 22:00 UTC | 2026-12-31 00:00 UTC | SPENGLER CUP: SEMI-FINALS 2, ice hockey |  |
 | 2026-12-31 00:00 UTC | 2026-12-31 01:00 UTC | CHAMPIONS LEAGUE: SUMMARY, football |  |
 | 2026-12-31 01:00 UTC | 2026-12-31 04:00 UTC | NFL: DETROIT - NY GIANTS, američki nogomet |  |
 | 2026-12-31 04:00 UTC | 2026-12-31 06:00 UTC | CHAMPIONS LEAGUE: VILLAREAL - SABAH, football |  |
@@ -693,26 +693,27 @@
 | 2027-01-02 06:00 UTC | 2027-01-02 06:30 UTC | We live for football |  |
 | 2027-01-02 06:30 UTC | 2027-01-02 07:00 UTC | Red Bull: Skate Tales, Osaka Daggers, reality show |  |
 | 2027-01-02 07:00 UTC | 2027-01-02 08:30 UTC | ABA LIGA: SPARTAK - MEGA, košarka |  |
+| 2027-01-02 08:30 UTC | 2027-01-02 10:00 UTC | EUROPEAN CHAMPIONSHIP WOMEN: SEMI-FINALS 2, handball |  |
+| 2027-01-02 10:00 UTC | 2027-01-02 11:15 UTC | ANNOUNCEMENT OF THE ITALIAN LEAGUE, studio |  |
+| 2027-01-02 11:15 UTC | 2027-01-02 12:30 UTC | PREMIER LEAGUE ANNOUNCEMENT, studio |  |
+| 2027-01-02 12:30 UTC | 2027-01-02 14:30 UTC | LIVE: PREMIER LEAGUE: BRIGHTON - MANCHESTER UNITED, football |  |
+| 2027-01-02 14:30 UTC | 2027-01-02 15:00 UTC | Red Bull: Skate Tales, Behind the scenes of the Dime Glory Challenge, reality show |  |
+| 2027-01-02 15:00 UTC | 2027-01-02 17:00 UTC | LIVE: PREMIER LEAGUE: SUNDERLAND - HULL, football |  |
+| 2027-01-02 17:00 UTC | 2027-01-02 17:30 UTC | NFL: NFL GAMEDAY, the show |  |
+| 2027-01-02 17:30 UTC | 2027-01-02 19:45 UTC | LIVE: PREMIER LEAGUE: BOURNEMOUTH - ASTON VILLA, football |  |
+| 2027-01-02 19:45 UTC | 2027-01-02 22:00 UTC | LIVE: ITALIAN LEAGUE: MONZA - MILAN, football |  |
+| 2027-01-02 22:00 UTC | 2027-01-03 00:00 UTC | PREMIER LEAGUE: ARSENAL - IPSWICH, football |  |
+| 2027-01-03 00:00 UTC | 2027-01-03 01:00 UTC | CHAMPIONS LEAGUE: SUMMARY, football |  |
+| 2027-01-03 01:00 UTC | 2027-01-03 04:00 UTC | NFL: KANSAS CITY - SAN FRANCISCO, američki nogomet |  |
+| 2027-01-03 04:00 UTC | 2027-01-03 06:00 UTC | CHAMPIONS LEAGUE: INTER - STUTTGART, football |  |
+| 2027-01-03 06:00 UTC | 2027-01-03 06:30 UTC | Out of frame |  |
+| 2027-01-03 06:30 UTC | 2027-01-03 07:00 UTC | Red Bull: Life on the Line |  |
+| 2027-01-03 07:00 UTC | 2027-01-03 08:30 UTC | ABA LIGA: ZADAR - SPARTAK, basketball |  |
 
-## Arena3Premium.ba (44 programmes)
+## Arena3Premium.ba (45 programmes)
 
 | Start (UTC) | Stop (UTC) | Title | Sub-title / Description |
 |---|---|---|---|
-| 2026-12-29 22:00 UTC | 2026-12-30 00:00 UTC | Football - Spanish League: Celta - Atletico Madrid 20.12. | Primera or popularly La Liga is the first Spanish football league. With as many as 22 European Championship titles won, the Spanish Premier League has been considered the best European football league for years. Founded in 1929, Primera has 20 teams that try to collect the most points in the 38 rounds of the season. Real Madrid managed to do that the most times, while the second most successful team is Barcelona. In addition to the top teams, the Spanish league is also characterized by the extremely technical mentality of the game of most clubs with the aim of outplaying the opponent. |
-| 2026-12-30 00:00 UTC | 2026-12-30 02:00 UTC | Football - Spanish league: Alaves - Elche 20.12. | Primera or popularly La Liga is the first Spanish football league. With as many as 22 European Championship titles won, the Spanish Premier League has been considered the best European football league for years. Founded in 1929, Primera has 20 teams that try to collect the most points in the 38 rounds of the season. Real Madrid managed to do that the most times, while the second most successful team is Barcelona. In addition to the top teams, the Spanish league is also characterized by the extremely technical mentality of the game of most clubs with the aim of outplaying the opponent. |
-| 2026-12-30 02:00 UTC | 2026-12-30 04:00 UTC | Football - Spanish league: Deportivo - Real Madrid 20.12. | Primera or popularly La Liga is the first Spanish football league. With as many as 22 European Championship titles won, the Spanish Premier League has been considered the best European football league for years. Founded in 1929, Primera has 20 teams that try to collect the most points in the 38 rounds of the season. Real Madrid managed to do that the most times, while the second most successful team is Barcelona. In addition to the top teams, the Spanish league is also characterized by the extremely technical mentality of the game of most clubs with the aim of outplaying the opponent. |
-| 2026-12-30 04:00 UTC | 2026-12-30 06:00 UTC | Football - Spanish league: Valencia - Espanyol 19.12. | Primera or popularly La Liga is the first Spanish football league. With as many as 22 European Championship titles won, the Spanish Premier League has been considered the best European football league for years. Founded in 1929, Primera has 20 teams that try to collect the most points in the 38 rounds of the season. Real Madrid managed to do that the most times, while the second most successful team is Barcelona. In addition to the top teams, the Spanish league is also characterized by the extremely technical mentality of the game of most clubs with the aim of outplaying the opponent. |
-| 2026-12-30 06:00 UTC | 2026-12-30 08:00 UTC | Football - Spanish League: Osasuna - Villarreal 19.12. | Primera or popularly La Liga is the first Spanish football league. With as many as 22 European Championship titles won, the Spanish Premier League has been considered the best European football league for years. Founded in 1929, Primera has 20 teams that try to collect the most points in the 38 rounds of the season. Real Madrid managed to do that the most times, while the second most successful team is Barcelona. In addition to the top teams, the Spanish league is also characterized by the extremely technical mentality of the game of most clubs with the aim of outplaying the opponent. |
-| 2026-12-30 08:00 UTC | 2026-12-30 10:00 UTC | Football - Spanish league: Barcelona - Real Sociedad 19.12. | Primera or popularly La Liga is the first Spanish football league. With as many as 22 European Championship titles won, the Spanish Premier League has been considered the best European football league for years. Founded in 1929, Primera has 20 teams that try to collect the most points in the 38 rounds of the season. Real Madrid managed to do that the most times, while the second most successful team is Barcelona. In addition to the top teams, the Spanish league is also characterized by the extremely technical mentality of the game of most clubs with the aim of outplaying the opponent. |
-| 2026-12-30 10:00 UTC | 2026-12-30 12:00 UTC | Football - Spanish League: Celta - Atletico Madrid 20.12. | Primera or popularly La Liga is the first Spanish football league. With as many as 22 European Championship titles won, the Spanish Premier League has been considered the best European football league for years. Founded in 1929, Primera has 20 teams that try to collect the most points in the 38 rounds of the season. Real Madrid managed to do that the most times, while the second most successful team is Barcelona. In addition to the top teams, the Spanish league is also characterized by the extremely technical mentality of the game of most clubs with the aim of outplaying the opponent. |
-| 2026-12-30 12:00 UTC | 2026-12-30 14:00 UTC | Football - Spanish league: Alaves - Elche 20.12. | Primera or popularly La Liga is the first Spanish football league. With as many as 22 European Championship titles won, the Spanish Premier League has been considered the best European football league for years. Founded in 1929, Primera has 20 teams that try to collect the most points in the 38 rounds of the season. Real Madrid managed to do that the most times, while the second most successful team is Barcelona. In addition to the top teams, the Spanish league is also characterized by the extremely technical mentality of the game of most clubs with the aim of outplaying the opponent. |
-| 2026-12-30 14:00 UTC | 2026-12-30 16:00 UTC | Football - Spanish league: Deportivo - Real Madrid 20.12. | Primera or popularly La Liga is the first Spanish football league. With as many as 22 European Championship titles won, the Spanish Premier League has been considered the best European football league for years. Founded in 1929, Primera has 20 teams that try to collect the most points in the 38 rounds of the season. Real Madrid managed to do that the most times, while the second most successful team is Barcelona. In addition to the top teams, the Spanish league is also characterized by the extremely technical mentality of the game of most clubs with the aim of outplaying the opponent. |
-| 2026-12-30 16:00 UTC | 2026-12-30 18:00 UTC | Basketball - Spanish League: Bilbao - Lleida | The Spanish basketball league was founded in 1957 as Liga National and got its current format in 1983 when the ACB organization took control of the competition. According to scoring, League ACB is one of the three best European leagues. Currently, 18 teams participate in the league and play each other twice during the season. The team with the most titles won is Real Madrid, but it is followed closely by Barcelona. The Spanish league has given us some of the world's greatest players and coaches throughout history. |
-| 2026-12-30 18:00 UTC | 2026-12-30 18:30 UTC | La Liga Rookies | The Spanish football championship brings together clubs that compete for the title of champion and the best position in the table during the season. Each round brings new duels, and exciting actions, goals and the fight for important points alternate on the field. Follow the matches of the Spanish league and the performances of the clubs that mark European football with their games. |
-| 2026-12-30 18:30 UTC | 2026-12-30 20:30 UTC | Football - English league: Fulham - Arsenal 30.12. | Every August, 20 teams begin the hunt for the most prized trophy in English football. The English Premier League in the format in which it is played today was founded in 1992 as a continuation of the English League founded back in 1888. The season lasts until May in a two-round system where each team plays 38 games throughout the season. The first winner of the championship is the most trophy English football club, Manchester United. Being the champion of England is the goal that every Premier League player strives for. |
-| 2026-12-30 20:30 UTC | 2026-12-30 21:00 UTC | La Liga Rookies | The Spanish football championship brings together clubs that compete for the title of champion and the best position in the table during the season. Each round brings new duels, and exciting actions, goals and the fight for important points alternate on the field. Follow the matches of the Spanish league and the performances of the clubs that mark European football with their games. |
-| 2026-12-30 21:00 UTC | 2026-12-30 21:30 UTC | La Liga Rookies | The Spanish football championship brings together clubs that compete for the title of champion and the best position in the table during the season. Each round brings new duels, and exciting actions, goals and the fight for important points alternate on the field. Follow the matches of the Spanish league and the performances of the clubs that mark European football with their games. |
-| 2026-12-30 21:30 UTC | 2026-12-30 22:00 UTC | La Liga Rookies | The Spanish football championship brings together clubs that compete for the title of champion and the best position in the table during the season. Each round brings new duels, and exciting actions, goals and the fight for important points alternate on the field. Follow the matches of the Spanish league and the performances of the clubs that mark European football with their games. |
 | 2026-12-30 22:00 UTC | 2026-12-31 00:00 UTC | Football - Spanish league: Valencia - Espanyol 19.12. | Primera or popularly La Liga is the first Spanish football league. With as many as 22 European Championship titles won, the Spanish Premier League has been considered the best European football league for years. Founded in 1929, Primera has 20 teams that try to collect the most points in the 38 rounds of the season. Real Madrid managed to do that the most times, while the second most successful team is Barcelona. In addition to the top teams, the Spanish league is also characterized by the extremely technical mentality of the game of most clubs with the aim of outplaying the opponent. |
 | 2026-12-31 00:00 UTC | 2026-12-31 02:00 UTC | Football - Spanish League: Osasuna - Villarreal 19.12. | Primera or popularly La Liga is the first Spanish football league. With as many as 22 European Championship titles won, the Spanish Premier League has been considered the best European football league for years. Founded in 1929, Primera has 20 teams that try to collect the most points in the 38 rounds of the season. Real Madrid managed to do that the most times, while the second most successful team is Barcelona. In addition to the top teams, the Spanish league is also characterized by the extremely technical mentality of the game of most clubs with the aim of outplaying the opponent. |
 | 2026-12-31 02:00 UTC | 2026-12-31 04:00 UTC | Football - Spanish league: Barcelona - Real Sociedad 19.12. | Primera or popularly La Liga is the first Spanish football league. With as many as 22 European Championship titles won, the Spanish Premier League has been considered the best European football league for years. Founded in 1929, Primera has 20 teams that try to collect the most points in the 38 rounds of the season. Real Madrid managed to do that the most times, while the second most successful team is Barcelona. In addition to the top teams, the Spanish league is also characterized by the extremely technical mentality of the game of most clubs with the aim of outplaying the opponent. |
@@ -742,6 +743,22 @@
 | 2027-01-02 02:00 UTC | 2027-01-02 04:00 UTC | Football - Spanish league: Barcelona - Real Sociedad 19.12. | Primera or popularly La Liga is the first Spanish football league. With as many as 22 European Championship titles won, the Spanish Premier League has been considered the best European football league for years. Founded in 1929, Primera has 20 teams that try to collect the most points in the 38 rounds of the season. Real Madrid managed to do that the most times, while the second most successful team is Barcelona. In addition to the top teams, the Spanish league is also characterized by the extremely technical mentality of the game of most clubs with the aim of outplaying the opponent. |
 | 2027-01-02 04:00 UTC | 2027-01-02 06:00 UTC | Football - Spanish League: Ath. Bilbao - Betis 21.12. | Primera or popularly La Liga is the first Spanish football league. With as many as 22 European Championship titles won, the Spanish Premier League has been considered the best European football league for years. Founded in 1929, Primera has 20 teams that try to collect the most points in the 38 rounds of the season. Real Madrid managed to do that the most times, while the second most successful team is Barcelona. In addition to the top teams, the Spanish league is also characterized by the extremely technical mentality of the game of most clubs with the aim of outplaying the opponent. |
 | 2027-01-02 06:00 UTC | 2027-01-02 08:00 UTC | Football - Spanish league: Alaves - Elche 20.12. | Primera or popularly La Liga is the first Spanish football league. With as many as 22 European Championship titles won, the Spanish Premier League has been considered the best European football league for years. Founded in 1929, Primera has 20 teams that try to collect the most points in the 38 rounds of the season. Real Madrid managed to do that the most times, while the second most successful team is Barcelona. In addition to the top teams, the Spanish league is also characterized by the extremely technical mentality of the game of most clubs with the aim of outplaying the opponent. |
+| 2027-01-02 08:00 UTC | 2027-01-02 10:00 UTC | Football - Spanish league: Deportivo - Real Madrid 20.12. | Primera or popularly La Liga is the first Spanish football league. With as many as 22 European Championship titles won, the Spanish Premier League has been considered the best European football league for years. Founded in 1929, Primera has 20 teams that try to collect the most points in the 38 rounds of the season. Real Madrid managed to do that the most times, while the second most successful team is Barcelona. In addition to the top teams, the Spanish league is also characterized by the extremely technical mentality of the game of most clubs with the aim of outplaying the opponent. |
+| 2027-01-02 10:00 UTC | 2027-01-02 12:00 UTC | Football - Spanish league: Valencia - Espanyol 19.12. | Primera or popularly La Liga is the first Spanish football league. With as many as 22 European Championship titles won, the Spanish Premier League has been considered the best European football league for years. Founded in 1929, Primera has 20 teams that try to collect the most points in the 38 rounds of the season. Real Madrid managed to do that the most times, while the second most successful team is Barcelona. In addition to the top teams, the Spanish league is also characterized by the extremely technical mentality of the game of most clubs with the aim of outplaying the opponent. |
+| 2027-01-02 12:00 UTC | 2027-01-02 14:00 UTC | Football - Spanish league: Rayo Vallecano - Atletico Madrid | Primera or popularly La Liga is the first Spanish football league. With as many as 22 European Championship titles won, the Spanish Premier League has been considered the best European football league for years. Founded in 1929, Primera has 20 teams that try to collect the most points in the 38 rounds of the season. Real Madrid managed to do that the most times, while the second most successful team is Barcelona. In addition to the top teams, the Spanish league is also characterized by the extremely technical mentality of the game of most clubs with the aim of outplaying the opponent. |
+| 2027-01-02 14:00 UTC | 2027-01-02 14:15 UTC | La Liga Rookies | The Spanish football championship brings together clubs that compete for the title of champion and the best position in the table during the season. Each round brings new duels, and exciting actions, goals and the fight for important points alternate on the field. Follow the matches of the Spanish league and the performances of the clubs that mark European football with their games. |
+| 2027-01-02 14:15 UTC | 2027-01-02 16:15 UTC | Football - Spanish League: Levante - Valencia | Primera or popularly La Liga is the first Spanish football league. With as many as 22 European Championship titles won, the Spanish Premier League has been considered the best European football league for years. Founded in 1929, Primera has 20 teams that try to collect the most points in the 38 rounds of the season. Real Madrid managed to do that the most times, while the second most successful team is Barcelona. In addition to the top teams, the Spanish league is also characterized by the extremely technical mentality of the game of most clubs with the aim of outplaying the opponent. |
+| 2027-01-02 16:15 UTC | 2027-01-02 16:30 UTC | La Liga Rookies | The Spanish football championship brings together clubs that compete for the title of champion and the best position in the table during the season. Each round brings new duels, and exciting actions, goals and the fight for important points alternate on the field. Follow the matches of the Spanish league and the performances of the clubs that mark European football with their games. |
+| 2027-01-02 16:30 UTC | 2027-01-02 18:30 UTC | Football - Spanish league: Real Sociedad - Osasuna | Primera or popularly La Liga is the first Spanish football league. With as many as 22 European Championship titles won, the Spanish Premier League has been considered the best European football league for years. Founded in 1929, Primera has 20 teams that try to collect the most points in the 38 rounds of the season. Real Madrid managed to do that the most times, while the second most successful team is Barcelona. In addition to the top teams, the Spanish league is also characterized by the extremely technical mentality of the game of most clubs with the aim of outplaying the opponent. |
+| 2027-01-02 18:30 UTC | 2027-01-02 19:00 UTC | La Liga Rookies | The Spanish football championship brings together clubs that compete for the title of champion and the best position in the table during the season. Each round brings new duels, and exciting actions, goals and the fight for important points alternate on the field. Follow the matches of the Spanish league and the performances of the clubs that mark European football with their games. |
+| 2027-01-02 19:00 UTC | 2027-01-02 21:00 UTC | Football - Spanish League: Espanyol - Barcelona | Primera or popularly La Liga is the first Spanish football league. With as many as 22 European Championship titles won, the Spanish Premier League has been considered the best European football league for years. Founded in 1929, Primera has 20 teams that try to collect the most points in the 38 rounds of the season. Real Madrid managed to do that the most times, while the second most successful team is Barcelona. In addition to the top teams, the Spanish league is also characterized by the extremely technical mentality of the game of most clubs with the aim of outplaying the opponent. |
+| 2027-01-02 21:00 UTC | 2027-01-02 21:30 UTC | La Liga Rookies | The Spanish football championship brings together clubs that compete for the title of champion and the best position in the table during the season. Each round brings new duels, and exciting actions, goals and the fight for important points alternate on the field. Follow the matches of the Spanish league and the performances of the clubs that mark European football with their games. |
+| 2027-01-02 21:30 UTC | 2027-01-02 22:00 UTC | La Liga Rookies | The Spanish football championship brings together clubs that compete for the title of champion and the best position in the table during the season. Each round brings new duels, and exciting actions, goals and the fight for important points alternate on the field. Follow the matches of the Spanish league and the performances of the clubs that mark European football with their games. |
+| 2027-01-02 22:00 UTC | 2027-01-03 00:00 UTC | Football - Spanish league: Rayo Vallecano - Atletico Madrid 2.1. | Primera or popularly La Liga is the first Spanish football league. With as many as 22 European Championship titles won, the Spanish Premier League has been considered the best European football league for years. Founded in 1929, Primera has 20 teams that try to collect the most points in the 38 rounds of the season. Real Madrid managed to do that the most times, while the second most successful team is Barcelona. In addition to the top teams, the Spanish league is also characterized by the extremely technical mentality of the game of most clubs with the aim of outplaying the opponent. |
+| 2027-01-03 00:00 UTC | 2027-01-03 02:00 UTC | Football - Spanish league: Levante - Valencia 2.1. | Primera or popularly La Liga is the first Spanish football league. With as many as 22 European Championship titles won, the Spanish Premier League has been considered the best European football league for years. Founded in 1929, Primera has 20 teams that try to collect the most points in the 38 rounds of the season. Real Madrid managed to do that the most times, while the second most successful team is Barcelona. In addition to the top teams, the Spanish league is also characterized by the extremely technical mentality of the game of most clubs with the aim of outplaying the opponent. |
+| 2027-01-03 02:00 UTC | 2027-01-03 04:00 UTC | Football - Spanish league: Real Sociedad - Osasuna 2.1. | Primera or popularly La Liga is the first Spanish football league. With as many as 22 European Championship titles won, the Spanish Premier League has been considered the best European football league for years. Founded in 1929, Primera has 20 teams that try to collect the most points in the 38 rounds of the season. Real Madrid managed to do that the most times, while the second most successful team is Barcelona. In addition to the top teams, the Spanish league is also characterized by the extremely technical mentality of the game of most clubs with the aim of outplaying the opponent. |
+| 2027-01-03 04:00 UTC | 2027-01-03 06:00 UTC | Football - Spanish league: Rayo Vallecano - Atletico Madrid 2.1. | Primera or popularly La Liga is the first Spanish football league. With as many as 22 European Championship titles won, the Spanish Premier League has been considered the best European football league for years. Founded in 1929, Primera has 20 teams that try to collect the most points in the 38 rounds of the season. Real Madrid managed to do that the most times, while the second most successful team is Barcelona. In addition to the top teams, the Spanish league is also characterized by the extremely technical mentality of the game of most clubs with the aim of outplaying the opponent. |
+| 2027-01-03 06:00 UTC | 2027-01-03 08:00 UTC | Football - Spanish league: Levante - Valencia 2.1. | Primera or popularly La Liga is the first Spanish football league. With as many as 22 European Championship titles won, the Spanish Premier League has been considered the best European football league for years. Founded in 1929, Primera has 20 teams that try to collect the most points in the 38 rounds of the season. Real Madrid managed to do that the most times, while the second most successful team is Barcelona. In addition to the top teams, the Spanish league is also characterized by the extremely technical mentality of the game of most clubs with the aim of outplaying the opponent. |
 
 ## CanalPlusFoot.fr (61 programmes)
 
@@ -813,14 +830,6 @@
 
 | Start (UTC) | Stop (UTC) | Title | Sub-title / Description |
 |---|---|---|---|
-| 2026-12-29 06:00 UTC | 2026-12-29 08:00 UTC | Experience CANAL+ events live | Experience CANAL+ events live. |
-| 2026-12-29 08:00 UTC | 2026-12-29 11:00 UTC | Experience CANAL+ events live | Experience CANAL+ events live. |
-| 2026-12-29 11:00 UTC | 2026-12-29 15:00 UTC | Experience CANAL+ events live | Experience CANAL+ events live. |
-| 2026-12-29 15:00 UTC | 2026-12-29 18:25 UTC | Experience CANAL+ events live | Experience CANAL+ events live. |
-| 2026-12-29 18:25 UTC | 2026-12-29 19:25 UTC | Coming up: Hull City / Leeds | Coming up: Hull City / Leeds. |
-| 2026-12-29 19:25 UTC | 2026-12-29 21:25 UTC | Hull City/Leeds | Hull City/Leeds. |
-| 2026-12-29 21:25 UTC | 2026-12-29 22:25 UTC | Completed: Hull City/Leeds | Completed: Hull City/Leeds. |
-| 2026-12-29 22:25 UTC | 2026-12-30 06:00 UTC | Experience CANAL+ events live | Experience CANAL+ events live. |
 | 2026-12-30 06:00 UTC | 2026-12-30 08:00 UTC | Experience CANAL+ events live | Experience CANAL+ events live. |
 | 2026-12-30 08:00 UTC | 2026-12-30 11:00 UTC | Experience CANAL+ events live | Experience CANAL+ events live. |
 | 2026-12-30 11:00 UTC | 2026-12-30 15:00 UTC | Experience CANAL+ events live | Experience CANAL+ events live. |
@@ -842,22 +851,19 @@
 | 2027-01-01 19:00 UTC | 2027-01-01 23:00 UTC | Experience CANAL+ events live | Experience CANAL+ events live. |
 | 2027-01-01 23:00 UTC | 2027-01-02 06:00 UTC | Experience CANAL+ events live | Experience CANAL+ events live. |
 | 2027-01-02 06:00 UTC | 2027-01-02 08:00 UTC | Experience CANAL+ events live | Experience CANAL+ events live. |
+| 2027-01-02 08:00 UTC | 2027-01-02 11:00 UTC | Experience CANAL+ events live | Experience CANAL+ events live. |
+| 2027-01-02 11:00 UTC | 2027-01-02 14:30 UTC | Experience CANAL+ events live | Experience CANAL+ events live. |
+| 2027-01-02 14:30 UTC | 2027-01-02 15:30 UTC | Coming soon: Stade Français Paris / Castres | Coming soon: Stade Français Paris / Castres. |
+| 2027-01-02 15:30 UTC | 2027-01-02 17:30 UTC | Stade Français Paris / Castres | Stade Français Paris / Castres. |
+| 2027-01-02 17:30 UTC | 2027-01-02 18:30 UTC | Completed: Stade Français Paris / Castres | Completed: Stade Français Paris / Castres. |
+| 2027-01-02 18:30 UTC | 2027-01-02 23:00 UTC | Experience CANAL+ events live | Experience CANAL+ events live. |
+| 2027-01-02 23:00 UTC | 2027-01-03 06:00 UTC | Experience CANAL+ events live | Experience CANAL+ events live. |
+| 2027-01-03 06:00 UTC | 2027-01-03 08:00 UTC | Experience CANAL+ events live | Experience CANAL+ events live. |
 
-## CanalPlusPremierLeague.fr (55 programmes)
+## CanalPlusPremierLeague.fr (64 programmes)
 
 | Start (UTC) | Stop (UTC) | Title | Sub-title / Description |
 |---|---|---|---|
-| 2026-12-29 05:00 UTC | 2026-12-29 08:00 UTC | The Premier League on Canal+ | The Premier League on Canal+. |
-| 2026-12-29 08:00 UTC | 2026-12-29 11:00 UTC | The Premier League on Canal+ | The Premier League on Canal+. |
-| 2026-12-29 11:00 UTC | 2026-12-29 16:00 UTC | The Premier League on Canal+ | The Premier League on Canal+. |
-| 2026-12-29 16:00 UTC | 2026-12-29 19:27 UTC | The Premier League on Canal+ | The Premier League on Canal+. |
-| 2026-12-29 19:27 UTC | 2026-12-29 19:54 UTC | Premier League Preview | **18th day** — Premier League Preview. |
-| 2026-12-29 19:54 UTC | 2026-12-29 19:55 UTC | Summary Premier League | **18th day** — Summary Premier League. |
-| 2026-12-29 19:55 UTC | 2026-12-29 20:10 UTC | Sports tray | Sports tray. |
-| 2026-12-29 20:10 UTC | 2026-12-29 22:10 UTC | Everton/Manchester City | **Football. Premier League. 18th day** — Everton/Manchester City. |
-| 2026-12-29 22:10 UTC | 2026-12-29 22:20 UTC | Sports tray | Sports tray. |
-| 2026-12-29 22:20 UTC | 2026-12-29 22:21 UTC | Summary Premier League | **18th day** — Summary Premier League. |
-| 2026-12-29 22:21 UTC | 2026-12-29 23:00 UTC | Hull City/Leeds | **Football. Premier League. 18th day** — Hull City/Leeds. |
 | 2026-12-30 00:03 UTC | 2026-12-30 00:04 UTC | Summary Premier League | **18th day** — Summary Premier League. |
 | 2026-12-30 00:04 UTC | 2026-12-30 01:46 UTC | Tottenham/Brighton & Hove Albion | **Football. Premier League. 18th day** — Tottenham/Brighton & Hove Albion. |
 | 2026-12-30 01:46 UTC | 2026-12-30 05:00 UTC | The Premier League on Canal+ | The Premier League on Canal+. |
@@ -875,33 +881,53 @@
 | 2026-12-30 19:29 UTC | 2026-12-30 22:30 UTC | The Multiplex | **Football. Premier League. 18th day** — The Multiplex. |
 | 2026-12-30 22:30 UTC | 2026-12-30 23:00 UTC | Fulham/Arsenal | **Football. Premier League. 18th day** — Fulham/Arsenal. |
 | 2026-12-31 00:03 UTC | 2026-12-31 00:04 UTC | Summary Premier League | **18th day** — Summary Premier League. |
-| 2026-12-31 00:04 UTC | 2026-12-31 01:46 UTC | Tottenham/Brighton & Hove Albion | **Football. Premier League. 18th day** — Tottenham/Brighton & Hove Albion. |
-| 2026-12-31 01:46 UTC | 2026-12-31 05:00 UTC | The Premier League on Canal+ | The Premier League on Canal+. |
-| 2026-12-31 05:00 UTC | 2026-12-31 08:00 UTC | The Premier League on Canal+ | The Premier League on Canal+. |
-| 2026-12-31 08:00 UTC | 2026-12-31 11:00 UTC | The Premier League on Canal+ | The Premier League on Canal+. |
-| 2026-12-31 11:00 UTC | 2026-12-31 13:59 UTC | The Premier League on Canal+ | The Premier League on Canal+. |
-| 2026-12-31 13:59 UTC | 2026-12-31 14:00 UTC | Summary Premier League | **18th day** — Summary Premier League. |
-| 2026-12-31 14:00 UTC | 2026-12-31 15:42 UTC | Hull City/Leeds | **Football. Premier League. 18th day** — Hull City/Leeds. |
-| 2026-12-31 15:42 UTC | 2026-12-31 15:44 UTC | Summary Premier League | **18th day** — Summary Premier League. |
-| 2026-12-31 15:44 UTC | 2026-12-31 17:25 UTC | Tottenham/Brighton & Hove Albion | **Football. Premier League. 18th day** — Tottenham/Brighton & Hove Albion. |
-| 2026-12-31 17:25 UTC | 2026-12-31 17:27 UTC | Summary Premier League | **18th day** — Summary Premier League. |
-| 2026-12-31 17:27 UTC | 2026-12-31 19:09 UTC | Everton/Manchester City | **Football. Premier League. 18th day** — Everton/Manchester City. |
-| 2026-12-31 19:09 UTC | 2026-12-31 19:10 UTC | Summary Premier League | **18th day** — Summary Premier League. |
-| 2026-12-31 19:10 UTC | 2026-12-31 19:29 UTC | Sports tray | Sports tray. |
-| 2026-12-31 19:29 UTC | 2026-12-31 22:30 UTC | The Multiplex | **Football. Premier League. 18th day** — The Multiplex. |
-| 2026-12-31 22:30 UTC | 2026-12-31 23:00 UTC | Fulham/Arsenal | **Football. Premier League. 18th day** — Fulham/Arsenal. |
+| 2026-12-31 00:14 UTC | 2026-12-31 01:56 UTC | Manchester United/Sunderland | **Football. Premier League. 18th day** — Manchester United/Sunderland. |
+| 2026-12-31 01:56 UTC | 2026-12-31 05:00 UTC | The Premier League on Canal+ | The Premier League on Canal+. |
+| 2026-12-31 05:00 UTC | 2026-12-31 06:01 UTC | The Premier League on Canal+ | The Premier League on Canal+. |
+| 2026-12-31 06:01 UTC | 2026-12-31 07:44 UTC | Crystal Palace / Bournemouth | **Football. Premier League. 18th day** — Crystal Palace/Bournemouth. |
+| 2026-12-31 07:44 UTC | 2026-12-31 09:28 UTC | Manchester United/Sunderland | **Football. Premier League. 18th day** — Manchester United/Sunderland. |
+| 2026-12-31 09:28 UTC | 2026-12-31 11:11 UTC | Hull City/Leeds | **Football. Premier League. 18th day** — Hull City/Leeds. |
+| 2026-12-31 11:11 UTC | 2026-12-31 12:55 UTC | Tottenham/Brighton & Hove Albion | **Football. Premier League. 18th day** — Tottenham/Brighton & Hove Albion. |
+| 2026-12-31 12:55 UTC | 2026-12-31 14:38 UTC | Everton/Manchester City | **Football. Premier League. 18th day** — Everton/Manchester City. |
+| 2026-12-31 14:38 UTC | 2026-12-31 16:22 UTC | Newcastle/Nottingham Forest | **Football. Premier League. 18th day** — Newcastle/Nottingham Forest. |
+| 2026-12-31 16:22 UTC | 2026-12-31 18:05 UTC | Ipswich/Chelsea | **Football. Premier League. 18th day** — Ipswich/Chelsea. |
+| 2026-12-31 18:05 UTC | 2026-12-31 19:49 UTC | Coventry City/Brentford | **Football. Premier League. 18th day** — Coventry City/Brentford. |
+| 2026-12-31 19:49 UTC | 2026-12-31 21:32 UTC | Fulham/Arsenal | **Football. Premier League. 18th day** — Fulham/Arsenal. |
+| 2026-12-31 21:32 UTC | 2026-12-31 23:00 UTC | Aston Villa/Liverpool | **Football. Premier League. 18th day** — Aston Villa/Liverpool. |
 | 2026-12-31 23:14 UTC | 2027-01-01 00:00 UTC | The Premier League on Canal+ | The Premier League on Canal+. |
-| 2027-01-01 00:00 UTC | 2027-01-01 05:00 UTC | The Premier League on Canal+ | The Premier League on Canal+. |
+| 2027-01-01 00:03 UTC | 2027-01-01 00:04 UTC | Summary Premier League | **18th day** — Summary Premier League. |
+| 2027-01-01 00:04 UTC | 2027-01-01 01:46 UTC | Tottenham/Brighton & Hove Albion | **Football. Premier League. 18th day** — Tottenham/Brighton & Hove Albion. |
+| 2027-01-01 01:46 UTC | 2027-01-01 05:00 UTC | The Premier League on Canal+ | The Premier League on Canal+. |
 | 2027-01-01 05:00 UTC | 2027-01-01 08:00 UTC | The Premier League on Canal+ | The Premier League on Canal+. |
 | 2027-01-01 08:00 UTC | 2027-01-01 11:00 UTC | The Premier League on Canal+ | The Premier League on Canal+. |
-| 2027-01-01 11:00 UTC | 2027-01-01 16:00 UTC | The Premier League on Canal+ | The Premier League on Canal+. |
-| 2027-01-01 16:00 UTC | 2027-01-01 19:39 UTC | The Premier League on Canal+ | The Premier League on Canal+. |
-| 2027-01-01 19:39 UTC | 2027-01-01 19:40 UTC | Summary Premier League | **19e journée** — Summary Premier League. |
-| 2027-01-01 19:40 UTC | 2027-01-01 19:55 UTC | Match of ze Day | Match of ze Day. |
-| 2027-01-01 19:55 UTC | 2027-01-01 22:00 UTC | Leeds United / Everton | **Football. Premier League. 19e journée** — Leeds United / Everton. |
-| 2027-01-01 22:00 UTC | 2027-01-01 23:00 UTC | The Premier League on Canal+ | The Premier League on Canal+. |
+| 2027-01-01 11:00 UTC | 2027-01-01 13:59 UTC | The Premier League on Canal+ | The Premier League on Canal+. |
+| 2027-01-01 13:59 UTC | 2027-01-01 14:00 UTC | Summary Premier League | **18th day** — Summary Premier League. |
+| 2027-01-01 14:00 UTC | 2027-01-01 15:42 UTC | Hull City/Leeds | **Football. Premier League. 18th day** — Hull City/Leeds. |
+| 2027-01-01 15:42 UTC | 2027-01-01 15:44 UTC | Summary Premier League | **18th day** — Summary Premier League. |
+| 2027-01-01 15:44 UTC | 2027-01-01 17:25 UTC | Tottenham/Brighton & Hove Albion | **Football. Premier League. 18th day** — Tottenham/Brighton & Hove Albion. |
+| 2027-01-01 17:25 UTC | 2027-01-01 17:27 UTC | Summary Premier League | **18th day** — Summary Premier League. |
+| 2027-01-01 17:27 UTC | 2027-01-01 19:09 UTC | Everton/Manchester City | **Football. Premier League. 18th day** — Everton/Manchester City. |
+| 2027-01-01 19:09 UTC | 2027-01-01 19:10 UTC | Summary Premier League | **18th day** — Summary Premier League. |
+| 2027-01-01 19:10 UTC | 2027-01-01 19:29 UTC | Sports tray | Sports tray. |
+| 2027-01-01 19:29 UTC | 2027-01-01 22:30 UTC | The Multiplex | **Football. Premier League. 18th day** — The Multiplex. |
+| 2027-01-01 22:30 UTC | 2027-01-01 23:00 UTC | Fulham/Arsenal | **Football. Premier League. 18th day** — Fulham/Arsenal. |
 | 2027-01-02 00:00 UTC | 2027-01-02 05:00 UTC | The Premier League on Canal+ | The Premier League on Canal+. |
 | 2027-01-02 05:00 UTC | 2027-01-02 08:00 UTC | The Premier League on Canal+ | The Premier League on Canal+. |
+| 2027-01-02 08:00 UTC | 2027-01-02 10:25 UTC | The Premier League on Canal+ | The Premier League on Canal+. |
+| 2027-01-02 10:25 UTC | 2027-01-02 10:27 UTC | Summary Premier League | **19e journée** — Summary Premier League. |
+| 2027-01-02 10:27 UTC | 2027-01-02 12:09 UTC | Leeds United / Everton | **Football. Premier League. 19e journée** — Leeds United / Everton. |
+| 2027-01-02 12:09 UTC | 2027-01-02 12:10 UTC | Summary Premier League | **19e journée** — Summary Premier League. |
+| 2027-01-02 12:10 UTC | 2027-01-02 12:25 UTC | Sports Saturday | Sports Saturday. |
+| 2027-01-02 12:25 UTC | 2027-01-02 14:35 UTC | Brighton & Hove Albion / Manchester United | **Football. Premier League. 19e journée** — Brighton & Hove Albion/Manchester United. |
+| 2027-01-02 14:35 UTC | 2027-01-02 14:59 UTC | Match of ze Day | Match of ze Day. |
+| 2027-01-02 14:59 UTC | 2027-01-02 17:02 UTC | Multiplex | **Football. Premier League. 19e journée** — Multiplex. |
+| 2027-01-02 17:02 UTC | 2027-01-02 17:25 UTC | Match of ze Day | Match of ze Day. |
+| 2027-01-02 17:25 UTC | 2027-01-02 19:54 UTC | Bournemouth/Aston Villa | **Football. Premier League. 19e journée** — Bournemouth/Aston Villa. |
+| 2027-01-02 19:54 UTC | 2027-01-02 21:38 UTC | Arsenal/Ipswich Town | **Football. Premier League. 19e journée** — Arsenal/Ipswich Town. |
+| 2027-01-02 21:38 UTC | 2027-01-02 23:00 UTC | Liverpool/Coventry City | **Football. Premier League. 19e journée** — Liverpool/Coventry City. |
+| 2027-01-02 23:23 UTC | 2027-01-03 01:05 UTC | Brighton & Hove Albion / Manchester United | **Football. Premier League. 19e journée** — Brighton & Hove Albion/Manchester United. |
+| 2027-01-03 01:05 UTC | 2027-01-03 05:00 UTC | The Premier League on Canal+ | The Premier League on Canal+. |
+| 2027-01-03 05:00 UTC | 2027-01-03 08:00 UTC | The Premier League on Canal+ | The Premier League on Canal+. |
 
 ## CanalPlusSport.fr (55 programmes)
 
@@ -963,11 +989,10 @@
 | 2027-01-01 21:37 UTC | 2027-01-01 23:11 UTC | History of Golf Champions | **Severiano Ballesteros** — De la Ryder Cup à l'US Open en passant par le Masters d'Augusta, retour sur les plus grandes compétitions de golf et les meilleurs adeptes de la discipline. |
 | 2027-01-01 23:11 UTC | 2027-01-02 00:55 UTC | The Top 14 odyssey | **Doc. Sports** — In August 1995, rugby was undergoing a revolution with the transition to professionalism. Today, the French rugby championship, now famous under the name Top14, has become a benchmark competition in the world. Prominent figures of the last thirty years such as Dan Carter, Serge Blanco and Antoine Dupont bear witness to the evolution of this championship by commenting on archives. |
 
-## CanalPlusSport360.fr (84 programmes)
+## CanalPlusSport360.fr (83 programmes)
 
 | Start (UTC) | Stop (UTC) | Title | Sub-title / Description |
 |---|---|---|---|
-| 2026-12-30 00:00 UTC | 2026-12-30 01:51 UTC | The Golf Year 2026: Double shots | **Doc. Sports** — A look back at a year 2026 full of emotions on golf courses around the world. This documentary looks back on the highlights of the season, the notable victories and the exploits of the best players on the circuit. A retrospective which will allow you to relive the great moments of the season, and the great stories which punctuated international golf news. |
 | 2026-12-30 01:51 UTC | 2026-12-30 02:56 UTC | WRC Rally: The year 2026 | **Mag. Motor Sports** — A look back at the 2026 World Rally Championship season, which crowned Elfyn Evans at the wheel of her Toyota for the first time. |
 | 2026-12-30 02:56 UTC | 2026-12-30 05:00 UTC | End of programs | **Miscellaneous** — Closure of the antenna at the end of the day's broadcasts. |
 | 2026-12-30 05:00 UTC | 2026-12-30 07:00 UTC | The news | World tour in brief and images of the latest important news from all sports in the Infosport+ news. |
@@ -1052,47 +1077,10 @@
 | 2027-01-02 00:00 UTC | 2027-01-02 01:05 UTC | Antonelli, the advent | **The F1 year 2026** — The 2026 F1 season, marked by a major technical revolution, ended on December 6 in Abu Dhabi. She saw the coronation of the young Italian driver Kimi Antonelli (Mercedes). |
 | 2027-01-02 01:05 UTC | 2027-01-02 03:05 UTC | Valencia Trials. The highlights | **Preseason Testing** — MotoGP is already starting on CANAL+: experience the pre-season up close with the riders! |
 
-## DigiSport1.ro (116 programmes)
+## DigiSport1.ro (112 programmes)
 
 | Start (UTC) | Stop (UTC) | Title | Sub-title / Description |
 |---|---|---|---|
-| 2026-12-30 05:00 UTC | 2026-12-30 05:19 UTC | Digi Sport news |  |
-| 2026-12-30 05:20 UTC | 2026-12-30 05:39 UTC | Digi Sport news |  |
-| 2026-12-30 05:40 UTC | 2026-12-30 05:59 UTC | Digi Sport news |  |
-| 2026-12-30 06:00 UTC | 2026-12-30 06:19 UTC | Digi Sport news |  |
-| 2026-12-30 06:20 UTC | 2026-12-30 06:39 UTC | Digi Sport news |  |
-| 2026-12-30 06:40 UTC | 2026-12-30 06:59 UTC | Digi Sport news |  |
-| 2026-12-30 07:00 UTC | 2026-12-30 07:19 UTC | Digi Sport news |  |
-| 2026-12-30 07:20 UTC | 2026-12-30 07:39 UTC | Digi Sport news |  |
-| 2026-12-30 07:40 UTC | 2026-12-30 07:59 UTC | Digi Sport news |  |
-| 2026-12-30 08:00 UTC | 2026-12-30 08:14 UTC | Digi Sport news |  |
-| 2026-12-30 08:15 UTC | 2026-12-30 08:59 UTC | Football Club |  |
-| 2026-12-30 09:00 UTC | 2026-12-30 09:14 UTC | Digi Sport news |  |
-| 2026-12-30 09:15 UTC | 2026-12-30 09:59 UTC | Digi Sport Special |  |
-| 2026-12-30 10:00 UTC | 2026-12-30 10:14 UTC | Digi Sport news |  |
-| 2026-12-30 10:15 UTC | 2026-12-30 10:59 UTC | Football Club |  |
-| 2026-12-30 11:00 UTC | 2026-12-30 11:14 UTC | Digi Sport news |  |
-| 2026-12-30 11:15 UTC | 2026-12-30 11:59 UTC | Football Club |  |
-| 2026-12-30 12:00 UTC | 2026-12-30 12:14 UTC | Digi Sport news |  |
-| 2026-12-30 12:15 UTC | 2026-12-30 12:59 UTC | Digi Sport Special |  |
-| 2026-12-30 13:00 UTC | 2026-12-30 13:14 UTC | Digi Sport news |  |
-| 2026-12-30 13:15 UTC | 2026-12-30 13:59 UTC | Digi Sport Special |  |
-| 2026-12-30 14:00 UTC | 2026-12-30 14:14 UTC | Digi Sport news |  |
-| 2026-12-30 14:15 UTC | 2026-12-30 15:14 UTC | Interviews Digi Sport Guest: Daniel Pancu |  |
-| 2026-12-30 15:15 UTC | 2026-12-30 15:44 UTC | LIVE Digi Sport News |  |
-| 2026-12-30 15:45 UTC | 2026-12-30 17:14 UTC | LIVE Digi Sport League |  |
-| 2026-12-30 17:15 UTC | 2026-12-30 17:44 UTC | LIVE Digi Sport News |  |
-| 2026-12-30 17:45 UTC | 2026-12-30 19:14 UTC | LIVE Football Club |  |
-| 2026-12-30 19:15 UTC | 2026-12-30 19:44 UTC | LIVE Digi Sport News |  |
-| 2026-12-30 19:45 UTC | 2026-12-30 20:29 UTC | LIVE Scotland Premiership: Dundee United-Celtic Round 21 |  |
-| 2026-12-30 20:30 UTC | 2026-12-30 20:44 UTC | Digi Sport news |  |
-| 2026-12-30 20:45 UTC | 2026-12-30 21:44 UTC | LIVE Scotland Premiership: Dundee United-Celtic Round 21 |  |
-| 2026-12-30 21:45 UTC | 2026-12-30 21:59 UTC | Digi Sport news |  |
-| 2026-12-30 22:00 UTC | 2026-12-30 23:29 UTC | Digi Sport League |  |
-| 2026-12-30 23:30 UTC | 2026-12-31 00:59 UTC | Football Club |  |
-| 2026-12-31 01:00 UTC | 2026-12-31 01:59 UTC | Interviews Digi Sport Guest: Daniel Pancu |  |
-| 2026-12-31 02:00 UTC | 2026-12-31 03:29 UTC | Digi Sport League |  |
-| 2026-12-31 03:30 UTC | 2026-12-31 04:59 UTC | Football Club |  |
 | 2026-12-31 05:00 UTC | 2026-12-31 05:19 UTC | Digi Sport news |  |
 | 2026-12-31 05:20 UTC | 2026-12-31 05:39 UTC | Digi Sport news |  |
 | 2026-12-31 05:40 UTC | 2026-12-31 05:59 UTC | Digi Sport news |  |
@@ -1154,15 +1142,14 @@
 | 2027-01-01 17:30 UTC | 2027-01-01 18:14 UTC | LIVE Championship: Burnley-Sheffield United Etapa 25 |  |
 | 2027-01-01 18:15 UTC | 2027-01-01 18:29 UTC | Digi Sport news |  |
 | 2027-01-01 18:30 UTC | 2027-01-01 19:29 UTC | LIVE Championship: Burnley-Sheffield United Etapa 25 |  |
-| 2027-01-01 19:30 UTC | 2027-01-01 19:44 UTC | Digi Sport news |  |
-| 2027-01-01 19:45 UTC | 2027-01-01 19:59 UTC | PREMIERA Scotia Premiership: Rezumat Etapa 21 |  |
-| 2027-01-01 20:00 UTC | 2027-01-01 20:29 UTC | PREMIERA Serie A: Avanpremiera Etapa 17 |  |
-| 2027-01-01 20:30 UTC | 2027-01-01 21:29 UTC | Interviews Digi Sport Guest: Rica Raducanu |  |
-| 2027-01-01 21:30 UTC | 2027-01-01 21:59 UTC | Digi Sport news |  |
-| 2027-01-01 22:00 UTC | 2027-01-01 23:29 UTC | Football Club |  |
-| 2027-01-01 23:30 UTC | 2027-01-02 00:59 UTC | Digi Sport League |  |
-| 2027-01-02 01:00 UTC | 2027-01-02 02:29 UTC | Digi Sport Special |  |
-| 2027-01-02 02:30 UTC | 2027-01-02 03:29 UTC | Interviews Digi Sport Guest: Rica Raducanu |  |
+| 2027-01-01 19:30 UTC | 2027-01-01 19:59 UTC | Digi Sport news |  |
+| 2027-01-01 20:00 UTC | 2027-01-01 20:59 UTC | PREMIERA Serie A: Avanpremiera Etapa 17 |  |
+| 2027-01-01 21:00 UTC | 2027-01-01 21:29 UTC | Digi Sport news |  |
+| 2027-01-01 21:30 UTC | 2027-01-01 22:29 UTC | Interviews Digi Sport Guest: Rica Raducanu |  |
+| 2027-01-01 22:30 UTC | 2027-01-01 22:59 UTC | Digi Sport news |  |
+| 2027-01-01 23:00 UTC | 2027-01-02 00:29 UTC | Football Club |  |
+| 2027-01-02 00:30 UTC | 2027-01-02 01:59 UTC | Digi Sport League |  |
+| 2027-01-02 02:00 UTC | 2027-01-02 03:29 UTC | Digi Sport Special |  |
 | 2027-01-02 03:30 UTC | 2027-01-02 04:59 UTC | Documentary: Only us. Cristian Chivu's event |  |
 | 2027-01-02 05:00 UTC | 2027-01-02 05:19 UTC | Digi Sport news |  |
 | 2027-01-02 05:20 UTC | 2027-01-02 05:39 UTC | Digi Sport news |  |
@@ -1172,35 +1159,45 @@
 | 2027-01-02 06:40 UTC | 2027-01-02 06:59 UTC | Digi Sport news |  |
 | 2027-01-02 07:00 UTC | 2027-01-02 07:19 UTC | Digi Sport news |  |
 | 2027-01-02 07:20 UTC | 2027-01-02 07:39 UTC | Digi Sport news |  |
+| 2027-01-02 07:40 UTC | 2027-01-02 07:59 UTC | Digi Sport news |  |
+| 2027-01-02 08:00 UTC | 2027-01-02 09:29 UTC | LIVE Digi Sports Morning |  |
+| 2027-01-02 09:30 UTC | 2027-01-02 09:59 UTC | LIVE Digi Sport News |  |
+| 2027-01-02 10:00 UTC | 2027-01-02 10:59 UTC | Interviews Digi Sport Guest: Rica Raducanu |  |
+| 2027-01-02 11:00 UTC | 2027-01-02 11:29 UTC | LIVE Digi Sport News |  |
+| 2027-01-02 11:30 UTC | 2027-01-02 12:14 UTC | LIVE Serie A: Cagliari-Genoa Stage 17 |  |
+| 2027-01-02 12:15 UTC | 2027-01-02 12:29 UTC | LIVE Digi Sport News |  |
+| 2027-01-02 12:30 UTC | 2027-01-02 13:29 UTC | LIVE Serie A: Cagliari-Genoa Stage 17 |  |
+| 2027-01-02 13:30 UTC | 2027-01-02 13:59 UTC | LIVE Digi Sport News |  |
+| 2027-01-02 14:00 UTC | 2027-01-02 14:44 UTC | LIVE Serie A: Fiorentina-Lazio Round 17 |  |
+| 2027-01-02 14:45 UTC | 2027-01-02 14:59 UTC | Digi Sport news |  |
+| 2027-01-02 15:00 UTC | 2027-01-02 15:59 UTC | LIVE Serie A: Fiorentina-Lazio Round 17 |  |
+| 2027-01-02 16:00 UTC | 2027-01-02 16:59 UTC | LIVE European Football |  |
+| 2027-01-02 17:00 UTC | 2027-01-02 17:44 UTC | LIVE Serie A: Roma-Frosinone Stage 17 |  |
+| 2027-01-02 17:45 UTC | 2027-01-02 17:59 UTC | LIVE European Football |  |
+| 2027-01-02 18:00 UTC | 2027-01-02 18:59 UTC | LIVE Serie A: Roma-Frosinone Stage 17 |  |
+| 2027-01-02 19:00 UTC | 2027-01-02 19:59 UTC | LIVE European Football |  |
+| 2027-01-02 20:00 UTC | 2027-01-02 20:44 UTC | LIVE La Liga: Espanyol-Barcelona Round 18 |  |
+| 2027-01-02 20:45 UTC | 2027-01-02 20:59 UTC | Digi Sport news |  |
+| 2027-01-02 21:00 UTC | 2027-01-02 21:59 UTC | LIVE La Liga: Espanyol-Barcelona Round 18 |  |
+| 2027-01-02 22:00 UTC | 2027-01-02 22:14 UTC | Digi Sport news |  |
+| 2027-01-02 22:15 UTC | 2027-01-02 22:59 UTC | European football |  |
+| 2027-01-02 23:00 UTC | 2027-01-03 00:44 UTC | Serie A: Fiorentina-Lazio Round 17 |  |
+| 2027-01-03 00:45 UTC | 2027-01-03 02:29 UTC | Serie A: Roma-Frosinone Round 17 |  |
+| 2027-01-03 02:30 UTC | 2027-01-03 03:14 UTC | European football |  |
+| 2027-01-03 03:15 UTC | 2027-01-03 04:59 UTC | La Liga: Espanyol-Barcelona Round 18 |  |
+| 2027-01-03 05:00 UTC | 2027-01-03 05:19 UTC | Digi Sport news |  |
+| 2027-01-03 05:20 UTC | 2027-01-03 05:39 UTC | Digi Sport news |  |
+| 2027-01-03 05:40 UTC | 2027-01-03 05:59 UTC | Digi Sport news |  |
+| 2027-01-03 06:00 UTC | 2027-01-03 06:19 UTC | Digi Sport news |  |
+| 2027-01-03 06:20 UTC | 2027-01-03 06:39 UTC | Digi Sport news |  |
+| 2027-01-03 06:40 UTC | 2027-01-03 06:59 UTC | Digi Sport news |  |
+| 2027-01-03 07:00 UTC | 2027-01-03 07:19 UTC | Digi Sport news |  |
+| 2027-01-03 07:20 UTC | 2027-01-03 07:39 UTC | Digi Sport news |  |
 
-## DigiSport2.ro (64 programmes)
+## DigiSport2.ro (55 programmes)
 
 | Start (UTC) | Stop (UTC) | Title | Sub-title / Description |
 |---|---|---|---|
-| 2026-12-30 05:00 UTC | 2026-12-30 05:59 UTC | Bundesliga: Summary Round 13 |  |
-| 2026-12-30 06:00 UTC | 2026-12-30 06:59 UTC | Serie A: Summary Round 13 |  |
-| 2026-12-30 07:00 UTC | 2026-12-30 07:44 UTC | La Liga: Summary Stage 13 |  |
-| 2026-12-30 07:45 UTC | 2026-12-30 08:29 UTC | Superliga: Stage Summaries Stage 13 |  |
-| 2026-12-30 08:30 UTC | 2026-12-30 09:29 UTC | Bundesliga: Summary Round 14 |  |
-| 2026-12-30 09:30 UTC | 2026-12-30 10:29 UTC | Serie A: Summary Round 14 |  |
-| 2026-12-30 10:30 UTC | 2026-12-30 11:14 UTC | La Liga: Summary Stage 14 |  |
-| 2026-12-30 11:15 UTC | 2026-12-30 11:59 UTC | Superliga: Stage Summaries Stage 14 |  |
-| 2026-12-30 12:00 UTC | 2026-12-30 12:59 UTC | Bundesliga: Summary Round 15 |  |
-| 2026-12-30 13:00 UTC | 2026-12-30 13:59 UTC | Serie A: Summary Stage 15 |  |
-| 2026-12-30 14:00 UTC | 2026-12-30 14:44 UTC | La Liga: Summary Stage 15 |  |
-| 2026-12-30 14:45 UTC | 2026-12-30 15:29 UTC | Summaries UEFA Europa League stage 4 / Conference League stage 3 |  |
-| 2026-12-30 15:30 UTC | 2026-12-30 16:29 UTC | Champions League: Stage Summaries Stage 4 |  |
-| 2026-12-30 16:30 UTC | 2026-12-30 17:14 UTC | Champions League: Stage Summaries Stage 4 |  |
-| 2026-12-30 17:15 UTC | 2026-12-30 17:59 UTC | Premier England Championship: Summary Round 24 |  |
-| 2026-12-30 18:00 UTC | 2026-12-30 19:44 UTC | Portugal League: Benfica-Sporting Stage 16 |  |
-| 2026-12-30 19:45 UTC | 2026-12-30 20:44 UTC | Interviews Digi Sport Guest: Daniel Pancu |  |
-| 2026-12-30 20:45 UTC | 2026-12-30 20:59 UTC | Digi Sport news |  |
-| 2026-12-30 21:00 UTC | 2026-12-31 00:59 UTC | Kickboxing: Colosseum Tournament 50 Suceava |  |
-| 2026-12-31 01:00 UTC | 2026-12-31 01:44 UTC | La Liga: Summary Stage 15 |  |
-| 2026-12-31 01:45 UTC | 2026-12-31 02:29 UTC | Superliga: Stage Summaries Stage 15 |  |
-| 2026-12-31 02:30 UTC | 2026-12-31 03:14 UTC | Summaries UEFA Europa League stage 4 / Conference League stage 3 |  |
-| 2026-12-31 03:15 UTC | 2026-12-31 04:14 UTC | Champions League: Stage Summaries Stage 4 |  |
-| 2026-12-31 04:15 UTC | 2026-12-31 04:59 UTC | Champions League: Stage Summaries Stage 4 |  |
 | 2026-12-31 05:00 UTC | 2026-12-31 05:59 UTC | Bundesliga: Summary Round 12 |  |
 | 2026-12-31 06:00 UTC | 2026-12-31 06:59 UTC | Serie A: Summary Round 14 |  |
 | 2026-12-31 07:00 UTC | 2026-12-31 07:44 UTC | La Liga: Summary Stage 15 |  |
@@ -1241,56 +1238,26 @@
 | 2027-01-02 04:00 UTC | 2027-01-02 04:59 UTC | LIVE Tenis: United Cup Ziua 2 |  |
 | 2027-01-02 05:00 UTC | 2027-01-02 06:59 UTC | LIVE Tenis: United Cup Ziua 2 |  |
 | 2027-01-02 07:00 UTC | 2027-01-02 08:59 UTC | LIVE Tenis: United Cup Ziua 2 |  |
+| 2027-01-02 09:00 UTC | 2027-01-02 10:59 UTC | LIVE Tenis: United Cup Ziua 2 |  |
+| 2027-01-02 11:00 UTC | 2027-01-02 12:59 UTC | LIVE Tenis: United Cup Ziua 2 |  |
+| 2027-01-02 13:00 UTC | 2027-01-02 14:59 UTC | LIVE La Liga: Rayo Vallecano-Atletico Madrid Round 18 |  |
+| 2027-01-02 15:00 UTC | 2027-01-02 15:14 UTC | Digi Sport news |  |
+| 2027-01-02 15:15 UTC | 2027-01-02 17:14 UTC | LIVE La Liga: Levante-Valencia Round 18 |  |
+| 2027-01-02 17:15 UTC | 2027-01-02 17:29 UTC | Digi Sport news |  |
+| 2027-01-02 17:30 UTC | 2027-01-02 19:29 UTC | LIVE La Liga: Real Sociedad-Osasuna Stage 18 |  |
+| 2027-01-02 19:30 UTC | 2027-01-02 19:44 UTC | Digi Sport news |  |
+| 2027-01-02 19:45 UTC | 2027-01-02 21:44 UTC | LIVE Serie A: Monza-Milan Stage 17 |  |
+| 2027-01-02 21:45 UTC | 2027-01-02 23:29 UTC | Tennis: United Cup Day 2 |  |
+| 2027-01-02 23:30 UTC | 2027-01-03 01:29 UTC | LIVE Tennis: United Cup Day 3 |  |
+| 2027-01-03 01:30 UTC | 2027-01-03 03:59 UTC | LIVE Tennis: United Cup Day 3 |  |
+| 2027-01-03 04:00 UTC | 2027-01-03 04:59 UTC | LIVE Tennis: United Cup Day 3 |  |
+| 2027-01-03 05:00 UTC | 2027-01-03 05:59 UTC | LIVE Tennis: United Cup Day 3 |  |
+| 2027-01-03 06:00 UTC | 2027-01-03 07:59 UTC | LIVE Tennis: United Cup Day 3 |  |
 
-## DigiSport3.ro (146 programmes)
+## DigiSport3.ro (143 programmes)
 
 | Start (UTC) | Stop (UTC) | Title | Sub-title / Description |
 |---|---|---|---|
-| 2026-12-30 05:00 UTC | 2026-12-30 05:14 UTC | Morning gymnastics |  |
-| 2026-12-30 05:15 UTC | 2026-12-30 05:29 UTC | Morning gymnastics |  |
-| 2026-12-30 05:30 UTC | 2026-12-30 05:44 UTC | Morning gymnastics |  |
-| 2026-12-30 05:45 UTC | 2026-12-30 05:59 UTC | Morning gymnastics |  |
-| 2026-12-30 06:00 UTC | 2026-12-30 06:14 UTC | Morning gymnastics |  |
-| 2026-12-30 06:15 UTC | 2026-12-30 06:29 UTC | Morning gymnastics |  |
-| 2026-12-30 06:30 UTC | 2026-12-30 06:44 UTC | Morning gymnastics |  |
-| 2026-12-30 06:45 UTC | 2026-12-30 06:59 UTC | Morning gymnastics |  |
-| 2026-12-30 07:00 UTC | 2026-12-30 07:14 UTC | Morning gymnastics |  |
-| 2026-12-30 07:15 UTC | 2026-12-30 07:29 UTC | Morning gymnastics |  |
-| 2026-12-30 07:30 UTC | 2026-12-30 07:44 UTC | Morning gymnastics |  |
-| 2026-12-30 07:45 UTC | 2026-12-30 07:59 UTC | Morning gymnastics |  |
-| 2026-12-30 08:00 UTC | 2026-12-30 08:14 UTC | Digi Show |  |
-| 2026-12-30 08:15 UTC | 2026-12-30 08:59 UTC | Digi Sport news |  |
-| 2026-12-30 09:00 UTC | 2026-12-30 09:14 UTC | Digi Show |  |
-| 2026-12-30 09:15 UTC | 2026-12-30 09:59 UTC | Digi Sport news |  |
-| 2026-12-30 10:00 UTC | 2026-12-30 10:14 UTC | Digi Show |  |
-| 2026-12-30 10:15 UTC | 2026-12-30 10:59 UTC | Digi Sport news |  |
-| 2026-12-30 11:00 UTC | 2026-12-30 11:14 UTC | Digi Show |  |
-| 2026-12-30 11:15 UTC | 2026-12-30 11:59 UTC | Digi Sport news |  |
-| 2026-12-30 12:00 UTC | 2026-12-30 12:14 UTC | Digi Show |  |
-| 2026-12-30 12:15 UTC | 2026-12-30 12:59 UTC | Digi Sport news |  |
-| 2026-12-30 13:00 UTC | 2026-12-30 13:14 UTC | Digi Show |  |
-| 2026-12-30 13:15 UTC | 2026-12-30 13:59 UTC | Digi Sport news |  |
-| 2026-12-30 14:00 UTC | 2026-12-30 14:14 UTC | Scotland Premiership: Round 20 Summary |  |
-| 2026-12-30 14:15 UTC | 2026-12-30 15:14 UTC | Digi Sport news |  |
-| 2026-12-30 15:15 UTC | 2026-12-30 15:29 UTC | Digi Show |  |
-| 2026-12-30 15:30 UTC | 2026-12-30 15:44 UTC | Digi Show |  |
-| 2026-12-30 15:45 UTC | 2026-12-30 16:44 UTC | Digi Sport news |  |
-| 2026-12-30 16:45 UTC | 2026-12-30 17:14 UTC | Digi Sport news |  |
-| 2026-12-30 17:15 UTC | 2026-12-30 17:29 UTC | Digi Show |  |
-| 2026-12-30 17:30 UTC | 2026-12-30 17:44 UTC | Digi Show |  |
-| 2026-12-30 17:45 UTC | 2026-12-30 18:44 UTC | Digi Sport news |  |
-| 2026-12-30 18:45 UTC | 2026-12-30 19:44 UTC | Bundesliga: Special Midseason Review |  |
-| 2026-12-30 19:45 UTC | 2026-12-30 20:14 UTC | Digi Sport news |  |
-| 2026-12-30 20:15 UTC | 2026-12-30 21:14 UTC | ATP Store 2026 Season Review |  |
-| 2026-12-30 21:15 UTC | 2026-12-30 21:44 UTC | Digi Sport news |  |
-| 2026-12-30 21:45 UTC | 2026-12-30 21:59 UTC | Digi Show |  |
-| 2026-12-30 22:00 UTC | 2026-12-30 22:59 UTC | Digi Sport news |  |
-| 2026-12-30 23:00 UTC | 2026-12-30 23:59 UTC | Digi Sport news |  |
-| 2026-12-31 00:00 UTC | 2026-12-31 00:59 UTC | Digi Sport news |  |
-| 2026-12-31 01:00 UTC | 2026-12-31 01:59 UTC | Digi Sport news |  |
-| 2026-12-31 02:00 UTC | 2026-12-31 02:59 UTC | Digi Sport news |  |
-| 2026-12-31 03:00 UTC | 2026-12-31 03:59 UTC | Digi Sport news |  |
-| 2026-12-31 04:00 UTC | 2026-12-31 04:59 UTC | Digi Sport news |  |
 | 2026-12-31 05:00 UTC | 2026-12-31 05:14 UTC | Morning gymnastics |  |
 | 2026-12-31 05:15 UTC | 2026-12-31 05:29 UTC | Morning gymnastics |  |
 | 2026-12-31 05:30 UTC | 2026-12-31 05:44 UTC | Morning gymnastics |  |
@@ -1356,7 +1323,7 @@
 | 2027-01-01 10:15 UTC | 2027-01-01 10:59 UTC | Digi Sport news |  |
 | 2027-01-01 11:00 UTC | 2027-01-01 11:14 UTC | Digi Show |  |
 | 2027-01-01 11:15 UTC | 2027-01-01 11:59 UTC | Digi Sport news |  |
-| 2027-01-01 12:00 UTC | 2027-01-01 12:29 UTC | England Championship: Summary Round 23 |  |
+| 2027-01-01 12:00 UTC | 2027-01-01 12:29 UTC | England Championship: Summary Round 24 |  |
 | 2027-01-01 12:30 UTC | 2027-01-01 13:14 UTC | Digi Sport news |  |
 | 2027-01-01 13:15 UTC | 2027-01-01 13:29 UTC | Digi Show |  |
 | 2027-01-01 13:30 UTC | 2027-01-01 14:29 UTC | Digi Sport news |  |
@@ -1392,22 +1359,53 @@
 | 2027-01-02 06:45 UTC | 2027-01-02 06:59 UTC | Morning gymnastics |  |
 | 2027-01-02 07:00 UTC | 2027-01-02 07:14 UTC | Morning gymnastics |  |
 | 2027-01-02 07:15 UTC | 2027-01-02 07:29 UTC | Morning gymnastics |  |
+| 2027-01-02 07:30 UTC | 2027-01-02 07:44 UTC | Morning gymnastics |  |
+| 2027-01-02 07:45 UTC | 2027-01-02 07:59 UTC | Morning gymnastics |  |
+| 2027-01-02 08:00 UTC | 2027-01-02 08:29 UTC | Digi Sport news |  |
+| 2027-01-02 08:30 UTC | 2027-01-02 08:59 UTC | Serie A: Avanpremiera Etapa 17 |  |
+| 2027-01-02 09:00 UTC | 2027-01-02 09:29 UTC | Digi Sport news |  |
+| 2027-01-02 09:30 UTC | 2027-01-02 09:59 UTC | La Liga: Avanpremiera Etapa 18 |  |
+| 2027-01-02 10:00 UTC | 2027-01-02 10:59 UTC | Digi Sport news |  |
+| 2027-01-02 11:00 UTC | 2027-01-02 11:29 UTC | Serie A: Avanpremiera Etapa 17 |  |
+| 2027-01-02 11:30 UTC | 2027-01-02 12:14 UTC | Digi Sport news |  |
+| 2027-01-02 12:15 UTC | 2027-01-02 12:29 UTC | Scottish Premiership: Round 21 Summary |  |
+| 2027-01-02 12:30 UTC | 2027-01-02 12:59 UTC | Digi Sport news |  |
+| 2027-01-02 13:00 UTC | 2027-01-02 13:59 UTC | Live Tennis: United Cup |  |
+| 2027-01-02 14:00 UTC | 2027-01-02 15:59 UTC | Live Serie A: Turin-Venice Stage 17 |  |
+| 2027-01-02 16:00 UTC | 2027-01-02 16:29 UTC | Digi Sport news |  |
+| 2027-01-02 16:30 UTC | 2027-01-02 16:44 UTC | Digi Show |  |
+| 2027-01-02 16:45 UTC | 2027-01-02 17:14 UTC | Digi Sport news |  |
+| 2027-01-02 17:15 UTC | 2027-01-02 17:29 UTC | Digi Show |  |
+| 2027-01-02 17:30 UTC | 2027-01-02 17:59 UTC | Digi Sport news |  |
+| 2027-01-02 18:00 UTC | 2027-01-02 18:14 UTC | Digi Show |  |
+| 2027-01-02 18:15 UTC | 2027-01-02 18:44 UTC | Digi Sport news |  |
+| 2027-01-02 18:45 UTC | 2027-01-02 18:59 UTC | Digi Show |  |
+| 2027-01-02 19:00 UTC | 2027-01-02 19:29 UTC | Digi Sport news |  |
+| 2027-01-02 19:30 UTC | 2027-01-02 19:44 UTC | Digi Show |  |
+| 2027-01-02 19:45 UTC | 2027-01-02 20:29 UTC | Digi Sport news |  |
+| 2027-01-02 20:30 UTC | 2027-01-02 22:29 UTC | Live Liga Portugal: Sporting-Santa Clara Round 17 |  |
+| 2027-01-02 22:30 UTC | 2027-01-02 22:59 UTC | Digi Sport news |  |
+| 2027-01-02 23:00 UTC | 2027-01-02 23:59 UTC | Digi Sport news |  |
+| 2027-01-03 00:00 UTC | 2027-01-03 00:59 UTC | Digi Sport news |  |
+| 2027-01-03 01:00 UTC | 2027-01-03 01:59 UTC | Digi Sport news |  |
+| 2027-01-03 02:00 UTC | 2027-01-03 02:59 UTC | Digi Sport news |  |
+| 2027-01-03 03:00 UTC | 2027-01-03 03:59 UTC | Digi Sport news |  |
+| 2027-01-03 04:00 UTC | 2027-01-03 04:59 UTC | Digi Sport news |  |
+| 2027-01-03 05:00 UTC | 2027-01-03 05:14 UTC | Morning gymnastics |  |
+| 2027-01-03 05:15 UTC | 2027-01-03 05:29 UTC | Morning gymnastics |  |
+| 2027-01-03 05:30 UTC | 2027-01-03 05:44 UTC | Morning gymnastics |  |
+| 2027-01-03 05:45 UTC | 2027-01-03 05:59 UTC | Morning gymnastics |  |
+| 2027-01-03 06:00 UTC | 2027-01-03 06:14 UTC | Morning gymnastics |  |
+| 2027-01-03 06:15 UTC | 2027-01-03 06:29 UTC | Morning gymnastics |  |
+| 2027-01-03 06:30 UTC | 2027-01-03 06:44 UTC | Morning gymnastics |  |
+| 2027-01-03 06:45 UTC | 2027-01-03 06:59 UTC | Morning gymnastics |  |
+| 2027-01-03 07:00 UTC | 2027-01-03 07:14 UTC | Morning gymnastics |  |
+| 2027-01-03 07:15 UTC | 2027-01-03 07:29 UTC | Morning gymnastics |  |
 
-## DigiSport4.ro (39 programmes)
+## DigiSport4.ro (40 programmes)
 
 | Start (UTC) | Stop (UTC) | Title | Sub-title / Description |
 |---|---|---|---|
-| 2026-12-30 05:00 UTC | 2026-12-30 06:44 UTC | Portugal League: Porto-Nacional Stage 16 |  |
-| 2026-12-30 06:45 UTC | 2026-12-30 08:29 UTC | England Championship: Wrexham-Blackburn Rovers Round 24 |  |
-| 2026-12-30 08:30 UTC | 2026-12-30 10:14 UTC | England Championship: Southampton-West Ham United Round 24 |  |
-| 2026-12-30 10:15 UTC | 2026-12-30 11:59 UTC | Portugal League: Benfica-Sporting Stage 16 |  |
-| 2026-12-30 12:00 UTC | 2026-12-30 15:14 UTC | Tennis: WTA Rome Final |  |
-| 2026-12-30 15:15 UTC | 2026-12-30 17:44 UTC | Tennis: ATP Paris Final |  |
-| 2026-12-30 17:45 UTC | 2026-12-30 21:59 UTC | Figure Skating: World Championships Prague Ice Dance (Rhythm Dance) |  |
-| 2026-12-30 22:00 UTC | 2026-12-30 23:44 UTC | Portugal League: Benfica-Sporting Stage 16 |  |
-| 2026-12-30 23:45 UTC | 2026-12-31 01:29 UTC | Serie A: Inter-Napoli Stage 3 |  |
-| 2026-12-31 01:30 UTC | 2026-12-31 03:14 UTC | La Liga: Atletico Madrid-Real Madrid Stage 7 |  |
-| 2026-12-31 03:15 UTC | 2026-12-31 04:59 UTC | Scottish Premiership: Dundee United-Celtic Round 21 |  |
 | 2026-12-31 05:00 UTC | 2026-12-31 06:44 UTC | Serie A: Lazio-Roma Stage 15 |  |
 | 2026-12-31 06:45 UTC | 2026-12-31 08:29 UTC | Bundesliga: Bayern Munich-Borussia Dortmund Stage 8 |  |
 | 2026-12-31 08:30 UTC | 2026-12-31 10:14 UTC | La Liga: Barcelona-Real Madrid Stage 10 |  |
@@ -1425,8 +1423,8 @@
 | 2027-01-01 07:30 UTC | 2027-01-01 09:14 UTC | England Championship: Wrexham-Blackburn Rovers Round 24 |  |
 | 2027-01-01 09:15 UTC | 2027-01-01 10:59 UTC | England Championship: Southampton-West Ham United Round 24 |  |
 | 2027-01-01 11:00 UTC | 2027-01-01 12:44 UTC | Portugal League: Benfica-Sporting Stage 16 |  |
-| 2027-01-01 12:45 UTC | 2027-01-01 14:29 UTC | La Liga: Atletico Madrid-Betis Stage 15 |  |
-| 2027-01-01 14:30 UTC | 2027-01-01 15:29 UTC | Bundesliga: Special Midseason Review |  |
+| 2027-01-01 12:45 UTC | 2027-01-01 14:44 UTC | La Liga: Atletico Madrid-Betis Stage 15 |  |
+| 2027-01-01 14:45 UTC | 2027-01-01 15:29 UTC | Rugby: The Nations Championship Retrospective |  |
 | 2027-01-01 15:30 UTC | 2027-01-01 16:29 UTC | Interviurile Digi Sport Rica Raducanu |  |
 | 2027-01-01 16:30 UTC | 2027-01-01 19:59 UTC | Patinaj artistic: Campionatele Mondiale Praga Ice Dance (Free Dance) |  |
 | 2027-01-01 20:00 UTC | 2027-01-01 21:59 UTC | Patinaj artistic: Campionatele Mondiale Praga Exhibition of Champions |  |
@@ -1436,24 +1434,23 @@
 | 2027-01-02 03:15 UTC | 2027-01-02 04:59 UTC | Portugal League: Benfica-Sporting Stage 16 |  |
 | 2027-01-02 05:00 UTC | 2027-01-02 06:44 UTC | Anglia Championship: Millwall-Wolverhampton Etapa 25 |  |
 | 2027-01-02 06:45 UTC | 2027-01-02 08:44 UTC | Anglia Championship: Wrexham-Bolton Wanderers Etapa 25 |  |
+| 2027-01-02 08:45 UTC | 2027-01-02 10:29 UTC | Anglia Championship: Burnley-Sheffield United Etapa 25 |  |
+| 2027-01-02 10:30 UTC | 2027-01-02 11:29 UTC | Bundesliga: Special Midseason Review |  |
+| 2027-01-02 11:30 UTC | 2027-01-02 12:29 UTC | Interviurile Digi Sport Rica Raducanu |  |
+| 2027-01-02 12:30 UTC | 2027-01-02 14:29 UTC | Live Scotia Premiership: Dundee v Dundee United Round 22 |  |
+| 2027-01-02 14:30 UTC | 2027-01-02 16:29 UTC | Tennis: United Cup Day 2 |  |
+| 2027-01-02 16:30 UTC | 2027-01-02 18:59 UTC | Tennis: United Cup Day 2 |  |
+| 2027-01-02 19:00 UTC | 2027-01-02 21:44 UTC | Tennis: United Cup Day 2 |  |
+| 2027-01-02 21:45 UTC | 2027-01-02 23:29 UTC | La Liga: Rayo Vallecano-Atletico Madrid Round 18 |  |
+| 2027-01-02 23:30 UTC | 2027-01-03 00:59 UTC | La Liga: Real Sociedad-Osasuna Round 18 |  |
+| 2027-01-03 01:00 UTC | 2027-01-03 02:59 UTC | Live Tennis |  |
+| 2027-01-03 03:00 UTC | 2027-01-03 04:59 UTC | Live Tennis |  |
+| 2027-01-03 05:00 UTC | 2027-01-03 07:29 UTC | Live Tennis |  |
 
 ## NovasportsPremierLeague.gr (52 programmes)
 
 | Start (UTC) | Stop (UTC) | Title | Sub-title / Description |
 |---|---|---|---|
-| 2026-12-29 08:00 UTC | 2026-12-29 10:00 UTC | Burnley - Chelsea : English Football Championship | English Football Championship. The most popular football league in the world exclusively on Novasports! Enjoy the unique action of the top division of English football, the most expensive league in the world, the exciting Premier League! |
-| 2026-12-29 10:00 UTC | 2026-12-29 12:00 UTC | Liverpool - Everton : English Football Championship | English Football Championship. The most popular football league in the world exclusively on Novasports! Enjoy the unique action of the top division of English football, the most expensive league in the world, the exciting Premier League! |
-| 2026-12-29 12:00 UTC | 2026-12-29 14:00 UTC | Leeds v Fulham : Premier League 2026/27 | Premier League 2026/27. The Premier League, the top division of English football that captivates millions of fans, exclusively on Novasports! Enjoy the exciting action of the world's most popular soccer league. |
-| 2026-12-29 14:00 UTC | 2026-12-29 16:00 UTC | Ipswich - Brentford : Premier League 2026/27 | Premier League 2026/27. The Premier League, the top division of English football that captivates millions of fans, exclusively on Novasports! Enjoy the exciting action of the world's most popular soccer league. |
-| 2026-12-29 16:00 UTC | 2026-12-29 17:30 UTC | Premier League The Show : 17th Matchday | 17th Competition. The matchday review from the Novasports experts, who summarize the action, analyze the week's derby and present unique specials. Presented by Angelos Styliadis, analyzed by expert Giorgos Samaras. |
-| 2026-12-29 17:30 UTC | 2026-12-29 18:00 UTC | Classic Match: Manchester City - Wolves (2003/04) | Manchester City - Wolves (2003/04). Watch a classic match from a previous Premier League season selected from the English top flight's rich archive. |
-| 2026-12-29 18:00 UTC | 2026-12-29 18:30 UTC | Classic Match : Liverpool - Tottenham (2012/13) | Liverpool v Tottenham (2012/13). Watch a classic match from a previous Premier League season selected from the English top flight's rich archive. |
-| 2026-12-29 18:30 UTC | 2026-12-29 19:30 UTC | Highlights Premier League 2026/27 : Matchday 17 | 17th Competition. Novasports channels take us on a tour of English living rooms, where some of the world's best teams star in the Premier League. Enjoy the goals and big moments of the previous matchday. |
-| 2026-12-29 19:30 UTC | 2026-12-29 20:15 UTC | Classic Match : Tottenham - Arsenal (2010/11) | Tottenham v Arsenal (2010/11). Watch a classic match from a previous Premier League season selected from the English top flight's rich archive. |
-| 2026-12-29 20:15 UTC | 2026-12-29 22:15 UTC | Everton - Manchester City : Premier League 2026/27 | Premier League 2026/27. The Premier League, the top division of English football that captivates millions of fans, exclusively on Novasports! Enjoy the exciting action of the world's most popular soccer league. |
-| 2026-12-29 22:15 UTC | 2026-12-30 00:15 UTC | Arsenal - Manchester City: Premier League 2026/27 | Premier League 2026/27. The Premier League, the top division of English football that captivates millions of fans, exclusively on Novasports! Enjoy the exciting action of the world's most popular soccer league. |
-| 2026-12-30 00:15 UTC | 2026-12-30 04:00 UTC | Novasports Premier League : The Premier League channel | The Premier League Channel!. A channel exclusively dedicated to the organization of the Premier League! The TOP league in the world with live matches and specials, specials, documentaries and interviews from 1992 to the present day. |
-| 2026-12-30 04:00 UTC | 2026-12-30 08:00 UTC | Novasports Premier League : The Premier League channel | The Premier League Channel!. A channel exclusively dedicated to the organization of the Premier League! The TOP league in the world with live matches and specials, specials, documentaries and interviews from 1992 to the present day. |
 | 2026-12-30 08:00 UTC | 2026-12-30 10:00 UTC | Everton - Bournemouth : English Football Championship | English Football Championship. The most popular football league in the world exclusively on Novasports! Enjoy the unique action of the top division of English football, the most expensive league in the world, the exciting Premier League! |
 | 2026-12-30 10:00 UTC | 2026-12-30 12:00 UTC | Manchester City - Brighton : English Football Championship | English Football Championship. The most popular football league in the world exclusively on Novasports! Enjoy the unique action of the top division of English football, the most expensive league in the world, the exciting Premier League! |
 | 2026-12-30 12:00 UTC | 2026-12-30 14:00 UTC | Liverpool - Tottenham: Premier League 2026/27 | Premier League 2026/27. The Premier League, the top division of English football that captivates millions of fans, exclusively on Novasports! Enjoy the exciting action of the world's most popular soccer league. |
@@ -1493,39 +1490,24 @@
 | 2027-01-01 22:00 UTC | 2027-01-02 00:00 UTC | Brentford - Newcastle : Premier League 2026/27 | Premier League 2026/27. The Premier League, the top division of English football that captivates millions of fans, exclusively on Novasports! Enjoy the exciting action of the world's most popular soccer league. |
 | 2027-01-02 00:00 UTC | 2027-01-02 04:00 UTC | Novasports Premier League : The Premier League channel | The Premier League Channel!. A channel exclusively dedicated to the organization of the Premier League! The TOP league in the world with live matches and specials, specials, documentaries and interviews from 1992 to the present day. |
 | 2027-01-02 04:00 UTC | 2027-01-02 07:30 UTC | Novasports Premier League : The Premier League channel | The Premier League Channel!. A channel exclusively dedicated to the organization of the Premier League! The TOP league in the world with live matches and specials, specials, documentaries and interviews from 1992 to the present day. |
+| 2027-01-02 07:30 UTC | 2027-01-02 09:30 UTC | West Ham - Newcastle : English Football Championship | English Football Championship. The most popular football league in the world exclusively on Novasports! Enjoy the unique action of the top division of English football, the most expensive league in the world, the exciting Premier League! |
+| 2027-01-02 09:30 UTC | 2027-01-02 11:30 UTC | Nottingham Forest - Luton : English Football Championship | English Football Championship. The most popular football league in the world exclusively on Novasports! Enjoy the unique action of the top division of English football, the most expensive league in the world, the exciting Premier League! |
+| 2027-01-02 11:30 UTC | 2027-01-02 12:30 UTC | Premier League Kick-off: 19th Matchday | 19th Competition. The matchday preview live from the Novasports experts: analysis of the most important matches, the latest news and exclusive specials. Presented by Angelos Styliadis, analyzed by expert Giorgos Samaras. |
+| 2027-01-02 12:30 UTC | 2027-01-02 14:30 UTC | Brighton - Manchester City : Premier League 2026/27 | Premier League 2026/27. The Premier League, the top division of English football that captivates millions of fans, exclusively on Novasports! Enjoy the exciting action of the world's most popular soccer league. |
+| 2027-01-02 14:30 UTC | 2027-01-02 15:00 UTC | Προεπισκόπηση Premier League : 19η Αγωνιστική | 19η Αγωνιστική. Η εκπομπή σας προσφέρει μία προεπισκόπηση των αγώνων της ερχόμενης αγωνιστικής, συνεντεύξεις παικτών και προπονητών και επιλεγμένα θέματα. |
+| 2027-01-02 15:00 UTC | 2027-01-02 17:00 UTC | Arsenal - Ipswich : Premier League 2026/27 | Premier League 2026/27. The Premier League, the top division of English football that captivates millions of fans, exclusively on Novasports! Enjoy the exciting action of the world's most popular soccer league. |
+| 2027-01-02 17:00 UTC | 2027-01-02 17:30 UTC | Προεπισκόπηση Premier League : 19η Αγωνιστική | 19η Αγωνιστική. Η εκπομπή σας προσφέρει μία προεπισκόπηση των αγώνων της ερχόμενης αγωνιστικής, συνεντεύξεις παικτών και προπονητών και επιλεγμένα θέματα. |
+| 2027-01-02 17:30 UTC | 2027-01-02 19:30 UTC | Bournemouth - Aston Villa : Premier League 2026/27 | Premier League 2026/27. The Premier League, the top division of English football that captivates millions of fans, exclusively on Novasports! Enjoy the exciting action of the world's most popular soccer league. |
+| 2027-01-02 19:30 UTC | 2027-01-02 20:00 UTC | Προεπισκόπηση Premier League : 19η Αγωνιστική | 19η Αγωνιστική. Η εκπομπή σας προσφέρει μία προεπισκόπηση των αγώνων της ερχόμενης αγωνιστικής, συνεντεύξεις παικτών και προπονητών και επιλεγμένα θέματα. |
+| 2027-01-02 20:00 UTC | 2027-01-02 22:00 UTC | Sunderland - Crystal Palace : Premier League 2026/27 | Premier League 2026/27. The Premier League, the top division of English football that captivates millions of fans, exclusively on Novasports! Enjoy the exciting action of the world's most popular soccer league. |
+| 2027-01-02 22:00 UTC | 2027-01-03 00:00 UTC | Arsenal - Bournemouth : Premier League 2026/27 | Premier League 2026/27. The Premier League, the top division of English football that captivates millions of fans, exclusively on Novasports! Enjoy the exciting action of the world's most popular soccer league. |
+| 2027-01-03 00:00 UTC | 2027-01-03 04:00 UTC | Novasports Premier League : The Premier League channel | The Premier League Channel!. A channel exclusively dedicated to the organization of the Premier League! The TOP league in the world with live matches and specials, specials, documentaries and interviews from 1992 to the present day. |
+| 2027-01-03 04:00 UTC | 2027-01-03 08:00 UTC | Novasports Premier League : The Premier League channel | The Premier League Channel!. A channel exclusively dedicated to the organization of the Premier League! The TOP league in the world with live matches and specials, specials, documentaries and interviews from 1992 to the present day. |
 
-## SkySportAustria1.at (93 programmes)
+## SkySportAustria1.at (80 programmes)
 
 | Start (UTC) | Stop (UTC) | Title | Sub-title / Description |
 |---|---|---|---|
-| 2026-12-30 00:00 UTC | 2026-12-30 00:15 UTC | Admiral BL: Highlights XXL |  |
-| 2026-12-30 00:15 UTC | 2026-12-30 02:00 UTC | Football: Classic of the week |  |
-| 2026-12-30 02:00 UTC | 2026-12-30 02:15 UTC | Admiral BL: Highlights XXL |  |
-| 2026-12-30 02:15 UTC | 2026-12-30 04:00 UTC | Football: Classic of the week |  |
-| 2026-12-30 04:00 UTC | 2026-12-30 04:15 UTC | Admiral BL: Highlights XXL |  |
-| 2026-12-30 04:15 UTC | 2026-12-30 06:00 UTC | Football: Classic of the week |  |
-| 2026-12-30 06:00 UTC | 2026-12-30 06:15 UTC | Admiral BL: Highlights XXL |  |
-| 2026-12-30 06:15 UTC | 2026-12-30 08:00 UTC | Football: Classic of the week |  |
-| 2026-12-30 08:00 UTC | 2026-12-30 08:45 UTC | Admiral BL: All games, all goals |  |
-| 2026-12-30 08:45 UTC | 2026-12-30 09:30 UTC | Admiral BL: All games, all goals |  |
-| 2026-12-30 09:30 UTC | 2026-12-30 10:15 UTC | Admiral BL: All games, all goals |  |
-| 2026-12-30 10:15 UTC | 2026-12-30 11:00 UTC | Admiral BL: All games, all goals |  |
-| 2026-12-30 11:00 UTC | 2026-12-30 11:45 UTC | Admiral BL: All games, all goals |  |
-| 2026-12-30 11:45 UTC | 2026-12-30 12:30 UTC | Admiral BL: All games, all goals |  |
-| 2026-12-30 12:30 UTC | 2026-12-30 13:15 UTC | Admiral BL: All games, all goals |  |
-| 2026-12-30 13:15 UTC | 2026-12-30 14:00 UTC | Admiral BL: All games, all goals |  |
-| 2026-12-30 14:00 UTC | 2026-12-30 14:45 UTC | Admiral BL: All games, all goals |  |
-| 2026-12-30 14:45 UTC | 2026-12-30 15:30 UTC | Admiral BL: All games, all goals |  |
-| 2026-12-30 15:30 UTC | 2026-12-30 16:15 UTC | Admiral BL: All games, all goals |  |
-| 2026-12-30 16:15 UTC | 2026-12-30 17:05 UTC | Admiral BL: All games, all goals |  |
-| 2026-12-30 17:05 UTC | 2026-12-30 17:50 UTC | Admiral BL: All games, all goals |  |
-| 2026-12-30 17:50 UTC | 2026-12-30 18:35 UTC | Admiral BL: All games, all goals |  |
-| 2026-12-30 18:35 UTC | 2026-12-30 19:20 UTC | Admiral BL: All games, all goals |  |
-| 2026-12-30 19:20 UTC | 2026-12-30 21:30 UTC | PL |  |
-| 2026-12-30 21:30 UTC | 2026-12-30 22:15 UTC | Admiral BL: All games, all goals |  |
-| 2026-12-30 22:15 UTC | 2026-12-30 22:45 UTC | Admiral Bundesliga |  |
-| 2026-12-30 22:45 UTC | 2026-12-30 23:15 UTC | RISEN wheel: sports greats in wagon 28 |  |
-| 2026-12-30 23:15 UTC | 2026-12-30 23:30 UTC | Admiral BL: Highlights XXL |  |
 | 2026-12-30 23:30 UTC | 2026-12-31 00:25 UTC | UEFA Champions League Highlights |  |
 | 2026-12-31 00:25 UTC | 2026-12-31 01:20 UTC | UEFA Conference League Highlights |  |
 | 2026-12-31 01:20 UTC | 2026-12-31 02:15 UTC | UEFA EL highlights |  |
@@ -1591,37 +1573,26 @@
 | 2027-01-02 05:00 UTC | 2027-01-02 06:00 UTC | Admiral BL: All games, all goals |  |
 | 2027-01-02 06:00 UTC | 2027-01-02 07:00 UTC | Admiral BL: All games, all goals |  |
 | 2027-01-02 07:00 UTC | 2027-01-02 09:00 UTC | Admiral Bundesliga |  |
+| 2027-01-02 09:00 UTC | 2027-01-02 11:00 UTC | Admiral Bundesliga |  |
+| 2027-01-02 11:00 UTC | 2027-01-02 13:00 UTC | Admiral Bundesliga |  |
+| 2027-01-02 13:00 UTC | 2027-01-02 14:00 UTC | Admiral BL: All games, all goals |  |
+| 2027-01-02 14:00 UTC | 2027-01-02 15:00 UTC | Admiral BL: All games, all goals |  |
+| 2027-01-02 15:00 UTC | 2027-01-02 17:00 UTC | Admiral BL: Saturday conference |  |
+| 2027-01-02 17:00 UTC | 2027-01-02 18:00 UTC | Admiral BL: All games, all goals |  |
+| 2027-01-02 18:00 UTC | 2027-01-02 19:00 UTC | Admiral BL: All games, all goals |  |
+| 2027-01-02 19:00 UTC | 2027-01-02 20:00 UTC | Admiral BL: All games, all goals |  |
+| 2027-01-02 20:00 UTC | 2027-01-02 21:00 UTC | Admiral BL: All games, all goals |  |
+| 2027-01-02 21:00 UTC | 2027-01-02 23:00 UTC | Admiral Bundesliga |  |
+| 2027-01-02 23:00 UTC | 2027-01-03 00:00 UTC | Admiral BL: All games, all goals |  |
+| 2027-01-03 00:00 UTC | 2027-01-03 02:00 UTC | Admiral Bundesliga |  |
+| 2027-01-03 02:00 UTC | 2027-01-03 04:00 UTC | Admiral Bundesliga |  |
+| 2027-01-03 04:00 UTC | 2027-01-03 07:00 UTC | Admiral BL: All games, all goals |  |
+| 2027-01-03 07:00 UTC | 2027-01-03 09:00 UTC | Admiral Bundesliga |  |
 
-## SkySportPremierLeague.de (107 programmes)
+## SkySportPremierLeague.de (101 programmes)
 
 | Start (UTC) | Stop (UTC) | Title | Sub-title / Description |
 |---|---|---|---|
-| 2026-12-30 04:30 UTC | 2026-12-30 05:00 UTC | Football: England, Premier League | Football: England, Premier League My Season: Luis Suarez (2013/2014), football documentary, GB 2020 |
-| 2026-12-30 05:00 UTC | 2026-12-30 07:00 UTC | Football: Premier League | Football: Premier League Hull City – Leeds United, Matchday 18, Football, 2026/2027 |
-| 2026-12-30 07:00 UTC | 2026-12-30 09:00 UTC | Football: Premier League | Football: Premier League Tottenham Hotspur – Brighton And Hove Albion, Matchday 18, Football, 2026/2027 |
-| 2026-12-30 09:00 UTC | 2026-12-30 09:30 UTC | Football: England, Premier League | Football: England, Premier League PL Stories (The Evolution of Goakeepers), football documentary series, GB 2026 |
-| 2026-12-30 09:30 UTC | 2026-12-30 11:30 UTC | Football: Premier League | Football: Premier League FC Everton – Manchester City, 18th matchday, football, 2026/2027 |
-| 2026-12-30 11:30 UTC | 2026-12-30 11:45 UTC | Football: Premier League | Football: Premier League Goal of the Season Winners, Football, 2026/2027 |
-| 2026-12-30 11:45 UTC | 2026-12-30 12:00 UTC | Football: Premier League | Football: Premier League Superhuman PL Moments, Football, 2026 |
-| 2026-12-30 12:00 UTC | 2026-12-30 12:30 UTC | Football: England, Premier League | Football: England, Premier League 90in30: HCI – LEE, 18th matchday, football magazine, 2026/2027 |
-| 2026-12-30 12:30 UTC | 2026-12-30 13:00 UTC | Paul Scholes – My Greatest Rivalry | Paul Scholes – My Greatest Rivalry Paul Scholes – My Greatest Rivalry, football documentary series, UK |
-| 2026-12-30 13:00 UTC | 2026-12-30 13:30 UTC | Football: England, Premier League | Football: England, Premier League 90in30: TOT – BRI, 18th matchday, football magazine, 2026/2027 |
-| 2026-12-30 13:30 UTC | 2026-12-30 14:00 UTC | Football: England, Premier League | Football: England, Premier League 90in30: EVE – MCI, 18th matchday, football magazine, 2026/2027 |
-| 2026-12-30 14:00 UTC | 2026-12-30 15:00 UTC | Michael Owen | Michael Owen Kevin Keegan, footballer portrait, GB |
-| 2026-12-30 15:00 UTC | 2026-12-30 15:30 UTC | Football: England, Premier League | Football: England, Premier League PL Stories (Kevin Keegan), football documentary series, GB 2026 |
-| 2026-12-30 15:30 UTC | 2026-12-30 16:00 UTC | Football: England, Premier League | Football: England, Premier League 90in30: HCI – LEE, 18th matchday, football magazine, 2026/2027 |
-| 2026-12-30 16:00 UTC | 2026-12-30 16:30 UTC | Football: England, Premier League | Football: England, Premier League 90in30: TOT – BRI, 18th matchday, football magazine, 2026/2027 |
-| 2026-12-30 16:30 UTC | 2026-12-30 17:00 UTC | Football: England, Premier League | Football: England, Premier League 90in30: EVE – MCI, 18th matchday, football magazine, 2026/2027 |
-| 2026-12-30 17:00 UTC | 2026-12-30 17:30 UTC | Football: England, Premier League | Football: England, Premier League PL Stories (Arteta's Arsenal), football documentary series, GB 2026 |
-| 2026-12-30 17:30 UTC | 2026-12-30 18:00 UTC | Football: England, Premier League | Football: England, Premier League 90in30: TOT – BRI, 18th matchday, football magazine, 2026/2027 |
-| 2026-12-30 18:00 UTC | 2026-12-30 18:30 UTC | Football: England, Premier League | Football: England, Premier League 90in30: EVE – MCI, 18th matchday, football magazine, 2026/2027 |
-| 2026-12-30 18:30 UTC | 2026-12-30 19:00 UTC | Football: Premier League | Football: Premier League Arrived at Anfield – Florian Wirtz Exclusive, Football, 2026 |
-| 2026-12-30 19:00 UTC | 2026-12-30 22:15 UTC | Football: Premier League | Football: Premier League Wednesday Conference, Matchday 18, Football, 2026 |
-| 2026-12-30 22:15 UTC | 2026-12-30 23:15 UTC | Football: Premier League | Football: Premier League Analysis, Soccer, 2026 |
-| 2026-12-30 23:15 UTC | 2026-12-30 23:45 UTC | Football: Premier League | Football: Premier League Arrived at Anfield – Florian Wirtz Exclusive, Football, 2026 |
-| 2026-12-30 23:45 UTC | 2026-12-31 01:45 UTC | Football: Premier League | Football: Premier League FC Fulham – FC Arsenal, 18th matchday, football, 2026/2027 |
-| 2026-12-31 01:45 UTC | 2026-12-31 03:45 UTC | Football: Premier League | Football: Premier League Aston Villa – Liverpool FC, 18th matchday, football, 2026/2027 |
-| 2026-12-31 03:45 UTC | 2026-12-31 04:00 UTC | Football: Premier League | Football: Premier League Best Freekicks, Football |
 | 2026-12-31 04:00 UTC | 2026-12-31 05:00 UTC | Yaya Toure | Yaya Toure Cesc Fabregas, football, GB 2025 |
 | 2026-12-31 05:00 UTC | 2026-12-31 05:30 UTC | Football: England, Premier League | Football: England, Premier League PL Stories (The Evolution of Goakeepers), football documentary series, GB 2026 |
 | 2026-12-31 05:30 UTC | 2026-12-31 06:30 UTC | Michael Owen | Michael Owen Thierry Henry's Top 10, footballer portrait, GB |
@@ -1703,6 +1674,26 @@
 | 2027-01-02 03:00 UTC | 2027-01-02 05:00 UTC | Football: League Championship | Fußball: League Championship AFC Wrexham – Bolton Wanderers, 25. Spieltag, Fußball, 2026/2027 |
 | 2027-01-02 05:00 UTC | 2027-01-02 07:00 UTC | Football: League Championship | Fußball: League Championship FC Millwall – Wolverhampton Wanderers, 25. Spieltag, Fußball, 2026/2027 |
 | 2027-01-02 07:00 UTC | 2027-01-02 09:00 UTC | Football: Premier League | Fußball: Premier League Leeds United – FC Everton, 19. Spieltag, Fußball, 2026/2027 |
+| 2027-01-02 09:00 UTC | 2027-01-02 09:30 UTC | Football: England, Premier League | Football: England, Premier League PL Stories (The Evolution of Goakeepers), football documentary series, GB 2026 |
+| 2027-01-02 09:30 UTC | 2027-01-02 10:00 UTC | Football: Premier League | Football: Premier League Arrived at Anfield – Florian Wirtz Exclusive, Football, 2026 |
+| 2027-01-02 10:00 UTC | 2027-01-02 10:30 UTC | Football: England, Premier League | Football: England, Premier League 90in30: LEE – EVE, 19th matchday, football magazine, 2026/2027 |
+| 2027-01-02 10:30 UTC | 2027-01-02 10:45 UTC | Football: Premier League | Football: Premier League Goal of the Season Winners, Football, 2026/2027 |
+| 2027-01-02 10:45 UTC | 2027-01-02 11:15 UTC | Football: England, Premier League | Football: England, Premier League 90in30: LEE – EVE, 19th matchday, football magazine, 2026/2027 |
+| 2027-01-02 11:15 UTC | 2027-01-02 11:50 UTC | Football: England, Premier League | Football: England, Premier League The Club That Conquered the Premier League, football documentary, GB 2026 |
+| 2027-01-02 11:50 UTC | 2027-01-02 12:20 UTC | Football: Premier League | Football: Premier League Preview, Matchday 19, Football, 2026/2027 |
+| 2027-01-02 12:20 UTC | 2027-01-02 14:50 UTC | Football: Premier League | Football: Premier League Brighton And Hove Albion – Manchester United, Matchday 19, Football, 2026/2027 |
+| 2027-01-02 14:50 UTC | 2027-01-02 17:20 UTC | Football: Premier League | Football: Premier League Saturday Conference, Matchday 19, Football, 2027 |
+| 2027-01-02 17:20 UTC | 2027-01-02 19:30 UTC | Football: Premier League | Football: Premier League AFC Bournemouth – Aston Villa, 19th matchday, football, 2026/2027 |
+| 2027-01-02 19:30 UTC | 2027-01-02 20:00 UTC | Football: Premier League | Football: Premier League Highlights Saturday, Matchday 19, Football, 2026/2027 |
+| 2027-01-02 20:00 UTC | 2027-01-02 20:15 UTC | Football: Premier League | Football: Premier League Goal of the Season Winners, Football, 2026/2027 |
+| 2027-01-02 20:15 UTC | 2027-01-02 20:45 UTC | Football: Premier League | Football: Premier League Highlights Saturday, Matchday 19, Football, 2026/2027 |
+| 2027-01-02 20:45 UTC | 2027-01-02 22:45 UTC | Football: Premier League | Football: Premier League Liverpool FC – Coventry City, 19th matchday, football, 2026/2027 |
+| 2027-01-02 22:45 UTC | 2027-01-02 23:15 UTC | Football: Premier League | Football: Premier League Highlights Saturday, Matchday 19, Football, 2026/2027 |
+| 2027-01-02 23:15 UTC | 2027-01-03 01:15 UTC | Football: Premier League | Football: Premier League AFC Bournemouth – Aston Villa, 19th matchday, football, 2026/2027 |
+| 2027-01-03 01:15 UTC | 2027-01-03 03:15 UTC | Football: Premier League | Football: Premier League Brighton And Hove Albion – Manchester United, Matchday 19, Football, 2026/2027 |
+| 2027-01-03 03:15 UTC | 2027-01-03 05:15 UTC | Football: Premier League | Football: Premier League FC Brentford – Crystal Palace, 19th matchday, football, 2026/2027 |
+| 2027-01-03 05:15 UTC | 2027-01-03 07:15 UTC | Football: Premier League | Football: Premier League Arsenal FC – Ipswich Town, 19th matchday, football, 2026/2027 |
+| 2027-01-03 07:15 UTC | 2027-01-03 07:45 UTC | Football: Premier League | Football: Premier League Highlights Saturday, Matchday 19, Football, 2026/2027 |
 
 ## Sky Sport Calcio.it (0 programmes)
 
@@ -1714,75 +1705,64 @@
 | Start (UTC) | Stop (UTC) | Title | Sub-title / Description |
 |---|---|---|---|
 
-## DAZN1.pt (44 programmes)
+## DAZN1.pt (48 programmes)
 
 | Start (UTC) | Stop (UTC) | Title | Sub-title / Description |
 |---|---|---|---|
-| 2026-12-30 05:15 UTC | 2026-12-30 06:00 UTC | Top Or Not For That 2026/27 | Watch the Top or not for that. |
-| 2026-12-30 06:00 UTC | 2026-12-30 08:00 UTC | UEFA Europa League 26/27 - Ol. Lyon x Union Saint-Gilloise | Watch the UEFA Europa League game between Olympique Lyonnais and Union Saint-Gilloise. |
-| 2026-12-30 08:00 UTC | 2026-12-30 10:00 UTC | UEFA Conference League 26/27 - Twente x Kairat | Watch the UEFA Conference League game between Twente and Kairat. |
-| 2026-12-30 10:00 UTC | 2026-12-30 12:00 UTC | UEFA Champions League 26/27 - Naples x Club Brugge | Watch the UEFA Champions league game between Napoli x Club Brugge. |
-| 2026-12-30 12:00 UTC | 2026-12-30 13:55 UTC | La Liga EA Sports 2026-27 - Rayo Vallecano x Malaga | Watch the LALIGA game between Rayo Vallecano x Málaga. |
-| 2026-12-30 13:55 UTC | 2026-12-30 15:50 UTC | UEFA Champions League 26/27 - Man United x RB Leipzig | Watch the UEFA Champions League game between Manchester United and RB Leipzig. |
-| 2026-12-30 15:50 UTC | 2026-12-30 16:35 UTC | Top Or Not For That 2026/27 | Watch the Top or not for that. |
-| 2026-12-30 16:35 UTC | 2026-12-30 18:30 UTC | Premier League 26/27 - Everton x Man. City | Watch the Premier League game between Everton and Manchester City. |
-| 2026-12-30 18:30 UTC | 2026-12-30 19:20 UTC | Premier Pub 26/27 - Premier Pub (Direct) | Watch Premier Pub. |
-| 2026-12-30 19:20 UTC | 2026-12-30 21:30 UTC | Premier League 26/27 - Man United x Sunderland (Live) | Watch the Premier League game between Manchester United and Sunderland. |
-| 2026-12-30 21:30 UTC | 2026-12-30 23:35 UTC | UEFA Champions League 26/27 - Arsenal x Real Madrid | Watch the UEFA Champions League game between Arsenal and Real Madrid. |
-| 2026-12-30 23:35 UTC | 2026-12-31 00:30 UTC | Bundesliga Summaries 2026/27 - Midseason Review | Watch Bundesliga highlights. |
-| 2026-12-31 00:30 UTC | 2026-12-31 04:00 UTC | Temporarily Unavailable - Temporarily Unavailable (Direct) | Information temporarily unavailable. We will update soon. |
 | 2026-12-31 04:00 UTC | 2026-12-31 06:00 UTC | UEFA Conference League 26/27 - Paphos x Hearts | Watch the UEfA Conference League between Pafos x Hearts. |
 | 2026-12-31 06:00 UTC | 2026-12-31 08:00 UTC | UEFA Champions League 26/27 - Lask x Fenerbahçe | Watch the UEFA Champions League match between LASK and Fenerbahçe. |
-| 2026-12-31 08:00 UTC | 2026-12-31 10:00 UTC | Premier League 26/27 - Hull City x Leeds United | Watch the Premier League game between Hull City and Leeds United. |
-| 2026-12-31 10:00 UTC | 2026-12-31 11:00 UTC | Top Or Not For That 2026/27 | Watch the Top or not for that. |
+| 2026-12-31 08:00 UTC | 2026-12-31 10:05 UTC | Premier League 26/27 - Hull City x Leeds United | Watch the Premier League game between Hull City and Leeds United. |
+| 2026-12-31 10:05 UTC | 2026-12-31 11:00 UTC | Top Or Not For That 2026/27 | Watch the Top or not for that. |
 | 2026-12-31 11:00 UTC | 2026-12-31 13:00 UTC | La Liga EA Sports 2026-27 - Barcelona x Real Madrid | Watch the LALIGA game between Barcelona x Real Madrid. |
 | 2026-12-31 13:00 UTC | 2026-12-31 15:00 UTC | UEFA Europa League 26/27 - Torreense x Ararat-Armenia | Watch the UEFA Europa League game between Torreense x Ararat-Armenia. |
 | 2026-12-31 15:00 UTC | 2026-12-31 17:00 UTC | La Liga EA Sports 2026-27 - Barcelona x Santander | Watch the LALIGA game between Barcelona x Santander. |
 | 2026-12-31 17:00 UTC | 2026-12-31 19:00 UTC | UEFA Champions League 26/27 - Real Madrid x PSV | Watch the UEFA Champions League game between Real Madrid and PSV. |
-| 2026-12-31 19:00 UTC | 2026-12-31 19:45 UTC | No Emission | Information temporarily unavailable. We will update soon. |
-| 2026-12-31 19:45 UTC | 2026-12-31 20:00 UTC | Rich Moment | The most ridiculous moments from the main DAZN leagues with Paulo Rico. |
-| 2026-12-31 20:00 UTC | 2026-12-31 22:00 UTC | UEFA Champions League 26/27 - Villarreal x PSG | Watch the UEFA Champions League game between Villarreal and PSG. |
-| 2026-12-31 22:00 UTC | 2026-12-31 22:30 UTC | Premier League The Big Interview 26/27 - Ep19 | The best interviews from the Premier League. |
-| 2026-12-31 22:30 UTC | 2027-01-01 00:20 UTC | UEFA Champions League 26/27 - Sporting x Man. United | Watch the UEFA Champions League game between Sporting CP x Manchester United. |
+| 2026-12-31 19:00 UTC | 2026-12-31 19:50 UTC | Matchday 2026 - END of the Year Special | Watch the year-end special Matchday. |
+| 2026-12-31 19:50 UTC | 2026-12-31 20:10 UTC | Rich Moment | The most ridiculous moments from the main DAZN leagues with Paulo Rico. |
+| 2026-12-31 20:10 UTC | 2026-12-31 21:55 UTC | UEFA Champions League 26/27 - Villarreal x PSG | Watch the UEFA Champions League game between Villarreal and PSG. |
+| 2026-12-31 21:55 UTC | 2026-12-31 22:25 UTC | Premier League The Big Interview 26/27 - Ep19 | The best interviews from the Premier League. |
+| 2026-12-31 22:25 UTC | 2027-01-01 00:20 UTC | UEFA Champions League 26/27 - Sporting x Man. United | Watch the UEFA Champions League game between Sporting CP x Manchester United. |
 | 2027-01-01 00:20 UTC | 2027-01-01 01:10 UTC | Premier Pub 26/27 - Premier Pub | Watch Premier Pub. |
-| 2027-01-01 01:10 UTC | 2027-01-01 04:50 UTC | NFL Domestic 2026/2027 - Bengals x Ravens (Live) | Watch the NFL game between Bengals x Ravens. |
-| 2027-01-01 04:50 UTC | 2027-01-01 05:10 UTC | NFL Extra | Whether on or off the field, the NFL is full of great stories. Watch this special program about the best American football league. |
-| 2027-01-01 05:10 UTC | 2027-01-01 06:00 UTC | UEFA Champions League 2026/27 Highlights - Matchday 6 | Watch the best moments of this UCL journey. |
+| 2027-01-01 01:10 UTC | 2027-01-01 04:40 UTC | NFL Domestic 2026/2027 - Bengals x Ravens (Live) | Watch the NFL game between Bengals x Ravens. |
+| 2027-01-01 04:40 UTC | 2027-01-01 05:05 UTC | NFL Extra | Whether on or off the field, the NFL is full of great stories. Watch this special program about the best American football league. |
+| 2027-01-01 05:05 UTC | 2027-01-01 06:00 UTC | UEFA Champions League 2026/27 Highlights - Matchday 6 | Watch the best moments of this UCL journey. |
 | 2027-01-01 06:00 UTC | 2027-01-01 08:00 UTC | UEFA Conference League 26/27 - Monaco x Lincoln Red Imps | Watch the UEFA Conference League game between Monaco and Lincoln Red Imps. |
-| 2027-01-01 08:00 UTC | 2027-01-01 10:00 UTC | La Liga EA Sports 2026-27 - Alavés x Elche | Assiste ao jogo da LALIGA entre Alavés x Elche. |
-| 2027-01-01 10:00 UTC | 2027-01-01 12:00 UTC | Premier League 26/27 - Tottenham Hotspur x Brighton And Hove Albion | Watch the Premier League game between Tottenham Hotspur x Brighton And Hove Albion. |
+| 2027-01-01 08:00 UTC | 2027-01-01 09:55 UTC | La Liga EA Sports 2026-27 - Alavés x Elche | Assiste ao jogo da LALIGA entre Alavés x Elche. |
+| 2027-01-01 09:55 UTC | 2027-01-01 12:00 UTC | Premier League 26/27 - Tottenham Hotspur x Brighton And Hove Albion | Watch the Premier League game between Tottenham Hotspur x Brighton And Hove Albion. |
 | 2027-01-01 12:00 UTC | 2027-01-01 14:00 UTC | UEFA Champions League 26/27 - PSG x Roma | Watch the UEFA Champions League match between PSG and Roma. |
 | 2027-01-01 14:00 UTC | 2027-01-01 16:00 UTC | La Liga EA Sports 2026-27 - At. Madrid x Real Madrid | Watch the LALIGA game between Atl. Madrid x Real Madrid. |
-| 2027-01-01 16:00 UTC | 2027-01-01 18:00 UTC | UEFA Europa League 26/27 - Lillestroem Sk x Torreense | Watch the Uefa Europa League game between Lillestroem SK x Torreense. |
-| 2027-01-01 18:00 UTC | 2027-01-01 19:50 UTC | UEFA Champions League 26/27 - PSG x Barcelona | Watch the UEFA Champions League game between PSG and Barcelona. |
+| 2027-01-01 16:00 UTC | 2027-01-01 17:55 UTC | UEFA Europa League 26/27 - Lillestroem Sk x Torreense | Watch the Uefa Europa League game between Lillestroem SK x Torreense. |
+| 2027-01-01 17:55 UTC | 2027-01-01 19:50 UTC | UEFA Champions League 26/27 - PSG x Barcelona | Watch the UEFA Champions League game between PSG and Barcelona. |
 | 2027-01-01 19:50 UTC | 2027-01-01 22:00 UTC | Premier League 26/27 - Leeds United x Everton (Direto) | Assiste ao jogo da Premier League entre Leeds United x Everton. |
-| 2027-01-01 22:00 UTC | 2027-01-01 23:00 UTC | Top Or Not For That 2026/27 | Watch the Top or not for that. |
-| 2027-01-01 23:00 UTC | 2027-01-02 01:00 UTC | UEFA Champions League 26/27 - Betis x FC Porto | Watch the UEFA Champions League game between Real Betis x FC Porto. |
-| 2027-01-02 01:00 UTC | 2027-01-02 04:30 UTC | Temporarily Unavailable - Temporarily Unavailable (Direct) | Information temporarily unavailable. We will update soon. |
-| 2027-01-02 04:30 UTC | 2027-01-02 05:00 UTC | NFL Extra | Whether on or off the field, the NFL is full of great stories. Watch this special program about the best American football league. |
+| 2027-01-01 22:00 UTC | 2027-01-01 22:50 UTC | Top Or Not For That 2026/27 | Watch the Top or not for that. |
+| 2027-01-01 22:50 UTC | 2027-01-02 00:40 UTC | UEFA Champions League 26/27 - Betis x FC Porto | Watch the UEFA Champions League game between Real Betis x FC Porto. |
+| 2027-01-02 00:40 UTC | 2027-01-02 01:00 UTC | NFL Extra | Whether on or off the field, the NFL is full of great stories. Watch this special program about the best American football league. |
+| 2027-01-02 01:00 UTC | 2027-01-02 04:35 UTC | NCAA Division I 2026/2027 - Wake Forest x Texas (Live) | Watch the NCAA Division I game between Wake Forest and Texas. |
+| 2027-01-02 04:35 UTC | 2027-01-02 05:00 UTC | NFL Extra | Whether on or off the field, the NFL is full of great stories. Watch this special program about the best American football league. |
 | 2027-01-02 05:00 UTC | 2027-01-02 06:00 UTC | Bundesliga Summaries 2026/27 - Midseason Review | Watch Bundesliga highlights. |
 | 2027-01-02 06:00 UTC | 2027-01-02 08:00 UTC | UEFA Europa League 26/27 - Ol. Marseille x Celta Vigo | Watch the UEFA Europa League game between Olympique Marseille and Celta Vigo. |
+| 2027-01-02 08:00 UTC | 2027-01-02 10:00 UTC | La Liga EA Sports 2026-27 - Rayo Vallecano x Malaga | Watch the LALIGA game between Rayo Vallecano x Málaga. |
+| 2027-01-02 10:00 UTC | 2027-01-02 12:00 UTC | Premier League 26/27 – Leeds United x Everton | Assiste ao jogo da Premier League entre Leeds United x Everton. |
+| 2027-01-02 12:00 UTC | 2027-01-02 12:20 UTC | Premier League The Big Interview 26/27 - Ep19 | The best interviews from the Premier League. |
+| 2027-01-02 12:20 UTC | 2027-01-02 14:50 UTC | Premier League 26/27 - Brighton And Hove Albion x Man. United (Live) | Watch the Premier League game between Brighton And Hove Albion x Manchester United. |
+| 2027-01-02 14:50 UTC | 2027-01-02 17:05 UTC | Premier League 26/27 – Arsenal x Ipswich Town (Live) | Watch the Premier League game between Arsenal and Ipswich Town. |
+| 2027-01-02 17:05 UTC | 2027-01-02 17:20 UTC | Rich Moment | The most ridiculous moments from the main DAZN leagues with Paulo Rico. |
+| 2027-01-02 17:20 UTC | 2027-01-02 19:40 UTC | Premier League 26/27 – Bournemouth x Aston Villa (Live) | Watch the Premier League game between AFC Bournemouth and Aston Villa. |
+| 2027-01-02 19:40 UTC | 2027-01-02 19:50 UTC | Freetour La Liga 2026/2027 | Watch Freetour Laliga. |
+| 2027-01-02 19:50 UTC | 2027-01-02 22:00 UTC | La Liga EA Sports 2026-27 - Espanyol x Barcelona (Live) | Watch the LALIGA game between Espanyol x Barcelona. |
+| 2027-01-02 22:00 UTC | 2027-01-02 23:00 UTC | Jupiler Pro League Summaries 2026/27 - Matchday 16 | Watch the best moments of this Jupiler Pro League journey. |
+| 2027-01-02 23:00 UTC | 2027-01-03 01:00 UTC | Premier League 26/27 – Liverpool x Coventry City | Watch the Premier League game between Liverpool and Coventry City. |
+| 2027-01-03 01:00 UTC | 2027-01-03 03:00 UTC | La Liga EA Sports 2026-27 - Rayo Vallecano x At. Madrid | Watch the LALIGA game between Rayo Vallecano x Atl. Madrid. |
+| 2027-01-03 03:00 UTC | 2027-01-03 03:30 UTC | La Liga Rookies | Watch LALIGA Rookies. |
+| 2027-01-03 03:30 UTC | 2027-01-03 04:00 UTC | Premier League Stories - Aston Villa 1992-93 | Watch Premier League Stories. |
+| 2027-01-03 04:00 UTC | 2027-01-03 06:00 UTC | UEFA Champions League 26/27 - Aston Villa x PSG | Watch the UEFA Champions League game between Aston Villa x PSG. |
+| 2027-01-03 06:00 UTC | 2027-01-03 08:00 UTC | La Liga EA Sports 2026-27 - Levante x Valencia | Watch the LALIGA game between Levante x Valencia. |
 
 ## DAZN2.pt (43 programmes)
 
 | Start (UTC) | Stop (UTC) | Title | Sub-title / Description |
 |---|---|---|---|
-| 2026-12-30 04:05 UTC | 2026-12-30 06:00 UTC | UEFA Champions League 26/27 - Viking x Feyenoord | Watch the UEFA Champions League game between Viking and Feyenoord. |
-| 2026-12-30 06:00 UTC | 2026-12-30 07:50 UTC | UEFA Youth League 26/27 - Benfica x Dinamo Zagreb | Watch the UEFA Youth League match between SL Benfica x Dinamo Zagreb. |
-| 2026-12-30 07:50 UTC | 2026-12-30 09:40 UTC | UEFA Europa League 26/27 - Hapoel Be'er Sheva x Juventus | Watch the UEFA Europa League game between Hapoel Be'er Sheva and Juventus. |
-| 2026-12-30 09:40 UTC | 2026-12-30 11:30 UTC | Bundesliga 26/27 – Bayer Leverkusen x E. Frankfurt | Watch the Bundesliga game between Bayer Leverkusen x Eintracht Frankfurt. |
-| 2026-12-30 11:30 UTC | 2026-12-30 13:20 UTC | UEFA Conference League 26/27 - Kauno Žalgiris x Freiburg | Watch the UEFA Conference League game between Kauno Žalgiris vs Freiburg. |
-| 2026-12-30 13:20 UTC | 2026-12-30 15:15 UTC | Premier League 26/27 - Tottenham Hotspur x Brighton And Hove Albion | Watch the Premier League game between Tottenham Hotspur x Brighton And Hove Albion. |
-| 2026-12-30 15:15 UTC | 2026-12-30 15:30 UTC | Bundesliga Clubs - 17 - Schalke 04 | Don't miss the historical profile of the clubs that will be part of the Bundesliga this season, an exclusive Eleven Sports Portugal. |
-| 2026-12-30 15:30 UTC | 2026-12-30 17:30 UTC | Bundesliga 26/27 - Schalke 04 x BoRussia M'Gladbach | Watch the Bundesliga game between Schalke 04 x Borussia M'gladbach. |
-| 2026-12-30 17:30 UTC | 2026-12-30 19:20 UTC | UEFA Europa League 26/27 - Real Sociedad x Torreense | Watch the UEFA Europa League game between Real Sociedad x Torreense. |
-| 2026-12-30 19:20 UTC | 2026-12-30 21:30 UTC | Premier League 26/27 – Fulham x Arsenal (Live) | Watch the Premier League game between Fulham and Arsenal. |
-| 2026-12-30 21:30 UTC | 2026-12-30 23:30 UTC | UEFA Europa League 26/27 - Milan x Sunderland | Watch the UEFA Europa League game between Milan and Sunderland. |
-| 2026-12-30 23:30 UTC | 2026-12-31 01:30 UTC | Premier League 26/27 - Man United x Sunderland | Watch the Premier League game between Manchester United and Sunderland. |
-| 2026-12-31 01:30 UTC | 2026-12-31 03:20 UTC | Premier League 26/27 - Newcastle United x Nottingham Forest | Watch the Premier League game between Newcastle United and Nottingham Forest. |
-| 2026-12-31 03:20 UTC | 2026-12-31 03:45 UTC | Premier League The Big Interview 26/27 - Ep15 | Watch the Premier League The Big Interview. |
-| 2026-12-31 03:45 UTC | 2026-12-31 04:00 UTC | Bundesliga Clubs - Freiburg - Ep 11 | Don't miss the historical profile of the clubs that will be part of the Bundesliga this season, an exclusive Eleven Sports Portugal. |
-| 2026-12-31 04:00 UTC | 2026-12-31 06:00 UTC | Bundesliga 26/27 - Freiburg x Stuttgart | Watch the Bundesliga game between Freiburg and Stuttgart. |
+| 2026-12-31 04:10 UTC | 2026-12-31 06:00 UTC | Bundesliga 26/27 - Freiburg x Stuttgart | Watch the Bundesliga game between Freiburg and Stuttgart. |
 | 2026-12-31 06:00 UTC | 2026-12-31 08:00 UTC | UEFA Conference League 26/27 - Red Star x Trabzonspor | Watch the Uefa Conference League game between Crvena zvezda x Trabzonspor. |
 | 2026-12-31 08:00 UTC | 2026-12-31 10:00 UTC | La Liga EA Sports 2026-27 - Valencia x Espanyol | Watch the LALIGA game between Valencia x Espanyol. |
 | 2026-12-31 10:00 UTC | 2026-12-31 12:00 UTC | Premier League 26/27 - Crystal Palace x Bournemouth | Watch the Premier League game between Crystal Palace x AFC Bournemouth. |
@@ -1801,33 +1781,36 @@
 | 2027-01-01 11:00 UTC | 2027-01-01 13:00 UTC | La Liga EA Sports 2026-27 - Barcelona x Real Madrid | Watch the LALIGA game between Barcelona x Real Madrid. |
 | 2027-01-01 13:00 UTC | 2027-01-01 15:00 UTC | UEFA Europa League 26/27 - Torreense x Ararat-Armenia | Watch the UEFA Europa League game between Torreense x Ararat-Armenia. |
 | 2027-01-01 15:00 UTC | 2027-01-01 17:00 UTC | La Liga EA Sports 2026-27 - Barcelona x Santander | Watch the LALIGA game between Barcelona x Santander. |
-| 2027-01-01 17:00 UTC | 2027-01-01 20:35 UTC | Temporarily Unavailable - Temporarily Unavailable (Direct) | Information temporarily unavailable. We will update soon. |
+| 2027-01-01 17:00 UTC | 2027-01-01 20:35 UTC | NCAA Division I 2026/2027 - Iowa x Notre Dame (Live) | Watch the NCAA Division I game between Iowa and Notre Dame. |
 | 2027-01-01 20:35 UTC | 2027-01-01 21:00 UTC | Rich Moment | The most ridiculous moments from the main DAZN leagues with Paulo Rico. |
-| 2027-01-01 21:00 UTC | 2027-01-02 00:30 UTC | Temporarily Unavailable - Temporarily Unavailable (Direct) | Information temporarily unavailable. We will update soon. |
+| 2027-01-01 21:00 UTC | 2027-01-02 00:30 UTC | NCAA Division I 2026/2027 - Byu x Georgia (Live) | Watch the NCAA Division I game between BYU vs. Georgia. |
 | 2027-01-02 00:30 UTC | 2027-01-02 02:30 UTC | UEFA Champions League 26/27 - Real Madrid x PSV | Watch the UEFA Champions League game between Real Madrid and PSV. |
-| 2027-01-02 02:30 UTC | 2027-01-02 03:30 UTC | Premier League Stories 2025-26 - Roberto Mancini | The story of the man who transformed Manchester City into Premier League champions. An honest interview with one of football's greatest personalities. |
-| 2027-01-02 03:30 UTC | 2027-01-02 05:25 UTC | La Liga EA Sports 2026-27 - Valencia x Espanyol | Watch the LALIGA game between Valencia x Espanyol. |
-| 2027-01-02 05:25 UTC | 2027-01-02 05:40 UTC | Freetour La Liga 2026/2027 | Watch Freetour Laliga. |
-| 2027-01-02 05:40 UTC | 2027-01-02 06:00 UTC | Premier League Stories 2025-26 - Amad Diallo - Ep 15 | A história das origens de Amad Diallo até à ascenção à Premier League. |
+| 2027-01-02 02:30 UTC | 2027-01-02 03:25 UTC | Premier League Stories 2025-26 - Roberto Mancini | The story of the man who transformed Manchester City into Premier League champions. An honest interview with one of football's greatest personalities. |
+| 2027-01-02 03:25 UTC | 2027-01-02 05:15 UTC | La Liga EA Sports 2026-27 - Valencia x Espanyol | Watch the LALIGA game between Valencia x Espanyol. |
+| 2027-01-02 05:15 UTC | 2027-01-02 05:30 UTC | Freetour La Liga 2026/2027 | Watch Freetour Laliga. |
+| 2027-01-02 05:30 UTC | 2027-01-02 06:00 UTC | Premier League Stories 2025-26 - Amad Diallo - Ep 15 | A história das origens de Amad Diallo até à ascenção à Premier League. |
 | 2027-01-02 06:00 UTC | 2027-01-02 08:00 UTC | UEFA Conference League 26/27 - Twente x Kairat | Watch the UEFA Conference League game between Twente and Kairat. |
+| 2027-01-02 08:00 UTC | 2027-01-02 10:00 UTC | UEFA Europa League 26/27 - Milan x Sunderland | Watch the UEFA Europa League game between Milan and Sunderland. |
+| 2027-01-02 10:00 UTC | 2027-01-02 12:00 UTC | Bundesliga 26/27 - Schalke 04 x BoRussia M'Gladbach | Watch the Bundesliga game between Schalke 04 x Borussia M'gladbach. |
+| 2027-01-02 12:00 UTC | 2027-01-02 13:50 UTC | UEFA Champions League 26/27 - Arsenal x Real Madrid | Watch the UEFA Champions League game between Arsenal and Real Madrid. |
+| 2027-01-02 13:50 UTC | 2027-01-02 14:50 UTC | Top Or Not For That 2026/27 | Watch the Top or not for that. |
+| 2027-01-02 14:50 UTC | 2027-01-02 17:05 UTC | Premier League 26/27 – Liverpool x Coventry City (Live) | Watch the Premier League game between Liverpool and Coventry City. |
+| 2027-01-02 17:05 UTC | 2027-01-02 17:20 UTC | Freetour La Liga 2026/2027 | Watch Freetour Laliga. |
+| 2027-01-02 17:20 UTC | 2027-01-02 19:30 UTC | La Liga EA Sports 2026-27 - Real Sociedad x Osasuna (Live) | Watch the LALIGA game between Real Sociedad x Osasuna. |
+| 2027-01-02 19:30 UTC | 2027-01-02 20:00 UTC | Premier League The Big Interview 26/27 - Ep18 | Watch the best interviews from the Premier League. |
+| 2027-01-02 20:00 UTC | 2027-01-02 22:00 UTC | Premier League 26/27 – Sunderland x Hull City | Watch the Premier League game between Sunderland and Hull City. |
+| 2027-01-02 22:00 UTC | 2027-01-03 00:00 UTC | La Liga EA Sports 2026-27 - Levante x Valencia | Watch the LALIGA game between Levante x Valencia. |
+| 2027-01-03 00:00 UTC | 2027-01-03 02:00 UTC | Premier League 26/27 - Arsenal x Ipswich Town | Watch the Premier League game between Arsenal and Ipswich Town. |
+| 2027-01-03 02:00 UTC | 2027-01-03 03:45 UTC | UEFA Champions League 26/27 - Man United x RB Leipzig | Watch the UEFA Champions League game between Manchester United and RB Leipzig. |
+| 2027-01-03 03:45 UTC | 2027-01-03 04:00 UTC | UEFA Champions League 26/27 - Roma x Sporting | Watch the UEFA Champions League match between Roma and Sporting CP. |
+| 2027-01-03 04:00 UTC | 2027-01-03 06:00 UTC | UEFA Youth League 26/27 - Arsenal x Real Madrid | Watch the UEFA Youth League match between Arsenal and Real Madrid. |
+| 2027-01-03 06:00 UTC | 2027-01-03 08:00 UTC | Premier League 26/27 – Bournemouth x Aston Villa | Watch the Premier League game between AFC Bournemouth and Aston Villa. |
 
-## DAZN3.pt (35 programmes)
+## DAZN3.pt (33 programmes)
 
 | Start (UTC) | Stop (UTC) | Title | Sub-title / Description |
 |---|---|---|---|
-| 2026-12-30 01:05 UTC | 2026-12-30 07:00 UTC | No Emission | NO EMISSION. |
-| 2026-12-30 07:00 UTC | 2026-12-30 10:00 UTC | No Emission | NO EMISSION. |
-| 2026-12-30 10:00 UTC | 2026-12-30 12:00 UTC | La Liga EA Sports 2026-27 - Osasuna x Villarreal | Watch the LALIGA game between Osasuna x Villarreal. |
-| 2026-12-30 12:00 UTC | 2026-12-30 14:00 UTC | Betclic Men's Basketball League 26/27 - FC Porto x Ca Queluz | Watch the Betclic Basquetebol Men's League game between FC Porto x CA Queluz. |
-| 2026-12-30 14:00 UTC | 2026-12-30 14:15 UTC | Rich Moment | Watch Rico Momento. |
-| 2026-12-30 14:15 UTC | 2026-12-30 14:30 UTC | Custom Series | Custom gives us a summary of action sports events taking place around the world. In each episode you can see the best moments and many interviews. |
-| 2026-12-30 14:30 UTC | 2026-12-30 16:20 UTC | UEFA Conference League 26/27 - Red Star x Trabzonspor | Watch the Uefa Conference League game between Crvena zvezda x Trabzonspor. |
-| 2026-12-30 16:20 UTC | 2026-12-30 18:10 UTC | Betclic Men's Basketball League 26/27 - SC Braga x Ovarense | Watch the Betclic Basketball Men's League game between Braga x Ovarense. |
-| 2026-12-30 18:10 UTC | 2026-12-30 20:05 UTC | Premier League 26/27 - Hull City x Leeds United | Watch the Premier League game between Hull City and Leeds United. |
-| 2026-12-30 20:05 UTC | 2026-12-30 22:15 UTC | Premier League 26/27 – Aston Villa x Liverpool (Live) | Watch the Premier League game between Aston Villa and Liverpool. |
-| 2026-12-30 22:15 UTC | 2026-12-30 23:00 UTC | Premier Pub 26/27 - Premier Pub | Watch Premier Pub. |
-| 2026-12-30 23:00 UTC | 2026-12-31 00:50 UTC | UEFA Conference League 26/27 - Sporting Braga x Egnatia Rrogozhinë | Watch the UEFA Conference League game between Sporting Braga x Egnatia Reogozhine. |
-| 2026-12-31 00:50 UTC | 2026-12-31 07:00 UTC | No Emission | NO EMISSION. |
+| 2026-12-31 01:00 UTC | 2026-12-31 07:00 UTC | No Emission | NO EMISSION. |
 | 2026-12-31 07:00 UTC | 2026-12-31 10:00 UTC | No Emission | NO EMISSION. |
 | 2026-12-31 10:00 UTC | 2026-12-31 12:00 UTC | Betclic Men's Basketball League 26/27 - Sporting x Benfica | Watch the Betclic Basketball Men's League game between Sporting CP x SL Benfica. |
 | 2026-12-31 12:00 UTC | 2026-12-31 14:00 UTC | Betclic Women's Basketball League 26/27 - Sporting x Gdrar | Watch the Betclic Basketball Women's League game between Sporting CP x Gdrar. |
@@ -1835,9 +1818,9 @@
 | 2026-12-31 16:00 UTC | 2026-12-31 18:00 UTC | Betclic Women's Basketball League 26/27 - Sanjoanense x Benfica | Watch the Betclic Basketball Women's League game between Sanjoanense x SL Benfica. |
 | 2026-12-31 18:00 UTC | 2026-12-31 19:00 UTC | Top Or Not For That 2026/27 | Watch the Top or not for that. |
 | 2026-12-31 19:00 UTC | 2026-12-31 21:00 UTC | Bundesliga 26/27 - Schalke 04 x BoRussia M'Gladbach | Watch the Bundesliga game between Schalke 04 x Borussia M'gladbach. |
-| 2026-12-31 21:00 UTC | 2026-12-31 23:00 UTC | Betclic Basketball Men's League 26/27 - Oliveirense x Portimonense | Watch the Betclic Basquetebol Men's League game between Oliveirense x Portimonense. |
-| 2026-12-31 23:00 UTC | 2027-01-01 01:35 UTC | UEFA Champions League 26/27 - Roma x Sporting | Watch the UEFA Champions League match between Roma and Sporting CP. |
-| 2027-01-01 01:35 UTC | 2027-01-01 07:00 UTC | No Emission | NO EMISSION. |
+| 2026-12-31 21:00 UTC | 2026-12-31 23:05 UTC | Betclic Basketball Men's League 26/27 - Oliveirense x Portimonense | Watch the Betclic Basquetebol Men's League game between Oliveirense x Portimonense. |
+| 2026-12-31 23:05 UTC | 2027-01-01 01:05 UTC | UEFA Champions League 26/27 - Roma x Sporting | Watch the UEFA Champions League match between Roma and Sporting CP. |
+| 2027-01-01 01:05 UTC | 2027-01-01 07:00 UTC | No Emission | NO EMISSION. |
 | 2027-01-01 07:00 UTC | 2027-01-01 10:00 UTC | No Emission | NO EMISSION. |
 | 2027-01-01 10:00 UTC | 2027-01-01 13:00 UTC | NFL Domestic 2026/2027 - Bengals x Ravens | Watch the NFL game between Bengals x Ravens. |
 | 2027-01-01 13:00 UTC | 2027-01-01 15:00 UTC | Betclic Women's Basketball League 26/27 - Sanjoanense x Benfica | Watch the Betclic Basketball Women's League game between Sanjoanense x SL Benfica. |
@@ -1845,21 +1828,26 @@
 | 2027-01-01 16:55 UTC | 2027-01-01 17:30 UTC | Premier League Stories 2025-26 - Hall Of Fame | Watch Premier League Stories. |
 | 2027-01-01 17:30 UTC | 2027-01-01 19:30 UTC | UEFA Youth League 26/27 - Benfica x Dinamo Zagreb | Watch the UEFA Youth League match between SL Benfica x Dinamo Zagreb. |
 | 2027-01-01 19:30 UTC | 2027-01-01 20:00 UTC | Premier League Stories 2025-26 - Ep. 30 - Hall Of Fame - Sol Campbell | Watch Premier League Stories. |
-| 2027-01-01 20:00 UTC | 2027-01-01 21:00 UTC | Top Or Not For That 2026/27 | Watch the Top or not for that. |
-| 2027-01-01 21:00 UTC | 2027-01-01 23:00 UTC | Betclic Men's Basketball League 26/27 - SC Braga x Ovarense | Watch the Betclic Basketball Men's League game between Braga x Ovarense. |
-| 2027-01-01 23:00 UTC | 2027-01-02 01:35 UTC | UEFA Champions League 26/27 - Arsenal x Real Madrid | Watch the UEFA Champions League game between Arsenal and Real Madrid. |
-| 2027-01-02 01:35 UTC | 2027-01-02 07:00 UTC | No Emission | NO EMISSION. |
+| 2027-01-01 20:00 UTC | 2027-01-01 20:55 UTC | Top Or Not For That 2026/27 | Watch the Top or not for that. |
+| 2027-01-01 20:55 UTC | 2027-01-01 23:00 UTC | Betclic Men's Basketball League 26/27 - SC Braga x Ovarense | Watch the Betclic Basketball Men's League game between Braga x Ovarense. |
+| 2027-01-01 23:00 UTC | 2027-01-02 01:00 UTC | UEFA Champions League 26/27 - Arsenal x Real Madrid | Watch the UEFA Champions League game between Arsenal and Real Madrid. |
+| 2027-01-02 01:00 UTC | 2027-01-02 07:00 UTC | No Emission | NO EMISSION. |
 | 2027-01-02 07:00 UTC | 2027-01-02 10:00 UTC | No Emission | NO EMISSION. |
+| 2027-01-02 10:00 UTC | 2027-01-02 12:50 UTC | NCAA Division I 2026/2027 - Miami x Utah | Watch the NCAA Division I game between Miami and Utah. |
+| 2027-01-02 12:50 UTC | 2027-01-02 15:05 UTC | La Liga EA Sports 2026-27 - Rayo Vallecano x At. Madrid (Live) | Watch the LALIGA game between Rayo Vallecano x Atl. Madrid. |
+| 2027-01-02 15:05 UTC | 2027-01-02 17:20 UTC | La Liga EA Sports 2026-27 - Levante x Valencia (Live) | Watch the LALIGA game between Levante x Valencia. |
+| 2027-01-02 17:20 UTC | 2027-01-02 17:30 UTC | La Liga Rookies | Watch LALIGA Rookies. |
+| 2027-01-02 17:30 UTC | 2027-01-02 18:05 UTC | Premier League The Big Interview 26/27 - Ep19 | The best interviews from the Premier League. |
+| 2027-01-02 18:05 UTC | 2027-01-02 19:55 UTC | Premier League 26/27 – Leeds United x Everton | Assiste ao jogo da Premier League entre Leeds United x Everton. |
+| 2027-01-02 19:55 UTC | 2027-01-02 22:00 UTC | Liga Acb 26/27 – Real Madrid x Tenerife (Live) | Watch the Liga ACB game between Real Madrid x Tenerife. |
+| 2027-01-02 22:00 UTC | 2027-01-02 23:55 UTC | Premier League 26/27 - Brentford x Crystal Palace | Watch the Premier League game between Brentford and Crystal Palace. |
+| 2027-01-02 23:55 UTC | 2027-01-03 07:00 UTC | No Emission | NO EMISSION. |
+| 2027-01-03 07:00 UTC | 2027-01-03 10:00 UTC | No Emission | NO EMISSION. |
 
 ## DAZN4.pt (15 programmes)
 
 | Start (UTC) | Stop (UTC) | Title | Sub-title / Description |
 |---|---|---|---|
-| 2026-12-30 01:20 UTC | 2026-12-30 07:00 UTC | No Emission | NO EMISSION. |
-| 2026-12-30 07:00 UTC | 2026-12-30 17:25 UTC | No Emission | NO EMISSION. |
-| 2026-12-30 17:25 UTC | 2026-12-30 19:20 UTC | Betclic Men's Basketball League 26/27 - FC Porto x Ca Queluz | Watch the Betclic Basquetebol Men's League game between FC Porto x CA Queluz. |
-| 2026-12-30 19:20 UTC | 2026-12-30 21:40 UTC | Betclic Men's Basketball League 26/27 - Sporting x Benfica (Live) | Watch the Betclic Basketball Men's League game between Sporting CP x SL Benfica. |
-| 2026-12-30 21:40 UTC | 2026-12-30 23:30 UTC | Premier League 26/27 - Everton x Man. City | Watch the Premier League game between Everton and Manchester City. |
 | 2026-12-30 23:30 UTC | 2026-12-31 07:00 UTC | No Emission | NO EMISSION. |
 | 2026-12-31 07:00 UTC | 2026-12-31 13:00 UTC | No Emission | NO EMISSION. |
 | 2026-12-31 13:00 UTC | 2026-12-31 19:00 UTC | No Emission | NO EMISSION. |
@@ -1870,26 +1858,16 @@
 | 2027-01-01 19:00 UTC | 2027-01-02 01:00 UTC | No Emission | NO EMISSION. |
 | 2027-01-02 01:00 UTC | 2027-01-02 07:00 UTC | No Emission | NO EMISSION. |
 | 2027-01-02 07:00 UTC | 2027-01-02 13:10 UTC | No Emission | NO EMISSION. |
+| 2027-01-02 13:10 UTC | 2027-01-02 14:50 UTC | UEFA Europa League 26/27 - Benfica x Ofi Crete | Watch the UEFA Europa League match between SL Benfica x OFI Crete. |
+| 2027-01-02 14:50 UTC | 2027-01-02 17:00 UTC | Premier League 26/27 – Nottingham Forest x Fulham (Live) | Watch the Premier League game between Nottingham Forest and Fulham. |
+| 2027-01-02 17:00 UTC | 2027-01-02 19:00 UTC | Premier League 26/27 - Brighton And Hove Albion x Man. United | Watch the Premier League game between Brighton And Hove Albion x Manchester United. |
+| 2027-01-02 19:00 UTC | 2027-01-03 07:00 UTC | No Emission | NO EMISSION. |
+| 2027-01-03 07:00 UTC | 2027-01-03 07:35 UTC | No Emission | Information temporarily unavailable. We will update soon. |
 
-## KompasTV.id@SD (41 programmes)
+## KompasTV.id@SD (34 programmes)
 
 | Start (UTC) | Stop (UTC) | Title | Sub-title / Description |
 |---|---|---|---|
-| 2026-12-30 21:30 UTC | 2026-12-30 23:30 UTC | Kompas Pagi | Suguhan berita terkini dan peristiwa terhangat dari Indonesia dan mancanegara. |
-| 2026-12-30 23:30 UTC | 2026-12-31 00:00 UTC | Jurnal Nusantara | Program yang meliput berbagai peristiwa di beberapa daerah di Indonesia |
-| 2026-12-31 00:00 UTC | 2026-12-31 02:30 UTC | Sapa Indonesia Pagi | Berita dan laporan sejumlah peristiwa terhangat di berbagai belahan dunia |
-| 2026-12-31 02:30 UTC | 2026-12-31 03:00 UTC | Newsroom Rewind 2026 | Program kilas balik akhir tahun yang merangkum peristiwa-peristiwa utama sepanjang tahun di bidang politik, hukum, kriminal, ekonomi, olahraga, dan isu global |
-| 2026-12-31 03:00 UTC | 2026-12-31 04:00 UTC | Breaking News |  |
-| 2026-12-31 04:00 UTC | 2026-12-31 06:00 UTC | Kompas Siang | Program berita di siang hari yang memberikan informasi krusial mengenai isu-isu yang sedang berkembang secara terkini |
-| 2026-12-31 06:00 UTC | 2026-12-31 07:00 UTC | Sapa Indonesia Siang | Berita dan laporan sejumlah peristiwa terhangat di berbagai belahan dunia |
-| 2026-12-31 07:00 UTC | 2026-12-31 07:30 UTC | Berkas Kompas | Mengulas seputar isu-isu terkini, skandal publik, berbagai ketidakadilan dan ketimpangan, kemiskinan, hingga kasus-kasus kejahatan yang tengah menjadi perbincangan hangat di tengah masyarakat. |
-| 2026-12-31 07:30 UTC | 2026-12-31 08:00 UTC | Jurnal Nusantara | Program yang meliput berbagai peristiwa di beberapa daerah di Indonesia |
-| 2026-12-31 08:00 UTC | 2026-12-31 08:29 UTC | Jurnal Merah Putih | Program yang membahas tentang kebijakan Pemerintahan Prabowo-Gibran |
-| 2026-12-31 08:00 UTC | 2026-12-31 08:29 UTC | Jurnal Merah Putih | Program dokumenter investigasi di Kompas TV yang mengangkat berbagai isu penting dan menarik di Indonesia. |
-| 2026-12-31 08:29 UTC | 2026-12-31 09:00 UTC | Borgol | Acara yang menyuguhkan kumpulan berita - berita kriminal yang terjadi di Indonesia |
-| 2026-12-31 08:29 UTC | 2026-12-31 09:00 UTC | Borgol | Program yang menyuguhkan tayangan mengenai upaya menangani aksi kriminal, pengejaran menegangkan, fakta lapangan, dan proses hukum yang tidak terelakkan. |
-| 2026-12-31 09:00 UTC | 2026-12-31 10:30 UTC | Kompas Petang | Program berita di Kompas TV yang ditayangkan setiap sore. Program ini menyajikan berita terkini seputar peristiwa, politik, hukum, kriminal, hingga humaniora. |
-| 2026-12-31 10:30 UTC | 2026-12-31 12:30 UTC | Sapa Indonesia Malam | Informasi terkini seputar dunia politik, ekonomi, kriminal, olahraga, serta hiburan dari dalam dan luar negeri. |
 | 2026-12-31 12:30 UTC | 2026-12-31 13:30 UTC | Berita Utama | Informasi terhangat yang berkaitan dengan isu-isu politik dan ekonomi |
 | 2026-12-31 13:30 UTC | 2026-12-31 14:30 UTC | Breaking News |  |
 | 2026-12-31 14:30 UTC | 2026-12-31 17:00 UTC | Sapa Tahun Baru 2027 | Program liputan Tahun Baru 2027 |
@@ -1916,79 +1894,92 @@
 | 2027-01-01 15:00 UTC | 2027-01-01 16:00 UTC | Kompas Malam | Program berita penutup hari di Kompas TV yang menyajikan rangkuman peristiwa secara reflektif, tenang, namun tetap kritis. Program ini hadir untuk memberikan informasi penting yang terjadi sejak pagi hingga menjelang tengah malam |
 | 2027-01-01 16:00 UTC | 2027-01-01 16:30 UTC | Kompas Sport | Acara yang menampilkan berita olahraga baik dalam negeri maupun mancanegara |
 | 2027-01-01 16:30 UTC | 2027-01-01 16:59 UTC | Kilas Kompas | Program berita menyuguhkan perkembangan terbaru dan berbagai peristiwa penting yang terjadi di seluruh Indonesia. |
+| 2027-01-01 16:30 UTC | 2027-01-01 17:00 UTC | Kilas Kompas | Berita kilas hari ini berisi politik, pendidikan, ekonomi, dan masyarakat yang diliput secara akurat, lengkap, dan terpercaya. |
+| 2027-01-01 17:00 UTC | 2027-01-01 18:00 UTC | Berita Utama | Tayangan berita menyajikan seputar berita peristiwa, politik, hukum, kriminal, humaniora, hingga kabar terbaru. |
+| 2027-01-01 18:00 UTC | 2027-01-01 19:30 UTC | Kompas Petang | Salah satu program berita petang hari dari jaringan televisi Kompas TV. Asupan berita yang dikemas dengan tegas dan terarah serta menumbuhkan harapan hadir di jam istirahat jelang bergantinya hari untuk memenuhi kebutuhan akan berita yang tak hanya informatif namun juga menjunjung etika jurnalistik. |
+| 2027-01-01 19:30 UTC | 2027-01-01 20:30 UTC | Kompas Malam | Kompas Malam adalah salah satu program berita malam dari jaringan televisi Kompas TV. Asupan berita yang dikemas dengan tegas dan terarah serta menumbuhkan harapan hadir di jam istirahat jelang bergantinya hari untuk memenuhi kebutuhan akan berita yang tak hanya informatif namun juga menjunjung etika jurnalistik. |
+| 2027-01-01 20:30 UTC | 2027-01-01 21:00 UTC | Kalam Hati | Program dakwah dengan tema yang aplikatif serta berkaitan dengan kehidupan sehari-hari. |
+| 2027-01-01 21:00 UTC | 2027-01-01 21:30 UTC | Kompas Sport | Kompas Sport menyuguhkan rangkuman berita olahraga terkini: analisis, highlights pertandingan, wawancara atlet, serta informasi seputar liga dan turnamen nasional dan internasional. |
+| 2027-01-01 21:30 UTC | 2027-01-01 23:30 UTC | Kompas Pagi Akhir Pekan | Salah satu program berita pagi hari dari jaringan televisi Kompas TV. Asupan berita yang dikemas dengan tegas dan terarah serta menumbuhkan harapan hadir di tiap pagi akhir pekan. |
+| 2027-01-01 23:30 UTC | 2027-01-02 00:00 UTC | Jurnal Nusantara | Jurnal Nusantara siap menemani pagi Anda dengan sajian berita yang aktual dan faktual dari berbagai provinsi di Indonesia. |
 
-## WarnerTVAsia.us@SD (30 programmes)
+## WarnerTVAsia.us@SD (41 programmes)
 
 | Start (UTC) | Stop (UTC) | Title | Sub-title / Description |
 |---|---|---|---|
-| 2026-12-30 22:25 UTC | 2026-12-30 22:50 UTC | Mark Rober's Revengineers, Ep. 6 |  |
-| 2026-12-30 22:50 UTC | 2026-12-30 23:40 UTC | Er S1, Ep. 14 |  |
-| 2026-12-30 23:40 UTC | 2026-12-31 00:30 UTC | Smallville S1, Ep. 19 |  |
-| 2026-12-31 00:30 UTC | 2026-12-31 00:55 UTC | Container Wars S2, Ep. 1 |  |
-| 2026-12-31 00:55 UTC | 2026-12-31 01:20 UTC | Container Wars S2, Ep. 2 |  |
-| 2026-12-31 01:20 UTC | 2026-12-31 01:45 UTC | Mark Rober's Revengineers, Ep. 5 |  |
-| 2026-12-31 01:45 UTC | 2026-12-31 02:10 UTC | Mark Rober's Revengineers, Ep. 6 |  |
-| 2026-12-31 02:10 UTC | 2026-12-31 02:35 UTC | Storage Hunters S2, Ep. 10 |  |
-| 2026-12-31 02:35 UTC | 2026-12-31 03:00 UTC | Storage Hunters S2, Ep. 11 |  |
-| 2026-12-31 03:00 UTC | 2026-12-31 03:25 UTC | The Carbonaro Effect S5, Ep. 15 |  |
-| 2026-12-31 03:25 UTC | 2026-12-31 03:50 UTC | Hack My Life S4, Ep. 6 |  |
-| 2026-12-31 03:50 UTC | 2026-12-31 04:40 UTC | Smallville S1, Ep. 19 |  |
-| 2026-12-31 04:40 UTC | 2026-12-31 05:05 UTC | Container Wars S2, Ep. 1 |  |
-| 2026-12-31 05:05 UTC | 2026-12-31 05:30 UTC | Container Wars S2, Ep. 2 |  |
-| 2026-12-31 05:30 UTC | 2026-12-31 05:55 UTC | The Big Bang Theory S7, Ep. 6 |  |
-| 2026-12-31 05:55 UTC | 2026-12-31 06:20 UTC | Friends S8, Ep. 9 |  |
-| 2026-12-31 06:20 UTC | 2026-12-31 07:10 UTC | Er S1, Ep. 14 |  |
-| 2026-12-31 07:10 UTC | 2026-12-31 07:35 UTC | Storage Hunters S2, Ep. 10 |  |
-| 2026-12-31 07:35 UTC | 2026-12-31 08:00 UTC | Storage Hunters S2, Ep. 11 |  |
-| 2026-12-31 08:00 UTC | 2026-12-31 08:25 UTC | The Big Bang Theory S7, Ep. 6 |  |
-| 2026-12-31 08:25 UTC | 2026-12-31 08:50 UTC | Friends S8, Ep. 9 |  |
-| 2026-12-31 08:50 UTC | 2026-12-31 09:15 UTC | Container Wars S2, Ep. 1 |  |
-| 2026-12-31 09:15 UTC | 2026-12-31 09:40 UTC | Container Wars S2, Ep. 2 |  |
-| 2026-12-31 09:40 UTC | 2026-12-31 10:30 UTC | Smallville S1, Ep. 19 |  |
-| 2026-12-31 10:30 UTC | 2026-12-31 10:55 UTC | Mark Rober's Revengineers, Ep. 5 |  |
-| 2026-12-31 10:55 UTC | 2026-12-31 11:20 UTC | Mark Rober's Revengineers, Ep. 6 |  |
-| 2026-12-31 11:20 UTC | 2026-12-31 11:45 UTC | The Big Bang Theory S7, Ep. 7 |  |
-| 2026-12-31 11:45 UTC | 2026-12-31 12:10 UTC | Friends S8, Ep. 10 |  |
 | 2026-12-31 12:10 UTC | 2026-12-31 13:55 UTC | Poseidon |  |
-| 2026-12-31 13:55 UTC | 2026-12-31 17:00 UTC | The Batman |  |
+| 2026-12-31 13:55 UTC | 2026-12-31 16:55 UTC | The Batman |  |
+| 2026-12-31 16:55 UTC | 2026-12-31 17:00 UTC | Firewall |  |
+| 2026-12-31 17:00 UTC | 2026-12-31 18:45 UTC | Firewall |  |
+| 2026-12-31 18:45 UTC | 2026-12-31 19:30 UTC | Smallville S1, Ep. 19 |  |
+| 2026-12-31 19:30 UTC | 2026-12-31 19:55 UTC | Container Wars S2, Ep. 2 |  |
+| 2026-12-31 19:55 UTC | 2026-12-31 20:20 UTC | Storage Hunters S2, Ep. 10 |  |
+| 2026-12-31 20:20 UTC | 2026-12-31 20:45 UTC | Storage Hunters S2, Ep. 11 |  |
+| 2026-12-31 20:45 UTC | 2026-12-31 21:35 UTC | Er S1, Ep. 14 |  |
+| 2026-12-31 21:35 UTC | 2026-12-31 22:00 UTC | Hack My Life S4, Ep. 6 |  |
+| 2026-12-31 22:00 UTC | 2026-12-31 22:25 UTC | Mark Rober's Revengineers, Ep. 7 |  |
+| 2026-12-31 22:25 UTC | 2026-12-31 22:50 UTC | Mark Rober's Revengineers, Ep. 8 |  |
+| 2026-12-31 22:50 UTC | 2026-12-31 23:40 UTC | Er S1, Ep. 15 |  |
+| 2026-12-31 23:40 UTC | 2027-01-01 00:30 UTC | Smallville S1, Ep. 20 |  |
+| 2027-01-01 00:30 UTC | 2027-01-01 00:55 UTC | Container Wars S2, Ep. 3 |  |
+| 2027-01-01 00:55 UTC | 2027-01-01 01:20 UTC | Container Wars S2, Ep. 4 |  |
+| 2027-01-01 01:20 UTC | 2027-01-01 01:45 UTC | Mark Rober's Revengineers, Ep. 7 |  |
+| 2027-01-01 01:45 UTC | 2027-01-01 02:10 UTC | Mark Rober's Revengineers, Ep. 8 |  |
+| 2027-01-01 02:10 UTC | 2027-01-01 02:35 UTC | Storage Hunters S2, Ep. 12 |  |
+| 2027-01-01 02:35 UTC | 2027-01-01 03:00 UTC | Storage Hunters S2, Ep. 13 |  |
+| 2027-01-01 03:00 UTC | 2027-01-01 03:25 UTC | The Carbonaro Effect S5, Ep. 16 |  |
+| 2027-01-01 03:25 UTC | 2027-01-01 03:50 UTC | Hack My Life S4, Ep. 7 |  |
+| 2027-01-01 03:50 UTC | 2027-01-01 04:40 UTC | Smallville S1, Ep. 20 |  |
+| 2027-01-01 04:40 UTC | 2027-01-01 05:05 UTC | Container Wars S2, Ep. 3 |  |
+| 2027-01-01 05:05 UTC | 2027-01-01 05:30 UTC | Container Wars S2, Ep. 4 |  |
+| 2027-01-01 05:30 UTC | 2027-01-01 05:55 UTC | The Big Bang Theory S7, Ep. 7 |  |
+| 2027-01-01 05:55 UTC | 2027-01-01 06:20 UTC | Friends S8, Ep. 10 |  |
+| 2027-01-01 06:20 UTC | 2027-01-01 07:10 UTC | Er S1, Ep. 15 |  |
+| 2027-01-01 07:10 UTC | 2027-01-01 07:35 UTC | Storage Hunters S2, Ep. 12 |  |
+| 2027-01-01 07:35 UTC | 2027-01-01 08:00 UTC | Storage Hunters S2, Ep. 13 |  |
+| 2027-01-01 08:00 UTC | 2027-01-01 08:25 UTC | The Big Bang Theory S7, Ep. 7 |  |
+| 2027-01-01 08:25 UTC | 2027-01-01 08:50 UTC | Friends S8, Ep. 10 |  |
+| 2027-01-01 08:50 UTC | 2027-01-01 09:15 UTC | Container Wars S2, Ep. 3 |  |
+| 2027-01-01 09:15 UTC | 2027-01-01 09:40 UTC | Container Wars S2, Ep. 4 |  |
+| 2027-01-01 09:40 UTC | 2027-01-01 10:30 UTC | Smallville S1, Ep. 20 |  |
+| 2027-01-01 10:30 UTC | 2027-01-01 10:55 UTC | Mark Rober's Revengineers, Ep. 7 |  |
+| 2027-01-01 10:55 UTC | 2027-01-01 11:20 UTC | Mark Rober's Revengineers, Ep. 8 |  |
+| 2027-01-01 11:20 UTC | 2027-01-01 11:45 UTC | The Big Bang Theory S7, Ep. 8 |  |
+| 2027-01-01 11:45 UTC | 2027-01-01 12:10 UTC | Friends S8, Ep. 11 |  |
+| 2027-01-01 12:10 UTC | 2027-01-01 14:50 UTC | Inception |  |
+| 2027-01-01 14:50 UTC | 2027-01-01 17:00 UTC | The Dark Knight Rises |  |
 
-## RCTI.id@SD (9 programmes)
+## RCTI.id@SD (22 programmes)
 
 | Start (UTC) | Stop (UTC) | Title | Sub-title / Description |
 |---|---|---|---|
-| 2026-12-30 22:15 UTC | 2026-12-30 22:45 UTC | Seputar Inews | Program berita yang menyajikan rangkuman berita-berita penting dan terkini yang terjadi di dalam dan luar negeri. Dari politik, ekonomi, hukum, hingga peristiwa sosial dan olahraga, semua dikupas tuntas di sini. |
-| 2026-12-30 22:45 UTC | 2026-12-31 02:00 UTC | Layar Drama Indonesia Pagi : Preman Pensiun Deui (Rr) | Pensiunnya Bahar (pemimpin preman) dan kekacauan yang terjadi di wilayah kekuasaannya setelah ia menyerahkan urusan pada tangan kanannya, Muslihat, yang kemudian mencoba mengambil alih, memicu konflik dengan anak buah seperti Jamal dan Komar, memaksa Bahar turun tangan lagi untuk menyelesaikan masalah dan mengembalikan ketertiban, seperti kasus tanah di kampung dan penahanan Jamal. |
-| 2026-12-31 02:00 UTC | 2026-12-31 03:15 UTC | Layar Drama Indonesia Siang - Terikat Janji Selamanya | Davina Rosalia Kusuma, putri pengusaha, tampak hidup sempurna namun menyimpan luka sejak ibunya meninggal dan ayahnya menikah lagi. Ia merasa terasing, terlebih setelah cinta pertamanya, Ryan, menghilang. Sepuluh tahun kemudian, pertunangannya dengan Dipa hancur karena perselingkuhan dengan adik tirinya, Jihan. Di tengah keterpurukan, Davina bertemu Sena, penjual ketoprak yang ternyata polisi intel yang menyelidiki Dipa. Davina meminta Sena berpura-pura menjadi pacarnya, namun hubungan palsu itu berubah menjadi nyata. Tanpa ia tahu, Sena juga mencari kebenaran tentang hilangnya Ryanmembawa mereka pada rahasia, balas dendam, dan perasaan yang tak terduga. |
-| 2026-12-31 03:15 UTC | 2026-12-31 03:45 UTC | Go Spot Eksklusif | Program yang menayangkan Film dari berbagai genre seperti romansa dan komedi yang seru dan menghibur untuk disaksikan selama moment liburan. |
-| 2026-12-31 03:45 UTC | 2026-12-31 05:30 UTC | Box Office Indonesia : Lukisan Berdarah | Bayu (Edward Akbar) dan Maya (Aura Kasih) pindah ke rumah dinas di desa pedalaman bersama kedua anak mereka. Teror mistis mulai bermunculan setelah mereka memindahkan sebuah lukisan antik dari gudang ke ruang tamumeski sudah diperingatkan oleh pengurus rumah, Pak Marto. Bayu awalnya meremehkan ketakutan keluarganya sebelum akhirnya ikut menyelidiki rahasia kelam di balik lukisan tersebut. |
-| 2026-12-31 05:30 UTC | 2026-12-31 12:00 UTC | Layar Drama Indonesia Siang - Ikatan Cinta Aldebaran & Andin | Mengisahkan dua saudara perempuan bernama Andien dan Elsa. Keduanya tidak menyadari bahwa mereka sama-sama mencintai pria yang sama, yaitu Nino. Hubungan yang sudah renggang di antara mereka semakin memburuk setelah Elsa mengetahui bahwa Nino berencana menikahi Andien. Setelah menikah, Elsa memfitnah Andien hingga diceraikan Nino. Ditengah luka tersebut Andien bertemu dengan Aldebaran yang sengaja mendekati Andien untuk membalas dendam adiknya. Namun dengan kebaikan hati Andien, perlahan Aldebaran melihat kebenaran dan mulai jatuh cinta pada Andien |
 | 2026-12-31 12:00 UTC | 2026-12-31 13:30 UTC | Layar Drama Indonesia : Takdir Cinta Terindah | Donna, gadis sederhana asal Bukittinggi, harus merelakan impiannya menjadi seorang arsitek demi menyelamatkan sang ibu. Takdir membawanya ke kehidupan keluarga konglomerat setelah ia menolong seorang nenek yang ternyata berpura-pura mengalami amnesia. Kehadiran Donna di keluarga tersebut justru memicu berbagai konflik, terutama dengan Barend, cucu sang nenek yang arogan dan keras kepala. Meski kerap bertengkar, Barend diam-diam selalu melindungi Donna. Tanpa disadari, benih-benih cinta mulai tumbuh di antara keduanya. Namun, di balik kehidupan mewah keluarga tersebut, tersimpan rahasia besar yang mengubah segalanya. Donna ternyata merupakan pewaris keluarga konglomerat itu, sementara Barend adalah anak kandung yang tertukar dengannya sejak bayi. Fakta mengejutkan ini membuat hubungan Donna dan Barend berada di persimpangan, sekaligus membuka tabir masa lalu yang selama ini tersembunyi. Ketika takdir mempertemukan mereka, mampukah Donna dan Barend menghadapi kenyataan bahwa cinta yang tumbuh di antara mereka ternyata menyimpan rahasia keluarga yang begitu rumit. |
 | 2026-12-31 13:30 UTC | 2026-12-31 15:00 UTC | Layar Drama Indonesia : Terbaik Itu Kamu | Sera, putri pemilik perusahaan kosmetik Novelle Beauty, dijebak sebagai pembunuh Bram oleh tunangannya sendiri, Marvin, dan mantan kekasih Marvin, Clara. Akibat kesaksian palsu mereka, Sera dipenjara selama lima tahun dan kehilangan ayahnya, sementara sang adik, Wilda, membencinya karena percaya Sera telah membunuh kekasihnya. Setelah bebas, Sera kembali untuk membersihkan nama baiknya dan merebut kembali hidup yang telah direnggut darinya. Dalam penyamarannya untuk mencari bukti, Sera bertemu kembali dengan Kenzi, pria yang tanpa sengaja terlibat dalam kasus yang membuatnya dipenjara dan kini diam-diam berusaha melindunginya. Di tengah perebutan kekuasaan, rahasia masa lalu yang terpendam, dan dendam yang belum padam, benih cinta tumbuh di antara Sera dan Kenzi. Namun ketika kebenaran mulai terungkap, Sera harus memilih antara mempertahankan dendam atau membuka hatinya demi mendapatkan keadilan dan kebahagiaan yang selama ini hilang. |
-| 2026-12-31 15:00 UTC | 2026-12-31 17:00 UTC | Box Office Indonesia : Rumah Dinas Bapak | Dodit kecil, Ibu, Mbak Lis, dan Mas Dewo harus boyongan ke rumah dinas baru Bapak di tengah hutan jati. Di area tersebut terdapat bekas penjara yang konon dipakai untuk menghukum blandong (pencuri kayu), memicu gangguan roh dan kejadian mencekam yang ikut menyeret dua anak buah Bapak, Sugeng dan Kasno. |
+| 2026-12-31 15:00 UTC | 2026-12-31 17:00 UTC | Box Office Indonesia : Paku Tanah Jawa | Sejak kecil, Ningrum dikucilkan warga desa karena ibunya, Handini, diisukan memelihara pesugihan dengan menumbalkan banyak pria demi kelancaran sanggarnya. Situasi berubah mencekam ketika Jalu, pria yang diam-diam dicintai Ningrum, ikut terjebak menjadi target tumbal berikutnya, memaksa Ningrum menghadapi teror gaib demi menyelamatkannya. |
+| 2026-12-31 17:00 UTC | 2026-12-31 19:00 UTC | Layar Drama Indonesia Malam : Jangan Bercerai Bunda (Rr) | Nabila adalah seorang ibu dan wirausahawan yang memiliki tiga orang anak. Dalam kehidupan rumah tangganya bersama sang suami, Arga, berbagai lika-liku pun muncul. Terungkapnya perselingkuhan Arga dengan wanita lain membuat Nabila dihadapkan pada situasi yang penuh dengan pilihan. |
+| 2026-12-31 19:00 UTC | 2026-12-31 21:00 UTC | Layar Drama Indonesia Malam : Roman Picisan (Rr) | Setelah lulus SMA, Roman melanjutkan studinya di Belanda bersama Sam dan terpaksa berpisah dengan Wulan. Hubungan asmara antara Roman dan Wulan, yang awalnya berjalan mulus, terusik oleh kehadiran Meira, seorang mahasiswi yang menjadi sahabat baru Roman di Belanda. |
+| 2026-12-31 21:00 UTC | 2026-12-31 22:15 UTC | Layar Drama Indonesia Malam : Roman Picisan (Rr) | Setelah lulus SMA, Roman melanjutkan studinya di Belanda bersama Sam dan terpaksa berpisah dengan Wulan. Hubungan asmara antara Roman dan Wulan, yang awalnya berjalan mulus, terusik oleh kehadiran Meira, seorang mahasiswi yang menjadi sahabat baru Roman di Belanda. |
+| 2026-12-31 22:15 UTC | 2026-12-31 22:45 UTC | Seputar Inews | Program berita yang menyajikan rangkuman berita-berita penting dan terkini yang terjadi di dalam dan luar negeri. Dari politik, ekonomi, hukum, hingga peristiwa sosial dan olahraga, semua dikupas tuntas di sini. |
+| 2026-12-31 22:45 UTC | 2027-01-01 03:15 UTC | Layar Drama Indonesia Pagi : Preman Pensiun Deui (Rr) | Pensiunnya Bahar (pemimpin preman) dan kekacauan yang terjadi di wilayah kekuasaannya setelah ia menyerahkan urusan pada tangan kanannya, Muslihat, yang kemudian mencoba mengambil alih, memicu konflik dengan anak buah seperti Jamal dan Komar, memaksa Bahar turun tangan lagi untuk menyelesaikan masalah dan mengembalikan ketertiban, seperti kasus tanah di kampung dan penahanan Jamal. |
+| 2027-01-01 03:15 UTC | 2027-01-01 03:45 UTC | Go Spot Eksklusif | Program yang menayangkan Film dari berbagai genre seperti romansa dan komedi yang seru dan menghibur untuk disaksikan selama moment liburan. |
+| 2027-01-01 03:45 UTC | 2027-01-01 05:30 UTC | Box Office Indonesia : Lukisan Berdarah (A.K.A Rumah Iblis) | Bayu (Edward Akbar) dan Maya (Aura Kasih) pindah ke rumah dinas di desa pedalaman bersama kedua anak mereka. Teror mistis mulai bermunculan setelah mereka memindahkan sebuah lukisan antik dari gudang ke ruang tamumeski sudah diperingatkan oleh pengurus rumah, Pak Marto. Bayu awalnya meremehkan ketakutan keluarganya sebelum akhirnya ikut menyelidiki rahasia kelam di balik lukisan tersebut. |
+| 2027-01-01 03:45 UTC | 2027-01-01 05:00 UTC | Terikat Janji Selamanya |  |
+| 2027-01-01 05:00 UTC | 2027-01-01 12:00 UTC | Ikatan Cinta Aldebaran & Andin | Kompilasi perjalanan cinta Aldebaran dan Andin yang penuh lika-liku, mulai dari kesalahpahaman, pengorbanan, hingga perjuangan mempertahankan keluarga. |
+| 2027-01-01 05:30 UTC | 2027-01-01 09:00 UTC | Layar Drama Indonesia Siang - Ikatan Cinta Aldebaran & Andin | Mengisahkan dua saudara perempuan bernama Andien dan Elsa. Keduanya tidak menyadari bahwa mereka sama-sama mencintai pria yang sama, yaitu Nino. Hubungan yang sudah renggang di antara mereka semakin memburuk setelah Elsa mengetahui bahwa Nino berencana menikahi Andien. Setelah menikah, Elsa memfitnah Andien hingga diceraikan Nino. Ditengah luka tersebut Andien bertemu dengan Aldebaran yang sengaja mendekati Andien untuk membalas dendam adiknya. Namun dengan kebaikan hati Andien, perlahan Aldebaran melihat kebenaran dan mulai jatuh cinta pada Andien |
+| 2027-01-01 09:00 UTC | 2027-01-01 10:30 UTC | Layar Drama Indonesia Siang - Terikat Janji Sena & Davina | Davina Rosalia Kusuma, putri pengusaha, tampak hidup sempurna namun menyimpan luka sejak ibunya meninggal dan ayahnya menikah lagi. Ia merasa terasing, terlebih setelah cinta pertamanya, Ryan, menghilang. Sepuluh tahun kemudian, pertunangannya dengan Dipa hancur karena perselingkuhan dengan adik tirinya, Jihan. Di tengah keterpurukan, Davina bertemu Sena, penjual ketoprak yang ternyata polisi intel yang menyelidiki Dipa. Davina meminta Sena berpura-pura menjadi pacarnya, namun hubungan palsu itu berubah menjadi nyata. Tanpa ia tahu, Sena juga mencari kebenaran tentang hilangnya Ryanmembawa mereka pada rahasia, balas dendam, dan perasaan yang tak terduga. |
+| 2027-01-01 10:30 UTC | 2027-01-01 12:00 UTC | Layar Drama Indonesia Sore - Terikat Janji Sena & Davina | Davina Rosalia Kusuma, putri pengusaha, tampak hidup sempurna namun menyimpan luka sejak ibunya meninggal dan ayahnya menikah lagi. Ia merasa terasing, terlebih setelah cinta pertamanya, Ryan, menghilang. Sepuluh tahun kemudian, pertunangannya dengan Dipa hancur karena perselingkuhan dengan adik tirinya, Jihan. Di tengah keterpurukan, Davina bertemu Sena, penjual ketoprak yang ternyata polisi intel yang menyelidiki Dipa. Davina meminta Sena berpura-pura menjadi pacarnya, namun hubungan palsu itu berubah menjadi nyata. Tanpa ia tahu, Sena juga mencari kebenaran tentang hilangnya Ryanmembawa mereka pada rahasia, balas dendam, dan perasaan yang tak terduga. |
+| 2027-01-01 12:00 UTC | 2027-01-01 13:30 UTC | Layar Drama Indonesia : Takdir Cinta Terindah | Donna, gadis sederhana asal Bukittinggi, harus merelakan impiannya menjadi seorang arsitek demi menyelamatkan sang ibu. Takdir membawanya ke kehidupan keluarga konglomerat setelah ia menolong seorang nenek yang ternyata berpura-pura mengalami amnesia. Kehadiran Donna di keluarga tersebut justru memicu berbagai konflik, terutama dengan Barend, cucu sang nenek yang arogan dan keras kepala. Meski kerap bertengkar, Barend diam-diam selalu melindungi Donna. Tanpa disadari, benih-benih cinta mulai tumbuh di antara keduanya. Namun, di balik kehidupan mewah keluarga tersebut, tersimpan rahasia besar yang mengubah segalanya. Donna ternyata merupakan pewaris keluarga konglomerat itu, sementara Barend adalah anak kandung yang tertukar dengannya sejak bayi. Fakta mengejutkan ini membuat hubungan Donna dan Barend berada di persimpangan, sekaligus membuka tabir masa lalu yang selama ini tersembunyi. Ketika takdir mempertemukan mereka, mampukah Donna dan Barend menghadapi kenyataan bahwa cinta yang tumbuh di antara mereka ternyata menyimpan rahasia keluarga yang begitu rumit. |
+| 2027-01-01 13:30 UTC | 2027-01-01 15:00 UTC | Layar Drama Indonesia : Terbaik Itu Kamu | Sera, putri pemilik perusahaan kosmetik Novelle Beauty, dijebak sebagai pembunuh Bram oleh tunangannya sendiri, Marvin, dan mantan kekasih Marvin, Clara. Akibat kesaksian palsu mereka, Sera dipenjara selama lima tahun dan kehilangan ayahnya, sementara sang adik, Wilda, membencinya karena percaya Sera telah membunuh kekasihnya. Setelah bebas, Sera kembali untuk membersihkan nama baiknya dan merebut kembali hidup yang telah direnggut darinya. Dalam penyamarannya untuk mencari bukti, Sera bertemu kembali dengan Kenzi, pria yang tanpa sengaja terlibat dalam kasus yang membuatnya dipenjara dan kini diam-diam berusaha melindunginya. Di tengah perebutan kekuasaan, rahasia masa lalu yang terpendam, dan dendam yang belum padam, benih cinta tumbuh di antara Sera dan Kenzi. Namun ketika kebenaran mulai terungkap, Sera harus memilih antara mempertahankan dendam atau membuka hatinya demi mendapatkan keadilan dan kebahagiaan yang selama ini hilang. |
+| 2027-01-01 15:00 UTC | 2027-01-01 17:00 UTC | Layar Drama Indonesia Malam : Terbelenggu Rindu Amira | Amira, seorang wanita berhati baik yang hidup bahagia bersama suami dan anaknya, harus menghadapi tragedi setelah Aditya berselingkuh. Suami dan putranya tewas dalam sebuah kecelakaan, begitu pula bayinya. Amira pun terpuruk dalam duka yang mendalam. |
+| 2027-01-01 17:00 UTC | 2027-01-01 19:00 UTC | Jangan Bercerai Bunda | Nabilla, seorang ibu dan pengusaha yang memiliki tiga orang anak. Dalam perjalanan rumah tangganya bersama Arga sang suami, lika-liku pun hadir menghampiri. Terungkapnya kejadian bahwa Arga berselingkuh bersama wanita lain membuat Nabilla terdesak dalam kondisi penuh pilihan. |
+| 2027-01-01 19:00 UTC | 2027-01-01 21:00 UTC | Roman Picisan | Setelah lulus SMA, Roman (Arbani Yasiz) melanjutkan sekolahnya di Belanda dan terpaksa menjauh dari Wulan (Adinda Azani). Kisah asmara mereka mulai berubah saat gadis-gadis lain muncul dalam kehidupan Roman. |
+| 2027-01-01 21:00 UTC | 2027-01-01 22:45 UTC | Roman Picisan | Setelah lulus SMA, Roman (Arbani Yasiz) melanjutkan sekolahnya di Belanda dan terpaksa menjauh dari Wulan (Adinda Azani). Kisah asmara mereka mulai berubah saat gadis-gadis lain muncul dalam kehidupan Roman. |
+| 2027-01-01 22:45 UTC | 2027-01-02 01:00 UTC | Upin & Ipin | Serial televisi animasi kartun anak-anak yang mengisahkan kehidupan Upin & Ipin, sepasang anak laki-laki kembar berusia 5 tahun yang tinggal bersama kakaknya bernama Kak Ros dan neneknya yang biasa dipanggil Opa di Kampung Durian Runtuh. |
 
-## CNNIndonesia.id@SD (56 programmes)
+## CNNIndonesia.id@SD (37 programmes)
 
 | Start (UTC) | Stop (UTC) | Title | Sub-title / Description |
 |---|---|---|---|
-| 2026-12-30 21:45 UTC | 2026-12-30 22:30 UTC | Gapai Kemuliaan |  |
-| 2026-12-30 22:30 UTC | 2026-12-30 23:30 UTC | Redaksi Pagi |  |
-| 2026-12-30 23:30 UTC | 2026-12-31 00:30 UTC | CNN Indonesia New Day |  |
-| 2026-12-31 00:30 UTC | 2026-12-31 01:30 UTC | Good Morning |  |
-| 2026-12-31 01:30 UTC | 2026-12-31 02:00 UTC | Redaksi Pagi |  |
-| 2026-12-31 02:00 UTC | 2026-12-31 02:30 UTC | Lacak Kriminal |  |
-| 2026-12-31 02:30 UTC | 2026-12-31 03:00 UTC | CNN Indonesia Today |  |
-| 2026-12-31 03:00 UTC | 2026-12-31 04:00 UTC | CNN Indonesia Business |  |
-| 2026-12-31 04:00 UTC | 2026-12-31 05:30 UTC | CNN Indonesia News Hour |  |
-| 2026-12-31 05:30 UTC | 2026-12-31 06:00 UTC | World Now |  |
-| 2026-12-31 06:00 UTC | 2026-12-31 06:45 UTC | CNN Indonesia New Day |  |
-| 2026-12-31 06:45 UTC | 2026-12-31 07:15 UTC | CNN Indonesia Today |  |
-| 2026-12-31 07:15 UTC | 2026-12-31 07:45 UTC | Redaksi |  |
-| 2026-12-31 07:45 UTC | 2026-12-31 08:30 UTC | Lacak Kriminal |  |
-| 2026-12-31 08:30 UTC | 2026-12-31 09:00 UTC | World Now |  |
-| 2026-12-31 09:00 UTC | 2026-12-31 09:30 UTC | CNN Indonesia News Update |  |
-| 2026-12-31 09:30 UTC | 2026-12-31 11:15 UTC | CNN Indonesia Newsroom |  |
-| 2026-12-31 11:15 UTC | 2026-12-31 11:45 UTC | Redaksi |  |
-| 2026-12-31 11:45 UTC | 2026-12-31 12:00 UTC | CNN Indonesia News Update |  |
 | 2026-12-31 12:00 UTC | 2026-12-31 13:30 UTC | Prime News |  |
 | 2026-12-31 13:30 UTC | 2026-12-31 14:30 UTC | The Economic Focus With Rully |  |
 | 2026-12-31 14:30 UTC | 2026-12-31 15:00 UTC | Redaksi Malam |  |
@@ -2027,27 +2018,10 @@
 | 2027-01-01 15:15 UTC | 2027-01-01 15:45 UTC | CNN Indonesia News Update |  |
 | 2027-01-01 15:45 UTC | 2027-01-01 17:15 UTC | Prime News |  |
 
-## MetroTV.id@SD (138 programmes)
+## MetroTV.id@SD (121 programmes)
 
 | Start (UTC) | Stop (UTC) | Title | Sub-title / Description |
 |---|---|---|---|
-| 2026-12-30 22:05 UTC | 2026-12-30 23:05 UTC | Top News |  |
-| 2026-12-30 23:05 UTC | 2026-12-30 23:30 UTC | Metro Sport |  |
-| 2026-12-30 23:30 UTC | 2026-12-31 00:05 UTC | Go Healthy |  |
-| 2026-12-31 00:05 UTC | 2026-12-31 00:30 UTC | Editorial Media Indonesia |  |
-| 2026-12-31 00:30 UTC | 2026-12-31 02:05 UTC | Selamat Pagi Indonesia |  |
-| 2026-12-31 02:05 UTC | 2026-12-31 02:30 UTC | Selamat Pagi Indonesia + Holiday Travel |  |
-| 2026-12-31 02:30 UTC | 2026-12-31 03:30 UTC | Zona Bisnis |  |
-| 2026-12-31 03:30 UTC | 2026-12-31 04:05 UTC | Go Healthy |  |
-| 2026-12-31 04:05 UTC | 2026-12-31 05:30 UTC | Metro Siang |  |
-| 2026-12-31 05:30 UTC | 2026-12-31 06:00 UTC | Metro Siang + Holiday Travel |  |
-| 2026-12-31 06:00 UTC | 2026-12-31 07:05 UTC | Catatan Akhir Tahun |  |
-| 2026-12-31 07:05 UTC | 2026-12-31 08:05 UTC | Metro Siang |  |
-| 2026-12-31 08:05 UTC | 2026-12-31 08:30 UTC | Metro Siang + Kaleidoskop Kinerja Dpr Ri 2026 |  |
-| 2026-12-31 08:30 UTC | 2026-12-31 09:05 UTC | Prioritas Indonesia |  |
-| 2026-12-31 09:05 UTC | 2026-12-31 10:05 UTC | Metro Hari Ini |  |
-| 2026-12-31 10:05 UTC | 2026-12-31 10:30 UTC | Metro Hari Ini + Holiday Travel |  |
-| 2026-12-31 10:30 UTC | 2026-12-31 13:05 UTC | Primetime News |  |
 | 2026-12-31 13:05 UTC | 2026-12-31 13:30 UTC | Top News |  |
 | 2026-12-31 13:30 UTC | 2026-12-31 14:05 UTC | Top News + Holiday Travel |  |
 | 2026-12-31 14:05 UTC | 2026-12-31 17:05 UTC | Live Event : Malam Tahun Baru |  |
@@ -2170,101 +2144,108 @@
 | 2027-01-01 23:05 UTC | 2027-01-01 23:30 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
 | 2027-01-01 23:30 UTC | 2027-01-02 00:00 UTC | Metro TV | Televisi berita pertama di Indonesia yang menyebarkan berita dan informasi ke seluruh pelosok Indonesia, serta menayangkan beragam program informasi mengenai kemajuan teknologi, kesehatan, pengetahuan umum, seni dan budaya, dan lainnya guna mencerdaskan bangsa. |
 
-## tvOne.id@SD (113 programmes)
+## tvOne.id@SD (120 programmes)
 
 | Start (UTC) | Stop (UTC) | Title | Sub-title / Description |
 |---|---|---|---|
-| 2026-12-30 21:15 UTC | 2026-12-30 23:00 UTC | Kabar Pagi |  |
-| 2026-12-30 23:00 UTC | 2026-12-30 23:30 UTC | Kabar Arena Pagi 2 |  |
-| 2026-12-30 23:30 UTC | 2026-12-31 01:30 UTC | Apa Kabar Indonesia Pagi |  |
-| 2026-12-31 01:30 UTC | 2026-12-31 02:00 UTC | Hidup Sehat |  |
-| 2026-12-31 02:00 UTC | 2026-12-31 02:30 UTC | Inspirasi Pagi |  |
-| 2026-12-31 02:30 UTC | 2026-12-31 04:00 UTC | Apa Kabar Indonesia Pagi |  |
-| 2026-12-31 04:00 UTC | 2026-12-31 05:30 UTC | Kabar Siang |  |
-| 2026-12-31 05:30 UTC | 2026-12-31 07:00 UTC | Apa kabar Indonesia Siang |  |
-| 2026-12-31 07:00 UTC | 2026-12-31 08:00 UTC | Breaking News |  |
-| 2026-12-31 08:00 UTC | 2026-12-31 09:00 UTC | Kabar Merah Putih |  |
-| 2026-12-31 09:00 UTC | 2026-12-31 11:00 UTC | Kabar Petang |  |
-| 2026-12-31 11:00 UTC | 2026-12-31 13:00 UTC | Apa Kabar Indonesia Malam |  |
 | 2026-12-31 13:00 UTC | 2026-12-31 14:30 UTC | Indonesia Berdzikir |  |
 | 2026-12-31 14:30 UTC | 2026-12-31 17:30 UTC | Indonesia Menyambut 2027 |  |
-| 2026-12-31 14:30 UTC | 2026-12-31 17:00 UTC | Indonesia Menyambut 2027 | Program spesial malam tahun baru yang menghadirkan hiburan dan perayaan untuk menyambut datangnya tahun 2027. |
 | 2026-12-31 17:00 UTC | 2026-12-31 17:05 UTC | TV One | tvOne, sebuah jaringan televisi swasta nasional di Indonesia yang berfokus pada konten berita dan olahraga. |
 | 2026-12-31 17:05 UTC | 2026-12-31 17:30 UTC | TV One | tvOne, sebuah jaringan televisi swasta nasional di Indonesia yang berfokus pada konten berita dan olahraga. |
 | 2026-12-31 17:30 UTC | 2026-12-31 18:00 UTC | TV One | tvOne, sebuah jaringan televisi swasta nasional di Indonesia yang berfokus pada konten berita dan olahraga. |
+| 2026-12-31 18:00 UTC | 2026-12-31 19:30 UTC | Apa Kabar Indonesia Malam |  |
 | 2026-12-31 18:00 UTC | 2026-12-31 18:05 UTC | TV One | tvOne, sebuah jaringan televisi swasta nasional di Indonesia yang berfokus pada konten berita dan olahraga. |
 | 2026-12-31 18:05 UTC | 2026-12-31 18:30 UTC | TV One | tvOne, sebuah jaringan televisi swasta nasional di Indonesia yang berfokus pada konten berita dan olahraga. |
 | 2026-12-31 18:30 UTC | 2026-12-31 18:45 UTC | TV One | tvOne, sebuah jaringan televisi swasta nasional di Indonesia yang berfokus pada konten berita dan olahraga. |
 | 2026-12-31 18:45 UTC | 2026-12-31 19:00 UTC | TV One | tvOne, sebuah jaringan televisi swasta nasional di Indonesia yang berfokus pada konten berita dan olahraga. |
 | 2026-12-31 19:00 UTC | 2026-12-31 19:05 UTC | TV One | tvOne, sebuah jaringan televisi swasta nasional di Indonesia yang berfokus pada konten berita dan olahraga. |
 | 2026-12-31 19:05 UTC | 2026-12-31 19:30 UTC | TV One | tvOne, sebuah jaringan televisi swasta nasional di Indonesia yang berfokus pada konten berita dan olahraga. |
+| 2026-12-31 19:30 UTC | 2026-12-31 20:15 UTC | Kabar Utama 2 |  |
 | 2026-12-31 19:30 UTC | 2026-12-31 20:00 UTC | TV One | tvOne, sebuah jaringan televisi swasta nasional di Indonesia yang berfokus pada konten berita dan olahraga. |
 | 2026-12-31 20:00 UTC | 2026-12-31 20:05 UTC | TV One | tvOne, sebuah jaringan televisi swasta nasional di Indonesia yang berfokus pada konten berita dan olahraga. |
 | 2026-12-31 20:05 UTC | 2026-12-31 20:30 UTC | TV One | tvOne, sebuah jaringan televisi swasta nasional di Indonesia yang berfokus pada konten berita dan olahraga. |
+| 2026-12-31 20:15 UTC | 2026-12-31 20:35 UTC | Kabar Merah Putih |  |
 | 2026-12-31 20:30 UTC | 2026-12-31 21:00 UTC | TV One | tvOne, sebuah jaringan televisi swasta nasional di Indonesia yang berfokus pada konten berita dan olahraga. |
+| 2026-12-31 20:35 UTC | 2026-12-31 21:15 UTC | Kabar Arena Pagi 2 |  |
 | 2026-12-31 21:00 UTC | 2026-12-31 21:05 UTC | TV One | tvOne, sebuah jaringan televisi swasta nasional di Indonesia yang berfokus pada konten berita dan olahraga. |
 | 2026-12-31 21:05 UTC | 2026-12-31 21:30 UTC | TV One | tvOne, sebuah jaringan televisi swasta nasional di Indonesia yang berfokus pada konten berita dan olahraga. |
+| 2026-12-31 21:15 UTC | 2026-12-31 23:00 UTC | Kabar Pagi |  |
 | 2026-12-31 21:30 UTC | 2026-12-31 22:00 UTC | TV One | tvOne, sebuah jaringan televisi swasta nasional di Indonesia yang berfokus pada konten berita dan olahraga. |
 | 2026-12-31 22:00 UTC | 2026-12-31 22:05 UTC | TV One | tvOne, sebuah jaringan televisi swasta nasional di Indonesia yang berfokus pada konten berita dan olahraga. |
 | 2026-12-31 22:05 UTC | 2026-12-31 22:30 UTC | TV One | tvOne, sebuah jaringan televisi swasta nasional di Indonesia yang berfokus pada konten berita dan olahraga. |
 | 2026-12-31 22:30 UTC | 2026-12-31 23:00 UTC | TV One | tvOne, sebuah jaringan televisi swasta nasional di Indonesia yang berfokus pada konten berita dan olahraga. |
+| 2026-12-31 23:00 UTC | 2026-12-31 23:30 UTC | Kabar Arena Pagi 2 |  |
 | 2026-12-31 23:00 UTC | 2026-12-31 23:05 UTC | TV One | tvOne, sebuah jaringan televisi swasta nasional di Indonesia yang berfokus pada konten berita dan olahraga. |
 | 2026-12-31 23:05 UTC | 2026-12-31 23:30 UTC | TV One | tvOne, sebuah jaringan televisi swasta nasional di Indonesia yang berfokus pada konten berita dan olahraga. |
+| 2026-12-31 23:30 UTC | 2027-01-01 01:30 UTC | Apa Kabar Indonesia Pagi |  |
 | 2026-12-31 23:30 UTC | 2027-01-01 00:00 UTC | TV One | tvOne, sebuah jaringan televisi swasta nasional di Indonesia yang berfokus pada konten berita dan olahraga. |
 | 2027-01-01 00:00 UTC | 2027-01-01 00:05 UTC | TV One | tvOne, sebuah jaringan televisi swasta nasional di Indonesia yang berfokus pada konten berita dan olahraga. |
 | 2027-01-01 00:05 UTC | 2027-01-01 00:30 UTC | TV One | tvOne, sebuah jaringan televisi swasta nasional di Indonesia yang berfokus pada konten berita dan olahraga. |
 | 2027-01-01 00:30 UTC | 2027-01-01 01:00 UTC | TV One | tvOne, sebuah jaringan televisi swasta nasional di Indonesia yang berfokus pada konten berita dan olahraga. |
 | 2027-01-01 01:00 UTC | 2027-01-01 01:05 UTC | TV One | tvOne, sebuah jaringan televisi swasta nasional di Indonesia yang berfokus pada konten berita dan olahraga. |
 | 2027-01-01 01:05 UTC | 2027-01-01 01:30 UTC | TV One | tvOne, sebuah jaringan televisi swasta nasional di Indonesia yang berfokus pada konten berita dan olahraga. |
+| 2027-01-01 01:30 UTC | 2027-01-01 02:00 UTC | Hidup Sehat |  |
 | 2027-01-01 01:30 UTC | 2027-01-01 01:55 UTC | TV One | tvOne, sebuah jaringan televisi swasta nasional di Indonesia yang berfokus pada konten berita dan olahraga. |
 | 2027-01-01 01:55 UTC | 2027-01-01 02:00 UTC | TV One | tvOne, sebuah jaringan televisi swasta nasional di Indonesia yang berfokus pada konten berita dan olahraga. |
+| 2027-01-01 02:00 UTC | 2027-01-01 02:30 UTC | Inspirasi Pagi |  |
 | 2027-01-01 02:00 UTC | 2027-01-01 02:05 UTC | TV One | tvOne, sebuah jaringan televisi swasta nasional di Indonesia yang berfokus pada konten berita dan olahraga. |
 | 2027-01-01 02:05 UTC | 2027-01-01 02:30 UTC | TV One | tvOne, sebuah jaringan televisi swasta nasional di Indonesia yang berfokus pada konten berita dan olahraga. |
+| 2027-01-01 02:30 UTC | 2027-01-01 04:00 UTC | Kabar Pagi |  |
 | 2027-01-01 02:30 UTC | 2027-01-01 03:00 UTC | TV One | tvOne, sebuah jaringan televisi swasta nasional di Indonesia yang berfokus pada konten berita dan olahraga. |
 | 2027-01-01 03:00 UTC | 2027-01-01 03:05 UTC | TV One | tvOne, sebuah jaringan televisi swasta nasional di Indonesia yang berfokus pada konten berita dan olahraga. |
 | 2027-01-01 03:05 UTC | 2027-01-01 03:30 UTC | TV One | tvOne, sebuah jaringan televisi swasta nasional di Indonesia yang berfokus pada konten berita dan olahraga. |
 | 2027-01-01 03:30 UTC | 2027-01-01 04:00 UTC | TV One | tvOne, sebuah jaringan televisi swasta nasional di Indonesia yang berfokus pada konten berita dan olahraga. |
+| 2027-01-01 04:00 UTC | 2027-01-01 05:30 UTC | Kabar Siang |  |
 | 2027-01-01 04:00 UTC | 2027-01-01 04:05 UTC | TV One | tvOne, sebuah jaringan televisi swasta nasional di Indonesia yang berfokus pada konten berita dan olahraga. |
 | 2027-01-01 04:05 UTC | 2027-01-01 04:30 UTC | TV One | tvOne, sebuah jaringan televisi swasta nasional di Indonesia yang berfokus pada konten berita dan olahraga. |
 | 2027-01-01 04:30 UTC | 2027-01-01 05:00 UTC | TV One | tvOne, sebuah jaringan televisi swasta nasional di Indonesia yang berfokus pada konten berita dan olahraga. |
 | 2027-01-01 05:00 UTC | 2027-01-01 05:30 UTC | TV One | tvOne, sebuah jaringan televisi swasta nasional di Indonesia yang berfokus pada konten berita dan olahraga. |
+| 2027-01-01 05:30 UTC | 2027-01-01 07:00 UTC | Apa Kabar Indonesia Siang |  |
 | 2027-01-01 05:30 UTC | 2027-01-01 05:55 UTC | TV One | tvOne, sebuah jaringan televisi swasta nasional di Indonesia yang berfokus pada konten berita dan olahraga. |
 | 2027-01-01 05:55 UTC | 2027-01-01 06:00 UTC | TV One | tvOne, sebuah jaringan televisi swasta nasional di Indonesia yang berfokus pada konten berita dan olahraga. |
 | 2027-01-01 06:00 UTC | 2027-01-01 06:25 UTC | TV One | tvOne, sebuah jaringan televisi swasta nasional di Indonesia yang berfokus pada konten berita dan olahraga. |
 | 2027-01-01 06:25 UTC | 2027-01-01 06:30 UTC | TV One | tvOne, sebuah jaringan televisi swasta nasional di Indonesia yang berfokus pada konten berita dan olahraga. |
 | 2027-01-01 06:30 UTC | 2027-01-01 06:55 UTC | TV One | tvOne, sebuah jaringan televisi swasta nasional di Indonesia yang berfokus pada konten berita dan olahraga. |
 | 2027-01-01 06:55 UTC | 2027-01-01 07:00 UTC | TV One | tvOne, sebuah jaringan televisi swasta nasional di Indonesia yang berfokus pada konten berita dan olahraga. |
+| 2027-01-01 07:00 UTC | 2027-01-01 08:00 UTC | Breaking News |  |
 | 2027-01-01 07:00 UTC | 2027-01-01 07:05 UTC | TV One | tvOne, sebuah jaringan televisi swasta nasional di Indonesia yang berfokus pada konten berita dan olahraga. |
 | 2027-01-01 07:05 UTC | 2027-01-01 07:25 UTC | TV One | tvOne, sebuah jaringan televisi swasta nasional di Indonesia yang berfokus pada konten berita dan olahraga. |
 | 2027-01-01 07:25 UTC | 2027-01-01 07:30 UTC | TV One | tvOne, sebuah jaringan televisi swasta nasional di Indonesia yang berfokus pada konten berita dan olahraga. |
 | 2027-01-01 07:30 UTC | 2027-01-01 07:55 UTC | TV One | tvOne, sebuah jaringan televisi swasta nasional di Indonesia yang berfokus pada konten berita dan olahraga. |
 | 2027-01-01 07:55 UTC | 2027-01-01 08:00 UTC | TV One | tvOne, sebuah jaringan televisi swasta nasional di Indonesia yang berfokus pada konten berita dan olahraga. |
+| 2027-01-01 08:00 UTC | 2027-01-01 09:00 UTC | Kabar Merah Putih |  |
 | 2027-01-01 08:00 UTC | 2027-01-01 08:05 UTC | TV One | tvOne, sebuah jaringan televisi swasta nasional di Indonesia yang berfokus pada konten berita dan olahraga. |
 | 2027-01-01 08:05 UTC | 2027-01-01 08:25 UTC | TV One | tvOne, sebuah jaringan televisi swasta nasional di Indonesia yang berfokus pada konten berita dan olahraga. |
 | 2027-01-01 08:25 UTC | 2027-01-01 08:30 UTC | TV One | tvOne, sebuah jaringan televisi swasta nasional di Indonesia yang berfokus pada konten berita dan olahraga. |
 | 2027-01-01 08:30 UTC | 2027-01-01 09:00 UTC | TV One | tvOne, sebuah jaringan televisi swasta nasional di Indonesia yang berfokus pada konten berita dan olahraga. |
+| 2027-01-01 09:00 UTC | 2027-01-01 11:00 UTC | Kabar Petang |  |
 | 2027-01-01 09:00 UTC | 2027-01-01 09:05 UTC | TV One | tvOne, sebuah jaringan televisi swasta nasional di Indonesia yang berfokus pada konten berita dan olahraga. |
 | 2027-01-01 09:05 UTC | 2027-01-01 09:30 UTC | TV One | tvOne, sebuah jaringan televisi swasta nasional di Indonesia yang berfokus pada konten berita dan olahraga. |
 | 2027-01-01 09:30 UTC | 2027-01-01 10:00 UTC | TV One | tvOne, sebuah jaringan televisi swasta nasional di Indonesia yang berfokus pada konten berita dan olahraga. |
 | 2027-01-01 10:00 UTC | 2027-01-01 10:30 UTC | TV One | tvOne, sebuah jaringan televisi swasta nasional di Indonesia yang berfokus pada konten berita dan olahraga. |
 | 2027-01-01 10:30 UTC | 2027-01-01 11:00 UTC | TV One | tvOne, sebuah jaringan televisi swasta nasional di Indonesia yang berfokus pada konten berita dan olahraga. |
+| 2027-01-01 11:00 UTC | 2027-01-01 13:00 UTC | Apa Kabar Indonesia Malam |  |
 | 2027-01-01 11:00 UTC | 2027-01-01 11:30 UTC | TV One | tvOne, sebuah jaringan televisi swasta nasional di Indonesia yang berfokus pada konten berita dan olahraga. |
 | 2027-01-01 11:30 UTC | 2027-01-01 12:00 UTC | TV One | tvOne, sebuah jaringan televisi swasta nasional di Indonesia yang berfokus pada konten berita dan olahraga. |
 | 2027-01-01 12:00 UTC | 2027-01-01 12:05 UTC | TV One | tvOne, sebuah jaringan televisi swasta nasional di Indonesia yang berfokus pada konten berita dan olahraga. |
 | 2027-01-01 12:05 UTC | 2027-01-01 12:30 UTC | TV One | tvOne, sebuah jaringan televisi swasta nasional di Indonesia yang berfokus pada konten berita dan olahraga. |
 | 2027-01-01 12:30 UTC | 2027-01-01 12:45 UTC | TV One | tvOne, sebuah jaringan televisi swasta nasional di Indonesia yang berfokus pada konten berita dan olahraga. |
 | 2027-01-01 12:45 UTC | 2027-01-01 13:00 UTC | TV One | tvOne, sebuah jaringan televisi swasta nasional di Indonesia yang berfokus pada konten berita dan olahraga. |
+| 2027-01-01 13:00 UTC | 2027-01-01 14:00 UTC | Indonesia Business Forum |  |
 | 2027-01-01 13:00 UTC | 2027-01-01 13:05 UTC | TV One | tvOne, sebuah jaringan televisi swasta nasional di Indonesia yang berfokus pada konten berita dan olahraga. |
 | 2027-01-01 13:05 UTC | 2027-01-01 13:30 UTC | TV One | tvOne, sebuah jaringan televisi swasta nasional di Indonesia yang berfokus pada konten berita dan olahraga. |
 | 2027-01-01 13:30 UTC | 2027-01-01 14:00 UTC | TV One | tvOne, sebuah jaringan televisi swasta nasional di Indonesia yang berfokus pada konten berita dan olahraga. |
+| 2027-01-01 14:00 UTC | 2027-01-01 15:00 UTC | Kabar Utama 2 |  |
 | 2027-01-01 14:00 UTC | 2027-01-01 14:05 UTC | TV One | tvOne, sebuah jaringan televisi swasta nasional di Indonesia yang berfokus pada konten berita dan olahraga. |
 | 2027-01-01 14:05 UTC | 2027-01-01 15:00 UTC | TV One | tvOne, sebuah jaringan televisi swasta nasional di Indonesia yang berfokus pada konten berita dan olahraga. |
+| 2027-01-01 15:00 UTC | 2027-01-01 15:30 UTC | Kabar Arena Malam |  |
 | 2027-01-01 15:00 UTC | 2027-01-01 15:05 UTC | TV One | tvOne, sebuah jaringan televisi swasta nasional di Indonesia yang berfokus pada konten berita dan olahraga. |
 | 2027-01-01 15:05 UTC | 2027-01-01 15:30 UTC | TV One | tvOne, sebuah jaringan televisi swasta nasional di Indonesia yang berfokus pada konten berita dan olahraga. |
+| 2027-01-01 15:30 UTC | 2027-01-01 16:30 UTC | Kabar Utama 2 |  |
 | 2027-01-01 15:30 UTC | 2027-01-01 16:00 UTC | TV One | tvOne, sebuah jaringan televisi swasta nasional di Indonesia yang berfokus pada konten berita dan olahraga. |
 | 2027-01-01 16:00 UTC | 2027-01-01 16:05 UTC | TV One | tvOne, sebuah jaringan televisi swasta nasional di Indonesia yang berfokus pada konten berita dan olahraga. |
 | 2027-01-01 16:05 UTC | 2027-01-01 16:30 UTC | TV One | tvOne, sebuah jaringan televisi swasta nasional di Indonesia yang berfokus pada konten berita dan olahraga. |
-| 2027-01-01 16:30 UTC | 2027-01-01 17:00 UTC | TV One | tvOne, sebuah jaringan televisi swasta nasional di Indonesia yang berfokus pada konten berita dan olahraga. |
+| 2027-01-01 16:30 UTC | 2027-01-01 17:00 UTC | Kabar Petang |  |
 | 2027-01-01 17:00 UTC | 2027-01-01 17:05 UTC | TV One | tvOne, sebuah jaringan televisi swasta nasional di Indonesia yang berfokus pada konten berita dan olahraga. |
 | 2027-01-01 17:05 UTC | 2027-01-01 17:30 UTC | TV One | tvOne, sebuah jaringan televisi swasta nasional di Indonesia yang berfokus pada konten berita dan olahraga. |
 | 2027-01-01 17:30 UTC | 2027-01-01 18:00 UTC | TV One | tvOne, sebuah jaringan televisi swasta nasional di Indonesia yang berfokus pada konten berita dan olahraga. |
@@ -2288,18 +2269,10 @@
 | 2027-01-01 23:05 UTC | 2027-01-01 23:30 UTC | TV One | tvOne, sebuah jaringan televisi swasta nasional di Indonesia yang berfokus pada konten berita dan olahraga. |
 | 2027-01-01 23:30 UTC | 2027-01-02 00:00 UTC | TV One | tvOne, sebuah jaringan televisi swasta nasional di Indonesia yang berfokus pada konten berita dan olahraga. |
 
-## GalaxyPremium.id@SD (29 programmes)
+## GalaxyPremium.id@SD (21 programmes)
 
 | Start (UTC) | Stop (UTC) | Title | Sub-title / Description |
 |---|---|---|---|
-| 2026-12-30 22:40 UTC | 2026-12-31 00:20 UTC | The Intruder | Sebuah blok apartemen dibangun beberapa tahun usai peristiwa pembantaian di sana. Nin si pemilik gedung harus menghadapi kejadian nan mengerikan ketika muncul ratusan ular kobra yang bertekad membunuh seluruh penghuni. |
-| 2026-12-31 00:20 UTC | 2026-12-31 02:20 UTC | Ghost Rider | Saat pengendara sepeda motor, Johnny Blaze, melakukan perjanjian dengan iblis demi menyelamatkan sang ayah, dia pun berubah menjadi 'Ghost Rider', dan dikirim untuk memburu para pendosa. |
-| 2026-12-31 02:20 UTC | 2026-12-31 03:55 UTC | Paul Blart: Mall Cop 2 | Paul Blart berlibur ke Las Vegas bersama putrinya sebelum ia masuk ke perguruan tinggi. Namun, tidak ada kata bersantai baginya saat tugas memanggil, Blart harus selalu siap memenuhi panggilan. |
-| 2026-12-31 03:55 UTC | 2026-12-31 05:25 UTC | The Angry Birds Movie 2 | Saat sebuah ancaman nan membahayakan muncul, Red, Chuck, Bomb, dan Mighty Eagle merekrut saudara Chuck dan bekerja sama dengan para babi untuk melakukan gencatan senjata demi menyelamatkan rumah mereka. |
-| 2026-12-31 05:25 UTC | 2026-12-31 07:20 UTC | The International | Clive Owen berperan sebagai agen Interpol yang mencoba untuk mengungkap peran sebuah lembaga keuangan ternama dalam jaringan perdagangan senjata internasional. |
-| 2026-12-31 07:20 UTC | 2026-12-31 08:45 UTC | Paul Blart: Mall Cop | Ketika sebuah pusat perbelanjaan dikuasai oleh sekelompok penjahat terorganisir, hanya seorang petugas keamanan nan ramahlah yang dapat mengatasi keadaan tersebut. |
-| 2026-12-31 08:45 UTC | 2026-12-31 10:30 UTC | Click (Galaxy Premium) | Seorang arsitek yang gila kerja menemukan sebuah remote universal yang memungkinkannya untuk mempercepat dan memundurkan waktu ke berbagai bagian dalam hidupnya. Komplikasi muncul ketika remote tersebut mulai mengesampingkan pilihannya. |
-| 2026-12-31 10:30 UTC | 2026-12-31 12:15 UTC | Life (Galaxy Premium) | Sebuah tim ilmuwan di atas Stasiun Luar Angkasa Internasional (ISS) menemukan predator Mars yang berevolusi dengan cepat dan harus dijauhkan dari Bumi dengan segala cara. |
 | 2026-12-31 12:15 UTC | 2026-12-31 14:00 UTC | 28 Days Later (Galaxy Premium) | Empat minggu setelah virus misterius dan tak tersembuhkan menyebar ke seluruh Inggris Raya, segelintir orang yang selamat mencoba mencari tempat perlindungan. |
 | 2026-12-31 14:00 UTC | 2026-12-31 15:50 UTC | This Is The End (Galaxy Premium) | Enam selebriti Los Angeles terjebak di rumah James Franco setelah serangkaian peristiwa dahsyat menghancurkan kota tersebut. Di dalam rumah, kelompok ini tidak hanya harus menghadapi kiamat, tetapi juga diri mereka sendiri. |
 | 2026-12-31 15:50 UTC | 2026-12-31 17:50 UTC | 21 | Sebuah kisah nyata tentang enam mahasiswa MIT yang dilatih untuk menjadi ahli dalam penghitungan kartu dan kemudian memenangkan jutaan dolar di kasino Las Vegas. |
@@ -2322,21 +2295,10 @@
 | 2027-01-01 21:40 UTC | 2027-01-01 23:25 UTC | The Other Guys | Dua detektif mendapat kesempatan untuk beraksi seperti polisi terkenal yang selalu mereka kagumi, tetapi situasi tidak selalu berjalan seperti yang direncanakan. |
 | 2027-01-01 23:25 UTC | 2027-01-02 01:10 UTC | Pineapple Express | Seorang pengantar surat panggilan pengadilan dan pengedar ganja miliknya akhirnya menjadi buronan para pembunuh bayaran dan seorang polisi korup setelah ia menyaksikan bos pengedarnya membunuh seorang pesaing saat mencoba mengantarkan surat panggilan pengadilan kepadanya. |
 
-## CNBCIndonesia.id@SD (34 programmes)
+## CNBCIndonesia.id@SD (30 programmes)
 
 | Start (UTC) | Stop (UTC) | Title | Sub-title / Description |
 |---|---|---|---|
-| 2026-12-30 21:00 UTC | 2026-12-30 23:00 UTC | Closing Bell |  |
-| 2026-12-30 23:00 UTC | 2026-12-31 00:30 UTC | Evening Up |  |
-| 2026-12-31 00:30 UTC | 2026-12-31 01:00 UTC | Cuap Cuap Cuan |  |
-| 2026-12-31 01:00 UTC | 2026-12-31 03:00 UTC | Squawk Box - Live |  |
-| 2026-12-31 03:00 UTC | 2026-12-31 04:55 UTC | Profit - Live |  |
-| 2026-12-31 04:55 UTC | 2026-12-31 07:00 UTC | Power Lunch - Live |  |
-| 2026-12-31 07:00 UTC | 2026-12-31 07:30 UTC | Big Stories Of The Year 2026 |  |
-| 2026-12-31 07:30 UTC | 2026-12-31 08:00 UTC | Big Stories Of The Week |  |
-| 2026-12-31 08:00 UTC | 2026-12-31 10:00 UTC | Closing Bell - Live |  |
-| 2026-12-31 10:00 UTC | 2026-12-31 11:30 UTC | Evening Up - Live |  |
-| 2026-12-31 11:30 UTC | 2026-12-31 12:00 UTC | Cuap Cuap Cuan |  |
 | 2026-12-31 12:00 UTC | 2026-12-31 14:00 UTC | Squawk Box |  |
 | 2026-12-31 14:00 UTC | 2026-12-31 16:00 UTC | Profit |  |
 | 2026-12-31 16:00 UTC | 2026-12-31 16:59 UTC | Power Lunch |  |
@@ -2349,31 +2311,29 @@
 | 2026-12-31 21:00 UTC | 2026-12-31 23:00 UTC | Closing Bell |  |
 | 2026-12-31 23:00 UTC | 2027-01-01 00:30 UTC | Evening Up |  |
 | 2027-01-01 00:30 UTC | 2027-01-01 01:00 UTC | Cuap Cuap Cuan |  |
-| 2027-01-01 01:00 UTC | 2027-01-01 03:00 UTC | Squawk Box - Live |  |
-| 2027-01-01 03:00 UTC | 2027-01-01 04:55 UTC | Profit - Live |  |
-| 2027-01-01 04:55 UTC | 2027-01-01 07:00 UTC | Power Lunch - Live |  |
-| 2027-01-01 07:00 UTC | 2027-01-01 07:30 UTC | Energy Corner |  |
-| 2027-01-01 07:30 UTC | 2027-01-01 08:00 UTC | Number's Bite |  |
-| 2027-01-01 08:00 UTC | 2027-01-01 10:00 UTC | Closing Bell - Live |  |
-| 2027-01-01 10:00 UTC | 2027-01-01 11:30 UTC | Evening Up - Live |  |
+| 2027-01-01 01:00 UTC | 2027-01-01 03:00 UTC | Squawk Box |  |
+| 2027-01-01 03:00 UTC | 2027-01-01 04:55 UTC | Profit |  |
+| 2027-01-01 04:55 UTC | 2027-01-01 07:00 UTC | Power Lunch |  |
+| 2027-01-01 07:00 UTC | 2027-01-01 07:30 UTC | Big Stories Of The Year 2026 |  |
+| 2027-01-01 07:30 UTC | 2027-01-01 08:00 UTC | Big Stories Of The Year 2026 |  |
+| 2027-01-01 08:00 UTC | 2027-01-01 10:00 UTC | Closing Bell |  |
+| 2027-01-01 10:00 UTC | 2027-01-01 11:30 UTC | Evening Up |  |
 | 2027-01-01 11:30 UTC | 2027-01-01 12:00 UTC | Cuap Cuap Cuan |  |
-| 2027-01-01 12:00 UTC | 2027-01-01 14:00 UTC | Squawk Box |  |
-| 2027-01-01 14:00 UTC | 2027-01-01 16:00 UTC | Profit |  |
-| 2027-01-01 16:00 UTC | 2027-01-01 18:00 UTC | Power Lunch |  |
+| 2027-01-01 12:00 UTC | 2027-01-01 12:30 UTC | Cuap Cuap Cuan |  |
+| 2027-01-01 12:30 UTC | 2027-01-01 13:00 UTC | Cuap Cuap Cuan |  |
+| 2027-01-01 13:00 UTC | 2027-01-01 13:30 UTC | Big Stories Of The Year 2026 |  |
+| 2027-01-01 13:30 UTC | 2027-01-01 14:00 UTC | Big Stories Of The Year 2026 |  |
+| 2027-01-01 14:00 UTC | 2027-01-01 14:30 UTC | Cuap Cuap Cuan |  |
+| 2027-01-01 14:30 UTC | 2027-01-01 15:00 UTC | Big Stories Of The Week |  |
+| 2027-01-01 15:00 UTC | 2027-01-01 15:30 UTC | Big Stories Of The Week |  |
+| 2027-01-01 15:30 UTC | 2027-01-01 16:00 UTC | Big Stories Of The Week |  |
+| 2027-01-01 16:00 UTC | 2027-01-01 16:30 UTC | Cuap Cuap Cuan |  |
+| 2027-01-01 16:30 UTC | 2027-01-01 17:00 UTC | Cuap Cuap Cuan |  |
 
-## MoviesNow.in@SD (31 programmes)
+## MoviesNow.in@SD (27 programmes)
 
 | Start (UTC) | Stop (UTC) | Title | Sub-title / Description |
 |---|---|---|---|
-| 2026-12-31 03:22 UTC | 2026-12-31 05:07 UTC | My Soul To Take | A serial killer returns to his hometown to stalk seven children who share the same birthday as the date he was allegedly put to rest. |
-| 2026-12-31 05:07 UTC | 2026-12-31 06:45 UTC | Man Of Tai Chi | A young martial artist's unparalleled Tai Chi skills land him in a highly lucrative underworld fight club. |
-| 2026-12-31 06:45 UTC | 2026-12-31 08:15 UTC | Kung Fu Panda 2 | Po and his friends equipped with a deadly new weapon, fight to stop a peacock villain from conquering China. |
-| 2026-12-31 08:15 UTC | 2026-12-31 10:21 UTC | The Mummy Returns | The mummified body of Imhotep is shipped to a museum in London, where he once again wakes and begins his campaign of rage and terror |
-| 2026-12-31 10:21 UTC | 2026-12-31 11:50 UTC | A Quiet Place Part II | In a post-apocalyptic world, Regan and her family discover alien predators can be defeated using high-frequency sound, and set out with this knowledge to find other survivors. |
-| 2026-12-31 11:50 UTC | 2026-12-31 13:36 UTC | The Ice Road | After a remote diamond mine collapses, trucker Mike McCann and his team drive heavy gear across melting ice. Facing cracks and danger, they race to save twenty-six trapped miners. |
-| 2026-12-31 13:36 UTC | 2026-12-31 15:15 UTC | Rambo 3 | Loner Rambo leaves a Buddhist monastery to free his Green Beret mentor from Soviets in Afghanistan. |
-| 2026-12-31 15:15 UTC | 2026-12-31 17:17 UTC | How To Train Your Dragon | A hapless young Viking who aspires to hunt dragons becomes the unlikely friend of a young dragon himself, and learns there may be more to the creatures than he assumed. |
-| 2026-12-31 17:17 UTC | 2026-12-31 18:56 UTC | Rogue Warfare | An elite multinational special forces squad launches a perilous covert mission behind enemy lines to rescue a scientist and stop a global terror plot. |
 | 2026-12-31 18:56 UTC | 2026-12-31 20:13 UTC | Incoming | In the future, the ISS is a prison. When terrorists seize it and target Moscow, only a shuttle pilot and rookie doctor can stop them. |
 | 2026-12-31 20:13 UTC | 2026-12-31 21:45 UTC | Final Score | After deadly terrorists abduct his niece at a soccer match, an ex-soldier with lethal fighting skills wages a one-man war to save her and prevent mass destruction. |
 | 2026-12-31 21:45 UTC | 2026-12-31 21:55 UTC | LLL S03 SONAKSHI SINHA | The host engages in a candid conversation with celebrity guests who share intimate details about their personal and professional lives. |
@@ -2396,20 +2356,16 @@
 | 2027-01-01 21:30 UTC | 2027-01-02 00:30 UTC | Movie | The name of the movie is yet to be announced by the channel. |
 | 2027-01-02 00:30 UTC | 2027-01-02 03:30 UTC | Movie | The name of the movie is yet to be announced by the channel. |
 | 2027-01-02 03:30 UTC | 2027-01-02 06:30 UTC | Movie | The name of the movie is yet to be announced by the channel. |
+| 2027-01-02 06:30 UTC | 2027-01-02 09:30 UTC | Movie | The name of the movie is yet to be announced by the channel. |
+| 2027-01-02 09:30 UTC | 2027-01-02 12:30 UTC | Movie | The name of the movie is yet to be announced by the channel. |
+| 2027-01-02 12:30 UTC | 2027-01-02 15:30 UTC | Movie | The name of the movie is yet to be announced by the channel. |
+| 2027-01-02 15:30 UTC | 2027-01-02 18:30 UTC | Movie | The name of the movie is yet to be announced by the channel. |
+| 2027-01-02 18:30 UTC | 2027-01-02 21:30 UTC | Movie | The name of the movie is yet to be announced by the channel. |
 
-## MNX.in@SD (27 programmes)
+## MNX.in@SD (23 programmes)
 
 | Start (UTC) | Stop (UTC) | Title | Sub-title / Description |
 |---|---|---|---|
-| 2026-12-31 03:05 UTC | 2026-12-31 05:15 UTC | Hunger Games: Mockingjay Part 2 | Katniss and a team of rebels from District 13 prepare for the final battle that will decide the fate of Panem. |
-| 2026-12-31 05:15 UTC | 2026-12-31 06:45 UTC | Shrek 2 | Princess Fiona's parents invite her and Shrek to dinner to celebrate her marriage. If only they knew the newlyweds were both ogres. |
-| 2026-12-31 06:45 UTC | 2026-12-31 08:20 UTC | The Trust | Lusting for a mysterious safe guarded by a gang, two rogue cops find themselves in a life and death situation. |
-| 2026-12-31 08:20 UTC | 2026-12-31 10:15 UTC | Nightcrawler | A petty thief desperate for work muscles into the world of crime journalism and becomes the star of his own story as he blurs the line between observer and participant. |
-| 2026-12-31 10:15 UTC | 2026-12-31 12:00 UTC | Death Race | Ex-con Jensen Ames is forced by the warden of a notorious prison to compete in our post-industrial world's most popular sport: a car race in which inmates must brutalize and kill one another on the ro |
-| 2026-12-31 12:00 UTC | 2026-12-31 13:30 UTC | Krampus | A boy who has a bad Christmas ends up accidentally summoning a festive demon to his family home. |
-| 2026-12-31 13:30 UTC | 2026-12-31 15:30 UTC | Gods Of Egypt | Gods Of Egypt: A mythical battle between gods and mortals for control. |
-| 2026-12-31 15:30 UTC | 2026-12-31 17:35 UTC | Van Helsing | The notorious monster hunter is sent to Transylvania to stop Count Dracula who is using Dr. Frankenstein's research and a werewolf for some sinister purpose. |
-| 2026-12-31 17:35 UTC | 2026-12-31 19:00 UTC | Lucy | A woman, accidentally caught in a dark deal, turns the tables on her captors and transforms into a merciless warrior evolved beyond human logic. |
 | 2026-12-31 19:00 UTC | 2026-12-31 20:35 UTC | The Night Clerk | A voyeuristic hotel clerk becomes the subject of a murder investigation. |
 | 2026-12-31 20:35 UTC | 2026-12-31 21:55 UTC | Vehicle 19 | In Johannesburg, an American parole breaker unknowingly picks up a rental car that will tie him to a web of corrupt local police. |
 | 2026-12-31 21:55 UTC | 2026-12-31 23:20 UTC | Tactical Forces | A training exercise for the LAPD SWAT Team goes terribly wrong when they find themselves pitted against two rival gangs while trapped in an abandoned Hangar, armed with nothing but blanks. |
@@ -2428,19 +2384,16 @@
 | 2027-01-01 21:30 UTC | 2027-01-02 00:30 UTC | Movie | The name of the movie is yet to be announced by the channel. |
 | 2027-01-02 00:30 UTC | 2027-01-02 03:30 UTC | Movie | The name of the movie is yet to be announced by the channel. |
 | 2027-01-02 03:30 UTC | 2027-01-02 06:30 UTC | Movie | The name of the movie is yet to be announced by the channel. |
+| 2027-01-02 06:30 UTC | 2027-01-02 09:30 UTC | Movie | The name of the movie is yet to be announced by the channel. |
+| 2027-01-02 09:30 UTC | 2027-01-02 12:30 UTC | Movie | The name of the movie is yet to be announced by the channel. |
+| 2027-01-02 12:30 UTC | 2027-01-02 15:30 UTC | Movie | The name of the movie is yet to be announced by the channel. |
+| 2027-01-02 15:30 UTC | 2027-01-02 18:30 UTC | Movie | The name of the movie is yet to be announced by the channel. |
+| 2027-01-02 18:30 UTC | 2027-01-02 21:30 UTC | Movie | The name of the movie is yet to be announced by the channel. |
 
-## RomedyNow.in@SD (26 programmes)
+## RomedyNow.in@SD (23 programmes)
 
 | Start (UTC) | Stop (UTC) | Title | Sub-title / Description |
 |---|---|---|---|
-| 2026-12-31 04:10 UTC | 2026-12-31 05:50 UTC | Forgetting Sarah Marshall | Peter takes a vacation to deal with the recent break-up with his girlfriend, Sarah. But Sarah's traveling to the same resort with her new boyfriend. |
-| 2026-12-31 05:50 UTC | 2026-12-31 08:00 UTC | Sex And The City | Carrie a writer on love and sex, decides to get married. But is heart broken when Mr. Big ditches her on hearing her friend's comment on marriage. |
-| 2026-12-31 08:00 UTC | 2026-12-31 09:55 UTC | Bridesmaids | A girl must face off with an alpha bridesmaid who wants to take over her job and best friend status at her friend's wedding. |
-| 2026-12-31 09:55 UTC | 2026-12-31 12:00 UTC | P.S. I Love You | A heartfelt story of love, loss, and letters that keep emotions alive through time. |
-| 2026-12-31 12:00 UTC | 2026-12-31 13:35 UTC | Bridget Jones's Diary | A witty diary of romance and confusion as Bridget navigates love, career, and self-acceptance. |
-| 2026-12-31 13:35 UTC | 2026-12-31 15:30 UTC | Mamma Mia: Here We Go Again! | Five years after the events of Mamma Mia! 2008, Sophie prepares for the grand reopening of the Hotel Bella Donna as she learns more about her mother's past. |
-| 2026-12-31 15:30 UTC | 2026-12-31 17:25 UTC | New Year's Eve | The lives of several couples and singles in New York intertwine over the course of New Year's Eve. |
-| 2026-12-31 17:25 UTC | 2026-12-31 18:55 UTC | Lady Bird | Christine 'Lady Bird' McPherson navigates friendships, family conflicts and dreams of independence while preparing to leave Sacramento for college. |
 | 2026-12-31 18:55 UTC | 2026-12-31 20:20 UTC | Fallen | After witnessing Reese's execution, Detective Hobbes notices a new string of killings resembling Reese's methods. |
 | 2026-12-31 20:20 UTC | 2026-12-31 21:30 UTC | The Starving Games | A parody of action films full of outrageous humor and over-the-top adventure. |
 | 2026-12-31 21:30 UTC | 2026-12-31 23:05 UTC | The Back-Up Plan | A woman conceives twins through artificial insemination, then meets the man of her dreams on the very same day. |
@@ -2459,19 +2412,16 @@
 | 2027-01-01 21:30 UTC | 2027-01-02 00:30 UTC | Movie | The name of the movie is yet to be announced by the channel. |
 | 2027-01-02 00:30 UTC | 2027-01-02 03:30 UTC | Movie | The name of the movie is yet to be announced by the channel. |
 | 2027-01-02 03:30 UTC | 2027-01-02 06:30 UTC | Movie | The name of the movie is yet to be announced by the channel. |
+| 2027-01-02 06:30 UTC | 2027-01-02 09:30 UTC | Movie | The name of the movie is yet to be announced by the channel. |
+| 2027-01-02 09:30 UTC | 2027-01-02 12:30 UTC | Movie | The name of the movie is yet to be announced by the channel. |
+| 2027-01-02 12:30 UTC | 2027-01-02 15:30 UTC | Movie | The name of the movie is yet to be announced by the channel. |
+| 2027-01-02 15:30 UTC | 2027-01-02 18:30 UTC | Movie | The name of the movie is yet to be announced by the channel. |
+| 2027-01-02 18:30 UTC | 2027-01-02 21:30 UTC | Movie | The name of the movie is yet to be announced by the channel. |
 
-## MoviesNowPlus.in@SD (25 programmes)
+## MoviesNowPlus.in@SD (22 programmes)
 
 | Start (UTC) | Stop (UTC) | Title | Sub-title / Description |
 |---|---|---|---|
-| 2026-12-31 03:35 UTC | 2026-12-31 05:20 UTC | The Lake House | A lonely doctor who once occupied an unusual lakeside home begins exchanging love letters with its former resident, a frustrated architect. |
-| 2026-12-31 05:20 UTC | 2026-12-31 07:15 UTC | Silver Linings Playbook | After a stint at a mental institution, Pat tries to reconcile with his ex-wife. Things get complicated when he meets the mysterious Tiffany. |
-| 2026-12-31 07:15 UTC | 2026-12-31 09:20 UTC | Crazy Rich Asians | Rachel Chu travels with her boyfriend to Singapore, where she learns about his wealthy family fortune and confronts his stern, disapproving mother, while facing pressure. |
-| 2026-12-31 09:20 UTC | 2026-12-31 11:55 UTC | Elvis (2022) | The life of American music icon Elvis Presley, from his childhood to becoming a rock and movie star in the 1950s while maintaining a complex relationship with his manager, Colonel Tom Parker. |
-| 2026-12-31 11:55 UTC | 2026-12-31 13:40 UTC | Charlie Countryman | While travelling abroad, a guy falls for a Romanian beauty whose unreachable heart has its origins in her violent, charismatic ex. |
-| 2026-12-31 13:40 UTC | 2026-12-31 15:30 UTC | Barb And Star Go To Vista Del Mar | After suddenly losing their jobs, best friends Barb and Star take a sunny Florida trip. Their fun vacation quickly turns wild with unexpected romance and a villain's strange mosquito plot. |
-| 2026-12-31 15:30 UTC | 2026-12-31 17:00 UTC | Lady Bird | Christine 'Lady Bird' McPherson navigates friendships, family conflicts and dreams of independence while preparing to leave Sacramento for college. |
-| 2026-12-31 17:00 UTC | 2026-12-31 18:35 UTC | Jennifer Lopez: Dance Again 3D | A documentary that chronicles Jennifer Lopez's life on- and off-stage during her first-ever world tour. |
 | 2026-12-31 18:35 UTC | 2026-12-31 20:15 UTC | Stand Up Guys | After serving a 28-year sentence, a gangster reunites with his former partners. As the three reminisce crimes gone by, one, who has been assigned to kill another, must overcome his dilemma. |
 | 2026-12-31 20:15 UTC | 2026-12-31 21:40 UTC | Fallen | Homicide detective John Hobbes witnesses the execution of serial killer Edgar Reese. Soon after the execution, the killings start again, and they are very similar to Reese's style. |
 | 2026-12-31 21:40 UTC | 2026-12-31 23:40 UTC | The Company You Keep | Jim Grant, a member of an anti-Vietnam War militant group, is accused of bank robbery. He works as an attorney in New York and has eluded the FBI for 30 years. Then, a young reporter exposes him. |
@@ -2489,79 +2439,75 @@
 | 2027-01-01 21:30 UTC | 2027-01-02 00:30 UTC | Movie | The name of the movie is yet to be announced by the channel. |
 | 2027-01-02 00:30 UTC | 2027-01-02 03:30 UTC | Movie | The name of the movie is yet to be announced by the channel. |
 | 2027-01-02 03:30 UTC | 2027-01-02 06:30 UTC | Movie | The name of the movie is yet to be announced by the channel. |
+| 2027-01-02 06:30 UTC | 2027-01-02 09:30 UTC | Movie | The name of the movie is yet to be announced by the channel. |
+| 2027-01-02 09:30 UTC | 2027-01-02 12:30 UTC | Movie | The name of the movie is yet to be announced by the channel. |
+| 2027-01-02 12:30 UTC | 2027-01-02 15:30 UTC | Movie | The name of the movie is yet to be announced by the channel. |
+| 2027-01-02 15:30 UTC | 2027-01-02 18:30 UTC | Movie | The name of the movie is yet to be announced by the channel. |
+| 2027-01-02 18:30 UTC | 2027-01-02 21:30 UTC | Movie | The name of the movie is yet to be announced by the channel. |
 
-## DiscoveryAsia.sg@SD (24 programmes)
+## DiscoveryAsia.sg@SD (26 programmes)
 
 | Start (UTC) | Stop (UTC) | Title | Sub-title / Description |
 |---|---|---|---|
-| 2026-12-30 22:00 UTC | 2026-12-30 22:50 UTC | Secrets Of Ancient Structures S1 - Eps.3 | Mulai dari Pantheon hingga Mont Saint-Michel dan sebuah gerbang Romawi yang diubah menjadi gereja, para arsitek kuno berhasil mengubah keyakinan dan kecerdikan mereka menjadi keajaiban arsitektur. |
-| 2026-12-30 22:50 UTC | 2026-12-30 23:40 UTC | Tech To Save The World S1 - Eps.1 | Serial teknologi yang menampilkan inovasi mutakhir untuk mengatasi krisis global, dari perubahan iklim hingga energi bersih, melalui ide visioner dan solusi berkelanjutan. |
-| 2026-12-30 23:40 UTC | 2026-12-31 00:30 UTC | Leisure World S1 - Eps.3 | Program gaya hidup yang mengunjungi destinasi rekreasi terbaik Asia, dari resor mewah hingga taman hiburan, menghadirkan inspirasi liburan bagi seluruh keluarga. |
-| 2026-12-31 00:30 UTC | 2026-12-31 01:24 UTC | Jawai: India's Leopard Hills | Dokumenter alam liar yang menyoroti kehidupan macan tutul di kawasan berbatu Jawai, India. Mengungkap hubungan unik antara manusia, satwa liar, dan lingkungan yang hidup berdampingan. |
-| 2026-12-31 01:24 UTC | 2026-12-31 02:11 UTC | Resurrecting Eden S1 - Eps.1 | Serial dokumenter yang menyoroti proyek pemulihan lingkungan, menampilkan upaya manusia menghidupkan kembali ekosistem rusak demi masa depan bumi yang lebih lestari. |
-| 2026-12-31 02:11 UTC | 2026-12-31 03:01 UTC | Taiwan Revealed: Innovation Island | Mulai dari mobil balap tenaga surya sekelas F1 hingga smartphone transparan pertama dan satu-satunya di dunia, kita akan menjelajahi dunia teknologi terdepan. |
-| 2026-12-31 03:01 UTC | 2026-12-31 03:50 UTC | Secrets Of Ancient Structures S1 - Eps.3 | Mulai dari Pantheon hingga Mont Saint-Michel dan sebuah gerbang Romawi yang diubah menjadi gereja, para arsitek kuno berhasil mengubah keyakinan dan kecerdikan mereka menjadi keajaiban arsitektur. |
-| 2026-12-31 03:50 UTC | 2026-12-31 04:40 UTC | Tech To Save The World S1 - Eps.1 | Serial teknologi yang menampilkan inovasi mutakhir untuk mengatasi krisis global, dari perubahan iklim hingga energi bersih, melalui ide visioner dan solusi berkelanjutan. |
-| 2026-12-31 04:40 UTC | 2026-12-31 05:30 UTC | Leisure World S1 - Eps.3 | Program gaya hidup yang mengunjungi destinasi rekreasi terbaik Asia, dari resor mewah hingga taman hiburan, menghadirkan inspirasi liburan bagi seluruh keluarga. |
-| 2026-12-31 05:30 UTC | 2026-12-31 06:20 UTC | Panda Power - The Rise of Furry Diplomats S1 - Eps.2 | Dokumenter yang mengungkap bagaimana panda raksasa menjadi simbol diplomasi global. Kisah menarik tentang konservasi, hubungan internasional, dan bagaimana hewan ikonik ini membantu mempererat hubungan antarnegara. |
-| 2026-12-31 06:20 UTC | 2026-12-31 07:14 UTC | Jawai: India's Leopard Hills | Dokumenter alam liar yang menyoroti kehidupan macan tutul di kawasan berbatu Jawai, India. Mengungkap hubungan unik antara manusia, satwa liar, dan lingkungan yang hidup berdampingan. |
-| 2026-12-31 07:14 UTC | 2026-12-31 08:01 UTC | Between Heaven And Earth S1 - Eps.3 | Serial yang mengeksplorasi hubungan manusia dengan alam dan spiritualitas di berbagai wilayah Asia. Menghadirkan kisah kehidupan, tradisi, dan kepercayaan yang berada di antara dunia modern dan nilai leluhur. |
-| 2026-12-31 08:01 UTC | 2026-12-31 08:50 UTC | Resurrecting Eden S1 - Eps.1 | Serial dokumenter yang menyoroti proyek pemulihan lingkungan, menampilkan upaya manusia menghidupkan kembali ekosistem rusak demi masa depan bumi yang lebih lestari. |
-| 2026-12-31 08:50 UTC | 2026-12-31 09:15 UTC | Master Class Taiwan S1 - Eps.2 | Di antara semua bentuk opera tradisional yang kini berkembang pesat di Taiwan, opera Taiwan adalah satu-satunya yang berasal dari Taiwan. |
-| 2026-12-31 09:15 UTC | 2026-12-31 09:40 UTC | Taiwanplus: Lifestyle Diversity S1 - Eps.1 | Taiwan, sebuah pulau indah yang terletak tepat di tengah-tengah Busur Kepulauan Asia Timur, merupakan ekonomi dengan tingkat kebebasan keenam tertinggi di dunia. |
-| 2026-12-31 09:40 UTC | 2026-12-31 10:30 UTC | Taiwan Revealed: Innovation Island | Mulai dari mobil balap tenaga surya sekelas F1 hingga smartphone transparan pertama dan satu-satunya di dunia, kita akan menjelajahi dunia teknologi terdepan. |
-| 2026-12-31 10:30 UTC | 2026-12-31 11:20 UTC | Master Of Savours S1 - Eps.7 | Serial kuliner yang memperkenalkan para ahli rasa dalam mengolah bahan dan menciptakan hidangan bercita rasa khas. Kisah mereka mengungkap teknik, tradisi, serta filosofi di balik makanan. |
-| 2026-12-31 11:20 UTC | 2026-12-31 12:10 UTC | The Magical World Of Spices S1 - Eps.2 | Serial ini mengeksplorasi dunia rempah-rempah dari berbagai penjuru Asia. Mengungkap asal-usul, manfaat kesehatan, hingga perannya dalam kuliner dan budaya, sekaligus menyoroti perdagangan yang membentuk sejarah global. |
-| 2026-12-31 12:10 UTC | 2026-12-31 13:00 UTC | Awesome Backpackers S2 - Eps.5 | Musim kedua mengikuti para backpacker menjelajahi destinasi unik di Asia. Menampilkan pengalaman perjalanan hemat, interaksi budaya lokal, serta petualangan seru di tempat-tempat tak biasa. |
-| 2026-12-31 13:00 UTC | 2026-12-31 13:58 UTC | Culinary Asia S1 - Eps.1 | Eksplorasi kuliner lintas Asia yang menampilkan hidangan khas, teknik memasak tradisional, dan cerita budaya di balik setiap sajian. |
-| 2026-12-31 13:58 UTC | 2026-12-31 14:46 UTC | The Magical World Of Spices S1 - Eps.3 | Serial ini mengeksplorasi dunia rempah-rempah dari berbagai penjuru Asia. Mengungkap asal-usul, manfaat kesehatan, hingga perannya dalam kuliner dan budaya, sekaligus menyoroti perdagangan yang membentuk sejarah global. |
-| 2026-12-31 14:46 UTC | 2026-12-31 15:34 UTC | Awesome Backpackers S2 - Eps.6 | Musim kedua mengikuti para backpacker menjelajahi destinasi unik di Asia. Menampilkan pengalaman perjalanan hemat, interaksi budaya lokal, serta petualangan seru di tempat-tempat tak biasa. |
-| 2026-12-31 15:34 UTC | 2026-12-31 16:33 UTC | Culinary Asia S1 - Eps.1 | Eksplorasi kuliner lintas Asia yang menampilkan hidangan khas, teknik memasak tradisional, dan cerita budaya di balik setiap sajian. |
+| 2026-12-31 16:19 UTC | 2026-12-31 17:09 UTC | Kung Food Hong Kongs Street Food Icons | Edisi khusus ini mengupas hubungan yang kompleks dan unik antara kuliner Hong Kong, para koki ternama, dan dinamika yang terus berubah. |
 | 2026-12-31 16:33 UTC | 2026-12-31 17:13 UTC | The Magical World Of Spices S1 - Eps.3 | Serial ini mengeksplorasi dunia rempah-rempah dari berbagai penjuru Asia. Mengungkap asal-usul, manfaat kesehatan, hingga perannya dalam kuliner dan budaya, sekaligus menyoroti perdagangan yang membentuk sejarah global. |
+| 2026-12-31 17:09 UTC | 2026-12-31 17:59 UTC | Awesome Backpackers S2 - Eps.6 | Musim kedua mengikuti para backpacker menjelajahi destinasi unik di Asia. Menampilkan pengalaman perjalanan hemat, interaksi budaya lokal, serta petualangan seru di tempat-tempat tak biasa. |
+| 2026-12-31 17:59 UTC | 2026-12-31 18:49 UTC | Master Of Savours S1 - Eps.7 | Serial kuliner yang memperkenalkan para ahli rasa dalam mengolah bahan dan menciptakan hidangan bercita rasa khas. Kisah mereka mengungkap teknik, tradisi, serta filosofi di balik makanan. |
+| 2026-12-31 18:49 UTC | 2026-12-31 19:39 UTC | Culinary Asia S1 - Eps.6 | Eksplorasi kuliner lintas Asia yang menampilkan hidangan khas, teknik memasak tradisional, dan cerita budaya di balik setiap sajian. |
+| 2026-12-31 19:39 UTC | 2026-12-31 20:30 UTC | Awesome Backpackers S2 - Eps.5 | Musim kedua mengikuti para backpacker menjelajahi destinasi unik di Asia. Menampilkan pengalaman perjalanan hemat, interaksi budaya lokal, serta petualangan seru di tempat-tempat tak biasa. |
+| 2026-12-31 20:30 UTC | 2026-12-31 21:30 UTC | Italiani Made In India S2 - Eps.3 | Sekelompok anak muda akan melakukan perjalanan ke India, di mana mereka akan berurusan dengan kisah dan identitas mereka, terbelah di antara dua budaya. |
+| 2026-12-31 21:30 UTC | 2026-12-31 22:00 UTC | Next Stop S2 - Eps.8 | Musim kedua program perjalanan ini membawa penonton menjelajahi berbagai destinasi unik di Asia. Mengungkap budaya lokal, kuliner khas, dan pengalaman menarik dari setiap tempat persinggahan. |
+| 2026-12-31 22:00 UTC | 2026-12-31 22:49 UTC | Jawai: India's Leopard Hills | Dokumenter alam liar yang menyoroti kehidupan macan tutul di kawasan berbatu Jawai, India. Mengungkap hubungan unik antara manusia, satwa liar, dan lingkungan yang hidup berdampingan. |
+| 2026-12-31 22:49 UTC | 2026-12-31 23:39 UTC | Resurrecting Eden S1 - Eps.1 | Serial dokumenter yang menyoroti proyek pemulihan lingkungan, menampilkan upaya manusia menghidupkan kembali ekosistem rusak demi masa depan bumi yang lebih lestari. |
+| 2026-12-31 23:39 UTC | 2027-01-01 00:29 UTC | Taiwan Revealed: Innovation Island | Mulai dari mobil balap tenaga surya sekelas F1 hingga smartphone transparan pertama dan satu-satunya di dunia, kita akan menjelajahi dunia teknologi terdepan. |
+| 2027-01-01 00:29 UTC | 2027-01-01 01:19 UTC | Culinary Asia S1 - Eps.1 | Eksplorasi kuliner lintas Asia yang menampilkan hidangan khas, teknik memasak tradisional, dan cerita budaya di balik setiap sajian. |
+| 2027-01-01 01:19 UTC | 2027-01-01 02:10 UTC | Kung Food Hong Kongs Street Food Icons | Edisi khusus ini mengupas hubungan yang kompleks dan unik antara kuliner Hong Kong, para koki ternama, dan dinamika yang terus berubah. |
+| 2027-01-01 02:10 UTC | 2027-01-01 03:00 UTC | Awesome Backpackers S2 - Eps.6 | Musim kedua mengikuti para backpacker menjelajahi destinasi unik di Asia. Menampilkan pengalaman perjalanan hemat, interaksi budaya lokal, serta petualangan seru di tempat-tempat tak biasa. |
+| 2027-01-01 03:00 UTC | 2027-01-01 03:50 UTC | Jawai: India's Leopard Hills | Dokumenter alam liar yang menyoroti kehidupan macan tutul di kawasan berbatu Jawai, India. Mengungkap hubungan unik antara manusia, satwa liar, dan lingkungan yang hidup berdampingan. |
+| 2027-01-01 03:50 UTC | 2027-01-01 04:40 UTC | Resurrecting Eden S1 - Eps.1 | Serial dokumenter yang menyoroti proyek pemulihan lingkungan, menampilkan upaya manusia menghidupkan kembali ekosistem rusak demi masa depan bumi yang lebih lestari. |
+| 2027-01-01 04:40 UTC | 2027-01-01 05:30 UTC | Taiwan Revealed: Innovation Island | Mulai dari mobil balap tenaga surya sekelas F1 hingga smartphone transparan pertama dan satu-satunya di dunia, kita akan menjelajahi dunia teknologi terdepan. |
+| 2027-01-01 05:30 UTC | 2027-01-01 06:19 UTC | Master Of Savours S1 - Eps.7 | Serial kuliner yang memperkenalkan para ahli rasa dalam mengolah bahan dan menciptakan hidangan bercita rasa khas. Kisah mereka mengungkap teknik, tradisi, serta filosofi di balik makanan. |
+| 2027-01-01 06:19 UTC | 2027-01-01 07:09 UTC | Culinary Asia S1 - Eps.1 | Eksplorasi kuliner lintas Asia yang menampilkan hidangan khas, teknik memasak tradisional, dan cerita budaya di balik setiap sajian. |
+| 2027-01-01 07:09 UTC | 2027-01-01 07:59 UTC | Kung Food Hong Kongs Street Food Icons | Edisi khusus ini mengupas hubungan yang kompleks dan unik antara kuliner Hong Kong, para koki ternama, dan dinamika yang terus berubah. |
+| 2027-01-01 07:59 UTC | 2027-01-01 08:50 UTC | Culinary Asia S1 - Eps.6 | Eksplorasi kuliner lintas Asia yang menampilkan hidangan khas, teknik memasak tradisional, dan cerita budaya di balik setiap sajian. |
+| 2027-01-01 08:50 UTC | 2027-01-01 09:40 UTC | Awesome Backpackers S2 - Eps.5 | Musim kedua mengikuti para backpacker menjelajahi destinasi unik di Asia. Menampilkan pengalaman perjalanan hemat, interaksi budaya lokal, serta petualangan seru di tempat-tempat tak biasa. |
+| 2027-01-01 09:40 UTC | 2027-01-01 10:30 UTC | Awesome Backpackers S2 - Eps.6 | Musim kedua mengikuti para backpacker menjelajahi destinasi unik di Asia. Menampilkan pengalaman perjalanan hemat, interaksi budaya lokal, serta petualangan seru di tempat-tempat tak biasa. |
+| 2027-01-01 10:30 UTC | 2027-01-01 11:20 UTC | Man Made Marvels S2 - Eps.5 | Di lepas pantai tenggara Tiongkok, tepatnya di pulau-pulau kecil Makau, sebuah proyek konstruksi berskala besar sedang berlangsung. |
+| 2027-01-01 11:20 UTC | 2027-01-01 12:10 UTC | Unusual Weddings S1 - Eps.1 | Mengangkat kisah pernikahan unik dari berbagai budaya, memperlihatkan tradisi tak biasa, kreativitas pasangan, dan makna cinta yang beragam. |
+| 2027-01-01 12:10 UTC | 2027-01-01 13:00 UTC | Japan: Sense Of Season S2 - Eps.1 | Musim kedua mengeksplorasi keindahan Jepang melalui perubahan empat musim, dari tradisi, kuliner, alam, hingga kehidupan masyarakat, memperlihatkan bagaimana setiap musim membentuk budaya dan keseharian. |
 
-## MNCTV.id@SD (12 programmes)
+## MNCTV.id@SD (20 programmes)
 
 | Start (UTC) | Stop (UTC) | Title | Sub-title / Description |
 |---|---|---|---|
-| 2026-12-30 23:45 UTC | 2026-12-31 00:45 UTC | Pada Zaman Dahulu | Anak kota Aris dan Ara berkunjung ke desa dan diceritakan kisah lama yang terlupakan tentang 'Sang Kancil' oleh kakek mereka, Aki. |
-| 2026-12-31 00:45 UTC | 2026-12-31 03:30 UTC | Upin dan Ipin (MNCTV) | Serial televisi animasi kartun anak-anak yang mengisahkan kehidupan Upin & Ipin, sepasang anak laki-laki kembar berusia 5 tahun yang tinggal bersama kakaknya bernama Kak Ros dan neneknya yang biasa dipanggil Opa di Kampung Durian Runtuh. |
-| 2026-12-31 03:30 UTC | 2026-12-31 05:15 UTC | Kiko | Kiko, seekor anak ikan mas koki yang sangat mandiri, walaupun ia anak tunggal. Kiko selalu riang dan memiliki empat sahabat baik yaitu Lola si ikan diskus, Ting Ting si kepiting, Patino si ikan patin dan Poli si ikan cupang. Di sisi lain, sosok antagonis, Karkus si ikan lele dan Pupus si belut, selalu membuat ricuh kehidupan Kiko. |
-| 2026-12-31 05:15 UTC | 2026-12-31 05:45 UTC | Lintas iNews Siang | Program berita yang tayang tiap siang hari, menyampaikan fakta apa adanya, tanpa rekayasa, serta menyajikan berita-berita tekini dan teraktual. |
-| 2026-12-31 05:45 UTC | 2026-12-31 06:15 UTC | Seleb On News | Program infotainment yang memberitakan informasi dan rumor terkini seputar selebriti Indonesia. |
-| 2026-12-31 06:15 UTC | 2026-12-31 09:00 UTC | Upin & Ipin | Serial televisi animasi kartun anak-anak yang mengisahkan kehidupan Upin & Ipin, sepasang anak laki-laki kembar berusia 5 tahun yang tinggal bersama kakaknya bernama Kak Ros dan neneknya yang biasa dipanggil Opa di Kampung Durian Runtuh. |
-| 2026-12-31 09:00 UTC | 2026-12-31 10:30 UTC | Upin dan Ipin (MNCTV) | Serial televisi animasi kartun anak-anak yang mengisahkan kehidupan Upin & Ipin, sepasang anak laki-laki kembar berusia 5 tahun yang tinggal bersama kakaknya bernama Kak Ros dan neneknya yang biasa dipanggil Opa di Kampung Durian Runtuh. |
-| 2026-12-31 10:30 UTC | 2026-12-31 11:30 UTC | Entong (MNCTV) | Serial animasi yang bercerita tentang Memed dan Tibo yang bermusuhan dengan Entong. |
-| 2026-12-31 11:30 UTC | 2026-12-31 13:00 UTC | Upin dan Ipin (MNCTV) | Serial televisi animasi kartun anak-anak yang mengisahkan kehidupan Upin & Ipin, sepasang anak laki-laki kembar berusia 5 tahun yang tinggal bersama kakaknya bernama Kak Ros dan neneknya yang biasa dipanggil Opa di Kampung Durian Runtuh. |
+| 2026-12-31 13:00 UTC | 2026-12-31 16:15 UTC | DMD Panggung Rezeki |  |
 | 2026-12-31 13:00 UTC | 2026-12-31 16:00 UTC | DMD Panggung Rezeki (MNCTV) | Program pencarian bakat terbaru dari MNC TV untuk mencari penyanyi dangdut berkualitas. |
 | 2026-12-31 16:00 UTC | 2026-12-31 17:00 UTC | Panggil Aku Suparman | Ayat kembali ke kampung halamannya bersama putranya, Suparman, yang selalu sigap membantu warga. Bersama-sama, mereka beraksi sebagai pahlawan kampung untuk melindungi masyarakat dari berbagai masalah. |
+| 2026-12-31 16:15 UTC | 2026-12-31 17:00 UTC | Suparman Reborn Panggil Aku Suparman |  |
 | 2026-12-31 17:00 UTC | 2026-12-31 19:00 UTC | Suparman Reborn: Panggil Aku Suparman | Suparman bukan manusia super, bahkan jago berkelahi pun tidak. Jika melihat jambret, dia akan secara refleks tergerak untuk segera menangkapnya. Suparman juga bukan orang yang selalu beruntung, namun ia tak pernah pamrih melakukan kebaikan. |
+| 2026-12-31 19:00 UTC | 2026-12-31 23:00 UTC | Rumahnya Keluarga Suparman Reborn | Drama Series Komedi yang menceritakan seorang pemuda bernama Suparman yang selalu menjadi Superhero lokal dengan segala keunikannya. |
+| 2026-12-31 23:00 UTC | 2026-12-31 23:15 UTC | Rumahnya Anak : Selamat Pagi Cocomelon & Kawan Kawan | Acara animasi anak yang menampilkan lagu lagu anak dan memperkenalkan dunia kepada anak anak melalui cerita yang menarik |
+| 2026-12-31 23:15 UTC | 2026-12-31 23:45 UTC | Selamat Pagi Upin & Ipin | Program Animasi tentang Upin dan Ipin yang merupakan sepasang kembar berusia belia yang tinggal bersama Kak Ros dan Opah di Kampung Durian Runtuh. Upin dan Ipin bersekolah di Tadika Mesra yang penuh keceriaan bersama teman-temannya. |
+| 2026-12-31 23:45 UTC | 2027-01-01 00:45 UTC | Pada Zaman Dahulu | sebuah serial animasi yg menceritakan tentang Atok dan kedua cucunya yg bernama Aris dan Ara. Dalam kesehariannya Atok selalu bercerita mengenai dongeng dongeng klasik mengenai hewan kepada Aris dan Ara. Dongeng yg diceritakan pun memiliki nilai yang bisa diterapkan dalam kehidupan saat ini |
+| 2027-01-01 00:45 UTC | 2027-01-01 03:30 UTC | Sahabat Selamanya Upin & Ipin | Program Animasi tentang Upin dan Ipin yang merupakan sepasang kembar berusia belia yang tinggal bersama Kak Ros dan Opah di Kampung Durian Runtuh. Upin dan Ipin bersekolah di Tadika Mesra yang penuh keceriaan bersama teman-temannya. |
+| 2027-01-01 03:30 UTC | 2027-01-01 05:15 UTC | Rumahnya Anak : Kiko | Program animasi tentang Kiko, seekor anak ikan mas koki. Cerita bermula saat danau tempat tinggal Kiko tercemar limbah beracun akibat ulah sembrono manusia. Hal ini membuat Kiko dan kawan-kawannya berubah menjadi mutan. Mereka pun tumbuh menjadi makhluk air yang bisa bicara, layaknya manusia. Dan, petualangan pun dimulai. |
+| 2027-01-01 05:15 UTC | 2027-01-01 09:00 UTC | Upin & Ipin Geng Durian Runtuh | Program Animasi tentang Upin dan Ipin yang merupakan sepasang kembar berusia belia yang tinggal bersama Kak Ros dan Opah di Kampung Durian Runtuh. Upin dan Ipin bersekolah di Tadika Mesra yang penuh keceriaan bersama teman-temannya. |
+| 2027-01-01 09:00 UTC | 2027-01-01 10:30 UTC | Petualangan Upin & Ipin | Program Animasi tentang Upin dan Ipin yang merupakan sepasang kembar berusia belia yang tinggal bersama Kak Ros dan Opah di Kampung Durian Runtuh. Upin dan Ipin bersekolah di Tadika Mesra yang penuh keceriaan bersama teman-temannya. |
+| 2027-01-01 10:30 UTC | 2027-01-01 11:30 UTC | Rumahnya Anak : Entong | Animasi ini bercerita tentang petualangan Entong, seorang anak lelaki baik hati dan rajin ibadah yang tinggal di Betawi, dengan logat dan cerita yang kental akan budaya loka |
+| 2027-01-01 11:30 UTC | 2027-01-01 13:30 UTC | Upin & Ipin Bermula | Program Animasi tentang Upin dan Ipin yang merupakan sepasang kembar berusia belia yang tinggal bersama Kak Ros dan Opah di Kampung Durian Runtuh. Upin dan Ipin bersekolah di Tadika Mesra yang penuh keceriaan bersama teman-temannya. |
+| 2027-01-01 13:30 UTC | 2027-01-01 16:00 UTC | Rumahnya Dangdut : Liga Dmd Panggung Rezeki 2 | Program ini mencari penyanyi dengan konsep dadakan dengan hadiah jutaan rupiah. Berbeda dengan talent search lainnya, di panggung DMD Panggung Rezeki apapun bisa terjadi. Dari adu kualitas bernyanyi, make over, tantangan dari juri, curhat, hingga interaksi langsung dengan pemirsa. |
+| 2027-01-01 16:00 UTC | 2027-01-01 17:30 UTC | Rumahnya Keluarga : Harimau Putih Terikat Cinta Seta & Aurel |  |
+| 2027-01-01 17:30 UTC | 2027-01-01 19:00 UTC | Balada Cinta Suparman Lilis | Tayangan spesial komedi romantis yang mengangkat kisah hubungan Suparman dan Lilis melalui berbagai kejadian sehari-hari yang penuh cinta, kelucuan, dan momen tak terduga. |
+| 2027-01-01 19:00 UTC | 2027-01-01 23:00 UTC | Suparman Reborn | Bercerita tentang Ayat (Epy Kusnandar) yang balik ke kampung dan putranya, Suparman (Damar Rizal Marzuki) yang selalu sigap membantu masyarakat- |
+| 2027-01-01 23:00 UTC | 2027-01-02 01:00 UTC | Zanna: Whisper Of Volcano Isle | Zanna tanpa sengaja masuk ke dunia peri yang ajaib dan bertemu dua peri cantik, Dinda dan Novi, yang membantunya bertemu Ratu Zonda — sang ratu yang ternyata adalah ibunya. Bersama sang ibu, Zanna menumbuhkan sayap peri dan memulai petualangan seru di dunia penuh keajaiban |
 
-## SCTV.id@SD (49 programmes)
+## SCTV.id@SD (44 programmes)
 
 | Start (UTC) | Stop (UTC) | Title | Sub-title / Description |
 |---|---|---|---|
-| 2026-12-30 22:00 UTC | 2026-12-30 23:00 UTC | Liputan 6 Pagi |  |
-| 2026-12-30 23:00 UTC | 2026-12-31 00:07 UTC | Halo Selebriti |  |
-| 2026-12-30 23:00 UTC | 2026-12-31 00:15 UTC | Halo Selebriti | Acara ini menampilkan kabar seputar kehidupan selebriti, mulai dari aktivitas, prestasi, hingga gosip terkini yang sedang menjadi sorotan publik. |
-| 2026-12-31 00:07 UTC | 2026-12-31 01:11 UTC | Pop Up! | Merangkum berbagai peristiwa mengejutkan, kejadian unik, dan momen viral di masyarakat dengan gaya dan sudut pandang netizen Indonesia. Tayang setiap hari, hanya di SCTV. |
-| 2026-12-31 00:15 UTC | 2026-12-31 01:15 UTC | Pop Up! |  |
-| 2026-12-31 01:11 UTC | 2026-12-31 02:41 UTC | FTV Pagi Spesial: Aura Duar Jadian Yang Tertukar | Film televisi yang mengangkat kisah romantisme kehidupan dengan konflik yang menarik. Tayang setiap hari. |
-| 2026-12-31 02:41 UTC | 2026-12-31 04:20 UTC | FTV Pagi: Cintanya Sudah Masuk Indonesia Bagian Penghulu | Film televisi yang mengangkat kisah romantisme kehidupan dengan konflik yang menarik. Tayang setiap hari. |
-| 2026-12-31 03:00 UTC | 2026-12-31 05:00 UTC | Dicari Onty-Onty WO Anti Tikung | Film televisi yang mengangkat kisah romantisme kehidupan dengan konflik yang menarik. |
-| 2026-12-31 04:20 UTC | 2026-12-31 04:58 UTC | Liputan 6 Siang |  |
-| 2026-12-31 04:58 UTC | 2026-12-31 07:21 UTC | Samudra Cinta | Kisah bermula di dalam rumah sederhana Rusdi dan Bi Lila melakukan kesalahan dalam hubungan yang terlarang kemudian melahirkan bayi mungil bernama Cinta. meskipun terlahir dari seorang wanita penghibur Cinta beruntung bertemu dengan Samudra yang tulus sayang kepadanya. Dibintangi oleh Rangga Azof, Mischa Chandrawinta, Dylan Car, Cut Syifa, Angela Gilsha, Ben Kasyafani, Haico Van der Veken, dan lain lainnya |
-| 2026-12-31 05:00 UTC | 2026-12-31 05:30 UTC | Liputan 6 Siang (L) | Program berita yang menyajikan kumpulan liputan aktual dari dalam dan luar negeri. |
-| 2026-12-31 05:30 UTC | 2026-12-31 10:00 UTC | Samudra Cinta | Cerita bermula di sebuah rumah sederhana. Rusdi bersama istrinya, Novi, dan ketiga anak mereka, Andra, Novan, dan Vina, sedang berbincang di ruang tamu sambil menonton televisi. Karena Vina tidak bisa tidur, Novi meminta Rusdi mematikan televisi. Saat itulah, mereka mendengar suara tangisan bayi yang seolah berasal dari depan rumah. Karena penasaran, Rusdi dan Novi akhirnya menidurkan Vina di dalam boks bayi, lalu keluar untuk memeriksa keadaan. Saat sampai di depan rumah, Novi dan Rusdi sangat terkejut melihat Lila sedang menggendong seorang bayi. Lila memohon kepada Rusdi untuk merawat anak kandungnya yang bernama Cinta. |
-| 2026-12-31 07:21 UTC | 2026-12-31 08:39 UTC | FTV Siang : Kala Badut Menggoda Beri Cinta Pertanda Well | Film televisi yang mengangkat kisah romantisme kehidupan dengan konflik yang menarik. Tayang setiap hari. |
-| 2026-12-31 08:39 UTC | 2026-12-31 10:00 UTC | FTV Siang : Aku Senang Kalo Kamu Bek Bek Aja | Film televisi yang mengangkat kisah romantisme kehidupan dengan konflik yang menarik. Tayang setiap hari. |
-| 2026-12-31 10:00 UTC | 2026-12-31 11:15 UTC | Cinta Seluas Samudra | Maya terjebak dalam pernikahan palsu dengan Andrian, pewaris konglomerat yang perlahan jatuh cinta padanya. Namun, dendam Hana membawa Maya ke jurang dan membuatnya dinyatakan tewas. Saat Maya ternyata masih hidup dan berada di tangan Roni, sebuah konspirasi membuatnya percaya bahwa Andrian telah mengkhianatinya. |
-| 2026-12-31 10:07 UTC | 2026-12-31 11:22 UTC | Cinta Seluas Samudra | Sinetron Cinta Seluas Samudra bercerita tentang pernikahan palsu yang terpaksa dijalani Andrian dengan asisten rumah tangganya, Maya, demi menyelamatkan nama baik keluarga pasca-kaburnya sang pengantin asli, perlahan menumbuhkan cinta tulus yang diuji oleh intrik balas dendam. Saksikan setiap hari pukul 18.25 WIB. |
-| 2026-12-31 11:15 UTC | 2026-12-31 13:00 UTC | Cahaya Bidadari | serial televisi Indonesia produksi SinemArt dan Ess Jay Studios yang ditayangkan perdana pada 14 Desember 2026 pukul 18.25 WIB di SCTV. |
-| 2026-12-31 11:22 UTC | 2026-12-31 12:43 UTC | Cahaya Bidadari | Cahaya, seorang dokter muda yang berdedikasi, harus menghadapi rumitnya cinta segitiga antara Aidan, sosok dari masa lalunya, dan Daffa, seseorang yang menawarkan harapan baru. Di tengah dendam keluarga dan perbedaan prinsip, mampukah Cahaya memperjuangkan cintanya sekaligus mewujudkan impiannya untuk menolong sebuah komunitas di daerah terpencil? Dibintangi oleh Alisa Rinita,Haris Vriza, Rio Dewanto, Meriam Bellina, Adjie Pangestu. |
 | 2026-12-31 12:43 UTC | 2026-12-31 14:00 UTC | Wajah Cinta Yang Lain | Rasa sakit dan cinta di ingatakanku akan terus kekal. Dan Sekarang, cinta itu kembali dengan wajah yang lain..? Wajah Cinta Yang lain dibintangi oleh Dinda Kirana, Ibrahim Risyad, Oka Antara, Aulia Sarah, Andi Anissa, dan Andri Mashadi. |
 | 2026-12-31 13:00 UTC | 2026-12-31 14:00 UTC | Wajah Cinta Yang Lain | Sebuah pengkhianatan mengubah hidup Asti untuk selamanya. Kehilangan wajah, keluarga, dan kehidupan yang selama ini ia percaya, Asti bangkit dengan identitas baru untuk membongkar konspirasi yang menghancurkan hidupnya. Di balik setiap kebenaran yang terungkap, ia harus memilih antara membalas dendam atau memperjuangkan masa depan anak yang menjadi satu-satunya alasan ia bertahan hidup. |
 | 2026-12-31 14:00 UTC | 2026-12-31 18:02 UTC | Gempita 2027 |  |
-| 2026-12-31 14:00 UTC | 2026-12-31 17:30 UTC | Gempita 2027 (L) | Saksikan GEMPITA 2027 Kamis, 31 Desember 2026 Pukul 21.00 WIB. Sambut Pergantian Tahun dengan Penuh Kemeriahan!! Nantikan GEMPITA 2027 |
 | 2026-12-31 17:30 UTC | 2026-12-31 20:00 UTC | Serigala Terakhir | Setelah menghilang, kabar Alex tetap mencuri perhatian Delon. Apa yang sebenarnya terjadi di kehidupan Alex? |
 | 2026-12-31 18:02 UTC | 2026-12-31 20:06 UTC | Film Layar Lebar Spesial Tahun Baru: Serigala Terakhir | Di sebuah pinggiran Jakarta sekelompok remaja laki-laki tumbuh dan menjalin persahabatan yang kuat. Mereka adalah Ale (Fathir Muchtar), Jarot (Vino G Bastian), Lukman (Dion Wiyoko), Sadat (Ali Syakieb), Reza Pahlevi (Fatir), dan Jago (Dallas Pratama). Ale adalah sosok yang paling menonjol di antara mereka. Jiwa pemimpinnya sangat kentara sekali. Sementara Jarot adalah sosok yang paling tidak banyak omong dan tertutup. Suatu peristiwa dalam sebuah pertandingan sepak bola berakhir dengan keributan. Pada saat itu Ale tampak terdesak karena lawannya menggunakan pisau. Mereka semua berusaha membantu Ale. Jarotlah yang berhasil melumpuhkan lawan dan tanpa diduga pisau itu tertancap di tubuh lawan yang rubuh bersimbahkan darah, dan mati. Seketika semua diam dan kemudian kabur meninggalkan Jarot seorang diri yang berdiri terpana tidak percaya.Suatu peristiwa dalam sebuah pertandingan sepak bola berakhir dengan keributan. Pada saat itu Ale tampak terdesak karena lawannya menggunakan pisau. Mereka semua berusaha membantu Ale. Jarotlah yang berhasil melumpuhkan lawan dan tanpa diduga pisau itu tertancap di tubuh lawan yang rubuh bersimbahkan darah, dan mati. Seketika semua diam dan kemudian kabur meninggalkan Jarot seorang diri yang berdiri terpana tidak percaya. Persahabatan yang sudah mereka jalin erat diuji. Jarot harus mengalami pengalaman pahit di penjara seorang diri. Tidak ada seorang sahabat pun yang memperdulikannya.Bagaimanakah kisah selengkapnya?...kasikan keseruannya hanya di SCTV. |
 | 2026-12-31 20:00 UTC | 2026-12-31 21:00 UTC | Kekasihku Supir Taksimu | Film televisi yang mengangkat kisah romantisme kehidupan dengan konflik yang menarik. |
@@ -2570,19 +2516,33 @@
 | 2026-12-31 21:04 UTC | 2026-12-31 21:30 UTC | Barakallah | Ceramah islami penuh makna. Tayang setiap Selasa - minggu, mulai pukul 04.00 WIB |
 | 2026-12-31 21:30 UTC | 2026-12-31 21:55 UTC | Buser |  |
 | 2026-12-31 21:30 UTC | 2026-12-31 22:00 UTC | Buser | Buser adalah program berita kriminal yang menyoroti berbagai kasus kejahatan yang terjadi di Indonesia. |
-| 2026-12-31 22:00 UTC | 2026-12-31 23:00 UTC | Liputan 6 Pagi |  |
-| 2026-12-31 23:00 UTC | 2027-01-01 00:15 UTC | Halo Selebriti |  |
-| 2027-01-01 00:15 UTC | 2027-01-01 01:15 UTC | Pop Up! | Merangkum berbagai peristiwa mengejutkan, kejadian unik, dan momen viral di masyarakat dengan gaya dan sudut pandang netizen Indonesia. Tayang setiap hari, hanya di SCTV. |
-| 2027-01-01 01:15 UTC | 2027-01-01 03:00 UTC | FTV Pagi Spesial: Kamu Gak Sayang Aku, Awas Itu Hoax! | Film televisi yang mengangkat kisah romantisme kehidupan dengan konflik yang menarik. Tayang setiap hari. |
-| 2027-01-01 03:00 UTC | 2027-01-01 05:00 UTC | Film Layar Lebar Spesial Tahun Baru: 1 Imam 2 Makmum |  |
-| 2027-01-01 05:00 UTC | 2027-01-01 05:30 UTC | Liputan 6 Siang |  |
-| 2027-01-01 05:30 UTC | 2027-01-01 07:45 UTC | Samudra Cinta | Kisah bermula di dalam rumah sederhana Rusdi dan Bi Lila melakukan kesalahan dalam hubungan yang terlarang kemudian melahirkan bayi mungil bernama Cinta. meskipun terlahir dari seorang wanita penghibur Cinta beruntung bertemu dengan Samudra yang tulus sayang kepadanya. Dibintangi oleh Rangga Azof, Mischa Chandrawinta, Dylan Car, Cut Syifa, Angela Gilsha, Ben Kasyafani, Haico Van der Veken, dan lain lainnya |
-| 2027-01-01 07:45 UTC | 2027-01-01 10:00 UTC | Film Layar Lebar Spesialtahun Baru: Bolehkah Sekali Saja Ku Menangis |  |
-| 2027-01-01 10:00 UTC | 2027-01-01 11:15 UTC | Cinta Seluas Samudra | Sinetron Cinta Seluas Samudra bercerita tentang pernikahan palsu yang terpaksa dijalani Andrian dengan asisten rumah tangganya, Maya, demi menyelamatkan nama baik keluarga pasca-kaburnya sang pengantin asli, perlahan menumbuhkan cinta tulus yang diuji oleh intrik balas dendam. Saksikan setiap hari pukul 18.25 WIB. |
-| 2027-01-01 11:15 UTC | 2027-01-01 13:00 UTC | Cahaya Bidadari | Cahaya, seorang dokter muda yang berdedikasi, harus menghadapi rumitnya cinta segitiga antara Aidan, sosok dari masa lalunya, dan Daffa, seseorang yang menawarkan harapan baru. Di tengah dendam keluarga dan perbedaan prinsip, mampukah Cahaya memperjuangkan cintanya sekaligus mewujudkan impiannya untuk menolong sebuah komunitas di daerah terpencil? Dibintangi oleh Alisa Rinita,Haris Vriza, Rio Dewanto, Meriam Bellina, Adjie Pangestu. |
-| 2027-01-01 13:00 UTC | 2027-01-01 14:30 UTC | Wajah Cinta Yang Lain | Rasa sakit dan cinta di ingatakanku akan terus kekal. Dan Sekarang, cinta itu kembali dengan wajah yang lain..? Wajah Cinta Yang lain dibintangi oleh Dinda Kirana, Ibrahim Risyad, Oka Antara, Aulia Sarah, Andi Anissa, dan Andri Mashadi. |
-| 2027-01-01 14:30 UTC | 2027-01-01 16:00 UTC | Kesetiaan | Nadya (ANGGIKA BOLSTERLI), seorang dosen sukses, telah menikah dengan Pram (OMAR DANIEL). Setelah Pram kehilangan pekerjaan dan berkali-kali gagal membangun bisnis karena insiden kecelakaan di masa lalu, Nadya menjadi tulang punggung keluarga. Merasa rendah diri, Pram berubah menjadi suami toxic yang suka merendahkan, mengontrol, dan selalu cemburu dengan istrinya, apalagi ada Aris (RIONALDO STOCKHORST) mantan pacar Nadya yang juga menjadi dosen di kampus, semakin membuat Pram menjadi insecure sebagai suami Nadya. Namun semua berubah ketika Nadya membawa Citra (KEYSHA ANGELICA), mahasiswinya yang sedang mengalami kesulitan hidup untuk tinggal di kostan milik Pram dan Nadya. Pram yang merasa minder dengan istrinya ternyata menemukan kenyamanan yang ia dambakan ketika bersama Citra??? Saksikan keseruan ceritanya dalam SINETRON TERBARU KESETIAAN |
-| 2027-01-01 16:00 UTC | 2027-01-01 18:20 UTC | Film Layar Lebar Spesial Tahun Baru: Norma: Antara Mertua Dan Menantu |  |
+| 2026-12-31 21:55 UTC | 2026-12-31 23:00 UTC | Liputan 6 Pagi |  |
+| 2026-12-31 22:00 UTC | 2026-12-31 23:00 UTC | Liputan 6 Pagi (L) | Disiarkan setiap pagi, program ini menyajikan berita nasional, ekonomi, sosial, kriminal, serta inspirasi positif untuk memulai hari. |
+| 2026-12-31 23:00 UTC | 2027-01-01 00:11 UTC | Halo Selebriti |  |
+| 2026-12-31 23:00 UTC | 2027-01-01 00:15 UTC | Halo Selebriti | Acara ini menampilkan kabar seputar kehidupan selebriti, mulai dari aktivitas, prestasi, hingga gosip terkini yang sedang menjadi sorotan publik. |
+| 2027-01-01 00:11 UTC | 2027-01-01 01:10 UTC | Pop Up! | Merangkum berbagai peristiwa mengejutkan, kejadian unik, dan momen viral di masyarakat dengan gaya dan sudut pandang netizen Indonesia. Tayang setiap hari, hanya di SCTV. |
+| 2027-01-01 00:15 UTC | 2027-01-01 01:15 UTC | Pop Up! |  |
+| 2027-01-01 01:10 UTC | 2027-01-01 02:53 UTC | FTV Pagi Spesial: Kamu Gak Sayang Aku, Awas Itu Hoax! | Film televisi yang mengangkat kisah romantisme kehidupan dengan konflik yang menarik. Tayang setiap hari. |
+| 2027-01-01 01:15 UTC | 2027-01-01 03:00 UTC | Kamu Gak Sayang Aku, Itu Hoax! | Cleo (Cantika Putri Kirana), seorang perempuan yang penuh rasa ingin tahu dan menuduh seorang pria tampan bernama Izhal (Lazuardy Nasution) sebagai sosok penipu bermodal taktik mistis. Berawal dari berbagai kesalahpahaman serta aksi Cleo yang gencar melakukan |
+| 2027-01-01 02:53 UTC | 2027-01-01 04:52 UTC | Film Layar Lebar Spesial Tahun Baru: 1 Imam 2 Makmum |  |
+| 2027-01-01 03:00 UTC | 2027-01-01 05:00 UTC | 1 Imam 2 Makmum | pernikahan Anika (Amanda Manopo) dengan Arman (Fedi Nuril), seorang duda yang masih mencintai mendiang istrinya, Leila (Revalina S. Temat) yang telah wafat 4 tahun lalu. Meski Anika memasuki pernikahan ini dengan harapan besar, ia mendapati banyak kekecewaan. Mulai dari tidur terpisah hingga Arman yang enggan menjadi imam saat Shalat. Hati Anika semakin hancur ketika menemukan kamar Arman masih dipenuhi kenangan Leila. |
+| 2027-01-01 04:57 UTC | 2027-01-01 05:37 UTC | Liputan 6 Siang |  |
+| 2027-01-01 05:00 UTC | 2027-01-01 05:30 UTC | Liputan 6 Siang (L) | Program berita yang menyajikan kumpulan liputan aktual dari dalam dan luar negeri. |
+| 2027-01-01 05:30 UTC | 2027-01-01 07:45 UTC | Samudra Cinta | Cerita bermula di sebuah rumah sederhana. Rusdi bersama istrinya, Novi, dan ketiga anak mereka, Andra, Novan, dan Vina, sedang berbincang di ruang tamu sambil menonton televisi. Karena Vina tidak bisa tidur, Novi meminta Rusdi mematikan televisi. Saat itulah, mereka mendengar suara tangisan bayi yang seolah berasal dari depan rumah. Karena penasaran, Rusdi dan Novi akhirnya menidurkan Vina di dalam boks bayi, lalu keluar untuk memeriksa keadaan. Saat sampai di depan rumah, Novi dan Rusdi sangat terkejut melihat Lila sedang menggendong seorang bayi. Lila memohon kepada Rusdi untuk merawat anak kandungnya yang bernama Cinta. |
+| 2027-01-01 05:37 UTC | 2027-01-01 06:55 UTC | FTV Siang: Seblak Empire Hentikan Ledakan Cinta |  |
+| 2027-01-01 06:55 UTC | 2027-01-01 08:08 UTC | FTV Siang: Mas Car Wash Tidak Ramah Bintang 1 |  |
+| 2027-01-01 07:45 UTC | 2027-01-01 10:00 UTC | Bolehkah Sekali Saja Ku... | Setelah kakaknya pergi dari rumah, Tari berjuang sendirian untuk menyelamatkan ibunya dari ayahnya yang kasar. Tari, yang telah mengalami trauma sejak kecil, memutuskan untuk bergabung dengan sebuah kelompok dukungan bersama Baskara. Mereka mencari ketenangan dengan membuka hati mereka. |
+| 2027-01-01 08:08 UTC | 2027-01-01 10:00 UTC | Film Layar Lebar Spesialtahun Baru: Bolehkah Sekali Saja Ku Menangis |  |
+| 2027-01-01 10:00 UTC | 2027-01-01 11:21 UTC | Cinta Seluas Samudra | Sinetron Cinta Seluas Samudra bercerita tentang pernikahan palsu yang terpaksa dijalani Andrian dengan asisten rumah tangganya, Maya, demi menyelamatkan nama baik keluarga pasca-kaburnya sang pengantin asli, perlahan menumbuhkan cinta tulus yang diuji oleh intrik balas dendam. Saksikan setiap hari pukul 18.25 WIB. |
+| 2027-01-01 10:00 UTC | 2027-01-01 11:15 UTC | Cinta Seluas Samudra | Maya terjebak dalam pernikahan palsu dengan Andrian, pewaris konglomerat yang perlahan jatuh cinta padanya. Namun, dendam Hana membawa Maya ke jurang dan membuatnya dinyatakan tewas. Saat Maya ternyata masih hidup dan berada di tangan Roni, sebuah konspirasi membuatnya percaya bahwa Andrian telah mengkhianatinya. |
+| 2027-01-01 11:15 UTC | 2027-01-01 13:00 UTC | Cahaya Bidadari | serial televisi Indonesia produksi SinemArt dan Ess Jay Studios yang ditayangkan perdana pada 14 Desember 2026 pukul 18.25 WIB di SCTV. |
+| 2027-01-01 11:21 UTC | 2027-01-01 12:42 UTC | Cahaya Bidadari | Cahaya, seorang dokter muda yang berdedikasi, harus menghadapi rumitnya cinta segitiga antara Aidan, sosok dari masa lalunya, dan Daffa, seseorang yang menawarkan harapan baru. Di tengah dendam keluarga dan perbedaan prinsip, mampukah Cahaya memperjuangkan cintanya sekaligus mewujudkan impiannya untuk menolong sebuah komunitas di daerah terpencil? Dibintangi oleh Alisa Rinita,Haris Vriza, Rio Dewanto, Meriam Bellina, Adjie Pangestu. |
+| 2027-01-01 12:42 UTC | 2027-01-01 14:02 UTC | Wajah Cinta Yang Lain | Rasa sakit dan cinta di ingatakanku akan terus kekal. Dan Sekarang, cinta itu kembali dengan wajah yang lain..? Wajah Cinta Yang lain dibintangi oleh Dinda Kirana, Ibrahim Risyad, Oka Antara, Aulia Sarah, Andi Anissa, dan Andri Mashadi. |
+| 2027-01-01 13:00 UTC | 2027-01-01 14:30 UTC | Wajah Cinta Yang Lain | Sebuah pengkhianatan mengubah hidup Asti untuk selamanya. Kehilangan wajah, keluarga, dan kehidupan yang selama ini ia percaya, Asti bangkit dengan identitas baru untuk membongkar konspirasi yang menghancurkan hidupnya. Di balik setiap kebenaran yang terungkap, ia harus memilih antara membalas dendam atau memperjuangkan masa depan anak yang menjadi satu-satunya alasan ia bertahan hidup. |
+| 2027-01-01 14:02 UTC | 2027-01-01 15:31 UTC | Kesetiaan | Nadya (ANGGIKA BOLSTERLI), seorang dosen sukses, telah menikah dengan Pram (OMAR DANIEL). Setelah Pram kehilangan pekerjaan dan berkali-kali gagal membangun bisnis karena insiden kecelakaan di masa lalu, Nadya menjadi tulang punggung keluarga. Merasa rendah diri, Pram berubah menjadi suami toxic yang suka merendahkan, mengontrol, dan selalu cemburu dengan istrinya, apalagi ada Aris (RIONALDO STOCKHORST) mantan pacar Nadya yang juga menjadi dosen di kampus, semakin membuat Pram menjadi insecure sebagai suami Nadya. Namun semua berubah ketika Nadya membawa Citra (KEYSHA ANGELICA), mahasiswinya yang sedang mengalami kesulitan hidup untuk tinggal di kostan milik Pram dan Nadya. Pram yang merasa minder dengan istrinya ternyata menemukan kenyamanan yang ia dambakan ketika bersama Citra??? Saksikan keseruan ceritanya dalam SINETRON TERBARU KESETIAAN |
+| 2027-01-01 14:30 UTC | 2027-01-01 16:00 UTC | Kesetiaan | Film televisi yang mengangkat kisah romantisme kehidupan dengan konflik yang menarik. |
+| 2027-01-01 15:31 UTC | 2027-01-01 17:46 UTC | Film Layar Lebar Spesial Tahun Baru: Norma: Antara Mertua Dan Menantu |  |
+| 2027-01-01 16:00 UTC | 2027-01-01 18:20 UTC | Norma: Antara Mertua Dan... | Pernikahan Norma yang tampak sempurna hancur berantakan ketika ia mengetahui bahwa suaminya berselingkuh dengan ibunya sendiri, membuatnya patah hati dan keluarganya pun terpecah belah. |
 | 2027-01-01 18:20 UTC | 2027-01-01 20:01 UTC | Kala Cinta Tergoda | Ftv ini menceritakan tentang laki-laki bernama Aden (Masaji Wjayanto) dia adalah penjual es legen yang selalu laku. |
 | 2027-01-01 20:01 UTC | 2027-01-01 21:00 UTC | Mimpi Cinta Larasati | Film televisi yang mengangkat kisah romantisme kehidupan dengan konflik yang menarik. |
 | 2027-01-01 21:00 UTC | 2027-01-01 21:30 UTC | Barakallah | Setiap episode dihadirkan bersama pembawa acara dan bintang tamu yang berbagi kisah, pengalaman, dan solusi berdasarkan ajaran Islam mulai dari masalah rumah tangga, persahabatan, hingga tantangan sosial modern. |
@@ -2590,22 +2550,10 @@
 | 2027-01-01 22:00 UTC | 2027-01-01 23:00 UTC | Liputan 6 Pagi (L) | Disiarkan setiap pagi, program ini menyajikan berita nasional, ekonomi, sosial, kriminal, serta inspirasi positif untuk memulai hari. |
 | 2027-01-01 23:00 UTC | 2027-01-02 00:15 UTC | Halo Selebriti | Acara ini menampilkan kabar seputar kehidupan selebriti, mulai dari aktivitas, prestasi, hingga gosip terkini yang sedang menjadi sorotan publik. |
 
-## Trans7.id@SD (34 programmes)
+## Trans7.id@SD (22 programmes)
 
 | Start (UTC) | Stop (UTC) | Title | Sub-title / Description |
 |---|---|---|---|
-| 2026-12-30 21:45 UTC | 2026-12-30 22:30 UTC | Big Bang! |  |
-| 2026-12-30 22:30 UTC | 2026-12-30 23:30 UTC | Redaksi Pagi |  |
-| 2026-12-30 23:30 UTC | 2026-12-31 00:30 UTC | Spotlite |  |
-| 2026-12-31 00:30 UTC | 2026-12-31 01:30 UTC | Selebrita Pagi |  |
-| 2026-12-31 01:30 UTC | 2026-12-31 02:30 UTC | FYP (For Your Pagi) |  |
-| 2026-12-31 02:30 UTC | 2026-12-31 04:30 UTC | Movievaganza: Ancika | Perjalanan cinta Dilan setelah kisah asmaranya dengan Milea berakhir, berlatar Bandung pada pertengahan 1990-an |
-| 2026-12-31 04:30 UTC | 2026-12-31 06:30 UTC | Movievaganza: Ipar Adalah Maut | Hancurnya rumah tangga harmonis Nisa dan Aris akibat perselingkuhan Aris dengan adik kandung Nisa sendiri, Rani, setelah Rani dititipkan tinggal bersama mereka. |
-| 2026-12-31 04:30 UTC | 2026-12-31 07:00 UTC | Ipar Adalah Maut | Kehidupan rumah tangga Nisa dan Aris yang awalnya bahagia akan terguncang oleh kehadiran adik perempuan Nisa yang tinggal bersama mereka. |
-| 2026-12-31 07:00 UTC | 2026-12-31 09:00 UTC | Movievaganza Spesial Tahun Baru : SEKAWAN LIMO |  |
-| 2026-12-31 09:00 UTC | 2026-12-31 11:00 UTC | Movievaganza Spesial Tahun Baru : GAMPANG CUAN |  |
-| 2026-12-31 11:00 UTC | 2026-12-31 13:00 UTC | Movievaganza: Agak Laen | empat sahabat yang mengelola wahana rumah hantu di pasar malam dan panik mengubur pengunjung yang meninggal akibat serangan jantung, lalu arwahnya justru membuat wahana itu viral dan memicu penyelidikan polisi. |
-| 2026-12-31 11:00 UTC | 2026-12-31 13:30 UTC | Agak Laen | Seorang lelaki tua tewas dalam wahana rumah hantu yang bermasalah. Para pengelola menguburkan jenazahnya di lokasi tersebut, lalu menjadikannya sebagai atraksi yang populer. |
 | 2026-12-31 13:30 UTC | 2026-12-31 15:00 UTC | Arisan Episode Tahun Baru |  |
 | 2026-12-31 15:00 UTC | 2026-12-31 18:00 UTC | Movievaganza: Kang Mak | Tentara bernama Makmur yang pulang dari medan perang dan tidak sadar bahwa istrinya, Sari, sudah meninggal dan menjadi arwah gentayangan. |
 | 2026-12-31 18:00 UTC | 2026-12-31 19:30 UTC | Movievaganza Spesial Tahun Baru : TEMURUN |  |
@@ -2629,44 +2577,29 @@
 | 2027-01-01 22:30 UTC | 2027-01-01 23:30 UTC | Redaksi Pagi Akhir Pekan | Sebuah program news bulletin yang hadir di akhir pekan setiap pagi hari untuk memberikan update terkini tentang berbagai peristiwa baik di tanah air maupun mancanegara. Juga menghadirkan feature ringan sebagai penambah khazanah informasi bagi pemirsa TRANS7. |
 | 2027-01-01 23:30 UTC | 2027-01-02 00:30 UTC | Spotlite | Spotlite merupakan sebuah program magazine yang menghadirkan tidak hanya hal-hal terkini, unik dan fenomenal namun juga referensi wisata, kuliner, serta tren terkini. |
 
-## TransTV.id@SD (37 programmes)
+## TransTV.id@SD (22 programmes)
 
 | Start (UTC) | Stop (UTC) | Title | Sub-title / Description |
 |---|---|---|---|
-| 2026-12-30 22:00 UTC | 2026-12-30 23:30 UTC | Islam Itu Indah |  |
-| 2026-12-30 23:30 UTC | 2026-12-31 00:30 UTC | Insert Pagi |  |
-| 2026-12-31 00:30 UTC | 2026-12-31 01:30 UTC | CNN Indonesia Good Morning |  |
-| 2026-12-31 01:30 UTC | 2026-12-31 03:30 UTC | Pagi-Pagi Ambyar |  |
-| 2026-12-31 03:30 UTC | 2026-12-31 05:30 UTC | Insert Siang |  |
-| 2026-12-31 05:30 UTC | 2026-12-31 07:00 UTC | Brownis (Obrolan Manis) |  |
-| 2026-12-31 07:00 UTC | 2026-12-31 08:00 UTC | Rumpi: No Secret |  |
-| 2026-12-31 08:00 UTC | 2026-12-31 09:00 UTC | Insert Today |  |
-| 2026-12-31 09:00 UTC | 2026-12-31 09:30 UTC | CNN Indonesia News Update |  |
-| 2026-12-31 09:30 UTC | 2026-12-31 10:30 UTC | Insert Story |  |
-| 2026-12-31 10:30 UTC | 2026-12-31 11:45 UTC | Bikin Laper |  |
-| 2026-12-31 11:45 UTC | 2026-12-31 12:45 UTC | Kuis Digoda (Digoyang Dangdut) |  |
 | 2026-12-31 12:45 UTC | 2026-12-31 16:00 UTC | Bioskop Trans TV Spesial Tahun Baru : The Beekeeper |  |
-| 2026-12-31 17:00 UTC | 2026-12-31 17:30 UTC | Saya, Kamu, Kita Semua Sambut Tahun Baru 2027 di Jakarta |  |
-| 2026-12-31 17:30 UTC | 2026-12-31 19:00 UTC | Bioskop Trans TV : Hard Kill |  |
-| 2026-12-31 17:30 UTC | 2026-12-31 19:30 UTC | Bioskop Trans TV | Bioskop Trans TV adalah sebuah acara di Trans TV yang memutarkan film pilihan dari dalam dan luar negeri. Film ini dibagi menjadi enam: Bioskop Spesial Trans TV, Bioskop Trans TV Premiere, Bioskop Trans TV Tengah Malam, Bioskop Trans TV Spesial Libur Nasional, Blockbuster Sahur Movies, Sinema Spesial Liburan, Sinema Spesial Weekend, Sinema Spesial serta Sinema Spesial Keluarga dan Film Indonesia Spesial. |
-| 2026-12-31 19:15 UTC | 2026-12-31 22:00 UTC | Program Dini Hari | Tayangan program-program hiburan pilihan, mulai dari suguhan deretan serial drama hingga film-film blockbuster dengan berbagai genre menarik. |
-| 2026-12-31 19:30 UTC | 2026-12-31 22:00 UTC | Progam Dini Hari | Rangkaian program Trans TV di slot dini hari hingga pagi dirancang secara dinamis untuk beralih dari hiburan malam yang menegangkan menuju tayangan pagi yang menyegarkan dan penuh energi. |
+| 2026-12-31 16:00 UTC | 2026-12-31 17:30 UTC | Saya, Kamu, Kita Semua Sambut Tahun Baru 2027 di Jakarta |  |
+| 2026-12-31 17:30 UTC | 2026-12-31 19:30 UTC | Bioskop Trans TV |  |
+| 2026-12-31 19:30 UTC | 2026-12-31 22:00 UTC | Progam Dini Hari |  |
 | 2026-12-31 22:00 UTC | 2026-12-31 23:30 UTC | Islam Itu Indah | Seorang pemuka agama Indonesia berbagi pandangan hidup tentang keindahan agama Islam kepada para pemirsa. |
 | 2026-12-31 23:30 UTC | 2027-01-01 00:30 UTC | Insert Pagi | Informasi terhangat dan kabar terbaru seputar gosip dari para selebritis Indonesia. |
-| 2027-01-01 00:30 UTC | 2027-01-01 01:30 UTC | Good Morning | Simak informasi-informasi terkini dari berbagai bidang, seperti politik, ekonomi, sosial dan budaya. |
+| 2027-01-01 00:30 UTC | 2027-01-01 01:30 UTC | CNN Indonesia Good Morning |  |
 | 2027-01-01 01:30 UTC | 2027-01-01 03:30 UTC | Pagi-Pagi Ambyar | Bincang-bincang bersama para tokoh terkemuka tentang berbagai topik menarik. |
-| 2027-01-01 03:30 UTC | 2027-01-01 05:30 UTC | Insert | Suguhan informasi terhangat dan kabar terbaru seputar gosip dari para selebritis Indonesia. |
-| 2027-01-01 05:30 UTC | 2027-01-01 07:00 UTC | Brownis - Obrowlan Manis | Pembawa acara Ruben Onsu, Ivan Gunawan, Ayu Ting Ting dan Wendi Cagur berbincang membahas berbagai macam liputan gaya hidup dan tren terkini. |
-| 2027-01-01 07:00 UTC | 2027-01-01 08:00 UTC | No Secret | Talkshow yang mengulik hal paling pribadi dari bintang tamu dan narasumber secara santai dan mendalam dan memiliki cara lain untuk bertanya pada bintang tamu tentang gosip melalui permainan menarik. |
+| 2027-01-01 03:30 UTC | 2027-01-01 05:30 UTC | Insert Siang |  |
+| 2027-01-01 05:30 UTC | 2027-01-01 07:00 UTC | Brownis (Obrolan Manis) |  |
+| 2027-01-01 07:00 UTC | 2027-01-01 08:00 UTC | Rumpi: No Secret |  |
 | 2027-01-01 08:00 UTC | 2027-01-01 09:00 UTC | Insert Today | Informasi terhangat dan kabar terbaru seputar gosip dari para selebritis Indonesia. |
 | 2027-01-01 09:00 UTC | 2027-01-01 09:30 UTC | CNN Indonesia News Update | Berita perkembangan terkini seputar berbagai peristiwa yang terjadi di Indonesia dan mancanegara. |
 | 2027-01-01 09:30 UTC | 2027-01-01 10:30 UTC | Insert Story | Beragam liputan kejadian seputar dunia selebriti yang dikemas secara apik dan menarik sebagai sumber informasi utama bagi para penggemar infotainment. |
 | 2027-01-01 10:30 UTC | 2027-01-01 11:45 UTC | Bikin Laper | Duo pembawa acara berkunjung ke berbagai tempat untuk mencicipi dan mengulas aneka kuliner yang menggugah selera. |
-| 2027-01-01 11:45 UTC | 2027-01-01 12:45 UTC | Kuis Digoda - Digoyang Dangdut |  |
-| 2027-01-01 12:45 UTC | 2027-01-01 14:45 UTC | Bioskop TransTV: The Dark Tower | Seorang bocah yang dihantui oleh bayangan menara kegelapan dari dunia paralel bekerja sama dengan penjaga menara untuk mencegah sesosok mahluk jahat yang ingin menghancurkan menara tersebut dan membuka gerbang neraka. |
-| 2027-01-01 14:45 UTC | 2027-01-01 16:45 UTC | Bioskop TransTV: No Way Up | Karakter-karakter dari latar belakang berbeda disatukan ketika pesawat yang mereka tumpangi jatuh di Samudra Pasifik. |
-| 2027-01-01 16:45 UTC | 2027-01-01 17:00 UTC | Lacak Kriminal | Sajian berita hukum dan kriminal meliputi korupsi, narkoba, kronologi hingga persidangan terbaru dan terkini. |
-| 2027-01-01 16:45 UTC | 2027-01-01 17:30 UTC | Lacak Kriminal | Program ini mengulas kronologi kejadian, proses penyelidikan, pengungkapan fakta, serta perkembangan terbaru dari setiap kasus, dilengkapi analisis dan informasi yang disajikan secara informatif dan objektif. |
+| 2027-01-01 11:45 UTC | 2027-01-01 12:45 UTC | Kuis Digoda (Digoyang Dangdut) |  |
+| 2027-01-01 12:45 UTC | 2027-01-01 14:45 UTC | Bioskop Trans TV |  |
+| 2027-01-01 14:45 UTC | 2027-01-01 16:45 UTC | Bioskop Trans TV |  |
+| 2027-01-01 16:45 UTC | 2027-01-01 17:30 UTC | Lacak Kriminal |  |
 | 2027-01-01 17:30 UTC | 2027-01-01 22:00 UTC | Progam Dini Hari | Rangkaian program Trans TV di slot dini hari hingga pagi dirancang secara dinamis untuk beralih dari hiburan malam yang menegangkan menuju tayangan pagi yang menyegarkan dan penuh energi. |
 | 2027-01-01 22:00 UTC | 2027-01-01 23:30 UTC | Islam Itu Indah | Acara kajian Islami yang meyegarkan rohani dan kalbu dengan tausiyah-tausiyah penuh inspirasi yang dibawakan oleh Ustad Maulana, Ustad Syam serta Oki Setiana Dewi yang sarat makna dan pembelajaran. |
 | 2027-01-01 23:30 UTC | 2027-01-02 00:30 UTC | Insert Pagi (L) | Program yang membahas informasi kehidupan selebritas dan kejadian viral di dunia maya lekat dengan tagline Where Gossip Can Be Fun! |
