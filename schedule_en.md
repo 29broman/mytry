@@ -25,38 +25,10 @@
 | Start (UTC) | Stop (UTC) | Title | Sub-title / Description |
 |---|---|---|---|
 
-## ZiggoSport.nl (102 programmes)
+## ZiggoSport.nl (92 programmes)
 
 | Start (UTC) | Stop (UTC) | Title | Sub-title / Description |
 |---|---|---|---|
-| 2026-12-30 22:30 UTC | 2026-12-30 23:30 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
-| 2026-12-30 23:30 UTC | 2026-12-31 01:00 UTC | Golf: Solheim Cup | Report and highlights of the Solheim Cup. |
-| 2026-12-31 01:00 UTC | 2026-12-31 02:30 UTC | Golf: European Tour - KLM Open | Report of the last and decisive day of the KLM Open, played in the European Tour. |
-| 2026-12-31 02:30 UTC | 2026-12-31 04:15 UTC | UEFA Champions League | Live coverage of a UEFA Champions League match, the most prestigious club football competition in the world... |
-| 2026-12-31 05:45 UTC | 2026-12-31 06:00 UTC | Ziggo Sports top 14 | Compilation of sports clips. |
-| 2026-12-31 06:00 UTC | 2026-12-31 06:30 UTC | The rising | About the achievements of black athletes, who have brought about change in sports. |
-| 2026-12-31 06:30 UTC | 2026-12-31 07:00 UTC | The iconic | Reports on the most iconic moments in sports. |
-| 2026-12-31 07:00 UTC | 2026-12-31 07:30 UTC | 50+ years of sports | With attention to the sports year 2008. |
-| 2026-12-31 07:30 UTC | 2026-12-31 07:40 UTC | Ziggo Sports top 14 | Compilation of sports clips. |
-| 2026-12-31 07:40 UTC | 2026-12-31 07:50 UTC | Ziggo Sports top 14 | Compilation of sports clips. |
-| 2026-12-31 07:50 UTC | 2026-12-31 08:00 UTC | Ziggo Sports top 14 | Compilation of sports clips. |
-| 2026-12-31 08:00 UTC | 2026-12-31 09:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
-| 2026-12-31 09:00 UTC | 2026-12-31 10:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
-| 2026-12-31 10:00 UTC | 2026-12-31 11:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
-| 2026-12-31 11:00 UTC | 2026-12-31 11:55 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
-| 2026-12-31 11:55 UTC | 2026-12-31 12:55 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
-| 2026-12-31 12:55 UTC | 2026-12-31 13:50 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
-| 2026-12-31 13:50 UTC | 2026-12-31 14:00 UTC | Ziggo Sports top 14 | Compilation of sports clips. |
-| 2026-12-31 14:00 UTC | 2026-12-31 14:30 UTC | The rising | About the achievements of black athletes, who have brought about change in sports. |
-| 2026-12-31 14:30 UTC | 2026-12-31 15:00 UTC | The iconic | Reports on the most iconic moments in sports. |
-| 2026-12-31 15:00 UTC | 2026-12-31 15:30 UTC | 50+ years of sports | The highlights and notable sports achievements from a specific year. |
-| 2026-12-31 15:30 UTC | 2026-12-31 16:00 UTC | Ziggo Sport wrapped moments | Special sporting moments from the past year. |
-| 2026-12-31 16:00 UTC | 2026-12-31 17:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
-| 2026-12-31 17:00 UTC | 2026-12-31 18:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
-| 2026-12-31 18:00 UTC | 2026-12-31 19:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
-| 2026-12-31 19:00 UTC | 2026-12-31 20:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
-| 2026-12-31 20:00 UTC | 2026-12-31 21:00 UTC | Podcast: Wes And Raf | Wytse van der Goot and Noa Vahle discuss football topics with Wesley Sneijder and Rafael van der Vaart. |
-| 2026-12-31 21:00 UTC | 2026-12-31 22:00 UTC | Ziggo Sport race café | The latest developments from racing classes such as Formula 1, MotoGP, IndyCar, Nascar and other categories are... |
 | 2026-12-31 22:00 UTC | 2026-12-31 23:00 UTC | Ziggo Sport wrapped moments | Special sporting moments from the past year. |
 | 2026-12-31 23:00 UTC | 2026-12-31 23:10 UTC | Ziggo Sports top 14 | Compilation of sports clips. |
 | 2026-12-31 23:10 UTC | 2026-12-31 23:20 UTC | Ziggo Sports top 14 | Compilation of sports clips. |
@@ -70,8 +42,6 @@
 | 2027-01-01 00:40 UTC | 2027-01-01 01:45 UTC | Between the posts | Wytse van de Goot speaks to an ex-football player or coach about their football career. |
 | 2027-01-01 01:45 UTC | 2027-01-01 02:50 UTC | Between the posts | Wytse van de Goot speaks to an ex-football player or coach about their football career. |
 | 2027-01-01 02:50 UTC | 2027-01-01 04:00 UTC | Between the posts | Wytse van de Goot speaks to an ex-football player or coach about their football career. |
-| 2027-01-01 04:00 UTC | 2027-01-01 04:55 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
-| 2027-01-01 04:55 UTC | 2027-01-01 05:45 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
 | 2027-01-01 05:10 UTC | 2027-01-01 05:40 UTC | Racing history | Attention to the history of racing. |
 | 2027-01-01 05:40 UTC | 2027-01-01 06:00 UTC | Ziggo Sports top 14 | Compilation of sports clips. |
 | 2027-01-01 06:00 UTC | 2027-01-01 06:30 UTC | The rising | About the achievements of black athletes, who have brought about change in sports. |
@@ -131,25 +101,31 @@
 | 2027-01-03 06:00 UTC | 2027-01-03 06:30 UTC | The rising | About the achievements of black athletes, who have brought about change in sports. |
 | 2027-01-03 06:30 UTC | 2027-01-03 07:00 UTC | The iconic | Reports on the most iconic moments in sports. |
 | 2027-01-03 07:00 UTC | 2027-01-03 07:30 UTC | 50+ years of sports | The highlights and notable sports achievements from a specific year. |
+| 2027-01-03 07:30 UTC | 2027-01-03 08:30 UTC | Podcast: Wes And Raf | Wytse van der Goot and Noa Vahle discuss football topics with Wesley Sneijder and Rafael van der Vaart. |
+| 2027-01-03 08:30 UTC | 2027-01-03 09:00 UTC | Round up | All highlights of the matches played in the Spanish LaLiga, Italian Serie A, French Ligue 1 and Belgian... |
+| 2027-01-03 09:00 UTC | 2027-01-03 10:00 UTC | Ziggo Sport wrapped moments | Special sporting moments from the past year. |
+| 2027-01-03 10:00 UTC | 2027-01-03 11:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
+| 2027-01-03 11:00 UTC | 2027-01-03 11:10 UTC | Football summary | Summary of a football match. |
+| 2027-01-03 11:10 UTC | 2027-01-03 11:25 UTC | Football summary | Summary of a football match. |
+| 2027-01-03 11:25 UTC | 2027-01-03 13:30 UTC | Serie A: Inter - Sassuolo | Report of the match Internazionale - Sassuolo, played in the Italian Serie A. |
+| 2027-01-03 13:30 UTC | 2027-01-03 15:00 UTC | LaLiga: Villarreal - Sevilla | Report of the match Villarreal CF - Sevilla FC, played in the Spanish LaLiga. |
+| 2027-01-03 15:00 UTC | 2027-01-03 15:15 UTC | Matchday studio | Preview and analysis of today's matches. |
+| 2027-01-03 15:15 UTC | 2027-01-03 17:15 UTC | LaLiga: Real Madrid - Getafe | Report of the match Real Madrid - Getafe CF, played in the Spanish LaLiga. |
+| 2027-01-03 17:15 UTC | 2027-01-03 17:30 UTC | Matchday studio | Preview and analysis of today's matches. |
+| 2027-01-03 17:30 UTC | 2027-01-03 19:40 UTC | LaLiga: Racing Santander - Athletic Club | Report of the match Racing Santander - Athletic Club, played in the Spanish LaLiga. |
+| 2027-01-03 19:40 UTC | 2027-01-03 21:45 UTC | Serie A: Bologna - Juventus | Report of the match Bologna - Juventus, played in the Italian Serie A. |
+| 2027-01-03 21:45 UTC | 2027-01-03 22:45 UTC | Podcast: Wes And Raf | Wytse van der Goot and Noa Vahle discuss football topics with Wesley Sneijder and Rafael van der Vaart. |
+| 2027-01-03 22:45 UTC | 2027-01-04 00:15 UTC | Golf: TGL Golf League | Report of a match in the TGL golf competition. |
+| 2027-01-04 00:15 UTC | 2027-01-04 02:00 UTC | Football: LaLiga | Report of the match RCD Espanyol - FC Barcelona, played in the Spanish LaLiga. |
+| 2027-01-04 02:00 UTC | 2027-01-04 03:45 UTC | LaLiga: Real Madrid - Getafe | Report of the match Real Madrid - Getafe CF, played in the Spanish LaLiga. |
+| 2027-01-04 03:45 UTC | 2027-01-04 05:30 UTC | LaLiga: Villarreal - Sevilla | Report of the match Villarreal CF - Sevilla FC, played in the Spanish LaLiga. |
+| 2027-01-04 05:30 UTC | 2027-01-04 06:00 UTC | Tennis: ATP 250 - Hong Kong Open | Coverage of the Hong Kong Open, played in the ATP Tour 250 in Hong Kong, China. |
+| 2027-01-04 06:00 UTC | 2027-01-04 09:35 UTC | Tennis: ATP 250 - Hong Kong Open | Coverage of the Hong Kong Open, played in the ATP Tour 250 in Hong Kong, China. |
 
-## ZiggoSport2.nl (56 programmes)
+## ZiggoSport2.nl (73 programmes)
 
 | Start (UTC) | Stop (UTC) | Title | Sub-title / Description |
 |---|---|---|---|
-| 2026-12-30 22:10 UTC | 2026-12-31 00:05 UTC | Football: UEFA finals | Report of a football match. |
-| 2026-12-31 00:05 UTC | 2026-12-31 01:55 UTC | Football: UEFA finals | Report of a football match. |
-| 2026-12-31 01:55 UTC | 2026-12-31 03:45 UTC | Football: UEFA finals | Report of a football match. |
-| 2026-12-31 03:45 UTC | 2026-12-31 06:00 UTC | Football: UEFA finals | Report of a football match. |
-| 2026-12-31 06:00 UTC | 2026-12-31 07:45 UTC | UEFA Champions League | Report of the match Feyenoord - Como, played in the second round of the UEFA Champions League. |
-| 2026-12-31 07:45 UTC | 2026-12-31 09:30 UTC | UEFA Champions League | Live coverage of a UEFA Champions League match, the most prestigious club football competition in the world... |
-| 2026-12-31 09:30 UTC | 2026-12-31 11:15 UTC | UEFA Champions League | Report of the match Real Madrid - PSV, played in the fifth round of the UEFA Champions League. |
-| 2026-12-31 11:15 UTC | 2026-12-31 13:00 UTC | UEFA Champions League | Live coverage of a UEFA Champions League match, the most prestigious club football competition in the world... |
-| 2026-12-31 13:00 UTC | 2026-12-31 14:45 UTC | UEFA Champions League | Report of the match PSV - Atlético Madrid, played in the sixth round of the UEFA Champions League. |
-| 2026-12-31 14:45 UTC | 2026-12-31 16:30 UTC | UEFA Champions League | Live coverage of a UEFA Champions League match, the most prestigious club football competition in the world... |
-| 2026-12-31 16:30 UTC | 2026-12-31 18:15 UTC | UEFA Champions League | Live coverage of a UEFA Champions League match, the most prestigious club football competition in the world... |
-| 2026-12-31 18:15 UTC | 2026-12-31 20:00 UTC | UEFA Champions League | Report of the match Manchester City - Paris Saint-Germain, played in the second round of the UEFA... |
-| 2026-12-31 20:00 UTC | 2026-12-31 21:45 UTC | UEFA Champions League | Report of the match FC Porto - PSV, played in the third round of the UEFA Champions League. |
-| 2026-12-31 21:45 UTC | 2026-12-31 22:50 UTC | Between the posts | Wytse van de Goot speaks to an ex-football player or coach about their football career. |
 | 2026-12-31 22:50 UTC | 2027-01-01 00:35 UTC | UEFA Champions League | Live coverage of a UEFA Champions League match, the most prestigious club football competition in the world... |
 | 2027-01-01 00:35 UTC | 2027-01-01 02:20 UTC | UEFA Champions League | Report of the match Fenerbahçe - Liverpool, played on the fourth matchday of the UEFA Champions League. |
 | 2027-01-01 02:20 UTC | 2027-01-01 04:10 UTC | UEFA Champions League | Report of the match Feyenoord - FC Porto, played in the fifth round of the UEFA Champions League. |
@@ -192,30 +168,42 @@
 | 2027-01-03 04:50 UTC | 2027-01-03 05:15 UTC | Inside Series A | Preview of the football matches in the Italian Serie A. |
 | 2027-01-03 06:00 UTC | 2027-01-03 07:10 UTC | Rondo | Football talk show in which Wytse van der Goot with guests Ruud Gullit, Wesley Sneijder, Youri Mulder and other prominent figures... |
 | 2027-01-03 07:10 UTC | 2027-01-03 07:55 UTC | Sports stories | A look back at the careers of successful athletes and stories about the sports world. |
+| 2027-01-03 07:55 UTC | 2027-01-03 09:25 UTC | Between the posts | Wytse van de Goot speaks to an ex-football player or coach about their football career. |
+| 2027-01-03 09:25 UTC | 2027-01-03 11:20 UTC | Football: UEFA finals | Report of a football match. |
+| 2027-01-03 11:20 UTC | 2027-01-03 12:10 UTC | Podcast: Wes And Raf | Wytse van der Goot and Noa Vahle discuss football topics with Wesley Sneijder and Rafael van der Vaart. |
+| 2027-01-03 12:10 UTC | 2027-01-03 13:00 UTC | Sports stories | A look back at the careers of successful athletes and stories about the sports world. |
+| 2027-01-03 13:00 UTC | 2027-01-03 13:25 UTC | Ziggo Sport wrapped moments | Special sporting moments from the past year. |
+| 2027-01-03 13:25 UTC | 2027-01-03 13:40 UTC | Ziggo Sport wrapped moments | Special sporting moments from the past year. |
+| 2027-01-03 13:40 UTC | 2027-01-03 13:55 UTC | Inside Ajax | A look behind the scenes at Ajax football club. |
+| 2027-01-03 13:55 UTC | 2027-01-03 16:05 UTC | Serie A: Como - US Lecce | Report of the match Como - US Lecce, played in the Italian Serie A. |
+| 2027-01-03 16:05 UTC | 2027-01-03 16:35 UTC | Football summary | Summary of a football match. |
+| 2027-01-03 16:35 UTC | 2027-01-03 16:45 UTC | Kick it with on tour | Jefferson Osei and Armin Shah discuss topics from the world of football and entertainment. |
+| 2027-01-03 16:45 UTC | 2027-01-03 16:55 UTC | Inside Ajax | A look behind the scenes at Ajax football club. |
+| 2027-01-03 16:55 UTC | 2027-01-03 19:00 UTC | Serie A: Parma - Napoli | Report of the match Parma Calcio - Napoli, played in the Italian Serie A. |
+| 2027-01-03 19:00 UTC | 2027-01-03 19:55 UTC | Podcast: Wes And Raf | Wytse van der Goot and Noa Vahle discuss football topics with Wesley Sneijder and Rafael van der Vaart. |
+| 2027-01-03 19:55 UTC | 2027-01-03 22:00 UTC | LaLiga: Celta de Vigo - Deportivo de A Coruña | Report of the match Celta de Vigo - Deportivo de A Coruña, played in the Spanish LaLiga. |
+| 2027-01-03 22:00 UTC | 2027-01-03 23:35 UTC | Between the posts | Wytse van de Goot speaks to an ex-football player or coach about their football career. |
+| 2027-01-03 23:35 UTC | 2027-01-04 01:30 UTC | Football: LaLiga | Report of the match Real Madrid - Getafe CF, played in the Spanish LaLiga. |
+| 2027-01-04 01:30 UTC | 2027-01-04 03:40 UTC | Football: LaLiga | Report of the match Villarreal CF - Sevilla FC, played in the Spanish LaLiga. |
+| 2027-01-04 03:40 UTC | 2027-01-04 04:55 UTC | Football: Serie A | Report of the match Bologna - Juventus, played in the Italian Serie A. |
+| 2027-01-04 04:15 UTC | 2027-01-04 06:00 UTC | Football: LaLiga | Report of the match RCD Espanyol - FC Barcelona, played in the Spanish LaLiga. |
+| 2027-01-04 05:50 UTC | 2027-01-04 06:00 UTC | Inside Ajax | A look behind the scenes at Ajax football club. |
+| 2027-01-04 06:00 UTC | 2027-01-04 06:15 UTC | Football summary | Summary of a football match. |
+| 2027-01-04 06:15 UTC | 2027-01-04 06:30 UTC | Football summary | Summary of a football match. |
+| 2027-01-04 06:30 UTC | 2027-01-04 06:40 UTC | Football summary | Summary of a football match. |
+| 2027-01-04 06:40 UTC | 2027-01-04 06:50 UTC | Football summary | Summary of a football match. |
+| 2027-01-04 06:50 UTC | 2027-01-04 07:00 UTC | Football summary | Summary of a football match. |
+| 2027-01-04 07:00 UTC | 2027-01-04 07:15 UTC | Football summary | Summary of a football match. |
+| 2027-01-04 07:15 UTC | 2027-01-04 07:20 UTC | Football summary | Summary of a football match. |
+| 2027-01-04 07:20 UTC | 2027-01-04 07:35 UTC | Football summary | Summary of a football match. |
+| 2027-01-04 07:35 UTC | 2027-01-04 07:40 UTC | Football summary | Summary of a football match. |
+| 2027-01-04 07:40 UTC | 2027-01-04 07:45 UTC | Sports stories | A look back at the careers of successful athletes and stories about the sports world. |
+| 2027-01-04 07:45 UTC | 2027-01-04 08:15 UTC | Football summary | Summary of a football match. |
 
-## ZiggoSport3.nl (68 programmes)
+## ZiggoSport3.nl (77 programmes)
 
 | Start (UTC) | Stop (UTC) | Title | Sub-title / Description |
 |---|---|---|---|
-| 2026-12-30 22:05 UTC | 2026-12-30 23:05 UTC | MotoGP Highlights | Annual review 2026 |
-| 2026-12-30 23:05 UTC | 2026-12-31 00:05 UTC | MotoGP Highlights | Moto 2And3: Annual Review 2026 |
-| 2026-12-31 00:05 UTC | 2026-12-31 00:35 UTC | The Inside Line |  |
-| 2026-12-31 00:35 UTC | 2026-12-31 01:05 UTC | Belgian Rally Championship Highlights | Season Review Show |
-| 2026-12-31 01:05 UTC | 2026-12-31 02:00 UTC | King of the Roads | Highlights 2026 |
-| 2026-12-31 02:00 UTC | 2026-12-31 02:50 UTC | IndyCar Highlights | Annual review 2026 |
-| 2026-12-31 02:50 UTC | 2026-12-31 03:45 UTC | Along the Guardrails | Arie Luyendyk |
-| 2026-12-31 03:45 UTC | 2026-12-31 04:40 UTC | MotoGP Highlights | Annual review 2026 |
-| 2026-12-31 04:40 UTC | 2026-12-31 05:30 UTC | MotoGP Highlights | Moto 2And3: Annual Review 2026 |
-| 2026-12-31 05:30 UTC | 2026-12-31 05:40 UTC | Ziggo Sport Wrapped Moment | Rob van Gameren |
-| 2026-12-31 05:40 UTC | 2026-12-31 06:00 UTC | Ziggo Sport Wrapped Moment | Rob van Gameren |
-| 2026-12-31 06:00 UTC | 2026-12-31 07:55 UTC | MotoGP | Thai GP: Race |
-| 2026-12-31 07:55 UTC | 2026-12-31 09:40 UTC | MotoGP | Brazilian GP: Race |
-| 2026-12-31 09:40 UTC | 2026-12-31 11:35 UTC | MotoGP | United States GP: Race |
-| 2026-12-31 11:35 UTC | 2026-12-31 13:35 UTC | MotoGP | GP of Spain: Race |
-| 2026-12-31 13:35 UTC | 2026-12-31 15:35 UTC | MotoGP | French GP: Race |
-| 2026-12-31 15:35 UTC | 2026-12-31 17:35 UTC | MotoGP | GP of Catalonia: Race |
-| 2026-12-31 17:35 UTC | 2026-12-31 19:35 UTC | MotoGP | Italian GP: Race |
-| 2026-12-31 19:35 UTC | 2026-12-31 21:35 UTC | MotoGP | Hungarian GP: Race |
 | 2026-12-31 21:35 UTC | 2026-12-31 23:35 UTC | MotoGP | Czech Republic GP: Race |
 | 2026-12-31 23:35 UTC | 2027-01-01 01:30 UTC | MotoGP | GP of the Netherlands: Race |
 | 2027-01-01 01:30 UTC | 2027-01-01 03:30 UTC | MotoGP | German GP: Race |
@@ -265,41 +253,44 @@
 | 2027-01-03 05:55 UTC | 2027-01-03 06:00 UTC | Alex Rins - Unstoppable |  |
 | 2027-01-03 06:00 UTC | 2027-01-03 07:00 UTC | NASCAR Cup Series Highlights | Annual review 2026 |
 | 2027-01-03 07:00 UTC | 2027-01-03 08:00 UTC | Ziggo Sport Race Café |  |
+| 2027-01-03 08:00 UTC | 2027-01-03 09:00 UTC | Ziggo Sport Wrapped Moment | Rick Winkelman |
+| 2027-01-03 09:00 UTC | 2027-01-03 09:55 UTC | Ziggo Sport Wrapped | Monaco Grand Prix Historique |
+| 2027-01-03 09:55 UTC | 2027-01-03 10:45 UTC | Ziggo Sport Wrapped | Monaco Grand Prix Historique |
+| 2027-01-03 10:45 UTC | 2027-01-03 11:25 UTC | Marc Marquez - more than a comeback |  |
+| 2027-01-03 11:25 UTC | 2027-01-03 12:25 UTC | MotoGP Highlights | Annual review 2026 |
+| 2027-01-03 12:25 UTC | 2027-01-03 13:20 UTC | MotoGP Highlights | Moto 2And3: Annual Review 2026 |
+| 2027-01-03 13:20 UTC | 2027-01-03 13:55 UTC | Grand Prix Insights |  |
+| 2027-01-03 13:55 UTC | 2027-01-03 16:00 UTC | Udinese - Atalanta |  |
+| 2027-01-03 16:00 UTC | 2027-01-03 16:50 UTC | King of the Roads | Highlights 2026 |
+| 2027-01-03 16:50 UTC | 2027-01-03 17:50 UTC | Ziggo Sport Race Café |  |
+| 2027-01-03 17:50 UTC | 2027-01-03 18:45 UTC | IndyCar Highlights | Annual review 2026 |
+| 2027-01-03 18:45 UTC | 2027-01-03 19:15 UTC | The Inside Line |  |
+| 2027-01-03 19:15 UTC | 2027-01-03 20:05 UTC | Ziggo Sport Wrapped | Monaco Grand Prix Historique |
+| 2027-01-03 20:05 UTC | 2027-01-03 20:55 UTC | King of the Roads | Highlights 2026 |
+| 2027-01-03 20:55 UTC | 2027-01-03 21:55 UTC | MotoGP Highlights | Annual review 2026 |
+| 2027-01-03 21:55 UTC | 2027-01-03 22:50 UTC | MotoGP Highlights | Moto 2And3: Annual Review 2026 |
+| 2027-01-03 22:50 UTC | 2027-01-03 23:25 UTC | Belgian Rally Championship Highlights | Season Review Show |
+| 2027-01-03 23:25 UTC | 2027-01-03 23:55 UTC | Ziggo Sport Wrapped Moment | Chris Zegers |
+| 2027-01-03 23:55 UTC | 2027-01-04 00:55 UTC | Along the Guardrails | Emerson Fittipaldi |
+| 2027-01-04 00:55 UTC | 2027-01-04 01:50 UTC | NASCAR Cup Series Highlights | Annual review 2026 |
+| 2027-01-04 01:50 UTC | 2027-01-04 02:45 UTC | Ziggo Sport Race Café |  |
+| 2027-01-04 02:45 UTC | 2027-01-04 03:35 UTC | IndyCar Highlights | Annual review 2026 |
+| 2027-01-04 03:35 UTC | 2027-01-04 05:15 UTC | The Magic of the TT - 100 years of TT |  |
+| 2027-01-04 05:15 UTC | 2027-01-04 05:45 UTC | Ziggo Sport Wrapped Moment | Rob van Gameren |
+| 2027-01-04 05:45 UTC | 2027-01-04 06:00 UTC | Toprak Razgatlıoğlu |  |
+| 2027-01-04 06:00 UTC | 2027-01-04 07:00 UTC | Ziggo Sport Race Café |  |
+| 2027-01-04 07:00 UTC | 2027-01-04 07:55 UTC | Ziggo Sport Wrapped | Monaco Grand Prix Historique |
+| 2027-01-04 07:55 UTC | 2027-01-04 08:30 UTC | Grand Prix Insights |  |
 
-## ZiggoSport4.nl (79 programmes)
+## ZiggoSport4.nl (72 programmes)
 
 | Start (UTC) | Stop (UTC) | Title | Sub-title / Description |
 |---|---|---|---|
-| 2026-12-30 22:00 UTC | 2026-12-30 23:30 UTC | ATP 250: Chengdu Open | Report of the Chengdu Open, played in the ATP Tour 250 in Chengdu, China. |
-| 2026-12-30 23:30 UTC | 2026-12-31 01:00 UTC | Tennis: ATP 500 - Rio Open | Report of a tennis tournament. |
-| 2026-12-31 01:00 UTC | 2026-12-31 02:25 UTC | Tennis: ATP Masters 1000 - Shanghai Masters | Report of the Shanghai Masters, played in the ATP Tour 1000 in Shanghai, China. |
-| 2026-12-31 02:25 UTC | 2026-12-31 03:20 UTC | Legends | ... |
-| 2026-12-31 03:20 UTC | 2026-12-31 04:10 UTC | ATP 1000: Miami Open (highlights) | Highlights of the Miami Open, played in the ATP Tour 1000. |
-| 2026-12-31 05:05 UTC | 2026-12-31 05:30 UTC | Classic Match | ... |
-| 2026-12-31 05:30 UTC | 2026-12-31 06:00 UTC | Classic Match | ... |
-| 2026-12-31 06:00 UTC | 2026-12-31 07:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
-| 2026-12-31 07:00 UTC | 2026-12-31 08:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
-| 2026-12-31 08:00 UTC | 2026-12-31 09:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
-| 2026-12-31 09:00 UTC | 2026-12-31 10:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
-| 2026-12-31 10:00 UTC | 2026-12-31 11:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
-| 2026-12-31 11:00 UTC | 2026-12-31 12:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
-| 2026-12-31 12:00 UTC | 2026-12-31 13:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
-| 2026-12-31 13:00 UTC | 2026-12-31 14:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
-| 2026-12-31 14:00 UTC | 2026-12-31 15:05 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
-| 2026-12-31 15:05 UTC | 2026-12-31 16:05 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
-| 2026-12-31 16:05 UTC | 2026-12-31 17:05 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
-| 2026-12-31 17:05 UTC | 2026-12-31 18:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
-| 2026-12-31 18:00 UTC | 2026-12-31 19:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
-| 2026-12-31 19:00 UTC | 2026-12-31 20:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
-| 2026-12-31 20:00 UTC | 2026-12-31 21:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
-| 2026-12-31 21:00 UTC | 2026-12-31 22:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
-| 2026-12-31 22:00 UTC | 2026-12-31 22:55 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
 | 2026-12-31 22:55 UTC | 2026-12-31 23:55 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
 | 2026-12-31 23:55 UTC | 2027-01-01 01:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
 | 2027-01-01 01:00 UTC | 2027-01-01 01:55 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
 | 2027-01-01 01:55 UTC | 2027-01-01 03:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
 | 2027-01-01 03:00 UTC | 2027-01-01 04:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
-| 2027-01-01 04:10 UTC | 2027-01-01 05:05 UTC | Tennis ATP 500: Halle Open (highlights) | Highlights of the Noventi Open, played in the ATP Tour 500. |
 | 2027-01-01 06:00 UTC | 2027-01-01 07:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
 | 2027-01-01 07:00 UTC | 2027-01-01 08:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
 | 2027-01-01 08:00 UTC | 2027-01-01 09:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
@@ -348,72 +339,30 @@
 | 2027-01-03 03:00 UTC | 2027-01-03 04:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
 | 2027-01-03 04:00 UTC | 2027-01-03 05:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
 | 2027-01-03 05:00 UTC | 2027-01-03 06:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
-| 2027-01-03 06:00 UTC | 2027-01-03 08:00 UTC | Tennis ATP 250: Brisbane International | Coverage of the Brisbane International, played in the ATP Tour 250 in Brisbane, Australia. |
+| 2027-01-03 06:00 UTC | 2027-01-03 08:05 UTC | Tennis ATP 250: Brisbane International | Coverage of the Brisbane International, played in the ATP Tour 250 in Brisbane, Australia. |
+| 2027-01-03 08:05 UTC | 2027-01-03 09:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
+| 2027-01-03 09:00 UTC | 2027-01-03 10:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
+| 2027-01-03 10:00 UTC | 2027-01-03 11:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
+| 2027-01-03 11:00 UTC | 2027-01-03 11:55 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
+| 2027-01-03 11:55 UTC | 2027-01-03 12:55 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
+| 2027-01-03 12:55 UTC | 2027-01-03 15:00 UTC | Football: LaLiga | Report of the match Villarreal CF - Sevilla FC, played in the Spanish LaLiga. |
+| 2027-01-03 15:00 UTC | 2027-01-03 17:00 UTC | Tennis ATP 250: Brisbane International | Coverage of the Brisbane International, played in the ATP Tour 250 in Brisbane, Australia. |
+| 2027-01-03 17:00 UTC | 2027-01-03 18:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
+| 2027-01-03 18:00 UTC | 2027-01-03 19:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
+| 2027-01-03 19:00 UTC | 2027-01-03 21:00 UTC | Tennis ATP 250: Brisbane International | Coverage of the Brisbane International, played in the ATP Tour 250 in Brisbane, Australia. |
+| 2027-01-03 21:00 UTC | 2027-01-03 22:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
+| 2027-01-03 22:00 UTC | 2027-01-03 23:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
+| 2027-01-03 23:00 UTC | 2027-01-04 01:00 UTC | Tennis ATP 250: Brisbane International | Coverage of the Brisbane International, played in the ATP Tour 250 in Brisbane, Australia. |
+| 2027-01-04 01:00 UTC | 2027-01-04 05:05 UTC | Tennis ATP 250: Brisbane International | Coverage of the Brisbane International, played in the ATP Tour 250 in Brisbane, Australia. |
+| 2027-01-04 04:00 UTC | 2027-01-04 06:00 UTC | Tennis ATP 250: Brisbane International | Coverage of the Brisbane International, played in the ATP Tour 250 in Brisbane, Australia. |
+| 2027-01-04 05:05 UTC | 2027-01-04 05:30 UTC | Classic Match | ... |
+| 2027-01-04 05:30 UTC | 2027-01-04 06:00 UTC | Tennis: ATP 250 - Hong Kong Open | Coverage of the Hong Kong Open, played in the ATP Tour 250 in Hong Kong, China. |
+| 2027-01-04 06:00 UTC | 2027-01-04 09:35 UTC | Tennis: ATP 250 - Hong Kong Open | Coverage of the Hong Kong Open, played in the ATP Tour 250 in Hong Kong, China. |
 
-## ZiggoSport5.nl (205 programmes)
+## ZiggoSport5.nl (206 programmes)
 
 | Start (UTC) | Stop (UTC) | Title | Sub-title / Description |
 |---|---|---|---|
-| 2026-12-30 22:35 UTC | 2026-12-30 23:00 UTC | The iconic | Reports on the most iconic moments in sports. |
-| 2026-12-30 23:00 UTC | 2026-12-30 23:20 UTC | The front row | Attention to the strategies and secrets of Formula 1 teams. |
-| 2026-12-30 23:20 UTC | 2026-12-30 23:45 UTC | The front row | Attention to the strategies and secrets of Formula 1 teams. |
-| 2026-12-30 23:45 UTC | 2026-12-31 00:10 UTC | The rising | About the achievements of black athletes, who have brought about change in sports. |
-| 2026-12-31 00:10 UTC | 2026-12-31 00:35 UTC | The rising | About the achievements of black athletes, who have brought about change in sports. |
-| 2026-12-31 00:35 UTC | 2026-12-31 01:00 UTC | The rising | About the achievements of black athletes, who have brought about change in sports. |
-| 2026-12-31 01:00 UTC | 2026-12-31 01:20 UTC | The rising | About the achievements of black athletes, who have brought about change in sports. |
-| 2026-12-31 01:20 UTC | 2026-12-31 01:45 UTC | The iconic | Reports on the most iconic moments in sports. |
-| 2026-12-31 01:45 UTC | 2026-12-31 02:10 UTC | The iconic | Reports on the most iconic moments in sports. |
-| 2026-12-31 02:10 UTC | 2026-12-31 02:35 UTC | Heroines | Documentary series about the world of women's sports. |
-| 2026-12-31 02:35 UTC | 2026-12-31 03:00 UTC | Heroines | Documentary series about the world of women's sports. |
-| 2026-12-31 03:00 UTC | 2026-12-31 03:20 UTC | The front row | Attention to the strategies and secrets of Formula 1 teams. |
-| 2026-12-31 03:20 UTC | 2026-12-31 03:45 UTC | The front row | Attention to the strategies and secrets of Formula 1 teams. |
-| 2026-12-31 03:45 UTC | 2026-12-31 04:10 UTC | Football's greatest stage | Reports about legendary football players and teams. |
-| 2026-12-31 05:20 UTC | 2026-12-31 05:45 UTC | Football's greatest stage | Reports about legendary football players and teams. |
-| 2026-12-31 05:45 UTC | 2026-12-31 06:00 UTC | Ziggo Sport Totaal Information | ... |
-| 2026-12-31 06:00 UTC | 2026-12-31 06:20 UTC | The rising | This series focuses on the achievements of black athletes who have driven change inside and outside the lines... |
-| 2026-12-31 06:20 UTC | 2026-12-31 06:45 UTC | The rising | About the achievements of black athletes, who have brought about change in sports. |
-| 2026-12-31 06:45 UTC | 2026-12-31 07:10 UTC | The iconic | Reports on the most iconic moments in sports. |
-| 2026-12-31 07:10 UTC | 2026-12-31 07:35 UTC | The iconic | Reports on the most iconic moments in sports. |
-| 2026-12-31 07:35 UTC | 2026-12-31 08:00 UTC | Heroines | Documentary series about the world of women's sports. |
-| 2026-12-31 08:00 UTC | 2026-12-31 08:20 UTC | Heroines | Documentary series about the world of women's sports. |
-| 2026-12-31 08:20 UTC | 2026-12-31 08:45 UTC | The front row | Attention to the strategies and secrets of Formula 1 teams. |
-| 2026-12-31 08:45 UTC | 2026-12-31 09:10 UTC | The front row | Attention to the strategies and secrets of Formula 1 teams. |
-| 2026-12-31 09:10 UTC | 2026-12-31 09:35 UTC | Football's greatest stage | Reports about legendary football players and teams. |
-| 2026-12-31 09:35 UTC | 2026-12-31 10:00 UTC | Football's greatest stage | Reports about legendary football players and teams. |
-| 2026-12-31 10:00 UTC | 2026-12-31 10:20 UTC | Football nations | Report series about influential football countries. |
-| 2026-12-31 10:20 UTC | 2026-12-31 10:45 UTC | Football nations | Report series about influential football countries. |
-| 2026-12-31 10:45 UTC | 2026-12-31 11:10 UTC | All Blacks in their own words | Documentary series about the New Zealand rugby team. |
-| 2026-12-31 11:10 UTC | 2026-12-31 11:25 UTC | Behind the fern - Black Ferns | The Black Ferns, the female version of the All Blacks, are followed during the Rugby World Cup season... |
-| 2026-12-31 11:25 UTC | 2026-12-31 11:35 UTC | Behind the fern - Black Ferns | The Black Ferns, the female version of the All Blacks, are followed during the Rugby World Cup season... |
-| 2026-12-31 11:35 UTC | 2026-12-31 11:50 UTC | Together we walk | A look behind the scenes at the New Zealand All Blacks rugby team. |
-| 2026-12-31 11:50 UTC | 2026-12-31 12:10 UTC | Heroines | Documentary series about the world of women's sports. |
-| 2026-12-31 12:10 UTC | 2026-12-31 12:35 UTC | Heroines | Documentary series about the world of women's sports. |
-| 2026-12-31 12:35 UTC | 2026-12-31 13:00 UTC | La Liga nations | A look back at the best foreign players to grace the La Liga pitches throughout the history of this Spanish... |
-| 2026-12-31 13:00 UTC | 2026-12-31 13:30 UTC | La Liga nations | A look back at the best foreign players to grace the La Liga pitches throughout the history of this Spanish... |
-| 2026-12-31 13:30 UTC | 2026-12-31 13:55 UTC | La Liga nations | A look back at the best foreign players to grace the La Liga pitches throughout the history of this Spanish... |
-| 2026-12-31 13:55 UTC | 2026-12-31 14:20 UTC | The Evolution of Sports | Evolution of Sport is a series that explores the impact of change and how athletes, coaches and... |
-| 2026-12-31 14:20 UTC | 2026-12-31 14:45 UTC | The Evolution of Sports | Evolution of Sport is a series that explores the impact of change and how athletes, coaches and... |
-| 2026-12-31 14:45 UTC | 2026-12-31 15:05 UTC | The iconic | Reports on the most iconic moments in sports. |
-| 2026-12-31 15:05 UTC | 2026-12-31 15:30 UTC | The iconic | Reports on the most iconic moments in sports. |
-| 2026-12-31 15:30 UTC | 2026-12-31 15:55 UTC | Heroines | Documentary series about the world of women's sports. |
-| 2026-12-31 15:55 UTC | 2026-12-31 16:20 UTC | Heroines | Documentary series about the world of women's sports. |
-| 2026-12-31 16:20 UTC | 2026-12-31 16:45 UTC | The rising | About the achievements of black athletes, who have brought about change in sports. |
-| 2026-12-31 16:45 UTC | 2026-12-31 17:05 UTC | The front row | Attention to the strategies and secrets of Formula 1 teams. |
-| 2026-12-31 17:05 UTC | 2026-12-31 17:30 UTC | The front row | Attention to the strategies and secrets of Formula 1 teams. |
-| 2026-12-31 17:30 UTC | 2026-12-31 17:55 UTC | The Evolution of Sports | Evolution of Sport is a series that explores the impact of change and how athletes, coaches and... |
-| 2026-12-31 17:55 UTC | 2026-12-31 18:20 UTC | The Evolution of Sports | Evolution of Sport is a series that explores the impact of change and how athletes, coaches and... |
-| 2026-12-31 18:20 UTC | 2026-12-31 18:40 UTC | Football's greatest stage | Reports about legendary football players and teams. |
-| 2026-12-31 18:40 UTC | 2026-12-31 19:05 UTC | LaLiga legends | A look back at Diego Simeone's career. |
-| 2026-12-31 19:05 UTC | 2026-12-31 19:30 UTC | La Liga nations | A look back at the best foreign players to grace the La Liga pitches throughout the history of this Spanish... |
-| 2026-12-31 19:30 UTC | 2026-12-31 19:55 UTC | The iconic | Reports on the most iconic moments in sports. |
-| 2026-12-31 19:55 UTC | 2026-12-31 20:20 UTC | The iconic | Reports on the most iconic moments in sports. |
-| 2026-12-31 20:20 UTC | 2026-12-31 20:45 UTC | The Evolution of Sports | Evolution of Sport is a series that explores the impact of change and how athletes, coaches and... |
-| 2026-12-31 20:45 UTC | 2026-12-31 21:05 UTC | The Evolution of Sports | Evolution of Sport is a series that explores the impact of change and how athletes, coaches and... |
-| 2026-12-31 21:05 UTC | 2026-12-31 21:30 UTC | The Evolution of Sports | Evolution of Sport is a series that explores the impact of change and how athletes, coaches and... |
-| 2026-12-31 21:30 UTC | 2026-12-31 21:45 UTC | Behind the fern - Black Ferns | The Black Ferns, the female version of the All Blacks, are followed during the Rugby World Cup season... |
-| 2026-12-31 21:45 UTC | 2026-12-31 22:00 UTC | Together we walk | A look behind the scenes at the New Zealand All Blacks rugby team. |
-| 2026-12-31 22:00 UTC | 2026-12-31 22:25 UTC | The iconic | Reports on the most iconic moments in sports. |
-| 2026-12-31 22:25 UTC | 2026-12-31 22:50 UTC | The front row | Attention to the strategies and secrets of Formula 1 teams. |
 | 2026-12-31 22:50 UTC | 2026-12-31 23:10 UTC | The front row | Attention to the strategies and secrets of Formula 1 teams. |
 | 2026-12-31 23:10 UTC | 2026-12-31 23:35 UTC | The front row | Attention to the strategies and secrets of Formula 1 teams. |
 | 2026-12-31 23:35 UTC | 2027-01-01 00:00 UTC | The rising | This series focuses on the achievements of black athletes who have driven change inside and outside the lines... |
@@ -427,9 +376,6 @@
 | 2027-01-01 02:45 UTC | 2027-01-01 03:10 UTC | The front row | Attention to the strategies and secrets of Formula 1 teams. |
 | 2027-01-01 03:10 UTC | 2027-01-01 03:35 UTC | The front row | Attention to the strategies and secrets of Formula 1 teams. |
 | 2027-01-01 03:35 UTC | 2027-01-01 04:00 UTC | Football's greatest stage | Reports about legendary football players and teams. |
-| 2027-01-01 04:10 UTC | 2027-01-01 04:35 UTC | Football's greatest stage | Reports about legendary football players and teams. |
-| 2027-01-01 04:35 UTC | 2027-01-01 04:55 UTC | Football nations | Report series about influential football countries. |
-| 2027-01-01 04:55 UTC | 2027-01-01 05:20 UTC | Football's greatest stage | Reports about legendary football players and teams. |
 | 2027-01-01 05:10 UTC | 2027-01-01 05:35 UTC | Football nations | Report series about influential football countries. |
 | 2027-01-01 05:35 UTC | 2027-01-01 06:00 UTC | Ziggo Sport Totaal Information | ... |
 | 2027-01-01 06:00 UTC | 2027-01-01 06:20 UTC | The rising | This series focuses on the achievements of black athletes who have driven change inside and outside the lines... |
@@ -559,42 +505,80 @@
 | 2027-01-03 06:20 UTC | 2027-01-03 06:45 UTC | The rising | About the achievements of black athletes, who have brought about change in sports. |
 | 2027-01-03 06:45 UTC | 2027-01-03 07:10 UTC | The iconic | Reports on the most iconic moments in sports. |
 | 2027-01-03 07:10 UTC | 2027-01-03 07:35 UTC | The iconic | Reports on the most iconic moments in sports. |
+| 2027-01-03 07:35 UTC | 2027-01-03 08:00 UTC | Heroines | Documentary series about the world of women's sports. |
+| 2027-01-03 08:00 UTC | 2027-01-03 08:20 UTC | Heroines | Documentary series about the world of women's sports. |
+| 2027-01-03 08:20 UTC | 2027-01-03 08:45 UTC | The front row | Attention to the strategies and secrets of Formula 1 teams. |
+| 2027-01-03 08:45 UTC | 2027-01-03 09:10 UTC | The front row | Attention to the strategies and secrets of Formula 1 teams. |
+| 2027-01-03 09:10 UTC | 2027-01-03 09:35 UTC | Football's greatest stage | Reports about legendary football players and teams. |
+| 2027-01-03 09:35 UTC | 2027-01-03 10:00 UTC | Football's greatest stage | Reports about legendary football players and teams. |
+| 2027-01-03 10:00 UTC | 2027-01-03 10:20 UTC | Football nations | Report series about influential football countries. |
+| 2027-01-03 10:20 UTC | 2027-01-03 10:45 UTC | Football nations | Report series about influential football countries. |
+| 2027-01-03 10:45 UTC | 2027-01-03 11:00 UTC | All Blacks in their own words | Documentary series about the New Zealand rugby team. |
+| 2027-01-03 11:00 UTC | 2027-01-03 11:10 UTC | Behind the fern - Black Ferns | The Black Ferns, the female version of the All Blacks, are followed during the Rugby World Cup season... |
+| 2027-01-03 11:10 UTC | 2027-01-03 11:25 UTC | Together we walk | A look behind the scenes at the New Zealand All Blacks rugby team. |
+| 2027-01-03 11:25 UTC | 2027-01-03 11:40 UTC | Together we walk | A look behind the scenes at the New Zealand All Blacks rugby team. |
+| 2027-01-03 11:40 UTC | 2027-01-03 12:05 UTC | Heroines | Documentary series about the world of women's sports. |
+| 2027-01-03 12:05 UTC | 2027-01-03 12:30 UTC | Heroines | Documentary series about the world of women's sports. |
+| 2027-01-03 12:30 UTC | 2027-01-03 12:55 UTC | La Liga nations | A look back at the best French players to grace the LaLiga pitches throughout the competition's history. |
+| 2027-01-03 12:55 UTC | 2027-01-03 13:20 UTC | La Liga nations | A look back at the best foreign players to grace the La Liga pitches throughout the history of this Spanish... |
+| 2027-01-03 13:20 UTC | 2027-01-03 13:45 UTC | LaLiga clubs | Attention to football clubs from the Andalusia region. |
+| 2027-01-03 13:45 UTC | 2027-01-03 14:10 UTC | The Evolution of Sports | Evolution of Sport is a series that explores the impact of change and how athletes, coaches and... |
+| 2027-01-03 14:10 UTC | 2027-01-03 14:35 UTC | The Evolution of Sports | Evolution of Sport is a series that explores the impact of change and how athletes, coaches and... |
+| 2027-01-03 14:35 UTC | 2027-01-03 15:00 UTC | The iconic | Reports on the most iconic moments in sports. |
+| 2027-01-03 15:00 UTC | 2027-01-03 15:25 UTC | The iconic | Reports on the most iconic moments in sports. |
+| 2027-01-03 15:25 UTC | 2027-01-03 15:45 UTC | Heroines | Documentary series about the world of women's sports. |
+| 2027-01-03 15:45 UTC | 2027-01-03 16:10 UTC | Heroines | Documentary series about the world of women's sports. |
+| 2027-01-03 16:10 UTC | 2027-01-03 16:35 UTC | The rising | About the achievements of black athletes, who have brought about change in sports. |
+| 2027-01-03 16:35 UTC | 2027-01-03 17:00 UTC | The front row | Attention to the strategies and secrets of Formula 1 teams. |
+| 2027-01-03 17:00 UTC | 2027-01-03 17:25 UTC | The Evolution of Sports | Evolution of Sport is a series that explores the impact of change and how athletes, coaches and... |
+| 2027-01-03 17:25 UTC | 2027-01-03 17:45 UTC | The Evolution of Sports | Evolution of Sport is a series that explores the impact of change and how athletes, coaches and... |
+| 2027-01-03 17:45 UTC | 2027-01-03 18:10 UTC | The Evolution of Sports | Evolution of Sport is a series that explores the impact of change and how athletes, coaches and... |
+| 2027-01-03 18:10 UTC | 2027-01-03 18:35 UTC | Football's greatest stage | Reports about legendary football players and teams. |
+| 2027-01-03 18:35 UTC | 2027-01-03 19:05 UTC | LaLiga legends | A look back at the career of footballer Samuel Eto'o. |
+| 2027-01-03 19:05 UTC | 2027-01-03 19:30 UTC | La Liga nations | A look back at the best foreign players to grace the La Liga pitches throughout the history of this Spanish... |
+| 2027-01-03 19:30 UTC | 2027-01-03 19:55 UTC | The iconic | Reports on the most iconic moments in sports. |
+| 2027-01-03 19:55 UTC | 2027-01-03 20:20 UTC | The iconic | Reports on the most iconic moments in sports. |
+| 2027-01-03 20:20 UTC | 2027-01-03 20:40 UTC | The Evolution of Sports | Evolution of Sport is a series that explores the impact of change and how athletes, coaches and... |
+| 2027-01-03 20:40 UTC | 2027-01-03 21:05 UTC | The Evolution of Sports | Evolution of Sport is a series that explores the impact of change and how athletes, coaches and... |
+| 2027-01-03 21:05 UTC | 2027-01-03 21:20 UTC | Behind the fern - Black Ferns | The Black Ferns, the female version of the All Blacks, are followed during the Rugby World Cup season... |
+| 2027-01-03 21:20 UTC | 2027-01-03 21:30 UTC | Behind the fern - Black Ferns | The Black Ferns, the female version of the All Blacks, are followed during the Rugby World Cup season... |
+| 2027-01-03 21:30 UTC | 2027-01-03 21:45 UTC | Together we walk | A look behind the scenes at the New Zealand All Blacks rugby team. |
+| 2027-01-03 21:45 UTC | 2027-01-03 22:10 UTC | The iconic | Reports on the most iconic moments in sports. |
+| 2027-01-03 22:10 UTC | 2027-01-03 22:35 UTC | The front row | Attention to the strategies and secrets of Formula 1 teams. |
+| 2027-01-03 22:35 UTC | 2027-01-03 22:55 UTC | The front row | Attention to the strategies and secrets of Formula 1 teams. |
+| 2027-01-03 22:55 UTC | 2027-01-03 23:20 UTC | The front row | Attention to the strategies and secrets of Formula 1 teams. |
+| 2027-01-03 23:20 UTC | 2027-01-03 23:45 UTC | The rising | This series focuses on the achievements of black athletes who have driven change inside and outside the lines... |
+| 2027-01-03 23:45 UTC | 2027-01-04 00:10 UTC | The rising | About the achievements of black athletes, who have brought about change in sports. |
+| 2027-01-04 00:10 UTC | 2027-01-04 00:30 UTC | The rising | This series focuses on the achievements of black athletes who have driven change inside and outside the lines... |
+| 2027-01-04 00:30 UTC | 2027-01-04 00:55 UTC | The rising | About the achievements of black athletes, who have brought about change in sports. |
+| 2027-01-04 00:55 UTC | 2027-01-04 01:20 UTC | The iconic | Reports on the most iconic moments in sports. |
+| 2027-01-04 01:20 UTC | 2027-01-04 01:45 UTC | The iconic | Reports on the most iconic moments in sports. |
+| 2027-01-04 01:45 UTC | 2027-01-04 02:10 UTC | Heroines | Documentary series about the world of women's sports. |
+| 2027-01-04 02:10 UTC | 2027-01-04 02:30 UTC | Heroines | Documentary series about the world of women's sports. |
+| 2027-01-04 02:30 UTC | 2027-01-04 02:55 UTC | The front row | Attention to the strategies and secrets of Formula 1 teams. |
+| 2027-01-04 02:55 UTC | 2027-01-04 03:20 UTC | The front row | Attention to the strategies and secrets of Formula 1 teams. |
+| 2027-01-04 03:20 UTC | 2027-01-04 03:45 UTC | Football's greatest stage | Reports about legendary football players and teams. |
+| 2027-01-04 03:45 UTC | 2027-01-04 04:05 UTC | Football's greatest stage | Reports about legendary football players and teams. |
+| 2027-01-04 04:00 UTC | 2027-01-04 04:25 UTC | Football's greatest stage | Reports about legendary football players and teams. |
+| 2027-01-04 04:25 UTC | 2027-01-04 04:50 UTC | Football nations | Report series about influential football countries. |
+| 2027-01-04 04:50 UTC | 2027-01-04 05:15 UTC | Football nations | Report series about influential football countries. |
+| 2027-01-04 05:20 UTC | 2027-01-04 05:45 UTC | Football nations | Report series about influential football countries. |
+| 2027-01-04 05:45 UTC | 2027-01-04 06:00 UTC | Ziggo Sport Totaal Information | ... |
+| 2027-01-04 06:00 UTC | 2027-01-04 06:20 UTC | The rising | About the achievements of black athletes, who have brought about change in sports. |
+| 2027-01-04 06:20 UTC | 2027-01-04 06:45 UTC | The rising | About the achievements of black athletes, who have brought about change in sports. |
+| 2027-01-04 06:45 UTC | 2027-01-04 07:10 UTC | The iconic | Reports on the most iconic moments in sports. |
+| 2027-01-04 07:10 UTC | 2027-01-04 07:35 UTC | The iconic | Reports on the most iconic moments in sports. |
+| 2027-01-04 07:35 UTC | 2027-01-04 08:00 UTC | Heroines | Documentary series about the world of women's sports. |
 
-## ZiggoSport6.nl (86 programmes)
+## ZiggoSport6.nl (82 programmes)
 
 | Start (UTC) | Stop (UTC) | Title | Sub-title / Description |
 |---|---|---|---|
-| 2026-12-30 21:30 UTC | 2026-12-30 23:30 UTC | Golf PGA Tour: Phoenix Open | Replay of the last and decisive day of the WM Phoenix Open, played on the USA PGA Tour. |
-| 2026-12-30 23:30 UTC | 2026-12-31 01:00 UTC | Golf: TGL Golf League | Replay of match Jupiter Links Golf Club - Los Angeles Golf Club, played in the TGL Golf Competition. |
-| 2026-12-31 01:00 UTC | 2026-12-31 01:25 UTC | Golf: European Tour | Report and highlights of the European Tour. |
-| 2026-12-31 01:25 UTC | 2026-12-31 02:05 UTC | European Tour highlights | Summary of a golf tournament. |
-| 2026-12-31 02:05 UTC | 2026-12-31 03:00 UTC | Golf: New Zealand Open (Highlights) | All highlights of the 105th New Zealand Open presented by Millbrook Resort, played in the Asian Tour. |
-| 2026-12-31 03:00 UTC | 2026-12-31 04:00 UTC | Korn Ferry Tour | All the highlights of the The Bahamas Golf Classic, played on the Korn Ferry Tour. |
-| 2026-12-31 05:05 UTC | 2026-12-31 06:00 UTC | PGA Tour highlights | The highlights of a golf tournament. |
-| 2026-12-31 06:00 UTC | 2026-12-31 06:30 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
-| 2026-12-31 06:30 UTC | 2026-12-31 07:30 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
-| 2026-12-31 07:30 UTC | 2026-12-31 08:30 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
-| 2026-12-31 08:30 UTC | 2026-12-31 09:30 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
-| 2026-12-31 09:30 UTC | 2026-12-31 10:30 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
-| 2026-12-31 10:30 UTC | 2026-12-31 11:30 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
-| 2026-12-31 11:30 UTC | 2026-12-31 12:30 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
-| 2026-12-31 12:30 UTC | 2026-12-31 13:30 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
-| 2026-12-31 13:30 UTC | 2026-12-31 14:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
-| 2026-12-31 14:00 UTC | 2026-12-31 15:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
-| 2026-12-31 15:00 UTC | 2026-12-31 16:05 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
-| 2026-12-31 16:05 UTC | 2026-12-31 17:05 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
-| 2026-12-31 17:05 UTC | 2026-12-31 17:55 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
-| 2026-12-31 17:55 UTC | 2026-12-31 18:55 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
-| 2026-12-31 18:55 UTC | 2026-12-31 19:55 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
-| 2026-12-31 19:55 UTC | 2026-12-31 21:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
-| 2026-12-31 21:00 UTC | 2026-12-31 21:55 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
-| 2026-12-31 21:55 UTC | 2026-12-31 22:55 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
 | 2026-12-31 22:55 UTC | 2027-01-01 00:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
 | 2027-01-01 00:00 UTC | 2027-01-01 01:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
 | 2027-01-01 01:00 UTC | 2027-01-01 02:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
 | 2027-01-01 02:00 UTC | 2027-01-01 02:55 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
 | 2027-01-01 02:55 UTC | 2027-01-01 04:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
-| 2027-01-01 04:00 UTC | 2027-01-01 05:05 UTC | Golf: PGA Tour Champions | Highlights from last weekend's PGA Tour Champions. |
 | 2027-01-01 06:00 UTC | 2027-01-01 07:05 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
 | 2027-01-01 07:05 UTC | 2027-01-01 08:05 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
 | 2027-01-01 08:05 UTC | 2027-01-01 09:05 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
@@ -650,26 +634,33 @@
 | 2027-01-03 05:35 UTC | 2027-01-03 06:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
 | 2027-01-03 06:00 UTC | 2027-01-03 06:30 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
 | 2027-01-03 06:30 UTC | 2027-01-03 07:30 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
+| 2027-01-03 07:30 UTC | 2027-01-03 08:35 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
+| 2027-01-03 08:35 UTC | 2027-01-03 09:35 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
+| 2027-01-03 09:35 UTC | 2027-01-03 10:30 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
+| 2027-01-03 10:30 UTC | 2027-01-03 11:30 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
+| 2027-01-03 11:30 UTC | 2027-01-03 12:30 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
+| 2027-01-03 12:30 UTC | 2027-01-03 13:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
+| 2027-01-03 13:00 UTC | 2027-01-03 14:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
+| 2027-01-03 14:00 UTC | 2027-01-03 15:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
+| 2027-01-03 15:00 UTC | 2027-01-03 16:30 UTC | Golf: TGL Golf League | Replay of Boston Common Golf - Motor City Golf Club match, played in the TGL Golf Competition. |
+| 2027-01-03 16:30 UTC | 2027-01-03 18:00 UTC | Golf: TGL Golf League | Replay of match Jupiter Links Golf Club - Los Angeles Golf Club, played in the TGL Golf Competition. |
+| 2027-01-03 18:00 UTC | 2027-01-03 20:05 UTC | Golf: TGL Golf League | Report of a match in the TGL golf competition. |
+| 2027-01-03 20:05 UTC | 2027-01-03 21:05 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
+| 2027-01-03 21:05 UTC | 2027-01-03 21:55 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
+| 2027-01-03 21:55 UTC | 2027-01-03 22:55 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
+| 2027-01-03 22:55 UTC | 2027-01-04 00:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
+| 2027-01-04 00:00 UTC | 2027-01-04 01:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
+| 2027-01-04 01:00 UTC | 2027-01-04 02:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
+| 2027-01-04 02:00 UTC | 2027-01-04 03:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
+| 2027-01-04 03:00 UTC | 2027-01-04 04:00 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
+| 2027-01-04 04:35 UTC | 2027-01-04 05:35 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
+| 2027-01-04 06:00 UTC | 2027-01-04 07:30 UTC | Golf: TGL Golf League | Report of a match in the TGL golf competition. |
+| 2027-01-04 07:30 UTC | 2027-01-04 08:30 UTC | Ziggo Sport wrapped | Highlights of a sporting event. |
 
-## Arenasport1.hr (54 programmes)
+## Arenasport1.hr (56 programmes)
 
 | Start (UTC) | Stop (UTC) | Title | Sub-title / Description |
 |---|---|---|---|
-| 2026-12-31 00:00 UTC | 2026-12-31 01:00 UTC | CHAMPIONS LEAGUE: SUMMARY, football |  |
-| 2026-12-31 01:00 UTC | 2026-12-31 04:00 UTC | NFL: DETROIT - NY GIANTS, američki nogomet |  |
-| 2026-12-31 04:00 UTC | 2026-12-31 06:00 UTC | CHAMPIONS LEAGUE: VILLAREAL - SABAH, football |  |
-| 2026-12-31 06:00 UTC | 2026-12-31 06:30 UTC | We live for basketball |  |
-| 2026-12-31 06:30 UTC | 2026-12-31 07:00 UTC | RED BULL: SKATE TALES, documentary, reality show |  |
-| 2026-12-31 07:00 UTC | 2026-12-31 08:30 UTC | ABA LEAGUE: DUBAI - BOSNIA, basketball |  |
-| 2026-12-31 08:30 UTC | 2026-12-31 10:00 UTC | EUROPEAN CHAMPIONSHIP WOMEN: FINALS, handball |  |
-| 2026-12-31 10:00 UTC | 2026-12-31 11:10 UTC | STUDIO: SIDELINE, nfl, talk show |  |
-| 2026-12-31 11:10 UTC | 2026-12-31 14:00 UTC | LIVE: SPENGLER CUP: FINALS, ice hockey |  |
-| 2026-12-31 14:00 UTC | 2026-12-31 16:00 UTC | ITALIAN LEAGUE: FIORENTINA - BOLOGNA, football |  |
-| 2026-12-31 16:00 UTC | 2026-12-31 16:30 UTC | Sport without borders |  |
-| 2026-12-31 16:30 UTC | 2026-12-31 17:00 UTC | Red Bull: Skate Tales, Jurnjava nizbrdo u San Franciscu s Nicom Hiragom, reality show |  |
-| 2026-12-31 17:00 UTC | 2026-12-31 19:00 UTC | ABA LEAGUE: STUDENT CENTER - ZADAR, basketball |  |
-| 2026-12-31 19:00 UTC | 2026-12-31 22:00 UTC | SPENGLER CUP: FINAL, ice hockey |  |
-| 2026-12-31 22:00 UTC | 2027-01-01 00:00 UTC | PREMIER LEAGUE: CRYSTAL PALACE - BOURNEMOUTH, football |  |
 | 2027-01-01 00:00 UTC | 2027-01-01 01:15 UTC | CHAMPIONS LEAGUE: SUMMARY, football |  |
 | 2027-01-01 01:15 UTC | 2027-01-01 04:00 UTC | UŽIVO: NFL: CINCINNATI - BALTIMORE, američki nogomet |  |
 | 2027-01-01 04:00 UTC | 2027-01-01 06:00 UTC | CHAMPIONS LEAGUE: ATLETICO MADRID - VIKING, football |  |
@@ -709,23 +700,28 @@
 | 2027-01-03 06:00 UTC | 2027-01-03 06:30 UTC | Out of frame |  |
 | 2027-01-03 06:30 UTC | 2027-01-03 07:00 UTC | Red Bull: Life on the Line |  |
 | 2027-01-03 07:00 UTC | 2027-01-03 08:30 UTC | ABA LIGA: ZADAR - SPARTAK, basketball |  |
+| 2027-01-03 08:30 UTC | 2027-01-03 10:00 UTC | EUROPEAN CHAMPIONSHIP WOMEN: FINALS, handball |  |
+| 2027-01-03 10:00 UTC | 2027-01-03 11:30 UTC | FRENCH LEAGUE: NICE - LENS, football |  |
+| 2027-01-03 11:30 UTC | 2027-01-03 13:30 UTC | LIVE: ITALIAN LEAGUE: INTER - SASSUOLO, football |  |
+| 2027-01-03 13:30 UTC | 2027-01-03 14:00 UTC | Red Bull: Skate Tales Tokyo Punk Skater - Japanese Super Rat Reality Show |  |
+| 2027-01-03 14:00 UTC | 2027-01-03 16:00 UTC | LIVE: PREMIER LEAGUE: CHELSEA - NEWCASTLE, football |  |
+| 2027-01-03 16:00 UTC | 2027-01-03 16:30 UTC | Red Bull: Skate Tales, How to Outsmart the YouTube Algorithm with the Dern Brothers, Reality Show |  |
+| 2027-01-03 16:30 UTC | 2027-01-03 18:30 UTC | LIVE: PREMIER LEAGUE: MANCHESTER CITY - TOTTENHAM, soccer |  |
+| 2027-01-03 18:30 UTC | 2027-01-03 19:00 UTC | We live for basketball |  |
+| 2027-01-03 19:00 UTC | 2027-01-03 19:45 UTC | Sport without borders |  |
+| 2027-01-03 19:45 UTC | 2027-01-03 22:00 UTC | LIVE: ITALIAN LEAGUE: BOLOGNA - JUVENTUS, football |  |
+| 2027-01-03 22:00 UTC | 2027-01-04 00:00 UTC | ITALIAN LEAGUE: UDINESE - ATALANTA, football |  |
+| 2027-01-04 00:00 UTC | 2027-01-04 01:20 UTC | CHAMPIONS LEAGUE: SUMMARY, football |  |
+| 2027-01-04 01:20 UTC | 2027-01-04 04:00 UTC | LIVE: NFL: NEW ENGLAND - DENVER, American football |  |
+| 2027-01-04 04:00 UTC | 2027-01-04 06:00 UTC | CHAMPIONS LEAGUE: BETIS - COMO, football |  |
+| 2027-01-04 06:00 UTC | 2027-01-04 06:30 UTC | A whistle |  |
+| 2027-01-04 06:30 UTC | 2027-01-04 07:00 UTC | Red Bull: Skate Tales, Wes Kremer in San Diego, reality show |  |
+| 2027-01-04 07:00 UTC | 2027-01-04 08:30 UTC | ABA LIGA: Cibona - Crvena zvezda, basketball |  |
 
-## Arena3Premium.ba (45 programmes)
+## Arena3Premium.ba (49 programmes)
 
 | Start (UTC) | Stop (UTC) | Title | Sub-title / Description |
 |---|---|---|---|
-| 2026-12-30 22:00 UTC | 2026-12-31 00:00 UTC | Football - Spanish league: Valencia - Espanyol 19.12. | Primera or popularly La Liga is the first Spanish football league. With as many as 22 European Championship titles won, the Spanish Premier League has been considered the best European football league for years. Founded in 1929, Primera has 20 teams that try to collect the most points in the 38 rounds of the season. Real Madrid managed to do that the most times, while the second most successful team is Barcelona. In addition to the top teams, the Spanish league is also characterized by the extremely technical mentality of the game of most clubs with the aim of outplaying the opponent. |
-| 2026-12-31 00:00 UTC | 2026-12-31 02:00 UTC | Football - Spanish League: Osasuna - Villarreal 19.12. | Primera or popularly La Liga is the first Spanish football league. With as many as 22 European Championship titles won, the Spanish Premier League has been considered the best European football league for years. Founded in 1929, Primera has 20 teams that try to collect the most points in the 38 rounds of the season. Real Madrid managed to do that the most times, while the second most successful team is Barcelona. In addition to the top teams, the Spanish league is also characterized by the extremely technical mentality of the game of most clubs with the aim of outplaying the opponent. |
-| 2026-12-31 02:00 UTC | 2026-12-31 04:00 UTC | Football - Spanish league: Barcelona - Real Sociedad 19.12. | Primera or popularly La Liga is the first Spanish football league. With as many as 22 European Championship titles won, the Spanish Premier League has been considered the best European football league for years. Founded in 1929, Primera has 20 teams that try to collect the most points in the 38 rounds of the season. Real Madrid managed to do that the most times, while the second most successful team is Barcelona. In addition to the top teams, the Spanish league is also characterized by the extremely technical mentality of the game of most clubs with the aim of outplaying the opponent. |
-| 2026-12-31 04:00 UTC | 2026-12-31 06:00 UTC | Football - Spanish league: Alaves - Elche 20.12. | Primera or popularly La Liga is the first Spanish football league. With as many as 22 European Championship titles won, the Spanish Premier League has been considered the best European football league for years. Founded in 1929, Primera has 20 teams that try to collect the most points in the 38 rounds of the season. Real Madrid managed to do that the most times, while the second most successful team is Barcelona. In addition to the top teams, the Spanish league is also characterized by the extremely technical mentality of the game of most clubs with the aim of outplaying the opponent. |
-| 2026-12-31 06:00 UTC | 2026-12-31 08:00 UTC | Football - Spanish league: Deportivo - Real Madrid 20.12. | Primera or popularly La Liga is the first Spanish football league. With as many as 22 European Championship titles won, the Spanish Premier League has been considered the best European football league for years. Founded in 1929, Primera has 20 teams that try to collect the most points in the 38 rounds of the season. Real Madrid managed to do that the most times, while the second most successful team is Barcelona. In addition to the top teams, the Spanish league is also characterized by the extremely technical mentality of the game of most clubs with the aim of outplaying the opponent. |
-| 2026-12-31 08:00 UTC | 2026-12-31 10:00 UTC | Football - Spanish league: Valencia - Espanyol 19.12. | Primera or popularly La Liga is the first Spanish football league. With as many as 22 European Championship titles won, the Spanish Premier League has been considered the best European football league for years. Founded in 1929, Primera has 20 teams that try to collect the most points in the 38 rounds of the season. Real Madrid managed to do that the most times, while the second most successful team is Barcelona. In addition to the top teams, the Spanish league is also characterized by the extremely technical mentality of the game of most clubs with the aim of outplaying the opponent. |
-| 2026-12-31 10:00 UTC | 2026-12-31 12:00 UTC | Football - Spanish League: Osasuna - Villarreal 19.12. | Primera or popularly La Liga is the first Spanish football league. With as many as 22 European Championship titles won, the Spanish Premier League has been considered the best European football league for years. Founded in 1929, Primera has 20 teams that try to collect the most points in the 38 rounds of the season. Real Madrid managed to do that the most times, while the second most successful team is Barcelona. In addition to the top teams, the Spanish league is also characterized by the extremely technical mentality of the game of most clubs with the aim of outplaying the opponent. |
-| 2026-12-31 12:00 UTC | 2026-12-31 14:00 UTC | Football - Spanish league: Barcelona - Real Sociedad 19.12. | Primera or popularly La Liga is the first Spanish football league. With as many as 22 European Championship titles won, the Spanish Premier League has been considered the best European football league for years. Founded in 1929, Primera has 20 teams that try to collect the most points in the 38 rounds of the season. Real Madrid managed to do that the most times, while the second most successful team is Barcelona. In addition to the top teams, the Spanish league is also characterized by the extremely technical mentality of the game of most clubs with the aim of outplaying the opponent. |
-| 2026-12-31 14:00 UTC | 2026-12-31 16:00 UTC | Football - Spanish League: Celta - Atletico Madrid 20.12. | Primera or popularly La Liga is the first Spanish football league. With as many as 22 European Championship titles won, the Spanish Premier League has been considered the best European football league for years. Founded in 1929, Primera has 20 teams that try to collect the most points in the 38 rounds of the season. Real Madrid managed to do that the most times, while the second most successful team is Barcelona. In addition to the top teams, the Spanish league is also characterized by the extremely technical mentality of the game of most clubs with the aim of outplaying the opponent. |
-| 2026-12-31 16:00 UTC | 2026-12-31 18:00 UTC | Football - Spanish league: Alaves - Elche 20.12. | Primera or popularly La Liga is the first Spanish football league. With as many as 22 European Championship titles won, the Spanish Premier League has been considered the best European football league for years. Founded in 1929, Primera has 20 teams that try to collect the most points in the 38 rounds of the season. Real Madrid managed to do that the most times, while the second most successful team is Barcelona. In addition to the top teams, the Spanish league is also characterized by the extremely technical mentality of the game of most clubs with the aim of outplaying the opponent. |
-| 2026-12-31 18:00 UTC | 2026-12-31 20:00 UTC | Football - Spanish league: Deportivo - Real Madrid 20.12. | Primera or popularly La Liga is the first Spanish football league. With as many as 22 European Championship titles won, the Spanish Premier League has been considered the best European football league for years. Founded in 1929, Primera has 20 teams that try to collect the most points in the 38 rounds of the season. Real Madrid managed to do that the most times, while the second most successful team is Barcelona. In addition to the top teams, the Spanish league is also characterized by the extremely technical mentality of the game of most clubs with the aim of outplaying the opponent. |
-| 2026-12-31 20:00 UTC | 2026-12-31 22:00 UTC | Football - Spanish league: Valencia - Espanyol 19.12. | Primera or popularly La Liga is the first Spanish football league. With as many as 22 European Championship titles won, the Spanish Premier League has been considered the best European football league for years. Founded in 1929, Primera has 20 teams that try to collect the most points in the 38 rounds of the season. Real Madrid managed to do that the most times, while the second most successful team is Barcelona. In addition to the top teams, the Spanish league is also characterized by the extremely technical mentality of the game of most clubs with the aim of outplaying the opponent. |
 | 2026-12-31 22:00 UTC | 2027-01-01 00:00 UTC | Football - Spanish League: Osasuna - Villarreal 19.12. | Primera or popularly La Liga is the first Spanish football league. With as many as 22 European Championship titles won, the Spanish Premier League has been considered the best European football league for years. Founded in 1929, Primera has 20 teams that try to collect the most points in the 38 rounds of the season. Real Madrid managed to do that the most times, while the second most successful team is Barcelona. In addition to the top teams, the Spanish league is also characterized by the extremely technical mentality of the game of most clubs with the aim of outplaying the opponent. |
 | 2027-01-01 00:00 UTC | 2027-01-01 02:00 UTC | Football - Spanish league: Barcelona - Real Sociedad 19.12. | Primera or popularly La Liga is the first Spanish football league. With as many as 22 European Championship titles won, the Spanish Premier League has been considered the best European football league for years. Founded in 1929, Primera has 20 teams that try to collect the most points in the 38 rounds of the season. Real Madrid managed to do that the most times, while the second most successful team is Barcelona. In addition to the top teams, the Spanish league is also characterized by the extremely technical mentality of the game of most clubs with the aim of outplaying the opponent. |
 | 2027-01-01 02:00 UTC | 2027-01-01 04:00 UTC | Football - Spanish League: Celta - Atletico Madrid 20.12. | Primera or popularly La Liga is the first Spanish football league. With as many as 22 European Championship titles won, the Spanish Premier League has been considered the best European football league for years. Founded in 1929, Primera has 20 teams that try to collect the most points in the 38 rounds of the season. Real Madrid managed to do that the most times, while the second most successful team is Barcelona. In addition to the top teams, the Spanish league is also characterized by the extremely technical mentality of the game of most clubs with the aim of outplaying the opponent. |
@@ -759,85 +755,117 @@
 | 2027-01-03 02:00 UTC | 2027-01-03 04:00 UTC | Football - Spanish league: Real Sociedad - Osasuna 2.1. | Primera or popularly La Liga is the first Spanish football league. With as many as 22 European Championship titles won, the Spanish Premier League has been considered the best European football league for years. Founded in 1929, Primera has 20 teams that try to collect the most points in the 38 rounds of the season. Real Madrid managed to do that the most times, while the second most successful team is Barcelona. In addition to the top teams, the Spanish league is also characterized by the extremely technical mentality of the game of most clubs with the aim of outplaying the opponent. |
 | 2027-01-03 04:00 UTC | 2027-01-03 06:00 UTC | Football - Spanish league: Rayo Vallecano - Atletico Madrid 2.1. | Primera or popularly La Liga is the first Spanish football league. With as many as 22 European Championship titles won, the Spanish Premier League has been considered the best European football league for years. Founded in 1929, Primera has 20 teams that try to collect the most points in the 38 rounds of the season. Real Madrid managed to do that the most times, while the second most successful team is Barcelona. In addition to the top teams, the Spanish league is also characterized by the extremely technical mentality of the game of most clubs with the aim of outplaying the opponent. |
 | 2027-01-03 06:00 UTC | 2027-01-03 08:00 UTC | Football - Spanish league: Levante - Valencia 2.1. | Primera or popularly La Liga is the first Spanish football league. With as many as 22 European Championship titles won, the Spanish Premier League has been considered the best European football league for years. Founded in 1929, Primera has 20 teams that try to collect the most points in the 38 rounds of the season. Real Madrid managed to do that the most times, while the second most successful team is Barcelona. In addition to the top teams, the Spanish league is also characterized by the extremely technical mentality of the game of most clubs with the aim of outplaying the opponent. |
+| 2027-01-03 08:00 UTC | 2027-01-03 10:00 UTC | Football - Spanish league: Real Sociedad - Osasuna 2.1. | Primera or popularly La Liga is the first Spanish football league. With as many as 22 European Championship titles won, the Spanish Premier League has been considered the best European football league for years. Founded in 1929, Primera has 20 teams that try to collect the most points in the 38 rounds of the season. Real Madrid managed to do that the most times, while the second most successful team is Barcelona. In addition to the top teams, the Spanish league is also characterized by the extremely technical mentality of the game of most clubs with the aim of outplaying the opponent. |
+| 2027-01-03 10:00 UTC | 2027-01-03 12:00 UTC | Football - Spanish league: Espanyol - Barcelona 2.1. | Primera or popularly La Liga is the first Spanish football league. With as many as 22 European Championship titles won, the Spanish Premier League has been considered the best European football league for years. Founded in 1929, Primera has 20 teams that try to collect the most points in the 38 rounds of the season. Real Madrid managed to do that the most times, while the second most successful team is Barcelona. In addition to the top teams, the Spanish league is also characterized by the extremely technical mentality of the game of most clubs with the aim of outplaying the opponent. |
+| 2027-01-03 12:00 UTC | 2027-01-03 14:00 UTC | Football - Spanish League: Villarreal - Sevilla | Primera or popularly La Liga is the first Spanish football league. With as many as 22 European Championship titles won, the Spanish Premier League has been considered the best European football league for years. Founded in 1929, Primera has 20 teams that try to collect the most points in the 38 rounds of the season. Real Madrid managed to do that the most times, while the second most successful team is Barcelona. In addition to the top teams, the Spanish league is also characterized by the extremely technical mentality of the game of most clubs with the aim of outplaying the opponent. |
+| 2027-01-03 14:00 UTC | 2027-01-03 14:15 UTC | La Liga Rookies | The Spanish football championship brings together clubs that compete for the title of champion and the best position in the table during the season. Each round brings new duels, and exciting actions, goals and the fight for important points alternate on the field. Follow the matches of the Spanish league and the performances of the clubs that mark European football with their games. |
+| 2027-01-03 14:15 UTC | 2027-01-03 16:15 UTC | Football - Spanish League: Real Madrid - Getafe | Primera or popularly La Liga is the first Spanish football league. With as many as 22 European Championship titles won, the Spanish Premier League has been considered the best European football league for years. Founded in 1929, Primera has 20 teams that try to collect the most points in the 38 rounds of the season. Real Madrid managed to do that the most times, while the second most successful team is Barcelona. In addition to the top teams, the Spanish league is also characterized by the extremely technical mentality of the game of most clubs with the aim of outplaying the opponent. |
+| 2027-01-03 16:15 UTC | 2027-01-03 16:30 UTC | La Liga Rookies | The Spanish football championship brings together clubs that compete for the title of champion and the best position in the table during the season. Each round brings new duels, and exciting actions, goals and the fight for important points alternate on the field. Follow the matches of the Spanish league and the performances of the clubs that mark European football with their games. |
+| 2027-01-03 16:30 UTC | 2027-01-03 18:30 UTC | Football - Spanish League: Racing - Ath. Bilbao | Primera or popularly La Liga is the first Spanish football league. With as many as 22 European Championship titles won, the Spanish Premier League has been considered the best European football league for years. Founded in 1929, Primera has 20 teams that try to collect the most points in the 38 rounds of the season. Real Madrid managed to do that the most times, while the second most successful team is Barcelona. In addition to the top teams, the Spanish league is also characterized by the extremely technical mentality of the game of most clubs with the aim of outplaying the opponent. |
+| 2027-01-03 18:30 UTC | 2027-01-03 19:00 UTC | La Liga Rookies | The Spanish football championship brings together clubs that compete for the title of champion and the best position in the table during the season. Each round brings new duels, and exciting actions, goals and the fight for important points alternate on the field. Follow the matches of the Spanish league and the performances of the clubs that mark European football with their games. |
+| 2027-01-03 19:00 UTC | 2027-01-03 21:00 UTC | Football - Spanish league: Celta Vigo - Deportivo | Primera or popularly La Liga is the first Spanish football league. With as many as 22 European Championship titles won, the Spanish Premier League has been considered the best European football league for years. Founded in 1929, Primera has 20 teams that try to collect the most points in the 38 rounds of the season. Real Madrid managed to do that the most times, while the second most successful team is Barcelona. In addition to the top teams, the Spanish league is also characterized by the extremely technical mentality of the game of most clubs with the aim of outplaying the opponent. |
+| 2027-01-03 21:00 UTC | 2027-01-03 21:30 UTC | La Liga Rookies | The Spanish football championship brings together clubs that compete for the title of champion and the best position in the table during the season. Each round brings new duels, and exciting actions, goals and the fight for important points alternate on the field. Follow the matches of the Spanish league and the performances of the clubs that mark European football with their games. |
+| 2027-01-03 21:30 UTC | 2027-01-03 22:00 UTC | La Liga Rookies | The Spanish football championship brings together clubs that compete for the title of champion and the best position in the table during the season. Each round brings new duels, and exciting actions, goals and the fight for important points alternate on the field. Follow the matches of the Spanish league and the performances of the clubs that mark European football with their games. |
+| 2027-01-03 22:00 UTC | 2027-01-04 00:00 UTC | Football - Spanish league: Villarreal - Sevilla 3.1. | Primera or popularly La Liga is the first Spanish football league. With as many as 22 European Championship titles won, the Spanish Premier League has been considered the best European football league for years. Founded in 1929, Primera has 20 teams that try to collect the most points in the 38 rounds of the season. Real Madrid managed to do that the most times, while the second most successful team is Barcelona. In addition to the top teams, the Spanish league is also characterized by the extremely technical mentality of the game of most clubs with the aim of outplaying the opponent. |
+| 2027-01-04 00:00 UTC | 2027-01-04 02:00 UTC | Football - Spanish league: Real Madrid - Getafe 3.1. | Primera or popularly La Liga is the first Spanish football league. With as many as 22 European Championship titles won, the Spanish Premier League has been considered the best European football league for years. Founded in 1929, Primera has 20 teams that try to collect the most points in the 38 rounds of the season. Real Madrid managed to do that the most times, while the second most successful team is Barcelona. In addition to the top teams, the Spanish league is also characterized by the extremely technical mentality of the game of most clubs with the aim of outplaying the opponent. |
+| 2027-01-04 02:00 UTC | 2027-01-04 04:00 UTC | Football - Spanish League: Racing - Ath. Bilbao 3.1. | Primera or popularly La Liga is the first Spanish football league. With as many as 22 European Championship titles won, the Spanish Premier League has been considered the best European football league for years. Founded in 1929, Primera has 20 teams that try to collect the most points in the 38 rounds of the season. Real Madrid managed to do that the most times, while the second most successful team is Barcelona. In addition to the top teams, the Spanish league is also characterized by the extremely technical mentality of the game of most clubs with the aim of outplaying the opponent. |
+| 2027-01-04 04:00 UTC | 2027-01-04 06:00 UTC | Football - Spanish league: Rayo Vallecano - Atletico Madrid 2.1. | Primera or popularly La Liga is the first Spanish football league. With as many as 22 European Championship titles won, the Spanish Premier League has been considered the best European football league for years. Founded in 1929, Primera has 20 teams that try to collect the most points in the 38 rounds of the season. Real Madrid managed to do that the most times, while the second most successful team is Barcelona. In addition to the top teams, the Spanish league is also characterized by the extremely technical mentality of the game of most clubs with the aim of outplaying the opponent. |
+| 2027-01-04 06:00 UTC | 2027-01-04 08:00 UTC | Football - Spanish league: Levante - Valencia 2.1. | Primera or popularly La Liga is the first Spanish football league. With as many as 22 European Championship titles won, the Spanish Premier League has been considered the best European football league for years. Founded in 1929, Primera has 20 teams that try to collect the most points in the 38 rounds of the season. Real Madrid managed to do that the most times, while the second most successful team is Barcelona. In addition to the top teams, the Spanish league is also characterized by the extremely technical mentality of the game of most clubs with the aim of outplaying the opponent. |
 
-## CanalPlusFoot.fr (61 programmes)
-
-| Start (UTC) | Stop (UTC) | Title | Sub-title / Description |
-|---|---|---|---|
-| 2026-12-30 00:30 UTC | 2026-12-30 06:14 UTC | End of programs | **Miscellaneous** — Closure of the antenna at the end of the day's broadcasts. |
-| 2026-12-30 06:14 UTC | 2026-12-30 06:42 UTC | Premier League Stories | **Broadcast From August 25, 2026** — Premier League Stories offers an overview of the personalities who have shaped the Premier League and who tell their stories through interviews on the pitch or short reports. |
-| 2026-12-30 06:42 UTC | 2026-12-30 08:26 UTC | Hull City/Leeds | **Premier League Matchday 18** — CANAL+, broadcaster of the Premier League in more than 50 countries in Europe, Africa and Asia, offers football fans complete immersive access to legendary Premier League clubs and its international stars. To enrich this viewing experience, CANAL+ is offering a multiplex broadcast this season, with four matches simultaneously every Saturday. |
-| 2026-12-30 08:26 UTC | 2026-12-30 08:54 UTC | Hugo Lloris, Captain America | **Doc. Sports** — At 37, Hugo Lloris chose Los Angeles for one last challenge. Usually reserved, the former captain of the France team opened the doors to his privacy at the start of his American experience. |
-| 2026-12-30 08:54 UTC | 2026-12-30 09:08 UTC | Inside Ze Club | **Broadcast From December 2 2025** — Reports from the heart of Premier League clubs to meet the supporters and the people who make up their ecosystem, while telling the story of each of these structures. |
-| 2026-12-30 09:08 UTC | 2026-12-30 11:04 UTC | Tottenham/Brighton & Hove Albion | **Premier League Matchday 18** — A surprise team at the start of the season, Brighton was in fourth place at the end of the 15th day. The Seagulls are therefore in the race for a qualifying place for the Champions League next year. |
-| 2026-12-30 11:04 UTC | 2026-12-30 11:15 UTC | Inside Ze Club | **Broadcast From April 5, 2025** — Reports from the heart of Premier League clubs to meet the supporters and the people who make up their ecosystem, while telling the story of each of these structures. |
-| 2026-12-30 11:15 UTC | 2026-12-30 13:04 UTC | Everton/Manchester City | **Premier League Matchday 18** — Installed on the podium, in the wake of leader Arsenal, the Skyblues have no room for error. Erling Haaland and his team must win in Liverpool. |
-| 2026-12-30 13:04 UTC | 2026-12-30 14:31 UTC | History of Champions | **Broadcast From January 27, 2026** — A look back at the most beautiful matches in the history of the Champions League, with the exploits of the French clubs, Juninho's OL, the first steps of young Mbappé with AS Monaco, OM who overthrew Dortmund or even PSG closer than ever to the Grail. But also evenings with the biggest clubs in the competition, with the biggest stars and even thematic evenings. |
-| 2026-12-30 14:31 UTC | 2026-12-30 15:09 UTC | Canal Football Manager | A collection focused on tactical deciphering in football. Immersive palettes and analyses, Gauthier Kuntzmann provides the keys to the methods used by coaches. |
-| 2026-12-30 15:09 UTC | 2026-12-30 16:43 UTC | History of Boxing Day | **Foreign Stars** — The magazine deciphers the legendary English tradition of December 26: historical origins, legendary encounters and behind the scenes of the frenetic Premier League marathon experienced by players and supporters during the end-of-year holidays. |
-| 2026-12-30 16:43 UTC | 2026-12-30 17:36 UTC | Premier League Stories | **Broadcast From Oct. 06, 2026** — Premier League Stories offers an overview of the personalities who have shaped the Premier League and who tell their stories through interviews on the pitch or short reports. |
-| 2026-12-30 17:36 UTC | 2026-12-30 19:10 UTC | History of Boxing Day | **British Stars** — The magazine deciphers the legendary English tradition of December 26: historical origins, legendary encounters and behind the scenes of the frenetic Premier League marathon experienced by players and supporters during the end-of-year holidays. |
-| 2026-12-30 19:10 UTC | 2026-12-30 19:29 UTC | The Multiplex | **Before Match** — The Multiplex presents all the issues of the evening's football matches, the details and the team compositions. |
-| 2026-12-30 19:29 UTC | 2026-12-30 22:33 UTC | The Multiplex | **Premier League Matchday 18** — Seven matches are on the program for this multiplex of the 18th day of the Premier League, with the trip, in particular, of the leader, Arsenal, to Fulham. Other matches: Crystal Palace / Bournemouth, Coventry City / Brentford, Manchester United / Sunderland, Newcastle / Nottingham Forest, Aston Villa / Liverpool and Ipswich Town / Chelsea. These last two matches will begin at 9:15 p.m. |
-| 2026-12-30 22:33 UTC | 2026-12-30 23:09 UTC | A Beautiful Obsession | **Love and Hugs** — This documentary follows City through a disappointing 2024/25 season towards a domestic double, with unfiltered access to Guardiola, his players and the City boardroom. |
-| 2026-12-30 23:09 UTC | 2026-12-31 00:55 UTC | Fulham/Arsenal | **Premier League Matchday 18** — First in the championship at the end of the 14th day, Arsenal wants to defend its leadership position, and widen the gap with Manchester City. |
-| 2026-12-31 00:55 UTC | 2026-12-31 06:12 UTC | End of programs | **Miscellaneous** — Closure of the antenna at the end of the day's broadcasts. |
-| 2026-12-31 06:12 UTC | 2026-12-31 07:58 UTC | Ipswich Town/Chelsea | **Premier League Matchday 18** — CANAL+, broadcaster of the Premier League in more than 50 countries in Europe, Africa and Asia, offers football fans complete immersive access to legendary Premier League clubs and its international stars. To enrich this viewing experience, CANAL+ is offering a multiplex broadcast this season, with four matches simultaneously every Saturday. |
-| 2026-12-31 07:58 UTC | 2026-12-31 09:44 UTC | Aston Villa/Liverpool | **Premier League Matchday 18** — Discover the most beautiful posters of the prestigious Premier League, the English football championship. It is the most watched championship in the world. This professional competition, placed under the supervision of the English Football Federation, was founded in 1888, and has had its current format since 1992. |
-| 2026-12-31 09:44 UTC | 2026-12-31 11:27 UTC | Fulham/Arsenal | **Premier League Matchday 18** — First in the championship at the end of the 14th day, Arsenal wants to defend its leadership position, and widen the gap with Manchester City. |
-| 2026-12-31 11:27 UTC | 2026-12-31 11:58 UTC | Sports interior | **Broadcast From December 5 2026** — Interior sport offers the opportunity to immerse yourself in the daily life of high-level athletes, whether during their preparation for major events or in the middle of a competition. |
-| 2026-12-31 11:58 UTC | 2026-12-31 13:00 UTC | The sports clinic | **Broadcast From September 29, 2026** — This monthly meeting explores the links between performance and health. Sports doctors, physiotherapists, physical trainers and psychologists analyze in depth physical and mental preparation, as well as injury prevention. Expertise and experience come together to decipher the mechanisms of performance and strategies to better understand the body and mind of athletes. |
-| 2026-12-31 13:00 UTC | 2026-12-31 13:29 UTC | Platini | **The Son of Aldo** — A dive into the story of Michel Platini, legend of world football, told by Platini himself, accompanied by some of his teammates and opponents... from Alain Giresse to Zico, including Patrick Battiston, Luis Fernandez or Karl Heinz Rummenigge... and many others. |
-| 2026-12-31 13:29 UTC | 2026-12-31 14:01 UTC | Platini | **Become a Platini** — A dive into the story of Michel Platini, legend of world football, told by Platini himself, accompanied by some of his teammates and opponents... from Alain Giresse to Zico, including Patrick Battiston, Luis Fernandez or Karl Heinz Rummenigge... and many others. |
-| 2026-12-31 14:01 UTC | 2026-12-31 14:33 UTC | Platini | **Always Win** — A dive into the story of Michel Platini, legend of world football, told by Platini himself, accompanied by some of his teammates and opponents... from Alain Giresse to Zico, including Patrick Battiston, Luis Fernandez or Karl Heinz Rummenigge... and many others. |
-| 2026-12-31 14:33 UTC | 2026-12-31 15:04 UTC | Platini | **The Haunted King** — A dive into the story of Michel Platini, legend of world football, told by Platini himself, accompanied by some of his teammates and opponents... from Alain Giresse to Zico, including Patrick Battiston, Luis Fernandez or Karl Heinz Rummenigge... and many others. |
-| 2026-12-31 15:04 UTC | 2026-12-31 15:32 UTC | Platini | **New Worlds** — A dive into the story of Michel Platini, legend of world football, told by Platini himself, accompanied by some of his teammates and opponents... from Alain Giresse to Zico, including Patrick Battiston, Luis Fernandez or Karl Heinz Rummenigge... and many others. |
-| 2026-12-31 15:32 UTC | 2026-12-31 16:05 UTC | Platini | **Politics** — A dive into the story of Michel Platini, legend of world football, told by Platini himself, accompanied by some of his teammates and opponents... from Alain Giresse to Zico, including Patrick Battiston, Luis Fernandez or Karl Heinz Rummenigge... and many others. |
-| 2026-12-31 16:05 UTC | 2026-12-31 17:48 UTC | Marseille, the Tapie revolution | **Doc. Sports** — In 1986, when Olympique de Marseille was once again bankrupt, Gaston Deferre met Bernard Tapie at the Russian embassy. Everything is happening very quickly: a revolution will shake up OM and all of French football. Three years later he achieved the French Cup and Championship double, with Gérard Gili, Eric Di Meco and Jean-Pierre Papin. |
-| 2026-12-31 17:48 UTC | 2026-12-31 19:24 UTC | History of Champions | **Broadcast From Oct. 29, 2026** — A look back at the most beautiful matches in the history of the Champions League, with the exploits of the French clubs, Juninho's OL, the first steps of young Mbappé with AS Monaco, OM who overthrew Dortmund or even PSG closer than ever to the Grail. But also evenings with the biggest clubs in the competition, with the biggest stars and even thematic evenings. |
-| 2026-12-31 19:24 UTC | 2026-12-31 19:55 UTC | Football acrobats | **Doc. Sports** — “Bicycle”, “scissor”: the names may vary but the acrobatics to which they refer have propelled football to the rank of art. The moment is brief, unique. The moment and the gesture are suspended, in time and in the air. Amara Simba, Jean-Pierre Papin, Olivier Giroud, Djibril Cissé, Lilian Laslandes, Eugénie Le Sommer, Camille Abily tell their lives as “Football Acrobats”. |
-| 2026-12-31 19:55 UTC | 2026-12-31 20:56 UTC | Back 2 Back - Paris in the legend | **Doc. Sports** — That evening, at the end of the suspense and 120 indecisive minutes, Luis Enrique's Paris-SG entered the legend. A second consecutive victory in the Champions League final which propels the Parisian club into another dimension. From the Puskas Arena to the Parc des Princes, via Georgia in the footsteps of Kvaratskhelia, Spain in the city of Enrique, Portugal with João Neves, Brazil with the former Paris striker Lucas Moura, the streets of Budapest in the company of the Zaire-Emery family... the Canal+ cameras make you relive the story of this "Back 2 back" in a unique way! |
-| 2026-12-31 20:56 UTC | 2026-12-31 21:55 UTC | Arsenal, the quest | **Doc. Sports** — Twenty-two years after the legendary title of the Invincibles in 2004, Mikel Arteta's Gunners find themselves in this spring of 2026 in a position to win the Premier League. “Arsenal, the Quest” retraces the final sprint of a legendary club, vice-champion of England for the past three years, confronted with its history at the moment when it requires the greatest sacrifices to break the curse of the “magnificent loser”. |
-| 2026-12-31 21:55 UTC | 2026-12-31 22:29 UTC | Inside Robert Pirès | **Doc. Sports** — It was in Metz that Robert Pirès decided to bring together all his former teammates for his jubilee, divided into three teams: Arsenal Legends, Pirès All Stars and FC Metz Legends. |
-| 2026-12-31 22:29 UTC | 2026-12-31 23:15 UTC | A Beautiful Obsession | **Nothing is Eternal** — This documentary follows City through a disappointing 2024/25 season towards a domestic double, with unfiltered access to Guardiola, his players and the City boardroom. |
-| 2026-12-31 23:15 UTC | 2027-01-01 00:23 UTC | Giroud: The 40th birthday dinner | **Doc. Sports** — What's better than being surrounded by loved ones to get through quarantine? Canal+ decided to celebrate Olivier Giroud's birthday by gathering his friends around him. In a restaurant in Lille, the world champion striker dined in the company of consultants Christophe Jallet and Robert Pirès, but also his friend, the former international Mathieu Debuchy. For more than an hour, the former Blues scorer opens up like he rarely does. |
-| 2027-01-01 00:23 UTC | 2027-01-01 00:55 UTC | Canal Football Manager | A collection focused on tactical deciphering in football. Immersive palettes and analyses, Gauthier Kuntzmann provides the keys to the methods used by coaches. |
-| 2027-01-01 00:55 UTC | 2027-01-01 06:38 UTC | End of programs | **Miscellaneous** — Closure of the antenna at the end of the day's broadcasts. |
-| 2027-01-01 06:38 UTC | 2027-01-01 07:36 UTC | Arsenal, the quest | **Doc. Sports** — Twenty-two years after the legendary title of the Invincibles in 2004, Mikel Arteta's Gunners find themselves in this spring of 2026 in a position to win the Premier League. “Arsenal, the Quest” retraces the final sprint of a legendary club, vice-champion of England for the past three years, confronted with its history at the moment when it requires the greatest sacrifices to break the curse of the “magnificent loser”. |
-| 2027-01-01 07:36 UTC | 2027-01-01 09:15 UTC | FC Barcelona / Manchester City | **Champions League 6th Day** — Une grosse ambiance au Camp Nou en perspective ce soir, et un match de gala entre deux clubs prétendants à la victoire finale. |
-| 2027-01-01 09:15 UTC | 2027-01-01 10:58 UTC | Arsenal/Real Madrid | **Champions League 6th Day** — Encore une grosse affiche au programme de la 6e journée, entre deux équipes aux ambitions élevées, et qui ont réalisé un quasi sans faute depuis le début de la compétition. |
-| 2027-01-01 10:58 UTC | 2027-01-01 12:22 UTC | History of Champions | A look back at the most beautiful matches in the history of the Champions League, with the exploits of the French clubs, Juninho's OL, the first steps of young Mbappé with AS Monaco, OM who overthrew Dortmund or even PSG closer than ever to the Grail. But also evenings on the biggest clubs in the competition (Manchester United, Real Madrid, Bayern Munich), on the biggest stars (Lionel Messi, Cristiano Ronaldo, Karim Benzema, Thierry Henry) or even thematic evenings (Remontada, fratricidal duels). |
-| 2027-01-01 12:22 UTC | 2027-01-01 13:25 UTC | Back 2 Back - Paris in the legend | **Doc. Sports** — That evening, at the end of the suspense and 120 indecisive minutes, Luis Enrique's Paris-SG entered the legend. A second consecutive victory in the Champions League final which propels the Parisian club into another dimension. From the Puskas Arena to the Parc des Princes, via Georgia in the footsteps of Kvaratskhelia, Spain in the city of Enrique, Portugal with João Neves, Brazil with the former Paris striker Lucas Moura, the streets of Budapest in the company of the Zaire-Emery family... the Canal+ cameras make you relive the story of this "Back 2 back" in a unique way! |
-| 2027-01-01 13:25 UTC | 2027-01-01 13:28 UTC | Sports tray | **Conclusion Doc Gabart, Quand Gagner Ne Suffit Plus** — Les journalistes et experts de Canal + réunis en plateau présentent, analysent, ou résument les évènements sportifs du jour. |
-| 2027-01-01 13:28 UTC | 2027-01-01 13:40 UTC | UEFA: What you didn't see | **6th Day: Aston Villa / Paris Sg** — The show takes a close look at UEFA Champions League matches, especially through the exchanges that take place between the players on the pitch. |
-| 2027-01-01 13:40 UTC | 2027-01-01 13:43 UTC | Sports tray | **Conclusion Doc Gabart, Quand Gagner Ne Suffit Plus** — Les journalistes et experts de Canal + réunis en plateau présentent, analysent, ou résument les évènements sportifs du jour. |
-| 2027-01-01 13:43 UTC | 2027-01-01 15:25 UTC | Manchester City / Paris-SG | **Ligue Des Champions 2e Journée** — Ce match à l'Etihad Stadium s'annonce comme le premier grand test européen pour les deux écuries. Le PSG et Manchester City visent un 2e succès d'affilée en Ligue des champions. |
-| 2027-01-01 15:25 UTC | 2027-01-01 15:28 UTC | Sports tray | **Conclusion Doc Gabart, Quand Gagner Ne Suffit Plus** — Les journalistes et experts de Canal + réunis en plateau présentent, analysent, ou résument les évènements sportifs du jour. |
-| 2027-01-01 15:28 UTC | 2027-01-01 17:11 UTC | Paris-SG / FC Barcelone | **Ligue Des Champions 3e Journée** — Le choc de la 3e journée de la Ligue des champions entre le PSG et le Barça s'annonce déjà comme l'un des sommets de la phase de ligue. D'un côté, les champions d'Europe en titre, emmenés par Ousmane Dembélé et Désiré Doué. De l'autre, les champions d'Espagne et leur jeune pépite Lamine Yamal. Deux formations qui font figure de grandes favorites pour le titre en 2027. Une finale avant l'heure ? |
-| 2027-01-01 17:11 UTC | 2027-01-01 17:14 UTC | Sports tray | **Conclusion Doc Gabart, Quand Gagner Ne Suffit Plus** — Les journalistes et experts de Canal + réunis en plateau présentent, analysent, ou résument les évènements sportifs du jour. |
-| 2027-01-01 17:14 UTC | 2027-01-01 17:28 UTC | 05/06/2027 On the way to Madrid | **4e Journée : Villarreal Paris Sg** — On June 5, 2027, Madrid will be the scene of the UEFA Champions League final. This finale will mark the end of the season and will be a major event for fans! |
-| 2027-01-01 17:28 UTC | 2027-01-01 17:31 UTC | Sports tray | **Conclusion Doc Gabart, Quand Gagner Ne Suffit Plus** — Les journalistes et experts de Canal + réunis en plateau présentent, analysent, ou résument les évènements sportifs du jour. |
-| 2027-01-01 17:31 UTC | 2027-01-01 19:13 UTC | Paris-SG / AS Roma | **Ligue Des Champions 5e Journée** — Le double tenant du titre, le Paris-SG, reçoit la Roma dans le cadre de la 5e journée. Devant leur public, les Parisiens vont chercher à remporter une rencontre à leur portée. |
-| 2027-01-01 19:13 UTC | 2027-01-01 19:16 UTC | Sports tray | **Conclusion Doc Gabart, Quand Gagner Ne Suffit Plus** — Les journalistes et experts de Canal + réunis en plateau présentent, analysent, ou résument les évènements sportifs du jour. |
-| 2027-01-01 19:16 UTC | 2027-01-01 19:32 UTC | 05/06/2027 On the way to Madrid | **6th Day: Aston Villa Paris Sg** — On June 5, 2027, Madrid will be the scene of the UEFA Champions League final. This finale will mark the end of the season and will be a major event for fans! |
-| 2027-01-01 19:32 UTC | 2027-01-01 19:40 UTC | Sports tray | **Conclusion Doc Gabart, Quand Gagner Ne Suffit Plus** — Les journalistes et experts de Canal + réunis en plateau présentent, analysent, ou résument les évènements sportifs du jour. |
-| 2027-01-01 19:40 UTC | 2027-01-01 19:55 UTC | Match of ze Day | Magazine on English football. Meet with Joris Sabi for an immersion in Premier League news with reports made by CANAL+. |
-| 2027-01-01 19:55 UTC | 2027-01-01 22:01 UTC | Leeds / Everton | **Premier League 19e Journée** — Cette affiche entre Leeds et Everton ouvre le bal de la 19e journée de Premier League, marquant symboliquement la fin de la phase aller et le début de l'année civile en Angleterre. |
-| 2027-01-01 22:01 UTC | 2027-01-01 23:32 UTC | History of Boxing Day | **Foreign Stars** — The magazine deciphers the legendary English tradition of December 26: historical origins, legendary encounters and behind the scenes of the frenetic Premier League marathon experienced by players and supporters during the end-of-year holidays. |
-| 2027-01-01 23:32 UTC | 2027-01-02 01:00 UTC | History of Champions | A look back at the most beautiful matches in the history of the Champions League, with the exploits of the French clubs, Juninho's OL, the first steps of young Mbappé with AS Monaco, OM who overthrew Dortmund or even PSG closer than ever to the Grail. But also evenings on the biggest clubs in the competition (Manchester United, Real Madrid, Bayern Munich), on the biggest stars (Lionel Messi, Cristiano Ronaldo, Karim Benzema, Thierry Henry) or even thematic evenings (Remontada, fratricidal duels). |
-
-## CanalPlusLive3.fr (29 programmes)
+## CanalPlusFoot.fr (85 programmes)
 
 | Start (UTC) | Stop (UTC) | Title | Sub-title / Description |
 |---|---|---|---|
-| 2026-12-30 06:00 UTC | 2026-12-30 08:00 UTC | Experience CANAL+ events live | Experience CANAL+ events live. |
-| 2026-12-30 08:00 UTC | 2026-12-30 11:00 UTC | Experience CANAL+ events live | Experience CANAL+ events live. |
-| 2026-12-30 11:00 UTC | 2026-12-30 15:00 UTC | Experience CANAL+ events live | Experience CANAL+ events live. |
-| 2026-12-30 15:00 UTC | 2026-12-30 19:10 UTC | Experience CANAL+ events live | Experience CANAL+ events live. |
-| 2026-12-30 19:10 UTC | 2026-12-30 20:10 UTC | Upcoming: Aston Villa / Liverpool | Coming up: Aston Villa / Liverpool. |
-| 2026-12-30 20:10 UTC | 2026-12-30 22:10 UTC | Aston Villa/Liverpool | Aston Villa/Liverpool. |
-| 2026-12-30 22:10 UTC | 2026-12-30 23:10 UTC | Completed: Aston Villa / Liverpool | Finished: Aston Villa/Liverpool. |
-| 2026-12-30 23:10 UTC | 2026-12-31 06:00 UTC | Experience CANAL+ events live | Experience CANAL+ events live. |
+| 2026-12-31 00:55 UTC | 2026-12-31 06:15 UTC | End of programs | End of programs. |
+| 2026-12-31 06:15 UTC | 2026-12-31 08:00 UTC | Ipswich/Chelsea | **Football. Premier League. 18th day** — Ipswich/Chelsea. |
+| 2026-12-31 08:00 UTC | 2026-12-31 09:45 UTC | Aston Villa/Liverpool | **Football. Premier League. 18th day** — Aston Villa/Liverpool. |
+| 2026-12-31 09:45 UTC | 2026-12-31 11:28 UTC | Fulham/Arsenal | **Football. Premier League. 18th day** — Fulham/Arsenal. |
+| 2026-12-31 11:28 UTC | 2026-12-31 11:59 UTC | Sports interior | Sports interior. |
+| 2026-12-31 11:59 UTC | 2026-12-31 13:01 UTC | The sports clinic | **Ada Hegerberg** — The sports clinic. |
+| 2026-12-31 13:01 UTC | 2026-12-31 13:30 UTC | Platini | **Aldo's son** — Platini. |
+| 2026-12-31 13:30 UTC | 2026-12-31 14:02 UTC | Platini | **Become a Platini** — Platini. |
+| 2026-12-31 14:02 UTC | 2026-12-31 14:34 UTC | Platini | **Always win** — Platini. |
+| 2026-12-31 14:34 UTC | 2026-12-31 15:05 UTC | Platini | **The Haunted King** — Platini. |
+| 2026-12-31 15:05 UTC | 2026-12-31 15:33 UTC | Platini | **New worlds** — Platini. |
+| 2026-12-31 15:33 UTC | 2026-12-31 16:05 UTC | Platini | **Politics** — Platini. |
+| 2026-12-31 16:05 UTC | 2026-12-31 17:48 UTC | Marseille, the Tapie revolution | Marseille, the Tapie revolution. |
+| 2026-12-31 17:48 UTC | 2026-12-31 19:24 UTC | History of Champions | **Zinedine Zidane** — History of Champions. |
+| 2026-12-31 19:24 UTC | 2026-12-31 19:55 UTC | Football acrobats | Football acrobats. |
+| 2026-12-31 19:55 UTC | 2026-12-31 20:56 UTC | Back 2 Back - Paris in the legend | Back 2 Back - Paris in the legend. |
+| 2026-12-31 20:56 UTC | 2026-12-31 21:54 UTC | Arsenal, the quest | Arsenal, the quest. |
+| 2026-12-31 21:54 UTC | 2026-12-31 22:28 UTC | Inside Robert Pirès | Inside Robert Pirès. |
+| 2026-12-31 22:28 UTC | 2026-12-31 23:00 UTC | Cityzen Pep | **Nothing is forever** — Cityzen Pep. |
+| 2026-12-31 23:15 UTC | 2027-01-01 00:23 UTC | Giroud: The 40th birthday dinner | Giroud: The 40th birthday dinner. |
+| 2027-01-01 00:23 UTC | 2027-01-01 00:55 UTC | Canal Football Manager | **Numbers 9** — Canal Football Manager. |
+| 2027-01-01 00:55 UTC | 2027-01-01 06:38 UTC | End of programs | End of programs. |
+| 2027-01-01 06:38 UTC | 2027-01-01 07:37 UTC | Arsenal, the quest | Arsenal, the quest. |
+| 2027-01-01 07:37 UTC | 2027-01-01 09:15 UTC | FC Barcelona / Manchester City | **Football. Champions League. 6th day** — FC Barcelona / Manchester City. |
+| 2027-01-01 09:15 UTC | 2027-01-01 10:58 UTC | Arsenal/Real Madrid | **Football. Champions League. 6th day** — Arsenal/Real Madrid. |
+| 2027-01-01 10:58 UTC | 2027-01-01 12:22 UTC | History of Champions | **Luis Enrique** — History of Champions. |
+| 2027-01-01 12:22 UTC | 2027-01-01 13:25 UTC | Back 2 Back - Paris in the legend | Back 2 Back - Paris in the legend. |
+| 2027-01-01 13:25 UTC | 2027-01-01 13:28 UTC | Sports tray | Sports tray. |
+| 2027-01-01 13:28 UTC | 2027-01-01 13:40 UTC | UEFA: What you didn't see | **Paris-SG - Slovan Bratislava** — UEFA: What you haven't seen. |
+| 2027-01-01 13:40 UTC | 2027-01-01 13:43 UTC | Sports tray | Sports tray. |
+| 2027-01-01 13:43 UTC | 2027-01-01 15:25 UTC | Manchester City / Paris-SG | **Soccer. Champions League. 2nd day** — Manchester City / Paris-SG. |
+| 2027-01-01 15:25 UTC | 2027-01-01 15:28 UTC | Sports tray | Sports tray. |
+| 2027-01-01 15:28 UTC | 2027-01-01 17:11 UTC | Paris-SG / FC Barcelone | **Football. Champions League. 3rd day** — Paris-SG / FC Barcelona. |
+| 2027-01-01 17:11 UTC | 2027-01-01 17:14 UTC | Sports tray | Sports tray. |
+| 2027-01-01 17:14 UTC | 2027-01-01 17:28 UTC | 05/06/2027 On the way to Madrid | **Villarreal - Paris-SG** — 05/06/2027 On the way to Madrid. |
+| 2027-01-01 17:28 UTC | 2027-01-01 17:31 UTC | Sports tray | Sports tray. |
+| 2027-01-01 17:31 UTC | 2027-01-01 19:13 UTC | Paris-SG / AS Roma | **Football. Champions League. 5th day** — Paris-SG / AS Roma. |
+| 2027-01-01 19:13 UTC | 2027-01-01 19:16 UTC | Sports tray | Sports tray. |
+| 2027-01-01 19:16 UTC | 2027-01-01 19:33 UTC | 05/06/2027 On the way to Madrid | **6th day: Aston Villa - Paris-SG** — 05/06/2027 On the way to Madrid. |
+| 2027-01-01 19:33 UTC | 2027-01-01 19:40 UTC | Sports tray | Sports tray. |
+| 2027-01-01 19:40 UTC | 2027-01-01 19:55 UTC | Match of ze Day | Match of ze Day. |
+| 2027-01-01 19:55 UTC | 2027-01-01 22:02 UTC | Leeds United / Everton | **Football. Premier League. 19e journée** — Leeds United / Everton. |
+| 2027-01-01 22:02 UTC | 2027-01-01 23:00 UTC | History of Boxing Day | **Foreign stars** — History of Boxing Day. |
+| 2027-01-01 23:15 UTC | 2027-01-02 00:23 UTC | Giroud: The 40th birthday dinner | Giroud: The 40th birthday dinner. |
+| 2027-01-02 00:23 UTC | 2027-01-02 00:55 UTC | Canal Football Manager | **Numbers 9** — Canal Football Manager. |
+| 2027-01-02 00:55 UTC | 2027-01-02 06:38 UTC | End of programs | End of programs. |
+| 2027-01-02 06:38 UTC | 2027-01-02 07:37 UTC | Arsenal, the quest | Arsenal, the quest. |
+| 2027-01-02 07:37 UTC | 2027-01-02 09:15 UTC | FC Barcelona / Manchester City | **Football. Champions League. 6th day** — FC Barcelona / Manchester City. |
+| 2027-01-02 09:15 UTC | 2027-01-02 10:58 UTC | Arsenal/Real Madrid | **Football. Champions League. 6th day** — Arsenal/Real Madrid. |
+| 2027-01-02 10:58 UTC | 2027-01-02 12:22 UTC | History of Champions | **Luis Enrique** — History of Champions. |
+| 2027-01-02 12:22 UTC | 2027-01-02 13:25 UTC | Back 2 Back - Paris in the legend | Back 2 Back - Paris in the legend. |
+| 2027-01-02 13:25 UTC | 2027-01-02 13:28 UTC | Sports tray | Sports tray. |
+| 2027-01-02 13:28 UTC | 2027-01-02 13:40 UTC | UEFA: What you didn't see | **Paris-SG - Slovan Bratislava** — UEFA: What you haven't seen. |
+| 2027-01-02 13:40 UTC | 2027-01-02 13:43 UTC | Sports tray | Sports tray. |
+| 2027-01-02 13:43 UTC | 2027-01-02 15:25 UTC | Manchester City / Paris-SG | **Soccer. Champions League. 2nd day** — Manchester City / Paris-SG. |
+| 2027-01-02 15:25 UTC | 2027-01-02 15:28 UTC | Sports tray | Sports tray. |
+| 2027-01-02 15:28 UTC | 2027-01-02 17:11 UTC | Paris-SG / FC Barcelone | **Football. Champions League. 3rd day** — Paris-SG / FC Barcelona. |
+| 2027-01-02 17:11 UTC | 2027-01-02 17:14 UTC | Sports tray | Sports tray. |
+| 2027-01-02 17:14 UTC | 2027-01-02 17:28 UTC | 05/06/2027 On the way to Madrid | **Villarreal - Paris-SG** — 05/06/2027 On the way to Madrid. |
+| 2027-01-02 17:28 UTC | 2027-01-02 17:31 UTC | Sports tray | Sports tray. |
+| 2027-01-02 17:31 UTC | 2027-01-02 19:13 UTC | Paris-SG / AS Roma | **Football. Champions League. 5th day** — Paris-SG / AS Roma. |
+| 2027-01-02 19:13 UTC | 2027-01-02 19:16 UTC | Sports tray | Sports tray. |
+| 2027-01-02 19:16 UTC | 2027-01-02 19:33 UTC | 05/06/2027 On the way to Madrid | **6th day: Aston Villa - Paris-SG** — 05/06/2027 On the way to Madrid. |
+| 2027-01-02 19:33 UTC | 2027-01-02 19:40 UTC | Sports tray | Sports tray. |
+| 2027-01-02 19:40 UTC | 2027-01-02 19:55 UTC | Match of ze Day | Match of ze Day. |
+| 2027-01-02 19:55 UTC | 2027-01-02 22:02 UTC | Leeds United / Everton | **Football. Premier League. 19e journée** — Leeds United / Everton. |
+| 2027-01-02 22:02 UTC | 2027-01-02 23:00 UTC | History of Boxing Day | **Foreign stars** — History of Boxing Day. |
+| 2027-01-03 00:00 UTC | 2027-01-03 06:12 UTC | End of programs | End of programs. |
+| 2027-01-03 06:12 UTC | 2027-01-03 07:57 UTC | Fulham / Brighton & Hove Albion | **Soccer. Premier League. 17th day** — Fulham/Brighton & Hove Albion. |
+| 2027-01-03 07:57 UTC | 2027-01-03 09:41 UTC | Hull City/Liverpool | **Soccer. Premier League. 17th day** — Hull City/Liverpool. |
+| 2027-01-03 09:41 UTC | 2027-01-03 09:58 UTC | Kroupi Jr: Returns | Kroupi Jr: Returns. |
+| 2027-01-03 09:58 UTC | 2027-01-03 11:43 UTC | Tottenham Hotspur/Bournemouth | **Soccer. Premier League. 17th day** — Tottenham Hotspur/Bournemouth. |
+| 2027-01-03 11:43 UTC | 2027-01-03 13:27 UTC | Newcastle/Manchester City | **Soccer. Premier League. 17th day** — Newcastle/Manchester City. |
+| 2027-01-03 13:27 UTC | 2027-01-03 13:40 UTC | Split Football | **Boxing Day 2026** — Split Football. |
+| 2027-01-03 13:40 UTC | 2027-01-03 13:55 UTC | Match of ze Day | Match of ze Day. |
+| 2027-01-03 13:55 UTC | 2027-01-03 16:05 UTC | Coventry/Chelsea | **Soccer. Premier League. 17th day** — Coventry/Chelsea. |
+| 2027-01-03 16:05 UTC | 2027-01-03 16:25 UTC | Match of ze Day | Match of ze Day. |
+| 2027-01-03 16:25 UTC | 2027-01-03 18:31 UTC | Manchester United/Nottingham Forest | **Soccer. Premier League. 17th day** — Manchester United/Nottingham Forest. |
+| 2027-01-03 18:31 UTC | 2027-01-03 18:55 UTC | Match of ze Day | Match of ze Day. |
+| 2027-01-03 18:55 UTC | 2027-01-03 20:56 UTC | Crystal Palace/Arsenal | **Soccer. Premier League. 17th day** — Crystal Palace/Arsenal. |
+| 2027-01-03 20:56 UTC | 2027-01-03 21:13 UTC | Match of ze Day | Match of ze Day. |
+| 2027-01-03 21:13 UTC | 2027-01-03 22:41 UTC | History of Boxing Day | **The French** — History of Boxing Day. |
+| 2027-01-03 22:41 UTC | 2027-01-03 23:00 UTC | Coventry/Chelsea | **Soccer. Premier League. 17th day** — Coventry/Chelsea. |
+| 2027-01-04 00:25 UTC | 2027-01-04 06:29 UTC | End of programs | End of programs. |
+| 2027-01-04 06:29 UTC | 2027-01-04 08:12 UTC | Manchester United/Nottingham Forest | **Soccer. Premier League. 17th day** — Manchester United/Nottingham Forest. |
+
+## CanalPlusLive3.fr (27 programmes)
+
+| Start (UTC) | Stop (UTC) | Title | Sub-title / Description |
+|---|---|---|---|
 | 2026-12-31 06:00 UTC | 2026-12-31 08:00 UTC | Experience CANAL+ events live | Experience CANAL+ events live. |
 | 2026-12-31 08:00 UTC | 2026-12-31 11:00 UTC | Experience CANAL+ events live | Experience CANAL+ events live. |
 | 2026-12-31 11:00 UTC | 2026-12-31 15:00 UTC | Experience CANAL+ events live | Experience CANAL+ events live. |
@@ -859,27 +887,17 @@
 | 2027-01-02 18:30 UTC | 2027-01-02 23:00 UTC | Experience CANAL+ events live | Experience CANAL+ events live. |
 | 2027-01-02 23:00 UTC | 2027-01-03 06:00 UTC | Experience CANAL+ events live | Experience CANAL+ events live. |
 | 2027-01-03 06:00 UTC | 2027-01-03 08:00 UTC | Experience CANAL+ events live | Experience CANAL+ events live. |
+| 2027-01-03 08:00 UTC | 2027-01-03 11:00 UTC | Experience CANAL+ events live | Experience CANAL+ events live. |
+| 2027-01-03 11:00 UTC | 2027-01-03 15:00 UTC | Experience CANAL+ events live | Experience CANAL+ events live. |
+| 2027-01-03 15:00 UTC | 2027-01-03 19:00 UTC | Experience CANAL+ events live | Experience CANAL+ events live. |
+| 2027-01-03 19:00 UTC | 2027-01-03 23:00 UTC | Experience CANAL+ events live | Experience CANAL+ events live. |
+| 2027-01-03 23:00 UTC | 2027-01-04 06:00 UTC | Experience CANAL+ events live | Experience CANAL+ events live. |
+| 2027-01-04 06:00 UTC | 2027-01-04 08:00 UTC | Experience CANAL+ events live | Experience CANAL+ events live. |
 
-## CanalPlusPremierLeague.fr (64 programmes)
+## CanalPlusPremierLeague.fr (70 programmes)
 
 | Start (UTC) | Stop (UTC) | Title | Sub-title / Description |
 |---|---|---|---|
-| 2026-12-30 00:03 UTC | 2026-12-30 00:04 UTC | Summary Premier League | **18th day** — Summary Premier League. |
-| 2026-12-30 00:04 UTC | 2026-12-30 01:46 UTC | Tottenham/Brighton & Hove Albion | **Football. Premier League. 18th day** — Tottenham/Brighton & Hove Albion. |
-| 2026-12-30 01:46 UTC | 2026-12-30 05:00 UTC | The Premier League on Canal+ | The Premier League on Canal+. |
-| 2026-12-30 05:00 UTC | 2026-12-30 08:00 UTC | The Premier League on Canal+ | The Premier League on Canal+. |
-| 2026-12-30 08:00 UTC | 2026-12-30 11:00 UTC | The Premier League on Canal+ | The Premier League on Canal+. |
-| 2026-12-30 11:00 UTC | 2026-12-30 13:59 UTC | The Premier League on Canal+ | The Premier League on Canal+. |
-| 2026-12-30 13:59 UTC | 2026-12-30 14:00 UTC | Summary Premier League | **18th day** — Summary Premier League. |
-| 2026-12-30 14:00 UTC | 2026-12-30 15:42 UTC | Hull City/Leeds | **Football. Premier League. 18th day** — Hull City/Leeds. |
-| 2026-12-30 15:42 UTC | 2026-12-30 15:43 UTC | Summary Premier League | **18th day** — Summary Premier League. |
-| 2026-12-30 15:43 UTC | 2026-12-30 17:25 UTC | Tottenham/Brighton & Hove Albion | **Football. Premier League. 18th day** — Tottenham/Brighton & Hove Albion. |
-| 2026-12-30 17:25 UTC | 2026-12-30 17:27 UTC | Summary Premier League | **18th day** — Summary Premier League. |
-| 2026-12-30 17:27 UTC | 2026-12-30 19:09 UTC | Everton/Manchester City | **Football. Premier League. 18th day** — Everton/Manchester City. |
-| 2026-12-30 19:09 UTC | 2026-12-30 19:10 UTC | Summary Premier League | **18th day** — Summary Premier League. |
-| 2026-12-30 19:10 UTC | 2026-12-30 19:29 UTC | Sports tray | Sports tray. |
-| 2026-12-30 19:29 UTC | 2026-12-30 22:30 UTC | The Multiplex | **Football. Premier League. 18th day** — The Multiplex. |
-| 2026-12-30 22:30 UTC | 2026-12-30 23:00 UTC | Fulham/Arsenal | **Football. Premier League. 18th day** — Fulham/Arsenal. |
 | 2026-12-31 00:03 UTC | 2026-12-31 00:04 UTC | Summary Premier League | **18th day** — Summary Premier League. |
 | 2026-12-31 00:14 UTC | 2026-12-31 01:56 UTC | Manchester United/Sunderland | **Football. Premier League. 18th day** — Manchester United/Sunderland. |
 | 2026-12-31 01:56 UTC | 2026-12-31 05:00 UTC | The Premier League on Canal+ | The Premier League on Canal+. |
@@ -895,60 +913,66 @@
 | 2026-12-31 19:49 UTC | 2026-12-31 21:32 UTC | Fulham/Arsenal | **Football. Premier League. 18th day** — Fulham/Arsenal. |
 | 2026-12-31 21:32 UTC | 2026-12-31 23:00 UTC | Aston Villa/Liverpool | **Football. Premier League. 18th day** — Aston Villa/Liverpool. |
 | 2026-12-31 23:14 UTC | 2027-01-01 00:00 UTC | The Premier League on Canal+ | The Premier League on Canal+. |
-| 2027-01-01 00:03 UTC | 2027-01-01 00:04 UTC | Summary Premier League | **18th day** — Summary Premier League. |
-| 2027-01-01 00:04 UTC | 2027-01-01 01:46 UTC | Tottenham/Brighton & Hove Albion | **Football. Premier League. 18th day** — Tottenham/Brighton & Hove Albion. |
-| 2027-01-01 01:46 UTC | 2027-01-01 05:00 UTC | The Premier League on Canal+ | The Premier League on Canal+. |
+| 2027-01-01 00:00 UTC | 2027-01-01 05:00 UTC | The Premier League on Canal+ | The Premier League on Canal+. |
 | 2027-01-01 05:00 UTC | 2027-01-01 08:00 UTC | The Premier League on Canal+ | The Premier League on Canal+. |
-| 2027-01-01 08:00 UTC | 2027-01-01 11:00 UTC | The Premier League on Canal+ | The Premier League on Canal+. |
-| 2027-01-01 11:00 UTC | 2027-01-01 13:59 UTC | The Premier League on Canal+ | The Premier League on Canal+. |
-| 2027-01-01 13:59 UTC | 2027-01-01 14:00 UTC | Summary Premier League | **18th day** — Summary Premier League. |
-| 2027-01-01 14:00 UTC | 2027-01-01 15:42 UTC | Hull City/Leeds | **Football. Premier League. 18th day** — Hull City/Leeds. |
-| 2027-01-01 15:42 UTC | 2027-01-01 15:44 UTC | Summary Premier League | **18th day** — Summary Premier League. |
-| 2027-01-01 15:44 UTC | 2027-01-01 17:25 UTC | Tottenham/Brighton & Hove Albion | **Football. Premier League. 18th day** — Tottenham/Brighton & Hove Albion. |
-| 2027-01-01 17:25 UTC | 2027-01-01 17:27 UTC | Summary Premier League | **18th day** — Summary Premier League. |
-| 2027-01-01 17:27 UTC | 2027-01-01 19:09 UTC | Everton/Manchester City | **Football. Premier League. 18th day** — Everton/Manchester City. |
-| 2027-01-01 19:09 UTC | 2027-01-01 19:10 UTC | Summary Premier League | **18th day** — Summary Premier League. |
-| 2027-01-01 19:10 UTC | 2027-01-01 19:29 UTC | Sports tray | Sports tray. |
-| 2027-01-01 19:29 UTC | 2027-01-01 22:30 UTC | The Multiplex | **Football. Premier League. 18th day** — The Multiplex. |
-| 2027-01-01 22:30 UTC | 2027-01-01 23:00 UTC | Fulham/Arsenal | **Football. Premier League. 18th day** — Fulham/Arsenal. |
+| 2027-01-01 08:00 UTC | 2027-01-01 10:40 UTC | The Premier League on Canal+ | The Premier League on Canal+. |
+| 2027-01-01 10:40 UTC | 2027-01-01 10:41 UTC | Summary Premier League | **19e journée** — Summary Premier League. |
+| 2027-01-01 10:41 UTC | 2027-01-01 12:24 UTC | Leeds United / Everton | **Football. Premier League. 19e journée** — Leeds United / Everton. |
+| 2027-01-01 12:24 UTC | 2027-01-01 12:25 UTC | Summary Premier League | **19e journée** — Summary Premier League. |
+| 2027-01-01 12:25 UTC | 2027-01-01 14:36 UTC | Brighton & Hove Albion / Manchester United | **Football. Premier League. 19e journée** — Brighton & Hove Albion/Manchester United. |
+| 2027-01-01 14:36 UTC | 2027-01-01 14:59 UTC | Match of ze Day | Match of ze Day. |
+| 2027-01-01 14:59 UTC | 2027-01-01 17:03 UTC | Multiplex | **Football. Premier League. 19e journée** — Multiplex. |
+| 2027-01-01 17:03 UTC | 2027-01-01 17:25 UTC | Match of ze Day | Match of ze Day. |
+| 2027-01-01 17:25 UTC | 2027-01-01 19:32 UTC | Bournemouth/Aston Villa | **Football. Premier League. 19e journée** — Bournemouth/Aston Villa. |
+| 2027-01-01 19:32 UTC | 2027-01-01 21:16 UTC | Arsenal/Ipswich Town | **Football. Premier League. 19e journée** — Arsenal/Ipswich Town. |
+| 2027-01-01 21:16 UTC | 2027-01-01 23:00 UTC | Liverpool/Coventry City | **Football. Premier League. 19e journée** — Liverpool/Coventry City. |
 | 2027-01-02 00:00 UTC | 2027-01-02 05:00 UTC | The Premier League on Canal+ | The Premier League on Canal+. |
 | 2027-01-02 05:00 UTC | 2027-01-02 08:00 UTC | The Premier League on Canal+ | The Premier League on Canal+. |
-| 2027-01-02 08:00 UTC | 2027-01-02 10:25 UTC | The Premier League on Canal+ | The Premier League on Canal+. |
-| 2027-01-02 10:25 UTC | 2027-01-02 10:27 UTC | Summary Premier League | **19e journée** — Summary Premier League. |
-| 2027-01-02 10:27 UTC | 2027-01-02 12:09 UTC | Leeds United / Everton | **Football. Premier League. 19e journée** — Leeds United / Everton. |
-| 2027-01-02 12:09 UTC | 2027-01-02 12:10 UTC | Summary Premier League | **19e journée** — Summary Premier League. |
-| 2027-01-02 12:10 UTC | 2027-01-02 12:25 UTC | Sports Saturday | Sports Saturday. |
-| 2027-01-02 12:25 UTC | 2027-01-02 14:35 UTC | Brighton & Hove Albion / Manchester United | **Football. Premier League. 19e journée** — Brighton & Hove Albion/Manchester United. |
+| 2027-01-02 08:00 UTC | 2027-01-02 11:00 UTC | The Premier League on Canal+ | The Premier League on Canal+. |
+| 2027-01-02 11:00 UTC | 2027-01-02 11:03 UTC | The Premier League on Canal+ | The Premier League on Canal+. |
+| 2027-01-02 11:03 UTC | 2027-01-02 11:04 UTC | Summary Premier League | Summary Premier League. |
+| 2027-01-02 11:04 UTC | 2027-01-02 11:57 UTC | Premier League Review | **13th day** — Premier League Review. |
+| 2027-01-02 11:57 UTC | 2027-01-02 12:24 UTC | Summary Premier League | Summary Premier League. |
+| 2027-01-02 12:24 UTC | 2027-01-02 12:25 UTC | Summary Premier League | Summary Premier League. |
+| 2027-01-02 12:25 UTC | 2027-01-02 14:35 UTC | Chelsea/Liverpool | **Football. Premier League. 14th day** — Chelsea/Liverpool. |
 | 2027-01-02 14:35 UTC | 2027-01-02 14:59 UTC | Match of ze Day | Match of ze Day. |
 | 2027-01-02 14:59 UTC | 2027-01-02 17:02 UTC | Multiplex | **Football. Premier League. 19e journée** — Multiplex. |
 | 2027-01-02 17:02 UTC | 2027-01-02 17:25 UTC | Match of ze Day | Match of ze Day. |
-| 2027-01-02 17:25 UTC | 2027-01-02 19:54 UTC | Bournemouth/Aston Villa | **Football. Premier League. 19e journée** — Bournemouth/Aston Villa. |
-| 2027-01-02 19:54 UTC | 2027-01-02 21:38 UTC | Arsenal/Ipswich Town | **Football. Premier League. 19e journée** — Arsenal/Ipswich Town. |
-| 2027-01-02 21:38 UTC | 2027-01-02 23:00 UTC | Liverpool/Coventry City | **Football. Premier League. 19e journée** — Liverpool/Coventry City. |
-| 2027-01-02 23:23 UTC | 2027-01-03 01:05 UTC | Brighton & Hove Albion / Manchester United | **Football. Premier League. 19e journée** — Brighton & Hove Albion/Manchester United. |
-| 2027-01-03 01:05 UTC | 2027-01-03 05:00 UTC | The Premier League on Canal+ | The Premier League on Canal+. |
-| 2027-01-03 05:00 UTC | 2027-01-03 08:00 UTC | The Premier League on Canal+ | The Premier League on Canal+. |
+| 2027-01-02 17:25 UTC | 2027-01-02 19:32 UTC | Nottingham / Brighton & Hove Albion | **Football. Premier League. 14th day** — Nottingham/Brighton & Hove Albion. |
+| 2027-01-02 19:32 UTC | 2027-01-02 19:55 UTC | Match of ze Day | Match of ze Day. |
+| 2027-01-02 19:55 UTC | 2027-01-02 21:55 UTC | Football: Premier League | **Football. Premier League. 14th day** — Football: Premier League. |
+| 2027-01-02 21:55 UTC | 2027-01-02 21:56 UTC | Summary Premier League | Summary Premier League. |
+| 2027-01-02 21:56 UTC | 2027-01-02 23:00 UTC | Football: Premier League | **Football. Premier League. 14th day** — Football: Premier League. |
+| 2027-01-03 00:39 UTC | 2027-01-03 00:40 UTC | Summary Premier League | **16th day** — Summary Premier League. |
+| 2027-01-03 00:40 UTC | 2027-01-03 02:22 UTC | Liverpool/Tottenham Hotspur | **Football. Premier League. 16th day** — Liverpool/Tottenham Hotspur. |
+| 2027-01-03 02:22 UTC | 2027-01-03 05:00 UTC | The Premier League on Canal+ | The Premier League on Canal+. |
+| 2027-01-03 05:00 UTC | 2027-01-03 06:46 UTC | The Premier League on Canal+ | The Premier League on Canal+. |
+| 2027-01-03 06:46 UTC | 2027-01-03 06:47 UTC | Summary Premier League | **16th day** — Summary Premier League. |
+| 2027-01-03 06:47 UTC | 2027-01-03 08:29 UTC | Bournemouth/Coventry City | **Football. Premier League. 16th day** — Bournemouth/Coventry City. |
+| 2027-01-03 08:29 UTC | 2027-01-03 08:30 UTC | Summary Premier League | **16th day** — Summary Premier League. |
+| 2027-01-03 08:30 UTC | 2027-01-03 10:12 UTC | Leeds/Fulham | **Football. Premier League. 16th day** — Leeds/Fulham. |
+| 2027-01-03 10:12 UTC | 2027-01-03 10:13 UTC | Summary Premier League | **16th day** — Summary Premier League. |
+| 2027-01-03 10:13 UTC | 2027-01-03 11:55 UTC | Manchester City / Hull City | **Football. Premier League. 16th day** — Manchester City/Hull City. |
+| 2027-01-03 11:55 UTC | 2027-01-03 11:57 UTC | Summary Premier League | **16th day** — Summary Premier League. |
+| 2027-01-03 11:57 UTC | 2027-01-03 13:39 UTC | Liverpool/Tottenham Hotspur | **Football. Premier League. 16th day** — Liverpool/Tottenham Hotspur. |
+| 2027-01-03 13:39 UTC | 2027-01-03 13:40 UTC | Summary Premier League | **19e journée** — Summary Premier League. |
+| 2027-01-03 13:40 UTC | 2027-01-03 13:59 UTC | Match of ze Day | Match of ze Day. |
+| 2027-01-03 13:59 UTC | 2027-01-03 16:01 UTC | Multiplex | **Football. Premier League. 16th day** — Multiplex. |
+| 2027-01-03 16:01 UTC | 2027-01-03 16:10 UTC | Match of ze Day | Match of ze Day. |
+| 2027-01-03 16:10 UTC | 2027-01-03 16:30 UTC | The Match | The Match. |
+| 2027-01-03 16:30 UTC | 2027-01-03 18:26 UTC | Arsenal/Manchester United | **Football. Premier League. 16th day** — Arsenal/Manchester United. |
+| 2027-01-03 18:26 UTC | 2027-01-03 18:28 UTC | The Match | The Match. |
+| 2027-01-03 18:28 UTC | 2027-01-03 18:30 UTC | Summary Premier League | **16th day** — Summary Premier League. |
+| 2027-01-03 18:30 UTC | 2027-01-03 20:12 UTC | Brighton & Hove Albion / Ipswich Town | **Football. Premier League. 16th day** — Brighton & Hove Albion/Ipswich Town. |
+| 2027-01-03 20:12 UTC | 2027-01-03 20:13 UTC | Summary Premier League | **16th day** — Summary Premier League. |
+| 2027-01-03 20:13 UTC | 2027-01-03 21:55 UTC | Arsenal/Manchester United | **Football. Premier League. 16th day** — Arsenal/Manchester United. |
+| 2027-01-03 21:55 UTC | 2027-01-03 21:56 UTC | Summary Premier League | **16th day** — Summary Premier League. |
+| 2027-01-03 21:56 UTC | 2027-01-03 23:00 UTC | Nottingham Forest / Everton | **Football. Premier League. 16th day** — Nottingham Forest/Everton. |
 
-## CanalPlusSport.fr (55 programmes)
+## CanalPlusSport.fr (39 programmes)
 
 | Start (UTC) | Stop (UTC) | Title | Sub-title / Description |
 |---|---|---|---|
-| 2026-12-30 01:24 UTC | 2026-12-30 06:09 UTC | End of programs | **Miscellaneous** — Closure of the antenna at the end of the day's broadcasts. |
-| 2026-12-30 06:09 UTC | 2026-12-30 07:41 UTC | Sail GP: The year 2026 | **Mag. Sports** — Created in 2019, SAIL GP is one of the fastest and most technological competitions in the world of sailing. Each year, on several stages around the globe, it brings together national teams (France, Australia, New Zealand, Switzerland, USA, etc.), who compete on F50 flying catamarans capable of exceeding 100 km/h. |
-| 2026-12-30 07:41 UTC | 2026-12-30 09:28 UTC | Montpellier / Bayonne | **Top 14 13th Day** — . |
-| 2026-12-30 09:28 UTC | 2026-12-30 11:12 UTC | Pau / ASM Clermont | **Top 14 13th Day** — The match of the 13th day of Top 14 between the Section Paloise and ASM Clermont Auvergne is played at the Hameau stadium. This match opens the traditional Boxing Day. |
-| 2026-12-30 11:12 UTC | 2026-12-30 11:33 UTC | Split Rugby | **Broadcast From December 22 2026** — A noble sport par excellence, rugby is among the most popular disciplines. Guarantors of fair play, the players hide real emotions under their impressive shells. Discover great stories linked to the world of ovals in this magazine dedicated to this sport. |
-| 2026-12-30 11:33 UTC | 2026-12-30 13:25 UTC | The Top 14 odyssey | **Doc. Sports** — In August 1995, rugby was undergoing a revolution with the transition to professionalism. Today, the French rugby championship, now famous under the name Top14, has become a benchmark competition in the world. Prominent figures of the last thirty years such as Dan Carter, Serge Blanco and Antoine Dupont bear witness to the evolution of this championship by commenting on archives. |
-| 2026-12-30 13:25 UTC | 2026-12-30 14:40 UTC | The sports clinic | **Broadcast From November 17, 2026** — This monthly meeting explores the links between performance and health. Sports doctors, physiotherapists, physical trainers and psychologists analyze in depth physical and mental preparation, as well as injury prevention. Expertise and experience come together to decipher the mechanisms of performance and strategies to better understand the body and mind of athletes. |
-| 2026-12-30 14:40 UTC | 2026-12-30 15:09 UTC | Channel Rugby Manager | An innovative collection focused on tactical deciphering in rugby which gives the keys to the methods used by the greatest coaches and managers. |
-| 2026-12-30 15:09 UTC | 2026-12-30 16:09 UTC | Monday Grand Prix | **Best Of F1 2026: Kimi Antonelli, Youngest World Champion At 20** — “Grand Prix Monday” looks back in detail on the motorsport events contested the previous weekend and delivers all its latest analyses, also looking ahead to the next rounds to come. |
-| 2026-12-30 16:09 UTC | 2026-12-30 17:30 UTC | Sports interior Event | **Isack Hadjar: The X Factor** — Interior sport offers the opportunity to immerse yourself in the daily life of high-level athletes, whether during their preparation for major events or in the middle of a competition. |
-| 2026-12-30 17:30 UTC | 2026-12-30 19:20 UTC | Lion hearts | **Doc. Sports** — Two-time Indy 500 champion Dan Wheldon died in October 2011 in one of the worst accidents in Indycar history. Ten years later, Dan's two sons, Sebastian and Oliver, follow in their father's footsteps and try to overcome the pain of their loss the only way they know how: by getting behind the wheel and racing their own. Spotlight on their story and their journey. |
-| 2026-12-30 19:20 UTC | 2026-12-30 20:00 UTC | Make history | **Doc. Sports** — On November 22, 2026, Marc Marquez won his 10th motorcycle world champion title, the 8th in MotoGP. A historic mark reached the year the Spaniard retired. A look back at the 10 titles of Marquez, prodigy, precursor, reference and eternal motorcycle miracle. |
-| 2026-12-30 20:00 UTC | 2026-12-30 20:53 UTC | GR20: The Record (Aurélien Dunand-Pallaz) | **Doc. Sports** — The GR20, in Corsica, is considered one of the most difficult long-distance hiking trails in Europe. Nearly 180 km long, it crosses the island from north to south, between the municipalities of Calenzana and Conca. This documentary takes us behind the scenes of one of the most demanding trail races on the planet, between grandiose landscapes and stifling height differences, which push the sharpest athletes beyond their limits. |
-| 2026-12-30 20:53 UTC | 2026-12-30 21:24 UTC | Split | **Broadcast From December 23 2026** — Discover surprising anecdotes and great stories linked to the world of sport in this magazine. |
-| 2026-12-30 21:24 UTC | 2026-12-30 22:31 UTC | Final | **Cesta De Nadau** — Every year, the elite of the Cesta Punta meet at Jaï Alaï in Pau for the Cesta de Nadau, the great Basque pelota Christmas tournament. |
-| 2026-12-30 22:31 UTC | 2026-12-31 00:16 UTC | Regular Season - Jupiter Links / Los Angeles Golf Club | **Tgl** — After a first edition won by Atlanta Drive GC, led by Justin Thomas, Patrick Cantlay, Billy Horschel and Lucas Glover, the Tomorrow's Golf League (TGL) is playing its second season at the SoFi Center in Palm Beach Gardens. Created by Tiger Woods and Rory McIlroy, this indoor golf competition pits six teams made up of some of the best players in the world, in a format designed for the pace and intensity of the match. |
 | 2026-12-31 00:16 UTC | 2026-12-31 06:41 UTC | End of programs | **Miscellaneous** — Closure of the antenna at the end of the day's broadcasts. |
 | 2026-12-31 06:41 UTC | 2026-12-31 07:58 UTC | The sports clinic | **Broadcast From November 17, 2026** — This monthly meeting explores the links between performance and health. Sports doctors, physiotherapists, physical trainers and psychologists analyze in depth physical and mental preparation, as well as injury prevention. Expertise and experience come together to decipher the mechanisms of performance and strategies to better understand the body and mind of athletes. |
 | 2026-12-31 07:58 UTC | 2026-12-31 09:32 UTC | Toulouse / Toulon | **Top 14 13th Day** — The closing poster for the 13th day pits Stade Toulousain against RC Toulon, at the Toulouse Stadium. This Boxing Day clash marks the end of the first leg of the championship. |
@@ -989,131 +1013,42 @@
 | 2027-01-01 21:37 UTC | 2027-01-01 23:11 UTC | History of Golf Champions | **Severiano Ballesteros** — De la Ryder Cup à l'US Open en passant par le Masters d'Augusta, retour sur les plus grandes compétitions de golf et les meilleurs adeptes de la discipline. |
 | 2027-01-01 23:11 UTC | 2027-01-02 00:55 UTC | The Top 14 odyssey | **Doc. Sports** — In August 1995, rugby was undergoing a revolution with the transition to professionalism. Today, the French rugby championship, now famous under the name Top14, has become a benchmark competition in the world. Prominent figures of the last thirty years such as Dan Carter, Serge Blanco and Antoine Dupont bear witness to the evolution of this championship by commenting on archives. |
 
-## CanalPlusSport360.fr (83 programmes)
+## CanalPlusSport360.fr (27 programmes)
 
 | Start (UTC) | Stop (UTC) | Title | Sub-title / Description |
 |---|---|---|---|
-| 2026-12-30 01:51 UTC | 2026-12-30 02:56 UTC | WRC Rally: The year 2026 | **Mag. Motor Sports** — A look back at the 2026 World Rally Championship season, which crowned Elfyn Evans at the wheel of her Toyota for the first time. |
-| 2026-12-30 02:56 UTC | 2026-12-30 05:00 UTC | End of programs | **Miscellaneous** — Closure of the antenna at the end of the day's broadcasts. |
-| 2026-12-30 05:00 UTC | 2026-12-30 07:00 UTC | The news | World tour in brief and images of the latest important news from all sports in the Infosport+ news. |
-| 2026-12-30 07:00 UTC | 2026-12-30 07:37 UTC | Canal Sports Quiz | **80s** — In the Canal Sports Quiz, eight subscribers compare their knowledge, each time helped by journalists and consultants, on the major pillars of Canal+ sport: football, rugby, F1, motorcycles, golf, etc. The Canal+ talents are Hervé Mathoux, Paul Tchoukriel, Bertrand Latour, Margot Dumont, Margot Laffite, Julien Febreau, Laurent Dupin, Jules Deremble, Eric Bayle, Astrid Bard and Guilhem Garrigues. |
-| 2026-12-30 07:37 UTC | 2026-12-30 08:35 UTC | WRC Rally: The year 2026 | **Mag. Motor Sports** — A look back at the 2026 World Rally Championship season, which crowned Elfyn Evans at the wheel of her Toyota for the first time. |
-| 2026-12-30 08:35 UTC | 2026-12-30 09:37 UTC | Marquez, the big 8 | **Mag. Motor Sports** — The 2026 MotoGP season ended on November 29 in Valencia, with the coronation of the Spaniard Marc Marquez. A look back at a year full of twists and turns. |
-| 2026-12-30 09:37 UTC | 2026-12-30 11:15 UTC | Sports interior | **Broadcast of February 22 2026** — Exclusive documentaries dedicated to the stories, big and small, that drive the sporting year. On the program, a behind-the-scenes look at the greatest exploits, legendary victories and the most painful defeats. A summary of efforts, sacrifices, joy and suffering. |
-| 2026-12-30 11:15 UTC | 2026-12-30 12:00 UTC | The news | World tour in brief and images of the latest important news from all sports in the Infosport+ news. |
-| 2026-12-30 12:00 UTC | 2026-12-30 13:29 UTC | Sail GP: The year 2026 | **Mag. Sports** — Created in 2019, SAIL GP is one of the fastest and most technological competitions in the world of sailing. Each year, on several stages around the globe, it brings together national teams (France, Australia, New Zealand, Switzerland, USA, etc.), who compete on F50 flying catamarans capable of exceeding 100 km/h. |
-| 2026-12-30 13:29 UTC | 2026-12-30 14:28 UTC | The Rock of Champions | **Doc. Sports** — How was the Principality of Monaco able to produce champions in F1, rallying, sailing, tennis, horse riding, freediving, swimming, rowing, boxing, athletics, triathlon, cycling, football or rugby? How could athletes who grew up in an ultra-privileged world develop such a rage to win? The “Made in Monaco” athletes tell their stories, explain what pushes them to surpass themselves, and share the major rules of life that they have given themselves to reach the summits. |
-| 2026-12-30 14:28 UTC | 2026-12-30 14:30 UTC | Zapsport 360 | Zapsport 360 allows you to find all the significant images of recent sport, in a dynamic format: results, current competitions and spectacular sequences are there. |
-| 2026-12-30 14:30 UTC | 2026-12-30 14:45 UTC | Split WRC | **Broadcast From November 4, 2026** — Testimonials, anecdotes, technical details, original stories illustrate this immersion in the world rally championship. |
-| 2026-12-30 14:45 UTC | 2026-12-30 15:30 UTC | The news | World tour in brief and images of the latest important news from all sports in the Infosport+ news. |
-| 2026-12-30 15:30 UTC | 2026-12-30 16:08 UTC | Canal Sports Quiz | **80s** — In the Canal Sports Quiz, eight subscribers compare their knowledge, each time helped by journalists and consultants, on the major pillars of Canal+ sport: football, rugby, F1, motorcycles, golf, etc. The Canal+ talents are Hervé Mathoux, Paul Tchoukriel, Bertrand Latour, Margot Dumont, Margot Laffite, Julien Febreau, Laurent Dupin, Jules Deremble, Eric Bayle, Astrid Bard and Guilhem Garrigues. |
-| 2026-12-30 16:08 UTC | 2026-12-30 16:25 UTC | 05/06/2027 On the way to Madrid | **6th Day: Aston Villa Paris Sg** — On June 5, 2027, Madrid will be the scene of the UEFA Champions League final. This finale will mark the end of the season and will be a major event for fans! |
-| 2026-12-30 16:25 UTC | 2026-12-30 17:15 UTC | Strikers | **Hitting the Goal** — The Premier League is the most spectacular and toughest championship in the world. During this tight and hectic competition, the scorers play a vital role. The best footballers have played there, from Henry to Cristiano Ronaldo, from Drogba to Salah. This series follows the trajectory of five attackers this season: MBeumo (Manchester United), J.Kroupi (Bournemouth), NDiaye (Everton), Mateta (Crystal Palace), Rutter (Brighton). |
-| 2026-12-30 17:15 UTC | 2026-12-30 18:15 UTC | The news | World tour in brief and images of the latest important news from all sports in the Infosport+ news. |
-| 2026-12-30 18:15 UTC | 2026-12-30 18:20 UTC | Zapsport 360 | Zapsport 360 allows you to find all the significant images of recent sport, in a dynamic format: results, current competitions and spectacular sequences are there. |
-| 2026-12-30 18:20 UTC | 2026-12-30 19:25 UTC | Monday Grand Prix | **Best Of F1 2026: Kimi Antonelli, Youngest World Champion At 20** — “Grand Prix Monday” looks back in detail on the motorsport events contested the previous weekend and delivers all its latest analyses, also looking ahead to the next rounds to come. |
-| 2026-12-30 19:25 UTC | 2026-12-30 21:27 UTC | Fulham/Arsenal | **Premier League Matchday 18** — First in the championship at the end of the 14th day, Arsenal wants to defend its leadership position, and widen the gap with Manchester City. |
-| 2026-12-30 21:27 UTC | 2026-12-30 21:41 UTC | Motoring: Grand Prix Electric | **Motorsport** — Charlie Haid, Zoé Legavrian, Nans Ducuing and Sacha Valleau are competing in their first 100% electric endurance race on the Paul Ricard circuit. Fourteen cars at the start, two podiums at the finish. The CANAL+ team is playing for the Extra Team podium against the crews of Guillaume Canet, Margot Laffite and skiers Adrien Théaux and Tessa Worley. The challenge? Complete a maximum of laps in 1h45 without charging the battery. |
-| 2026-12-30 21:41 UTC | 2026-12-30 23:10 UTC | Sail GP: The year 2026 | **Mag. Sports** — Created in 2019, SAIL GP is one of the fastest and most technological competitions in the world of sailing. Each year, on several stages around the globe, it brings together national teams (France, Australia, New Zealand, Switzerland, USA, etc.), who compete on F50 flying catamarans capable of exceeding 100 km/h. |
-| 2026-12-30 23:10 UTC | 2026-12-30 23:30 UTC | Split WRC | **Historic Tour De Corsica Rally** — Testimonials, anecdotes, technical details, original stories illustrate this immersion in the world rally championship. |
-| 2026-12-30 23:30 UTC | 2026-12-31 00:00 UTC | The news | World tour in brief and images of the latest important news from all sports in the Infosport+ news. |
-| 2026-12-31 00:00 UTC | 2026-12-31 00:37 UTC | Canal Sports Quiz | **80s** — In the Canal Sports Quiz, eight subscribers compare their knowledge, each time helped by journalists and consultants, on the major pillars of Canal+ sport: football, rugby, F1, motorcycles, golf, etc. The Canal+ talents are Hervé Mathoux, Paul Tchoukriel, Bertrand Latour, Margot Dumont, Margot Laffite, Julien Febreau, Laurent Dupin, Jules Deremble, Eric Bayle, Astrid Bard and Guilhem Garrigues. |
-| 2026-12-31 00:37 UTC | 2026-12-31 00:42 UTC | Zapsport 360 | Zapsport 360 allows you to find all the significant images of recent sport, in a dynamic format: results, current competitions and spectacular sequences are there. |
-| 2026-12-31 00:42 UTC | 2026-12-31 01:40 UTC | WRC Rally: The year 2026 | **Mag. Motor Sports** — A look back at the 2026 World Rally Championship season, which crowned Elfyn Evans at the wheel of her Toyota for the first time. |
-| 2026-12-31 01:40 UTC | 2026-12-31 02:40 UTC | Monday Grand Prix | **Best Of F1 2026: Kimi Antonelli, Youngest World Champion At 20** — “Grand Prix Monday” looks back in detail on the motorsport events contested the previous weekend and delivers all its latest analyses, also looking ahead to the next rounds to come. |
-| 2026-12-31 02:40 UTC | 2026-12-31 05:00 UTC | End of programs | **Miscellaneous** — Closure of the antenna at the end of the day's broadcasts. |
-| 2026-12-31 05:00 UTC | 2026-12-31 07:00 UTC | The news | World tour in brief and images of the latest important news from all sports in the Infosport+ news. |
-| 2026-12-31 07:00 UTC | 2026-12-31 07:06 UTC | Zapsport 360 | Zapsport 360 allows you to find all the significant images of recent sport, in a dynamic format: results, current competitions and spectacular sequences are there. |
-| 2026-12-31 07:06 UTC | 2026-12-31 09:07 UTC | Valencia Trials. The highlights | **Preseason Testing** — MotoGP is already starting on CANAL+: experience the pre-season up close with the riders! |
-| 2026-12-31 09:07 UTC | 2026-12-31 09:23 UTC | Marc Marquez, the farewell of a legend | **Doc. Sports** — In Valencia, Marc Márquez announces his retirement from MotoGP and competes in his last race. The champion with 10 world titles, applauded by the public, finished 3rd under a shower of emotions, greeting his fans and thanking the sport which gave him everything. |
-| 2026-12-31 09:23 UTC | 2026-12-31 09:56 UTC | Regular season - Boston Common Golf / Detroit | **Tgl** — After a first edition won by Atlanta Drive GC, led by Justin Thomas, Patrick Cantlay, Billy Horschel and Lucas Glover, the Tomorrow's Golf League (TGL) is playing its second season at the SoFi Center in Palm Beach Gardens. Created by Tiger Woods and Rory McIlroy, this indoor golf competition pits six teams made up of some of the best players in the world, in a format designed for the pace and intensity of the match. |
-| 2026-12-31 09:56 UTC | 2026-12-31 10:06 UTC | Split WRC | **Historic Tour De Corsica Rally** — Testimonials, anecdotes, technical details, original stories illustrate this immersion in the world rally championship. |
-| 2026-12-31 10:06 UTC | 2026-12-31 11:09 UTC | WRC Rally: The year 2026 | **Mag. Motor Sports** — A look back at the 2026 World Rally Championship season, which crowned Elfyn Evans at the wheel of her Toyota for the first time. |
-| 2026-12-31 11:09 UTC | 2026-12-31 11:15 UTC | Zapsport 360 | Zapsport 360 allows you to find all the significant images of recent sport, in a dynamic format: results, current competitions and spectacular sequences are there. |
-| 2026-12-31 11:15 UTC | 2026-12-31 12:00 UTC | The news | World tour in brief and images of the latest important news from all sports in the Infosport+ news. |
-| 2026-12-31 12:00 UTC | 2026-12-31 12:30 UTC | Sports interior | **Broadcast From April 18, 2026** — Exclusive documentaries dedicated to the stories, big and small, that drive the sporting year. On the program, a behind-the-scenes look at the greatest exploits, legendary victories and the most painful defeats. A summary of efforts, sacrifices, joy and suffering. |
-| 2026-12-31 12:30 UTC | 2026-12-31 13:38 UTC | The sports clinic | **Jimmy Gressier** — This monthly meeting explores the links between performance and health. Sports doctors, physiotherapists, physical trainers and psychologists analyze in depth physical and mental preparation, as well as injury prevention. Expertise and experience come together to decipher the mechanisms of performance and strategies to better understand the body and mind of athletes. |
-| 2026-12-31 13:38 UTC | 2026-12-31 13:41 UTC | Zapsport 360 | Zapsport 360 allows you to find all the significant images of recent sport, in a dynamic format: results, current competitions and spectacular sequences are there. |
-| 2026-12-31 13:41 UTC | 2026-12-31 14:45 UTC | Monday Grand Prix | **Best Of F1 2026: Kimi Antonelli, Youngest World Champion At 20** — “Grand Prix Monday” looks back in detail on the motorsport events contested the previous weekend and delivers all its latest analyses, also looking ahead to the next rounds to come. |
-| 2026-12-31 14:45 UTC | 2026-12-31 15:30 UTC | The news | World tour in brief and images of the latest important news from all sports in the Infosport+ news. |
-| 2026-12-31 15:30 UTC | 2026-12-31 16:11 UTC | Canal Sports Quiz | **80s** — In the Canal Sports Quiz, eight subscribers compare their knowledge, each time helped by journalists and consultants, on the major pillars of Canal+ sport: football, rugby, F1, motorcycles, golf, etc. The Canal+ talents are Hervé Mathoux, Paul Tchoukriel, Bertrand Latour, Margot Dumont, Margot Laffite, Julien Febreau, Laurent Dupin, Jules Deremble, Eric Bayle, Astrid Bard and Guilhem Garrigues. |
-| 2026-12-31 16:11 UTC | 2026-12-31 16:27 UTC | 05/06/2027 On the way to Madrid | **Matchday 6: Arsenal Real Madrid** — On June 5, 2027, Madrid will be the scene of the UEFA Champions League final. This finale will mark the end of the season and will be a major event for fans! |
-| 2026-12-31 16:27 UTC | 2026-12-31 17:11 UTC | Strikers | **Born scorers?** — The Premier League is the most spectacular and toughest championship in the world. During this tight and hectic competition, the scorers play a vital role. The best footballers have played there, from Henry to Cristiano Ronaldo, from Drogba to Salah. This series follows the trajectory of five attackers this season: MBeumo (Manchester United), J.Kroupi (Bournemouth), NDiaye (Everton), Mateta (Crystal Palace), Rutter (Brighton). |
-| 2026-12-31 17:11 UTC | 2026-12-31 17:15 UTC | Zapsport 360 | Zapsport 360 allows you to find all the significant images of recent sport, in a dynamic format: results, current competitions and spectacular sequences are there. |
-| 2026-12-31 17:15 UTC | 2026-12-31 18:00 UTC | The news | World tour in brief and images of the latest important news from all sports in the Infosport+ news. |
-| 2026-12-31 18:00 UTC | 2026-12-31 19:33 UTC | Jean Todt, the method | **Doc. Sports** — Jean Todt is one of the most important figures in motorsport in the world, and in sport in general. Wherever he went, he instilled the culture of work and victory, as co-driver, boss of Peugeot Sport, then of Scuderia Ferrari, and finally president of the FIA. Since the start of his career, he has aroused admiration, respect, sometimes jealousy, but also fantasy, as the man is secretive and rarely opens up. Jean Todt has opened the doors of his daily newspaper to Canal+ since December 2021. |
-| 2026-12-31 19:33 UTC | 2026-12-31 20:04 UTC | Formula 1: The factory of dreams | **Doc. Sports** — Formula 1® is not just a race. It’s a story that is written before the cars even hit the track. An epic story told since 2013 and the arrival of F1 on Canal+ by the Trailers service, now recognized throughout the paddock thanks to its innovative concepts and unique ideas. To the rhythm of the seasons, battles on the track and other historical exploits, delve behind the scenes of the “dream factory”. |
-| 2026-12-31 20:04 UTC | 2026-12-31 21:05 UTC | Antonelli, the advent | **The F1 year 2026** — The 2026 F1 season, marked by a major technical revolution, ended on December 6 in Abu Dhabi. She saw the coronation of the young Italian driver Kimi Antonelli (Mercedes). |
-| 2026-12-31 21:05 UTC | 2026-12-31 22:06 UTC | Monday Grand Prix | **Best Of F1 2026: Kimi Antonelli, Youngest World Champion At 20** — “Grand Prix Monday” looks back in detail on the motorsport events contested the previous weekend and delivers all its latest analyses, also looking ahead to the next rounds to come. |
-| 2026-12-31 22:06 UTC | 2026-12-31 23:15 UTC | Trophy ceremony | **Valencia Grand Prix** — The 2026 MotoGP season ended in Valencia with the traditional trophy ceremony, organized after the final Grand Prix of the championship. An evening of rewards and emotions, marked in particular by the coronation of Marc Marquez, the Spanish champion who bows out and leaves his sport after winning his eighth world title in the premier motorcycle category. |
-| 2026-12-31 23:15 UTC | 2026-12-31 23:45 UTC | The news | World tour in brief and images of the latest important news from all sports in the Infosport+ news. |
-| 2026-12-31 23:45 UTC | 2026-12-31 23:48 UTC | Zapsport 360 | Zapsport 360 allows you to find all the significant images of recent sport, in a dynamic format: results, current competitions and spectacular sequences are there. |
-| 2026-12-31 23:48 UTC | 2027-01-01 01:19 UTC | Sail GP: The year 2026 | **Mag. Sports** — Created in 2019, SAIL GP is one of the fastest and most technological competitions in the world of sailing. Each year, on several stages around the globe, it brings together national teams (France, Australia, New Zealand, Switzerland, USA, etc.), who compete on F50 flying catamarans capable of exceeding 100 km/h. |
-| 2027-01-01 01:19 UTC | 2027-01-01 02:00 UTC | Canal Sports Quiz | **80s** — In the Canal Sports Quiz, eight subscribers compare their knowledge, each time helped by journalists and consultants, on the major pillars of Canal+ sport: football, rugby, F1, motorcycles, golf, etc. The Canal+ talents are Hervé Mathoux, Paul Tchoukriel, Bertrand Latour, Margot Dumont, Margot Laffite, Julien Febreau, Laurent Dupin, Jules Deremble, Eric Bayle, Astrid Bard and Guilhem Garrigues. |
-| 2027-01-01 02:00 UTC | 2027-01-01 03:00 UTC | Antonelli, the advent | **The F1 year 2026** — The 2026 F1 season, marked by a major technical revolution, ended on December 6 in Abu Dhabi. She saw the coronation of the young Italian driver Kimi Antonelli (Mercedes). |
-| 2027-01-01 03:00 UTC | 2027-01-01 05:00 UTC | End of programs | **Miscellaneous** — Closure of the antenna at the end of the day's broadcasts. |
-| 2027-01-01 05:00 UTC | 2027-01-01 07:00 UTC | The news | World tour in brief and images of the latest important news from all sports in the Infosport+ news. |
-| 2027-01-01 07:00 UTC | 2027-01-01 07:28 UTC | Formula 1: The factory of dreams | **Doc. Sports** — Formula 1® is not just a race. It’s a story that is written before the cars even hit the track. An epic story told since 2013 and the arrival of F1 on Canal+ by the Trailers service, now recognized throughout the paddock thanks to its innovative concepts and unique ideas. To the rhythm of the seasons, battles on the track and other historical exploits, delve behind the scenes of the “dream factory”. |
-| 2027-01-01 07:28 UTC | 2027-01-01 08:33 UTC | Antonelli, the advent | **The F1 year 2026** — The 2026 F1 season, marked by a major technical revolution, ended on December 6 in Abu Dhabi. She saw the coronation of the young Italian driver Kimi Antonelli (Mercedes). |
-| 2027-01-01 08:33 UTC | 2027-01-01 09:36 UTC | Monday Grand Prix | **Best Of F1 2026: Kimi Antonelli, Youngest World Champion At 20** — “Grand Prix Monday” looks back in detail on the motorsport events contested the previous weekend and delivers all its latest analyses, also looking ahead to the next rounds to come. |
-| 2027-01-01 09:36 UTC | 2027-01-01 09:44 UTC | Split WRC | **Broadcast From November 4, 2026** — Testimonials, anecdotes, technical details, original stories illustrate this immersion in the world rally championship. |
-| 2027-01-01 09:44 UTC | 2027-01-01 10:50 UTC | Trail 360 | **Trail 360 : Bilan 2026, Record Du Gr20 Et Victoires À La Saintélyon** — Trail 360 returns with experts and guests to an ultra trail race and deciphers the preparation for such an event, as well as news on the discipline. |
-| 2027-01-01 10:50 UTC | 2027-01-01 11:15 UTC | Sports interior | **Broadcast From April 18, 2026** — Exclusive documentaries dedicated to the stories, big and small, that drive the sporting year. On the program, a behind-the-scenes look at the greatest exploits, legendary victories and the most painful defeats. A summary of efforts, sacrifices, joy and suffering. |
-| 2027-01-01 11:15 UTC | 2027-01-01 12:00 UTC | The news | World tour in brief and images of the latest important news from all sports in the Infosport+ news. |
-| 2027-01-01 12:00 UTC | 2027-01-01 12:41 UTC | Canal Sports Quiz | **80s** — In the Canal Sports Quiz, eight subscribers compare their knowledge, each time helped by journalists and consultants, on the major pillars of Canal+ sport: football, rugby, F1, motorcycles, golf, etc. The Canal+ talents are Hervé Mathoux, Paul Tchoukriel, Bertrand Latour, Margot Dumont, Margot Laffite, Julien Febreau, Laurent Dupin, Jules Deremble, Eric Bayle, Astrid Bard and Guilhem Garrigues. |
-| 2027-01-01 12:41 UTC | 2027-01-01 14:24 UTC | Marseille, the Tapie revolution | **Doc. Sports** — In 1986, when Olympique de Marseille was once again bankrupt, Gaston Deferre met Bernard Tapie at the Russian embassy. Everything is happening very quickly: a revolution will shake up OM and all of French football. Three years later he achieved the French Cup and Championship double, with Gérard Gili, Eric Di Meco and Jean-Pierre Papin. |
-| 2027-01-01 14:24 UTC | 2027-01-01 14:30 UTC | Zapsport 360 | Zapsport 360 allows you to find all the significant images of recent sport, in a dynamic format: results, current competitions and spectacular sequences are there. |
-| 2027-01-01 14:30 UTC | 2027-01-01 15:30 UTC | The news | World tour in brief and images of the latest important news from all sports in the Infosport+ news. |
-| 2027-01-01 15:30 UTC | 2027-01-01 15:57 UTC | Football acrobats | **Doc. Sports** — “Bicycle”, “scissor”: the names may vary but the acrobatics to which they refer have propelled football to the rank of art. The moment is brief, unique. The moment and the gesture are suspended, in time and in the air. Amara Simba, Jean-Pierre Papin, Olivier Giroud, Djibril Cissé, Lilian Laslandes, Eugénie Le Sommer, Camille Abily tell their lives as “Football Acrobats”. |
-| 2027-01-01 15:57 UTC | 2027-01-01 16:28 UTC | La boutique | Un magazine sportif dédié à l'univers du football qui propose des focus sur l'actualité, des débats et des interviews exclusives de personnalités liées à la discipline. |
-| 2027-01-01 16:28 UTC | 2027-01-01 17:11 UTC | Strikers | **Dans La Tempête** — The Premier League is the most spectacular and toughest championship in the world. During this tight and hectic competition, the scorers play a vital role. The best footballers have played there, from Henry to Cristiano Ronaldo, from Drogba to Salah. This series follows the trajectory of five attackers this season: MBeumo (Manchester United), J.Kroupi (Bournemouth), NDiaye (Everton), Mateta (Crystal Palace), Rutter (Brighton). |
-| 2027-01-01 17:11 UTC | 2027-01-01 17:15 UTC | Zapsport 360 | Zapsport 360 allows you to find all the significant images of recent sport, in a dynamic format: results, current competitions and spectacular sequences are there. |
-| 2027-01-01 17:15 UTC | 2027-01-01 18:00 UTC | The news | World tour in brief and images of the latest important news from all sports in the Infosport+ news. |
-| 2027-01-01 18:00 UTC | 2027-01-01 19:33 UTC | Sail GP: The year 2026 | **Mag. Sports** — Created in 2019, SAIL GP is one of the fastest and most technological competitions in the world of sailing. Each year, on several stages around the globe, it brings together national teams (France, Australia, New Zealand, Switzerland, USA, etc.), who compete on F50 flying catamarans capable of exceeding 100 km/h. |
-| 2027-01-01 19:33 UTC | 2027-01-01 20:05 UTC | Sports interior | **Broadcast From December 5 2026** — Interior sport offers the opportunity to immerse yourself in the daily life of high-level athletes, whether during their preparation for major events or in the middle of a competition. |
-| 2027-01-01 20:05 UTC | 2027-01-01 21:37 UTC | Laure ! Laure ! Laure ! | **Doc. Sports** — 15 août 2004. Vingt ans avant les exploits de Léon Marchand, les Français tombent amoureux d'une prodige de la natation, médaillée d'or lors des Jeux olympiques d'Athènes. Laure Manaudou n'a alors que 17 ans et semble promise au plus bel avenir sportif. Mais rien ne va se passer comme prévu. Vingt ans plus tard, Laure se confronte à sa propre histoire et livre un témoignage intime et inédit. |
-| 2027-01-01 21:37 UTC | 2027-01-01 23:15 UTC | The sports clinic | **Emission Du 03 Févr. 2026** — This monthly meeting explores the links between performance and health. Sports doctors, physiotherapists, physical trainers and psychologists analyze in depth physical and mental preparation, as well as injury prevention. Expertise and experience come together to decipher the mechanisms of performance and strategies to better understand the body and mind of athletes. |
-| 2027-01-01 23:15 UTC | 2027-01-02 00:00 UTC | The news | World tour in brief and images of the latest important news from all sports in the Infosport+ news. |
-| 2027-01-02 00:00 UTC | 2027-01-02 01:05 UTC | Antonelli, the advent | **The F1 year 2026** — The 2026 F1 season, marked by a major technical revolution, ended on December 6 in Abu Dhabi. She saw the coronation of the young Italian driver Kimi Antonelli (Mercedes). |
-| 2027-01-02 01:05 UTC | 2027-01-02 03:05 UTC | Valencia Trials. The highlights | **Preseason Testing** — MotoGP is already starting on CANAL+: experience the pre-season up close with the riders! |
+| 2026-12-31 22:06 UTC | 2026-12-31 23:15 UTC | Valencia Grand Prix | The 2026 MotoGP season ended in Valencia with the traditional trophy ceremony, organized after the final Grand Prix of the championship. An evening of rewards and emotions, marked in particular by the coronation of Marc Marquez, the Spanish champion who bows out and leaves his sport after winning his eighth world title in the premier motorcycle category. |
+| 2026-12-31 23:15 UTC | 2026-12-31 23:45 UTC | The news |  |
+| 2026-12-31 23:45 UTC | 2026-12-31 23:48 UTC | Zapsport 360 |  |
+| 2026-12-31 23:48 UTC | 2027-01-01 01:19 UTC | SailGP |  |
+| 2027-01-01 01:19 UTC | 2027-01-01 02:00 UTC | Canal Sports Quiz |  |
+| 2027-01-01 02:00 UTC | 2027-01-01 03:00 UTC | The F1 year 2026 |  |
+| 2027-01-01 03:00 UTC | 2027-01-01 07:00 UTC | End of programs |  |
+| 2027-01-01 07:00 UTC | 2027-01-01 07:28 UTC | Formula 1: The factory of dreams |  |
+| 2027-01-01 07:28 UTC | 2027-01-01 08:33 UTC | The F1 year 2026 |  |
+| 2027-01-01 08:33 UTC | 2027-01-01 09:36 UTC | Monday Grand Prix |  |
+| 2027-01-01 09:36 UTC | 2027-01-01 09:44 UTC | Split WRC |  |
+| 2027-01-01 09:44 UTC | 2027-01-01 10:50 UTC | Trail 360 |  |
+| 2027-01-01 10:50 UTC | 2027-01-01 11:15 UTC | Sports interior | Four years after a second place on the UTMB, Camille Bruyas wants to return to the most legendary event in Ultratrail. But a few months before departure, extreme leg pain threatened his performance and made him lose the desire to run. A look behind the scenes of a human and sporting exploit, beyond doubt and suffering. |
+| 2027-01-01 11:15 UTC | 2027-01-01 12:00 UTC | The news |  |
+| 2027-01-01 12:00 UTC | 2027-01-01 12:41 UTC | Canal Sports Quiz |  |
+| 2027-01-01 12:41 UTC | 2027-01-01 14:24 UTC | Marseille, the Tapie revolution |  |
+| 2027-01-01 14:24 UTC | 2027-01-01 14:30 UTC | Zapsport 360 |  |
+| 2027-01-01 14:30 UTC | 2027-01-01 15:30 UTC | The news |  |
+| 2027-01-01 15:30 UTC | 2027-01-01 15:57 UTC | Football acrobats | Bicycle, scissor: the names may vary but the acrobatics to which they refer have propelled football to the rank of art. The moment is brief, unique. The moment and the gesture are suspended, in time and in the air. Amara Simba, Jean-Pierre Papin, Olivier Giroud, Djibril Cissé, Lilian Laslandes, Eugénie Le Sommer, Camille Abily tell their lives as football acrobats. |
+| 2027-01-01 15:57 UTC | 2027-01-01 16:28 UTC | La boutique | In this second episode of La Boutique, former French international Robert Pirès finds the jerseys from the greatest moments of his career. From the madness of the Vélodrome stadium to the 1998 World Cup with the Blues, without forgetting the Arsenal Invincibles, who won the 2004 title without losing a single match. |
+| 2027-01-01 16:28 UTC | 2027-01-01 17:11 UTC | Strikers |  |
+| 2027-01-01 17:11 UTC | 2027-01-01 17:15 UTC | Zapsport 360 |  |
+| 2027-01-01 17:15 UTC | 2027-01-01 18:00 UTC | The news |  |
+| 2027-01-01 18:00 UTC | 2027-01-01 19:33 UTC | SailGP |  |
+| 2027-01-01 19:33 UTC | 2027-01-01 20:05 UTC | Sports interior | Swim 1.6 km in a swimsuit, in water less than 5 degrees, in the frozen expanses of the Arctic: this is the challenge that Marion Joffle has set for herself in 2022! After a first attempt stopped 50 meters from the finish, suffering from hypothermia and on the verge of drowning, the 27-year-old from Normandy left to try her luck again four years later, despite the trauma. An extraordinary adventure where each movement could be the last. A report by Antoine Huguet and Quentin Monaton. |
+| 2027-01-01 20:05 UTC | 2027-01-01 21:37 UTC | Laure ! Laure ! Laure ! |  |
+| 2027-01-01 21:37 UTC | 2027-01-01 23:59 UTC | The sports clinic |  |
 
-## DigiSport1.ro (112 programmes)
+## DigiSport1.ro (113 programmes)
 
 | Start (UTC) | Stop (UTC) | Title | Sub-title / Description |
 |---|---|---|---|
-| 2026-12-31 05:00 UTC | 2026-12-31 05:19 UTC | Digi Sport news |  |
-| 2026-12-31 05:20 UTC | 2026-12-31 05:39 UTC | Digi Sport news |  |
-| 2026-12-31 05:40 UTC | 2026-12-31 05:59 UTC | Digi Sport news |  |
-| 2026-12-31 06:00 UTC | 2026-12-31 06:19 UTC | Digi Sport news |  |
-| 2026-12-31 06:20 UTC | 2026-12-31 06:39 UTC | Digi Sport news |  |
-| 2026-12-31 06:40 UTC | 2026-12-31 06:59 UTC | Digi Sport news |  |
-| 2026-12-31 07:00 UTC | 2026-12-31 07:19 UTC | Digi Sport news |  |
-| 2026-12-31 07:20 UTC | 2026-12-31 07:39 UTC | Digi Sport news |  |
-| 2026-12-31 07:40 UTC | 2026-12-31 07:59 UTC | Digi Sport news |  |
-| 2026-12-31 08:00 UTC | 2026-12-31 08:14 UTC | Digi Sport news |  |
-| 2026-12-31 08:15 UTC | 2026-12-31 08:59 UTC | Digi Sport League |  |
-| 2026-12-31 09:00 UTC | 2026-12-31 09:14 UTC | Digi Sport news |  |
-| 2026-12-31 09:15 UTC | 2026-12-31 09:59 UTC | Digi Sport League |  |
-| 2026-12-31 10:00 UTC | 2026-12-31 10:14 UTC | Digi Sport news |  |
-| 2026-12-31 10:15 UTC | 2026-12-31 10:59 UTC | Football Club |  |
-| 2026-12-31 11:00 UTC | 2026-12-31 11:14 UTC | Digi Sport news |  |
-| 2026-12-31 11:15 UTC | 2026-12-31 11:59 UTC | Football Club |  |
-| 2026-12-31 12:00 UTC | 2026-12-31 12:29 UTC | Digi Sport news |  |
-| 2026-12-31 12:30 UTC | 2026-12-31 13:59 UTC | Digi Sport Special |  |
-| 2026-12-31 14:00 UTC | 2026-12-31 14:29 UTC | Digi Sport news |  |
-| 2026-12-31 14:30 UTC | 2026-12-31 15:59 UTC | Digi Sport League |  |
-| 2026-12-31 16:00 UTC | 2026-12-31 16:29 UTC | Digi Sport news |  |
-| 2026-12-31 16:30 UTC | 2026-12-31 17:59 UTC | Football Club |  |
-| 2026-12-31 18:00 UTC | 2026-12-31 18:29 UTC | Digi Sport news |  |
-| 2026-12-31 18:30 UTC | 2026-12-31 19:29 UTC | PREMIERE Interviews Digi Sport Guest: Rica Raducanu |  |
-| 2026-12-31 19:30 UTC | 2026-12-31 19:59 UTC | Digi Sport news |  |
-| 2026-12-31 20:00 UTC | 2026-12-31 21:29 UTC | Documentary: Only us. Cristian Chivu's event |  |
-| 2026-12-31 21:30 UTC | 2026-12-31 21:59 UTC | Digi Sport news |  |
-| 2026-12-31 22:00 UTC | 2026-12-31 23:29 UTC | European Football Retrospective |  |
-| 2026-12-31 23:30 UTC | 2027-01-01 00:59 UTC | Retrospective Digi Sport League |  |
-| 2027-01-01 01:00 UTC | 2027-01-01 02:29 UTC | Football Club Retrospective |  |
-| 2027-01-01 02:30 UTC | 2027-01-01 03:29 UTC | Digi Sport Special Retrospective |  |
-| 2027-01-01 03:30 UTC | 2027-01-01 05:19 UTC | Interviews Digi Sport Guest: Rica Raducanu |  |
 | 2027-01-01 05:20 UTC | 2027-01-01 05:39 UTC | Digi Sport news |  |
 | 2027-01-01 05:40 UTC | 2027-01-01 05:59 UTC | Digi Sport news |  |
 | 2027-01-01 06:00 UTC | 2027-01-01 06:19 UTC | Digi Sport news |  |
@@ -1193,36 +1128,45 @@
 | 2027-01-03 06:40 UTC | 2027-01-03 06:59 UTC | Digi Sport news |  |
 | 2027-01-03 07:00 UTC | 2027-01-03 07:19 UTC | Digi Sport news |  |
 | 2027-01-03 07:20 UTC | 2027-01-03 07:39 UTC | Digi Sport news |  |
+| 2027-01-03 07:40 UTC | 2027-01-03 07:59 UTC | Digi Sport news |  |
+| 2027-01-03 08:00 UTC | 2027-01-03 09:29 UTC | LIVE Digi Sports Morning |  |
+| 2027-01-03 09:30 UTC | 2027-01-03 09:59 UTC | Digi Sport news |  |
+| 2027-01-03 10:00 UTC | 2027-01-03 10:59 UTC | LIVE Tennis Aces |  |
+| 2027-01-03 11:00 UTC | 2027-01-03 11:29 UTC | Digi Sport news |  |
+| 2027-01-03 11:30 UTC | 2027-01-03 12:14 UTC | LIVE Serie A: Inter-Sassuolo Round 17 |  |
+| 2027-01-03 12:15 UTC | 2027-01-03 12:29 UTC | Digi Sport news |  |
+| 2027-01-03 12:30 UTC | 2027-01-03 13:29 UTC | LIVE Serie A: Inter-Sassuolo Round 17 |  |
+| 2027-01-03 13:30 UTC | 2027-01-03 14:59 UTC | LIVE European Football |  |
+| 2027-01-03 15:00 UTC | 2027-01-03 15:14 UTC | LIVE Digi Sport News |  |
+| 2027-01-03 15:15 UTC | 2027-01-03 15:59 UTC | LIVE La Liga: Real Madrid-Getafe Stage 18 |  |
+| 2027-01-03 16:00 UTC | 2027-01-03 17:14 UTC | LIVE Digi Sport News |  |
+| 2027-01-03 17:15 UTC | 2027-01-03 17:44 UTC | LIVE Digi Sport News |  |
+| 2027-01-03 17:45 UTC | 2027-01-03 19:14 UTC | LIVE Digi Sport Special |  |
+| 2027-01-03 19:15 UTC | 2027-01-03 19:44 UTC | LIVE Digi Sport News |  |
+| 2027-01-03 19:45 UTC | 2027-01-03 20:29 UTC | LIVE Serie A: Juventus-Bologna Stage 17 |  |
+| 2027-01-03 20:30 UTC | 2027-01-03 20:44 UTC | Digi Sport news |  |
+| 2027-01-03 20:45 UTC | 2027-01-03 21:44 UTC | LIVE Serie A: Juventus-Bologna Stage 17 |  |
+| 2027-01-03 21:45 UTC | 2027-01-03 21:59 UTC | Digi Sport news |  |
+| 2027-01-03 22:00 UTC | 2027-01-03 22:59 UTC | European football |  |
+| 2027-01-03 23:00 UTC | 2027-01-04 00:29 UTC | Digi Sport Special |  |
+| 2027-01-04 00:30 UTC | 2027-01-04 00:44 UTC | Digi Sport news |  |
+| 2027-01-04 00:45 UTC | 2027-01-04 02:29 UTC | La Liga: Real Madrid-Getafe Stage 18 |  |
+| 2027-01-04 02:30 UTC | 2027-01-04 03:29 UTC | European football |  |
+| 2027-01-04 03:30 UTC | 2027-01-04 04:59 UTC | Digi Sport Special |  |
+| 2027-01-04 05:00 UTC | 2027-01-04 05:19 UTC | Digi Sport news |  |
+| 2027-01-04 05:20 UTC | 2027-01-04 05:39 UTC | Digi Sport news |  |
+| 2027-01-04 05:40 UTC | 2027-01-04 05:59 UTC | Digi Sport news |  |
+| 2027-01-04 06:00 UTC | 2027-01-04 06:19 UTC | Digi Sport news |  |
+| 2027-01-04 06:20 UTC | 2027-01-04 06:39 UTC | Digi Sport news |  |
+| 2027-01-04 06:40 UTC | 2027-01-04 06:59 UTC | Digi Sport news |  |
+| 2027-01-04 07:00 UTC | 2027-01-04 07:19 UTC | Digi Sport news |  |
+| 2027-01-04 07:20 UTC | 2027-01-04 07:39 UTC | Digi Sport news |  |
+| 2027-01-04 07:40 UTC | 2027-01-04 07:59 UTC | Digi Sport news |  |
 
-## DigiSport2.ro (55 programmes)
+## DigiSport2.ro (47 programmes)
 
 | Start (UTC) | Stop (UTC) | Title | Sub-title / Description |
 |---|---|---|---|
-| 2026-12-31 05:00 UTC | 2026-12-31 05:59 UTC | Bundesliga: Summary Round 12 |  |
-| 2026-12-31 06:00 UTC | 2026-12-31 06:59 UTC | Serie A: Summary Round 14 |  |
-| 2026-12-31 07:00 UTC | 2026-12-31 07:44 UTC | La Liga: Summary Stage 15 |  |
-| 2026-12-31 07:45 UTC | 2026-12-31 08:29 UTC | Superliga: Stage Summaries Stage 15 |  |
-| 2026-12-31 08:30 UTC | 2026-12-31 09:29 UTC | Bundesliga: Summary Round 13 |  |
-| 2026-12-31 09:30 UTC | 2026-12-31 10:29 UTC | Serie A: Summary Stage 15 |  |
-| 2026-12-31 10:30 UTC | 2026-12-31 11:29 UTC | La Liga: Summary Stage 16 |  |
-| 2026-12-31 11:30 UTC | 2026-12-31 12:14 UTC | Superliga: Stage Summaries Stage 16 |  |
-| 2026-12-31 12:15 UTC | 2026-12-31 13:14 UTC | Serie A: Summary Round 16 |  |
-| 2026-12-31 13:15 UTC | 2026-12-31 14:14 UTC | La Liga: Summary Stage 17 |  |
-| 2026-12-31 14:15 UTC | 2026-12-31 14:59 UTC | Superliga: Stage Summaries Stage 17 |  |
-| 2026-12-31 15:00 UTC | 2026-12-31 15:44 UTC | Summaries UEFA Europa League stage 6 / Conference League stage 5 |  |
-| 2026-12-31 15:45 UTC | 2026-12-31 16:44 UTC | Bundesliga: Special Midseason Review |  |
-| 2026-12-31 16:45 UTC | 2026-12-31 17:29 UTC | Champions League: Stage Summaries Stage 6 |  |
-| 2026-12-31 17:30 UTC | 2026-12-31 18:29 UTC | Champions League: Stage Summaries Stage 6 |  |
-| 2026-12-31 18:30 UTC | 2026-12-31 19:14 UTC | Conference League: Summaries Stage 6 |  |
-| 2026-12-31 19:15 UTC | 2026-12-31 19:59 UTC | Champions League: Classic Matches Stage 1 |  |
-| 2026-12-31 20:00 UTC | 2026-12-31 20:59 UTC | Champions League: Classic Matches Stage 2 |  |
-| 2026-12-31 21:00 UTC | 2026-12-31 22:44 UTC | Champions League: Classic Matches Stage 5 |  |
-| 2026-12-31 22:45 UTC | 2026-12-31 23:29 UTC | Champions League: Classic Matches Stage 8 |  |
-| 2026-12-31 23:30 UTC | 2027-01-01 00:29 UTC | Champions League: Classic Matches Stage 9 |  |
-| 2027-01-01 00:30 UTC | 2027-01-01 01:14 UTC | Champions League: Classic Matches Stage 14 |  |
-| 2027-01-01 01:15 UTC | 2027-01-01 01:59 UTC | Champions League: Classic Matches Stage 15 |  |
-| 2027-01-01 02:00 UTC | 2027-01-01 03:59 UTC | Day 1 Tennis: Croatia-Kazakhstan United Cup |  |
-| 2027-01-01 04:00 UTC | 2027-01-01 05:59 UTC | Day 1 Tennis: Croatia-Kazakhstan United Cup |  |
 | 2027-01-01 06:00 UTC | 2027-01-01 07:59 UTC | Day 1 Tennis: Croatia-Kazakhstan United Cup |  |
 | 2027-01-01 08:00 UTC | 2027-01-01 08:59 UTC | Interviews Digi Sport Guest: Rica Raducanu |  |
 | 2027-01-01 09:00 UTC | 2027-01-01 10:59 UTC | Ziua 1 Tenis: Polonia-Elvetia United Cup |  |
@@ -1253,56 +1197,28 @@
 | 2027-01-03 04:00 UTC | 2027-01-03 04:59 UTC | LIVE Tennis: United Cup Day 3 |  |
 | 2027-01-03 05:00 UTC | 2027-01-03 05:59 UTC | LIVE Tennis: United Cup Day 3 |  |
 | 2027-01-03 06:00 UTC | 2027-01-03 07:59 UTC | LIVE Tennis: United Cup Day 3 |  |
+| 2027-01-03 08:00 UTC | 2027-01-03 09:59 UTC | LIVE Tennis: United Cup Day 3 |  |
+| 2027-01-03 10:00 UTC | 2027-01-03 11:59 UTC | LIVE Tennis: United Cup Day 3 |  |
+| 2027-01-03 12:00 UTC | 2027-01-03 13:59 UTC | LIVE Tennis: United Cup Day 3 |  |
+| 2027-01-03 14:00 UTC | 2027-01-03 15:59 UTC | LIVE Serie A: Como-Lecce Stage 17 |  |
+| 2027-01-03 16:00 UTC | 2027-01-03 16:29 UTC | Digi Sport news |  |
+| 2027-01-03 16:30 UTC | 2027-01-03 16:59 UTC | Bundesliga Premiere: Special Episode 11 |  |
+| 2027-01-03 17:00 UTC | 2027-01-03 17:29 UTC | Premier England Championship: Summary Stage 25 |  |
+| 2027-01-03 17:30 UTC | 2027-01-03 19:29 UTC | LIVE La Liga: Racing Santander-Athletic Bilbao Stage 18 |  |
+| 2027-01-03 19:30 UTC | 2027-01-03 19:44 UTC | Digi Show |  |
+| 2027-01-03 19:45 UTC | 2027-01-03 19:59 UTC | Digi Sport news |  |
+| 2027-01-03 20:00 UTC | 2027-01-03 21:59 UTC | LIVE La Liga: Celta Vigo-Deportivo Round 18 |  |
+| 2027-01-03 22:00 UTC | 2027-01-03 23:29 UTC | LIVE Tennis: WTA Auckland Day 1 |  |
+| 2027-01-03 23:30 UTC | 2027-01-04 01:29 UTC | LIVE Tennis: United Cup Day 4 |  |
+| 2027-01-04 01:30 UTC | 2027-01-04 03:59 UTC | LIVE Tennis: United Cup Day 4 |  |
+| 2027-01-04 04:00 UTC | 2027-01-04 04:59 UTC | LIVE Tennis: United Cup Day 4 |  |
+| 2027-01-04 05:00 UTC | 2027-01-04 06:59 UTC | LIVE Tennis: United Cup Day 4 |  |
+| 2027-01-04 07:00 UTC | 2027-01-04 08:59 UTC | LIVE Tennis: United Cup Day 4 |  |
 
-## DigiSport3.ro (143 programmes)
+## DigiSport3.ro (136 programmes)
 
 | Start (UTC) | Stop (UTC) | Title | Sub-title / Description |
 |---|---|---|---|
-| 2026-12-31 05:00 UTC | 2026-12-31 05:14 UTC | Morning gymnastics |  |
-| 2026-12-31 05:15 UTC | 2026-12-31 05:29 UTC | Morning gymnastics |  |
-| 2026-12-31 05:30 UTC | 2026-12-31 05:44 UTC | Morning gymnastics |  |
-| 2026-12-31 05:45 UTC | 2026-12-31 05:59 UTC | Morning gymnastics |  |
-| 2026-12-31 06:00 UTC | 2026-12-31 06:14 UTC | Morning gymnastics |  |
-| 2026-12-31 06:15 UTC | 2026-12-31 06:29 UTC | Morning gymnastics |  |
-| 2026-12-31 06:30 UTC | 2026-12-31 06:44 UTC | Morning gymnastics |  |
-| 2026-12-31 06:45 UTC | 2026-12-31 06:59 UTC | Morning gymnastics |  |
-| 2026-12-31 07:00 UTC | 2026-12-31 07:14 UTC | Morning gymnastics |  |
-| 2026-12-31 07:15 UTC | 2026-12-31 07:29 UTC | Morning gymnastics |  |
-| 2026-12-31 07:30 UTC | 2026-12-31 07:44 UTC | Morning gymnastics |  |
-| 2026-12-31 07:45 UTC | 2026-12-31 07:59 UTC | Morning gymnastics |  |
-| 2026-12-31 08:00 UTC | 2026-12-31 08:14 UTC | Digi Show |  |
-| 2026-12-31 08:15 UTC | 2026-12-31 08:59 UTC | Digi Sport news |  |
-| 2026-12-31 09:00 UTC | 2026-12-31 09:14 UTC | Digi Show |  |
-| 2026-12-31 09:15 UTC | 2026-12-31 09:59 UTC | Digi Sport news |  |
-| 2026-12-31 10:00 UTC | 2026-12-31 10:14 UTC | Digi Show |  |
-| 2026-12-31 10:15 UTC | 2026-12-31 10:59 UTC | Digi Sport news |  |
-| 2026-12-31 11:00 UTC | 2026-12-31 11:14 UTC | Digi Show |  |
-| 2026-12-31 11:15 UTC | 2026-12-31 11:59 UTC | Digi Sport news |  |
-| 2026-12-31 12:00 UTC | 2026-12-31 12:14 UTC | Digi Show |  |
-| 2026-12-31 12:15 UTC | 2026-12-31 12:29 UTC | Digi Show |  |
-| 2026-12-31 12:30 UTC | 2026-12-31 13:29 UTC | Digi Sport news |  |
-| 2026-12-31 13:30 UTC | 2026-12-31 13:59 UTC | Digi Sport news |  |
-| 2026-12-31 14:00 UTC | 2026-12-31 14:14 UTC | Digi Show |  |
-| 2026-12-31 14:15 UTC | 2026-12-31 14:29 UTC | Digi Show |  |
-| 2026-12-31 14:30 UTC | 2026-12-31 15:29 UTC | Digi Sport news |  |
-| 2026-12-31 15:30 UTC | 2026-12-31 15:59 UTC | Digi Sport news |  |
-| 2026-12-31 16:00 UTC | 2026-12-31 16:14 UTC | Digi Show |  |
-| 2026-12-31 16:15 UTC | 2026-12-31 16:29 UTC | Digi Show |  |
-| 2026-12-31 16:30 UTC | 2026-12-31 17:29 UTC | Digi Sport news |  |
-| 2026-12-31 17:30 UTC | 2026-12-31 17:59 UTC | Digi Sport news |  |
-| 2026-12-31 18:00 UTC | 2026-12-31 18:14 UTC | Digi Show |  |
-| 2026-12-31 18:15 UTC | 2026-12-31 18:29 UTC | Digi Show |  |
-| 2026-12-31 18:30 UTC | 2026-12-31 18:59 UTC | Digi Sport news |  |
-| 2026-12-31 19:00 UTC | 2026-12-31 19:59 UTC | ATP Store 2026 Season Review |  |
-| 2026-12-31 20:00 UTC | 2026-12-31 20:59 UTC | Digi Sport news |  |
-| 2026-12-31 21:00 UTC | 2026-12-31 21:59 UTC | Episode 6 WTA WTA All Access Store |  |
-| 2026-12-31 22:00 UTC | 2026-12-31 22:59 UTC | Digi Sport news |  |
-| 2026-12-31 23:00 UTC | 2026-12-31 23:59 UTC | Digi Sport news |  |
-| 2027-01-01 00:00 UTC | 2027-01-01 00:59 UTC | Digi Sport news |  |
-| 2027-01-01 01:00 UTC | 2027-01-01 01:59 UTC | Digi Sport news |  |
-| 2027-01-01 02:00 UTC | 2027-01-01 02:59 UTC | Digi Sport news |  |
-| 2027-01-01 03:00 UTC | 2027-01-01 03:59 UTC | Digi Sport news |  |
-| 2027-01-01 04:00 UTC | 2027-01-01 04:59 UTC | Digi Sport news |  |
 | 2027-01-01 05:00 UTC | 2027-01-01 05:14 UTC | Morning gymnastics |  |
 | 2027-01-01 05:15 UTC | 2027-01-01 05:29 UTC | Morning gymnastics |  |
 | 2027-01-01 05:30 UTC | 2027-01-01 05:44 UTC | Morning gymnastics |  |
@@ -1401,23 +1317,49 @@
 | 2027-01-03 06:45 UTC | 2027-01-03 06:59 UTC | Morning gymnastics |  |
 | 2027-01-03 07:00 UTC | 2027-01-03 07:14 UTC | Morning gymnastics |  |
 | 2027-01-03 07:15 UTC | 2027-01-03 07:29 UTC | Morning gymnastics |  |
+| 2027-01-03 07:30 UTC | 2027-01-03 07:44 UTC | Morning gymnastics |  |
+| 2027-01-03 07:45 UTC | 2027-01-03 07:59 UTC | Morning gymnastics |  |
+| 2027-01-03 08:00 UTC | 2027-01-03 08:59 UTC | Digi Sport news |  |
+| 2027-01-03 09:00 UTC | 2027-01-03 09:29 UTC | Digi Sport news |  |
+| 2027-01-03 09:30 UTC | 2027-01-03 09:59 UTC | Champions League: Shop Episode 15 |  |
+| 2027-01-03 10:00 UTC | 2027-01-03 10:29 UTC | Digi Sport news |  |
+| 2027-01-03 10:30 UTC | 2027-01-03 11:29 UTC | Interviurile Digi Sport Rica Raducanu |  |
+| 2027-01-03 11:30 UTC | 2027-01-03 11:59 UTC | Digi Sport news |  |
+| 2027-01-03 12:00 UTC | 2027-01-03 13:59 UTC | Live Scotia Premiership: Rangers-Celtic Round 22 |  |
+| 2027-01-03 14:00 UTC | 2027-01-03 15:59 UTC | Live Serie A: Udinese-Atalanta Round 17 |  |
+| 2027-01-03 16:00 UTC | 2027-01-03 16:29 UTC | Champions League: Shop Episode 15 |  |
+| 2027-01-03 16:30 UTC | 2027-01-03 16:59 UTC | Digi Sport news |  |
+| 2027-01-03 17:00 UTC | 2027-01-03 18:59 UTC | Live Serie A: Parma-Napoli Episode 17 |  |
+| 2027-01-03 19:00 UTC | 2027-01-03 19:59 UTC | Bundesliga: Special Midseason Review |  |
+| 2027-01-03 20:00 UTC | 2027-01-03 20:29 UTC | Digi Sport news |  |
+| 2027-01-03 20:30 UTC | 2027-01-03 20:59 UTC | Bundesliga: Special Episode 11 (Analysis I) |  |
+| 2027-01-03 21:00 UTC | 2027-01-03 21:29 UTC | Digi Sport news |  |
+| 2027-01-03 21:30 UTC | 2027-01-03 21:59 UTC | England Championship: Summary Stage 25 |  |
+| 2027-01-03 22:00 UTC | 2027-01-03 22:59 UTC | Digi Sport news |  |
+| 2027-01-03 23:00 UTC | 2027-01-03 23:59 UTC | Digi Sport news |  |
+| 2027-01-04 00:00 UTC | 2027-01-04 00:29 UTC | Digi Sport news |  |
+| 2027-01-04 00:30 UTC | 2027-01-04 00:59 UTC | Bundesliga: Special Episode 11 (Analysis I) |  |
+| 2027-01-04 01:00 UTC | 2027-01-04 01:59 UTC | Digi Sport news |  |
+| 2027-01-04 02:00 UTC | 2027-01-04 02:59 UTC | Digi Sport news |  |
+| 2027-01-04 03:00 UTC | 2027-01-04 03:59 UTC | Digi Sport news |  |
+| 2027-01-04 04:00 UTC | 2027-01-04 04:59 UTC | Digi Sport news |  |
+| 2027-01-04 05:00 UTC | 2027-01-04 05:14 UTC | Morning gymnastics |  |
+| 2027-01-04 05:15 UTC | 2027-01-04 05:29 UTC | Morning gymnastics |  |
+| 2027-01-04 05:30 UTC | 2027-01-04 05:44 UTC | Morning gymnastics |  |
+| 2027-01-04 05:45 UTC | 2027-01-04 05:59 UTC | Morning gymnastics |  |
+| 2027-01-04 06:00 UTC | 2027-01-04 06:14 UTC | Morning gymnastics |  |
+| 2027-01-04 06:15 UTC | 2027-01-04 06:29 UTC | Morning gymnastics |  |
+| 2027-01-04 06:30 UTC | 2027-01-04 06:44 UTC | Morning gymnastics |  |
+| 2027-01-04 06:45 UTC | 2027-01-04 06:59 UTC | Morning gymnastics |  |
+| 2027-01-04 07:00 UTC | 2027-01-04 07:14 UTC | Morning gymnastics |  |
+| 2027-01-04 07:15 UTC | 2027-01-04 07:29 UTC | Morning gymnastics |  |
+| 2027-01-04 07:30 UTC | 2027-01-04 07:44 UTC | Morning gymnastics |  |
+| 2027-01-04 07:45 UTC | 2027-01-04 07:59 UTC | Morning gymnastics |  |
 
-## DigiSport4.ro (40 programmes)
+## DigiSport4.ro (41 programmes)
 
 | Start (UTC) | Stop (UTC) | Title | Sub-title / Description |
 |---|---|---|---|
-| 2026-12-31 05:00 UTC | 2026-12-31 06:44 UTC | Serie A: Lazio-Roma Stage 15 |  |
-| 2026-12-31 06:45 UTC | 2026-12-31 08:29 UTC | Bundesliga: Bayern Munich-Borussia Dortmund Stage 8 |  |
-| 2026-12-31 08:30 UTC | 2026-12-31 10:14 UTC | La Liga: Barcelona-Real Madrid Stage 10 |  |
-| 2026-12-31 10:15 UTC | 2026-12-31 11:59 UTC | Nations League: Romania-Poland Groups (stage 5) |  |
-| 2026-12-31 12:00 UTC | 2026-12-31 13:59 UTC | Rugby: South Africa-France Nations Championship (final) |  |
-| 2026-12-31 14:00 UTC | 2026-12-31 16:29 UTC | Tennis: ATP Finals Turin Final |  |
-| 2026-12-31 16:30 UTC | 2026-12-31 18:59 UTC | Tennis: WTA Rome Day 5 |  |
-| 2026-12-31 19:00 UTC | 2026-12-31 21:59 UTC | Figure Skating: World Championships Prague Pairs (Short Program) |  |
-| 2026-12-31 22:00 UTC | 2026-12-31 23:44 UTC | Nations League: Romania-Poland Groups (stage 5) |  |
-| 2026-12-31 23:45 UTC | 2027-01-01 01:29 UTC | Serie A: Lazio-Roma Stage 15 |  |
-| 2027-01-01 01:30 UTC | 2027-01-01 03:14 UTC | Bundesliga: Bayern Munich-Borussia Dortmund Stage 8 |  |
-| 2027-01-01 03:15 UTC | 2027-01-01 05:59 UTC | La Liga: Barcelona-Real Madrid Stage 10 |  |
 | 2027-01-01 06:00 UTC | 2027-01-01 06:59 UTC | La Liga: Summary Stage 17 |  |
 | 2027-01-01 07:00 UTC | 2027-01-01 07:29 UTC | England Championship: Summary Round 24 |  |
 | 2027-01-01 07:30 UTC | 2027-01-01 09:14 UTC | England Championship: Wrexham-Blackburn Rovers Round 24 |  |
@@ -1446,22 +1388,24 @@
 | 2027-01-03 01:00 UTC | 2027-01-03 02:59 UTC | Live Tennis |  |
 | 2027-01-03 03:00 UTC | 2027-01-03 04:59 UTC | Live Tennis |  |
 | 2027-01-03 05:00 UTC | 2027-01-03 07:29 UTC | Live Tennis |  |
+| 2027-01-03 07:30 UTC | 2027-01-03 09:14 UTC | Live Tennis |  |
+| 2027-01-03 09:15 UTC | 2027-01-03 10:59 UTC | Serie A: Fiorentina-Lazio Round 17 |  |
+| 2027-01-03 11:00 UTC | 2027-01-03 12:59 UTC | La Liga: Espanyol-Barcelona Round 18 |  |
+| 2027-01-03 13:00 UTC | 2027-01-03 14:59 UTC | Live La Liga: Villarreal-Sevilla Round 18 |  |
+| 2027-01-03 15:00 UTC | 2027-01-03 17:29 UTC | Tennis: United Cup Day 3 |  |
+| 2027-01-03 17:30 UTC | 2027-01-03 19:29 UTC | Live La Liga: Malaga-Elche Round 18 |  |
+| 2027-01-03 19:30 UTC | 2027-01-03 21:44 UTC | Tennis: United Cup Day 3 |  |
+| 2027-01-03 21:45 UTC | 2027-01-03 23:29 UTC | Serie A: Inter-Sassuolo Round 17 |  |
+| 2027-01-03 23:30 UTC | 2027-01-04 01:29 UTC | Live Tennis |  |
+| 2027-01-04 01:30 UTC | 2027-01-04 03:29 UTC | Live Tennis |  |
+| 2027-01-04 03:30 UTC | 2027-01-04 04:59 UTC | Live Tennis |  |
+| 2027-01-04 05:00 UTC | 2027-01-04 06:59 UTC | Live Tennis |  |
+| 2027-01-04 07:00 UTC | 2027-01-04 08:59 UTC | Live Tennis |  |
 
-## NovasportsPremierLeague.gr (52 programmes)
+## NovasportsPremierLeague.gr (53 programmes)
 
 | Start (UTC) | Stop (UTC) | Title | Sub-title / Description |
 |---|---|---|---|
-| 2026-12-30 08:00 UTC | 2026-12-30 10:00 UTC | Everton - Bournemouth : English Football Championship | English Football Championship. The most popular football league in the world exclusively on Novasports! Enjoy the unique action of the top division of English football, the most expensive league in the world, the exciting Premier League! |
-| 2026-12-30 10:00 UTC | 2026-12-30 12:00 UTC | Manchester City - Brighton : English Football Championship | English Football Championship. The most popular football league in the world exclusively on Novasports! Enjoy the unique action of the top division of English football, the most expensive league in the world, the exciting Premier League! |
-| 2026-12-30 12:00 UTC | 2026-12-30 14:00 UTC | Liverpool - Tottenham: Premier League 2026/27 | Premier League 2026/27. The Premier League, the top division of English football that captivates millions of fans, exclusively on Novasports! Enjoy the exciting action of the world's most popular soccer league. |
-| 2026-12-30 14:00 UTC | 2026-12-30 16:00 UTC | Tottenham - Bournemouth : Premier League 2026/27 | Premier League 2026/27. The Premier League, the top division of English football that captivates millions of fans, exclusively on Novasports! Enjoy the exciting action of the world's most popular soccer league. |
-| 2026-12-30 16:00 UTC | 2026-12-30 16:30 UTC | Classic Match: Manchester City - Wolves (2003/04) | Manchester City - Wolves (2003/04). Watch a classic match from a previous Premier League season selected from the English top flight's rich archive. |
-| 2026-12-30 16:30 UTC | 2026-12-30 17:00 UTC | Premier League Stories : Sports Broadcast | Sports Broadcast. This program showcases the personalities who shaped the Premier League era, with a particular focus on stories that resonate with international audiences. |
-| 2026-12-30 17:00 UTC | 2026-12-30 19:00 UTC | Manchester City - Nottingham Forest : Premier League 2026/27 | Premier League 2026/27. The Premier League, the top division of English football that captivates millions of fans, exclusively on Novasports! Enjoy the exciting action of the world's most popular soccer league. |
-| 2026-12-30 19:00 UTC | 2026-12-30 22:30 UTC | Matchday Live - Minute by Minute : Premier League Edition | Premier League Edition. Live action from the matches of the 18th matchday of the Premier League. Minute by minute all the goals, highlights, statements and summary of the matches after their conclusion with analysis by Giorgos Samaras. Presentation: St. Styliadis. |
-| 2026-12-30 22:30 UTC | 2026-12-31 00:30 UTC | Bournemouth - Coventry : Premier League 2026/27 | Premier League 2026/27. The Premier League, the top division of English football that captivates millions of fans, exclusively on Novasports! Enjoy the exciting action of the world's most popular soccer league. |
-| 2026-12-31 00:30 UTC | 2026-12-31 04:00 UTC | Novasports Premier League : The Premier League channel | The Premier League Channel!. A channel exclusively dedicated to the organization of the Premier League! The TOP league in the world with live matches and specials, specials, documentaries and interviews from 1992 to the present day. |
-| 2026-12-31 04:00 UTC | 2026-12-31 08:00 UTC | Novasports Premier League : The Premier League channel | The Premier League Channel!. A channel exclusively dedicated to the organization of the Premier League! The TOP league in the world with live matches and specials, specials, documentaries and interviews from 1992 to the present day. |
 | 2026-12-31 08:00 UTC | 2026-12-31 10:00 UTC | Wolves - Aston Villa : English Football Championship | English Football Championship. The most popular football league in the world exclusively on Novasports! Enjoy the unique action of the top division of English football, the most expensive league in the world, the exciting Premier League! |
 | 2026-12-31 10:00 UTC | 2026-12-31 12:00 UTC | Chelsea - Arsenal : English Football Championship | English Football Championship. The most popular football league in the world exclusively on Novasports! Enjoy the unique action of the top division of English football, the most expensive league in the world, the exciting Premier League! |
 | 2026-12-31 12:00 UTC | 2026-12-31 14:00 UTC | Manchester City - Hull : Premier League 2026/27 | Premier League 2026/27. The Premier League, the top division of English football that captivates millions of fans, exclusively on Novasports! Enjoy the exciting action of the world's most popular soccer league. |
@@ -1503,49 +1447,23 @@
 | 2027-01-02 22:00 UTC | 2027-01-03 00:00 UTC | Arsenal - Bournemouth : Premier League 2026/27 | Premier League 2026/27. The Premier League, the top division of English football that captivates millions of fans, exclusively on Novasports! Enjoy the exciting action of the world's most popular soccer league. |
 | 2027-01-03 00:00 UTC | 2027-01-03 04:00 UTC | Novasports Premier League : The Premier League channel | The Premier League Channel!. A channel exclusively dedicated to the organization of the Premier League! The TOP league in the world with live matches and specials, specials, documentaries and interviews from 1992 to the present day. |
 | 2027-01-03 04:00 UTC | 2027-01-03 08:00 UTC | Novasports Premier League : The Premier League channel | The Premier League Channel!. A channel exclusively dedicated to the organization of the Premier League! The TOP league in the world with live matches and specials, specials, documentaries and interviews from 1992 to the present day. |
+| 2027-01-03 08:00 UTC | 2027-01-03 10:00 UTC | Brighton - Liverpool : English Football Championship | English Football Championship. The most popular football league in the world exclusively on Novasports! Enjoy the unique action of the top division of English football, the most expensive league in the world, the exciting Premier League! |
+| 2027-01-03 10:00 UTC | 2027-01-03 12:00 UTC | Newcastle - Crystal Palace : English Football Championship | English Football Championship. The most popular football league in the world exclusively on Novasports! Enjoy the unique action of the top division of English football, the most expensive league in the world, the exciting Premier League! |
+| 2027-01-03 12:00 UTC | 2027-01-03 14:00 UTC | Crystal Palace - Manchester City: Premier League 2026/27 | Premier League 2026/27. The Premier League, the top division of English football that captivates millions of fans, exclusively on Novasports! Enjoy the exciting action of the world's most popular soccer league. |
+| 2027-01-03 14:00 UTC | 2027-01-03 16:00 UTC | Chelsea - Newcastle : Premier League 2026/27 | Premier League 2026/27. Chelsea (7th-29b) are coming off a comfortable 4-0 win over Ipswich away and host Newcastle (9th-26b) in matchday 19, who drew 2-2 with Nottingham Forest at home in an impressive match. Description: Ag. Styliadis. |
+| 2027-01-03 16:00 UTC | 2027-01-03 16:30 UTC | Προεπισκόπηση Premier League : 19η Αγωνιστική | 19η Αγωνιστική. Η εκπομπή σας προσφέρει μία προεπισκόπηση των αγώνων της ερχόμενης αγωνιστικής, συνεντεύξεις παικτών και προπονητών και επιλεγμένα θέματα. |
+| 2027-01-03 16:30 UTC | 2027-01-03 18:30 UTC | Manchester City - Tottenham : Premier League 2026/27 | Premier League 2026/27. Manchester City (2nd-35b) and Tottenham Hotspur (12th-24b) meet in matchday 19 of the Premier League and come from draws with Everton away and Brighton at home respectively. Description: Ch. Sotirakopoulos. |
+| 2027-01-03 18:30 UTC | 2027-01-03 20:30 UTC | Coventry v Aston Villa : Premier League 2026/27 | Premier League 2026/27. The Premier League, the top division of English football that captivates millions of fans, exclusively on Novasports! Enjoy the exciting action of the world's most popular soccer league. |
+| 2027-01-03 20:30 UTC | 2027-01-03 22:30 UTC | Brighton - Everton : Premier League 2026/27 | Premier League 2026/27. The Premier League, the top division of English football that captivates millions of fans, exclusively on Novasports! Enjoy the exciting action of the world's most popular soccer league. |
+| 2027-01-03 22:30 UTC | 2027-01-03 23:30 UTC | Highlights Premier League 2026/27 : Matchday 17 | 17th Competition. Novasports channels take us on a tour of English living rooms, where some of the world's best teams star in the Premier League. Enjoy the goals and big moments of the previous matchday. |
+| 2027-01-03 23:30 UTC | 2027-01-04 00:00 UTC | Premier League Stories : Saul Campbell in the Hall of Fame | Saul Campbell in the Hall of Fame. This program showcases the personalities who shaped the Premier League era, with a particular focus on stories that resonate with international audiences. |
+| 2027-01-04 00:00 UTC | 2027-01-04 04:00 UTC | Novasports Premier League : The Premier League channel | The Premier League Channel!. A channel exclusively dedicated to the organization of the Premier League! The TOP league in the world with live matches and specials, specials, documentaries and interviews from 1992 to the present day. |
+| 2027-01-04 04:00 UTC | 2027-01-04 08:00 UTC | Novasports Premier League : The Premier League channel | The Premier League Channel!. A channel exclusively dedicated to the organization of the Premier League! The TOP league in the world with live matches and specials, specials, documentaries and interviews from 1992 to the present day. |
 
-## SkySportAustria1.at (80 programmes)
+## SkySportAustria1.at (56 programmes)
 
 | Start (UTC) | Stop (UTC) | Title | Sub-title / Description |
 |---|---|---|---|
-| 2026-12-30 23:30 UTC | 2026-12-31 00:25 UTC | UEFA Champions League Highlights |  |
-| 2026-12-31 00:25 UTC | 2026-12-31 01:20 UTC | UEFA Conference League Highlights |  |
-| 2026-12-31 01:20 UTC | 2026-12-31 02:15 UTC | UEFA EL highlights |  |
-| 2026-12-31 02:15 UTC | 2026-12-31 03:00 UTC | Admiral BL: All games, all goals |  |
-| 2026-12-31 03:00 UTC | 2026-12-31 03:30 UTC | Home game |  |
-| 2026-12-31 03:30 UTC | 2026-12-31 04:00 UTC | Home game |  |
-| 2026-12-31 04:00 UTC | 2026-12-31 04:30 UTC | Home game - the talk |  |
-| 2026-12-31 04:30 UTC | 2026-12-31 05:00 UTC | RISEN wheel: sports greats in wagon 28 |  |
-| 2026-12-31 05:00 UTC | 2026-12-31 05:55 UTC | UEFA Champions League Highlights |  |
-| 2026-12-31 05:55 UTC | 2026-12-31 06:50 UTC | UEFA Conference League Highlights |  |
-| 2026-12-31 06:50 UTC | 2026-12-31 07:45 UTC | UEFA EL highlights |  |
-| 2026-12-31 07:45 UTC | 2026-12-31 08:05 UTC | Bundesliga Classic |  |
-| 2026-12-31 08:05 UTC | 2026-12-31 08:25 UTC | Bundesliga Classic |  |
-| 2026-12-31 08:25 UTC | 2026-12-31 08:50 UTC | Bundesliga Classic |  |
-| 2026-12-31 08:50 UTC | 2026-12-31 09:10 UTC | Bundesliga Classic |  |
-| 2026-12-31 09:10 UTC | 2026-12-31 09:40 UTC | Bundesliga Classic |  |
-| 2026-12-31 09:40 UTC | 2026-12-31 10:05 UTC | Bundesliga Classic |  |
-| 2026-12-31 10:05 UTC | 2026-12-31 10:25 UTC | Bundesliga Classic |  |
-| 2026-12-31 10:25 UTC | 2026-12-31 10:55 UTC | Bundesliga Classic |  |
-| 2026-12-31 10:55 UTC | 2026-12-31 11:20 UTC | Bundesliga Classic |  |
-| 2026-12-31 11:20 UTC | 2026-12-31 11:50 UTC | Bundesliga Classic |  |
-| 2026-12-31 11:50 UTC | 2026-12-31 12:10 UTC | Bundesliga Classic |  |
-| 2026-12-31 12:10 UTC | 2026-12-31 12:30 UTC | Bundesliga Classic |  |
-| 2026-12-31 12:30 UTC | 2026-12-31 12:50 UTC | Bundesliga Classic |  |
-| 2026-12-31 12:50 UTC | 2026-12-31 13:05 UTC | UEFA CL: Highlights XXL |  |
-| 2026-12-31 13:05 UTC | 2026-12-31 13:20 UTC | UEFA Super Cup |  |
-| 2026-12-31 13:20 UTC | 2026-12-31 13:35 UTC | UEFA Supercup: Backstage Supercup - Behind the scenes of a mega production |  |
-| 2026-12-31 13:35 UTC | 2026-12-31 14:05 UTC | Admiral Bundesliga |  |
-| 2026-12-31 14:05 UTC | 2026-12-31 14:35 UTC | Tennis: point by point with Günter Bresnik |  |
-| 2026-12-31 14:35 UTC | 2026-12-31 15:30 UTC | UEFA Champions League Highlights |  |
-| 2026-12-31 15:30 UTC | 2026-12-31 16:25 UTC | UEFA Conference League Highlights |  |
-| 2026-12-31 16:25 UTC | 2026-12-31 17:20 UTC | UEFA EL highlights |  |
-| 2026-12-31 17:20 UTC | 2026-12-31 17:40 UTC | Bundesliga Classic |  |
-| 2026-12-31 17:40 UTC | 2026-12-31 18:00 UTC | Bundesliga Classic |  |
-| 2026-12-31 18:00 UTC | 2026-12-31 18:30 UTC | RISEN wheel: sports greats in wagon 28 |  |
-| 2026-12-31 18:30 UTC | 2026-12-31 19:00 UTC | RISEN wheel: sports greats in wagon 28 |  |
-| 2026-12-31 19:00 UTC | 2026-12-31 22:00 UTC | NHL |  |
-| 2026-12-31 22:00 UTC | 2026-12-31 22:30 UTC | Admiral Bundesliga |  |
 | 2026-12-31 22:30 UTC | 2027-01-01 01:00 UTC | UEFA CL |  |
 | 2027-01-01 01:00 UTC | 2027-01-01 03:30 UTC | UEFA Super Cup |  |
 | 2027-01-01 03:30 UTC | 2027-01-01 04:00 UTC | RISEN wheel: sports greats in wagon 28 |  |
@@ -1588,52 +1506,25 @@
 | 2027-01-03 02:00 UTC | 2027-01-03 04:00 UTC | Admiral Bundesliga |  |
 | 2027-01-03 04:00 UTC | 2027-01-03 07:00 UTC | Admiral BL: All games, all goals |  |
 | 2027-01-03 07:00 UTC | 2027-01-03 09:00 UTC | Admiral Bundesliga |  |
+| 2027-01-03 09:00 UTC | 2027-01-03 11:00 UTC | Admiral Bundesliga |  |
+| 2027-01-03 11:00 UTC | 2027-01-03 13:00 UTC | Admiral Bundesliga |  |
+| 2027-01-03 13:00 UTC | 2027-01-03 14:00 UTC | Admiral BL: All games, all goals |  |
+| 2027-01-03 14:00 UTC | 2027-01-03 15:00 UTC | Admiral BL: All games, all goals |  |
+| 2027-01-03 15:00 UTC | 2027-01-03 17:00 UTC | Admiral BL: Saturday conference |  |
+| 2027-01-03 17:00 UTC | 2027-01-03 18:00 UTC | Admiral BL: All games, all goals |  |
+| 2027-01-03 18:00 UTC | 2027-01-03 19:00 UTC | Admiral BL: All games, all goals |  |
+| 2027-01-03 19:00 UTC | 2027-01-03 20:00 UTC | Admiral BL: All games, all goals |  |
+| 2027-01-03 20:00 UTC | 2027-01-03 21:00 UTC | Admiral BL: All games, all goals |  |
+| 2027-01-03 21:00 UTC | 2027-01-03 23:00 UTC | Admiral Bundesliga |  |
+| 2027-01-03 23:00 UTC | 2027-01-04 00:00 UTC | Admiral BL: All games, all goals |  |
+| 2027-01-04 00:00 UTC | 2027-01-04 02:00 UTC | Admiral Bundesliga |  |
+| 2027-01-04 02:00 UTC | 2027-01-04 07:00 UTC | Admiral Bundesliga |  |
+| 2027-01-04 07:00 UTC | 2027-01-04 09:00 UTC | Admiral Bundesliga |  |
 
-## SkySportPremierLeague.de (101 programmes)
+## SkySportPremierLeague.de (98 programmes)
 
 | Start (UTC) | Stop (UTC) | Title | Sub-title / Description |
 |---|---|---|---|
-| 2026-12-31 04:00 UTC | 2026-12-31 05:00 UTC | Yaya Toure | Yaya Toure Cesc Fabregas, football, GB 2025 |
-| 2026-12-31 05:00 UTC | 2026-12-31 05:30 UTC | Football: England, Premier League | Football: England, Premier League PL Stories (The Evolution of Goakeepers), football documentary series, GB 2026 |
-| 2026-12-31 05:30 UTC | 2026-12-31 06:30 UTC | Michael Owen | Michael Owen Thierry Henry's Top 10, footballer portrait, GB |
-| 2026-12-31 06:30 UTC | 2026-12-31 07:00 UTC | Football: Premier League | Football: Premier League Arrived at Anfield – Florian Wirtz Exclusive, Football, 2026 |
-| 2026-12-31 07:00 UTC | 2026-12-31 09:00 UTC | Football: Premier League | Football: Premier League Aston Villa – Liverpool FC, 18th matchday, football, 2026/2027 |
-| 2026-12-31 09:00 UTC | 2026-12-31 09:15 UTC | Football: England, Premier League | Football: England, Premier League Under the Skin (Aston Villa), football report, GB 2024 |
-| 2026-12-31 09:15 UTC | 2026-12-31 09:30 UTC | Football: Premier League | Football: Premier League Superhuman PL Moments, Football, 2026 |
-| 2026-12-31 09:30 UTC | 2026-12-31 10:00 UTC | Football: England, Premier League | Football: England, Premier League PL Stories (Diogo Jota), football documentary series, GB 2026 |
-| 2026-12-31 10:00 UTC | 2026-12-31 10:30 UTC | Football: England, Premier League | Football: England, Premier League 90in30: COV – BRE, 18th matchday, football magazine, 2026/2027 |
-| 2026-12-31 10:30 UTC | 2026-12-31 11:00 UTC | Football: England, Premier League | Football: England, Premier League 90in30: CRY – BOU, 18th matchday, football magazine, 2026/2027 |
-| 2026-12-31 11:00 UTC | 2026-12-31 11:30 UTC | Football: England, Premier League | Football: England, Premier League 90in30: FUL – ARS, 18th matchday, football magazine, 2026/2027 |
-| 2026-12-31 11:30 UTC | 2026-12-31 12:00 UTC | Football: England, Premier League | Football: England, Premier League PL Stories (Kevin Keegan), football documentary series, GB 2026 |
-| 2026-12-31 12:00 UTC | 2026-12-31 12:30 UTC | Football: England, Premier League | Football: England, Premier League 90in30: MUN – SUN, 18th matchday, football magazine, 2026/2027 |
-| 2026-12-31 12:30 UTC | 2026-12-31 13:00 UTC | Football: England, Premier League | Football: England, Premier League 90in30: NEW – NFO, 18th matchday, football magazine, 2026/2027 |
-| 2026-12-31 13:00 UTC | 2026-12-31 13:30 UTC | Football: England, Premier League | Football: England, Premier League 90in30: AVL – LIV, 18th matchday, football magazine, 2026/2027 |
-| 2026-12-31 13:30 UTC | 2026-12-31 14:00 UTC | Football: England, Premier League | Football: England, Premier League 90in30: IPS – CHE, 18th matchday, football magazine, 2026/2027 |
-| 2026-12-31 14:00 UTC | 2026-12-31 14:15 UTC | Football: League Championship | Football: League Championship Highlights XXL: AFC Wrexham – Blackburn Rovers, Matchday 24, Football, 2026/2027 |
-| 2026-12-31 14:15 UTC | 2026-12-31 14:30 UTC | Football: League Championship | Football: League Championship Highlights XXL: FC Watford – Wolverhampton Wanderers, 24th matchday, football, 2026/2027 |
-| 2026-12-31 14:30 UTC | 2026-12-31 14:45 UTC | Football: League Championship | Football: League Championship Highlights XXL: FC Southampton – West Ham United, 24th matchday, football, 2026/2027 |
-| 2026-12-31 14:45 UTC | 2026-12-31 15:00 UTC | Football: League Championship | Football: League Championship Highlights XXL: Swansea City – Queens Park Rangers, Matchday 24, Football, 2026/2027 |
-| 2026-12-31 15:00 UTC | 2026-12-31 15:30 UTC | Football: England, Premier League | Football: England, Premier League PL Stories (Soaring Seagulls), football documentary series, GB 2026 |
-| 2026-12-31 15:30 UTC | 2026-12-31 16:00 UTC | Football: Premier League | Football: Premier League Arrived at Anfield – Florian Wirtz Exclusive, Football, 2026 |
-| 2026-12-31 16:00 UTC | 2026-12-31 16:30 UTC | Football: League One | Football: League One Highlights, Matchday 22, Football, 2026/2027 |
-| 2026-12-31 16:30 UTC | 2026-12-31 17:00 UTC | Football: League Two | Football: League Two Highlights, Matchday 22, Football, 2026/2027 |
-| 2026-12-31 17:00 UTC | 2026-12-31 18:00 UTC | Football: Premier League | Football: Premier League Review, Matchday 18, Football, 2026/2027 |
-| 2026-12-31 18:00 UTC | 2026-12-31 18:30 UTC | Football: England, Premier League | Football: England, Premier League PL Stories (Pep the Legacy), football documentary series, GB 2026 |
-| 2026-12-31 18:30 UTC | 2026-12-31 19:00 UTC | Football: England, Premier League | Football: England, Premier League 90in30: AVL – LIV, 18th matchday, football magazine, 2026/2027 |
-| 2026-12-31 19:00 UTC | 2026-12-31 19:30 UTC | Football: Premier League | Football: Premier League Netbusters, Matchday 18, Football, 2026/2027 |
-| 2026-12-31 19:30 UTC | 2026-12-31 20:00 UTC | Football: Premier League | Football: Premier League Arrived at Anfield – Florian Wirtz Exclusive, Football, 2026 |
-| 2026-12-31 20:00 UTC | 2026-12-31 20:55 UTC | Football: Premier League | Football: Premier League Review, Matchday 18, Football, 2026/2027 |
-| 2026-12-31 20:55 UTC | 2026-12-31 21:30 UTC | Football: England, Premier League | Football: England, Premier League The Club That Conquered the Premier League, football documentary, GB 2026 |
-| 2026-12-31 21:30 UTC | 2026-12-31 22:00 UTC | Football: England, Premier League | Football: England, Premier League 90in30: AVL – LIV, 18th matchday, football magazine, 2026/2027 |
-| 2026-12-31 22:00 UTC | 2026-12-31 22:30 UTC | Football: Premier League | Football: Premier League Arrived at Anfield – Florian Wirtz Exclusive, Football, 2026 |
-| 2026-12-31 22:30 UTC | 2026-12-31 23:00 UTC | Football: England, Premier League | Football: England, Premier League 90in30: IPS – CHE, 18th matchday, football magazine, 2026/2027 |
-| 2026-12-31 23:00 UTC | 2027-01-01 00:00 UTC | Football: England, Premier League | Football: England, Premier League GOATS (Wayne Rooney), Football Magazine, UK |
-| 2027-01-01 00:00 UTC | 2027-01-01 01:00 UTC | Football: England, Premier League | Football: England, Premier League GOATS (Alan Shearer's Top 10 Strikers), Football Magazine, UK |
-| 2027-01-01 01:00 UTC | 2027-01-01 02:00 UTC | Strikers | Strikers Strikers, football magazine, UK |
-| 2027-01-01 02:00 UTC | 2027-01-01 02:30 UTC | PL Rewind: Aaron Ramsey – My Arsenal Years | PL Rewind: Aaron Ramsey – My Arsenal Years Aaron Ramsey – My Arsenal Years, football documentary series, UK |
-| 2027-01-01 02:30 UTC | 2027-01-01 03:00 UTC | PL Rewind: West Ham (2025/26) | PL Rewind: West Ham (2025/26) West Ham (2025/26), football documentary series, UK |
-| 2027-01-01 03:00 UTC | 2027-01-01 03:30 UTC | Les Ferdinand (Newcastle 1995/96) | Les Ferdinand (Newcastle 1995/96) Les Ferdinand (Newcastle 1995/96), football documentary series, GB |
-| 2027-01-01 03:30 UTC | 2027-01-01 04:00 UTC | Alan Shearer - My Newcastle Story | Alan Shearer – My Newcastle Story Alan Shearer – My Newcastle Story, football documentary series |
 | 2027-01-01 04:00 UTC | 2027-01-01 04:30 UTC | PL Rewind: Dimitar Berbatov (Man United 2010/11) | PL Rewind: Dimitar Berbatov (Man United 2010/11) Dimitar Berbatov (Man United 2010/11), football documentary series, UK |
 | 2027-01-01 04:30 UTC | 2027-01-01 05:00 UTC | PL Rewind: Matt Holland (Ispwich 2000/01) | PL Rewind: Matt Holland (Ispwich 2000/01) Matt Holland (Ispwich 2000/01), football documentary series, UK |
 | 2027-01-01 05:00 UTC | 2027-01-01 06:00 UTC | Football: Premier League | Football: Premier League Best Volleys, Soccer |
@@ -1694,6 +1585,44 @@
 | 2027-01-03 03:15 UTC | 2027-01-03 05:15 UTC | Football: Premier League | Football: Premier League FC Brentford – Crystal Palace, 19th matchday, football, 2026/2027 |
 | 2027-01-03 05:15 UTC | 2027-01-03 07:15 UTC | Football: Premier League | Football: Premier League Arsenal FC – Ipswich Town, 19th matchday, football, 2026/2027 |
 | 2027-01-03 07:15 UTC | 2027-01-03 07:45 UTC | Football: Premier League | Football: Premier League Highlights Saturday, Matchday 19, Football, 2026/2027 |
+| 2027-01-03 07:45 UTC | 2027-01-03 08:15 UTC | Football: Premier League | Football: Premier League Classic Match: Newcastle United – Chelsea FC (2012/13), Football, 2012/2013 |
+| 2027-01-03 08:15 UTC | 2027-01-03 08:30 UTC | Football: Premier League | Football: Premier League Superhuman PL Moments, Football, 2026 |
+| 2027-01-03 08:30 UTC | 2027-01-03 08:50 UTC | Football: Premier League | Football: Premier League The Greatest Solo Goals, Football, 2026 |
+| 2027-01-03 08:50 UTC | 2027-01-03 09:20 UTC | Football: Premier League | Football: Premier League Highlights Saturday, Matchday 19, Football, 2026/2027 |
+| 2027-01-03 09:20 UTC | 2027-01-03 09:35 UTC | Football: League Championship | Football: League Championship Highlights XXL: FC Middlesbrough – Preston North End, 25th matchday, football, 2026/2027 |
+| 2027-01-03 09:35 UTC | 2027-01-03 09:50 UTC | Football: League Championship | Football: League Championship Highlights XXL: Bristol City – West Ham United, 25th matchday, football, 2026/2027 |
+| 2027-01-03 09:50 UTC | 2027-01-03 10:05 UTC | Football: League Championship | Football: League Championship Highlights XXL: FC Burnley – Sheffield United, 25th matchday, football, 2026/2027 |
+| 2027-01-03 10:05 UTC | 2027-01-03 10:20 UTC | Football: League Championship | Football: League Championship Highlights XXL: West Bromwich Albion – Stoke City, 25th matchday, football, 2026/2027 |
+| 2027-01-03 10:20 UTC | 2027-01-03 10:50 UTC | Football: England, Premier League | Football: England, Premier League 90in30: BRI – MUN, 19th matchday, football magazine, 2026/2027 |
+| 2027-01-03 10:50 UTC | 2027-01-03 11:20 UTC | Football: England, Premier League | Football: England, Premier League 90in30: ARS – IPS, 19th matchday, football magazine, 2026/2027 |
+| 2027-01-03 11:20 UTC | 2027-01-03 11:50 UTC | Football: Premier League | Football: Premier League Highlights Saturday, Matchday 19, Football, 2026/2027 |
+| 2027-01-03 11:50 UTC | 2027-01-03 12:20 UTC | Football: England, Premier League | Football: England, Premier League 90in30: LIV – COV, 19th matchday, football magazine, 2026/2027 |
+| 2027-01-03 12:20 UTC | 2027-01-03 12:50 UTC | Football: England, Premier League | Football: England, Premier League 90in30: BOU – AVL, 19th matchday, football magazine, 2026/2027 |
+| 2027-01-03 12:50 UTC | 2027-01-03 13:20 UTC | Football: Premier League | Football: Premier League Classic Match: Newcastle United – Chelsea FC (2012/13), Football, 2012/2013 |
+| 2027-01-03 13:20 UTC | 2027-01-03 13:50 UTC | Football: Premier League | Football: Premier League Highlights Saturday, Matchday 19, Football, 2026/2027 |
+| 2027-01-03 13:50 UTC | 2027-01-03 16:00 UTC | Football: Premier League | Football: Premier League FC Chelsea – Newcastle United, 19th matchday, football, 2026/2027 |
+| 2027-01-03 16:00 UTC | 2027-01-03 18:30 UTC | Football: Premier League | Football: Premier League Manchester City – Tottenham Hotspur, Match of the Week, Matchday 19, Football, 2026/2027 |
+| 2027-01-03 18:30 UTC | 2027-01-03 19:00 UTC | Football: Premier League | Football: Premier League Match of the Week: The analysis, Manchester City – Tottenham Hotspur, matchday 19, football, 2026/2027 |
+| 2027-01-03 19:00 UTC | 2027-01-03 19:30 UTC | Football: Premier League | Football: Premier League All Goals: The Highlight Show, Matchday 19, Football, 2026/2027 |
+| 2027-01-03 19:30 UTC | 2027-01-03 20:00 UTC | Football: England, Premier League | Football: England, Premier League PL Stories (Pep – The Legacy), football documentary series, GB 2026 |
+| 2027-01-03 20:00 UTC | 2027-01-03 20:30 UTC | Football: England, Premier League | Football: England, Premier League PL Stories (The Evolution of Goakeepers), football documentary series, GB 2026 |
+| 2027-01-03 20:30 UTC | 2027-01-03 21:00 UTC | Football: England, Premier League | Football: England, Premier League 90in30: CHE – NEW, 19th matchday, football magazine, 2026/2027 |
+| 2027-01-03 21:00 UTC | 2027-01-03 21:30 UTC | Football: England, Premier League | Football: England, Premier League 90in30: MCI – TOT, 19th matchday, football magazine, 2026/2027 |
+| 2027-01-03 21:30 UTC | 2027-01-03 22:00 UTC | Football: Premier League | Football: Premier League Match of the Week: The analysis, Manchester City – Tottenham Hotspur, matchday 19, football, 2026/2027 |
+| 2027-01-03 22:00 UTC | 2027-01-03 22:30 UTC | Football: Premier League | Football: Premier League All Goals: The Highlight Show, Matchday 19, Football, 2026/2027 |
+| 2027-01-03 22:30 UTC | 2027-01-03 23:00 UTC | Football: Premier League | Football: Premier League Classic Match: Manchester City – Tottenham Hotspur (2016/17), Football, 2016/2017 |
+| 2027-01-03 23:00 UTC | 2027-01-03 23:30 UTC | Football: England, Premier League | Football: England, Premier League 90in30: MCI – TOT, 19th matchday, football magazine, 2026/2027 |
+| 2027-01-03 23:30 UTC | 2027-01-04 00:00 UTC | Football: England, Premier League | Football: England, Premier League 90in30: CHE – NEW, 19th matchday, football magazine, 2026/2027 |
+| 2027-01-04 00:00 UTC | 2027-01-04 00:30 UTC | Granit Xhaka | Granit Xhaka Granit Xhaka, football documentary series, GB 2026 |
+| 2027-01-04 00:30 UTC | 2027-01-04 02:30 UTC | Football: Premier League | Football: Premier League Manchester City – Tottenham Hotspur, Match of the Week, Matchday 19, Football, 2026/2027 |
+| 2027-01-04 02:30 UTC | 2027-01-04 04:30 UTC | Football: Premier League | Football: Premier League FC Chelsea – Newcastle United, 19th matchday, football, 2026/2027 |
+| 2027-01-04 04:30 UTC | 2027-01-04 05:00 UTC | Football: England, Premier League | Football: England, Premier League PL Stories (Pep – The Legacy), football documentary series, GB 2026 |
+| 2027-01-04 05:00 UTC | 2027-01-04 05:30 UTC | PL Rewind: Aaron Ramsey – My Arsenal Years | PL Rewind: Aaron Ramsey – My Arsenal Years Aaron Ramsey – My Arsenal Years, football documentary series, UK |
+| 2027-01-04 05:30 UTC | 2027-01-04 06:00 UTC | Owen Hargreaves | Owen Hargreaves Owen Hargreaves, Fußballdokureihe, GB 2026 |
+| 2027-01-04 06:00 UTC | 2027-01-04 06:30 UTC | Football: England, Premier League | Football: England, Premier League 90in30: CHE – NEW, 19th matchday, football magazine, 2026/2027 |
+| 2027-01-04 06:30 UTC | 2027-01-04 07:00 UTC | Football: England, Premier League | Football: England, Premier League 90in30: MCI – TOT, 19th matchday, football magazine, 2026/2027 |
+| 2027-01-04 07:00 UTC | 2027-01-04 07:30 UTC | Football: Premier League | Football: Premier League Match of the Week: The analysis, Manchester City – Tottenham Hotspur, matchday 19, football, 2026/2027 |
+| 2027-01-04 07:30 UTC | 2027-01-04 08:00 UTC | Football: Premier League | Football: Premier League All Goals: The Highlight Show, Matchday 19, Football, 2026/2027 |
 
 ## Sky Sport Calcio.it (0 programmes)
 
@@ -1705,26 +1634,10 @@
 | Start (UTC) | Stop (UTC) | Title | Sub-title / Description |
 |---|---|---|---|
 
-## DAZN1.pt (48 programmes)
+## DAZN1.pt (53 programmes)
 
 | Start (UTC) | Stop (UTC) | Title | Sub-title / Description |
 |---|---|---|---|
-| 2026-12-31 04:00 UTC | 2026-12-31 06:00 UTC | UEFA Conference League 26/27 - Paphos x Hearts | Watch the UEfA Conference League between Pafos x Hearts. |
-| 2026-12-31 06:00 UTC | 2026-12-31 08:00 UTC | UEFA Champions League 26/27 - Lask x Fenerbahçe | Watch the UEFA Champions League match between LASK and Fenerbahçe. |
-| 2026-12-31 08:00 UTC | 2026-12-31 10:05 UTC | Premier League 26/27 - Hull City x Leeds United | Watch the Premier League game between Hull City and Leeds United. |
-| 2026-12-31 10:05 UTC | 2026-12-31 11:00 UTC | Top Or Not For That 2026/27 | Watch the Top or not for that. |
-| 2026-12-31 11:00 UTC | 2026-12-31 13:00 UTC | La Liga EA Sports 2026-27 - Barcelona x Real Madrid | Watch the LALIGA game between Barcelona x Real Madrid. |
-| 2026-12-31 13:00 UTC | 2026-12-31 15:00 UTC | UEFA Europa League 26/27 - Torreense x Ararat-Armenia | Watch the UEFA Europa League game between Torreense x Ararat-Armenia. |
-| 2026-12-31 15:00 UTC | 2026-12-31 17:00 UTC | La Liga EA Sports 2026-27 - Barcelona x Santander | Watch the LALIGA game between Barcelona x Santander. |
-| 2026-12-31 17:00 UTC | 2026-12-31 19:00 UTC | UEFA Champions League 26/27 - Real Madrid x PSV | Watch the UEFA Champions League game between Real Madrid and PSV. |
-| 2026-12-31 19:00 UTC | 2026-12-31 19:50 UTC | Matchday 2026 - END of the Year Special | Watch the year-end special Matchday. |
-| 2026-12-31 19:50 UTC | 2026-12-31 20:10 UTC | Rich Moment | The most ridiculous moments from the main DAZN leagues with Paulo Rico. |
-| 2026-12-31 20:10 UTC | 2026-12-31 21:55 UTC | UEFA Champions League 26/27 - Villarreal x PSG | Watch the UEFA Champions League game between Villarreal and PSG. |
-| 2026-12-31 21:55 UTC | 2026-12-31 22:25 UTC | Premier League The Big Interview 26/27 - Ep19 | The best interviews from the Premier League. |
-| 2026-12-31 22:25 UTC | 2027-01-01 00:20 UTC | UEFA Champions League 26/27 - Sporting x Man. United | Watch the UEFA Champions League game between Sporting CP x Manchester United. |
-| 2027-01-01 00:20 UTC | 2027-01-01 01:10 UTC | Premier Pub 26/27 - Premier Pub | Watch Premier Pub. |
-| 2027-01-01 01:10 UTC | 2027-01-01 04:40 UTC | NFL Domestic 2026/2027 - Bengals x Ravens (Live) | Watch the NFL game between Bengals x Ravens. |
-| 2027-01-01 04:40 UTC | 2027-01-01 05:05 UTC | NFL Extra | Whether on or off the field, the NFL is full of great stories. Watch this special program about the best American football league. |
 | 2027-01-01 05:05 UTC | 2027-01-01 06:00 UTC | UEFA Champions League 2026/27 Highlights - Matchday 6 | Watch the best moments of this UCL journey. |
 | 2027-01-01 06:00 UTC | 2027-01-01 08:00 UTC | UEFA Conference League 26/27 - Monaco x Lincoln Red Imps | Watch the UEFA Conference League game between Monaco and Lincoln Red Imps. |
 | 2027-01-01 08:00 UTC | 2027-01-01 09:55 UTC | La Liga EA Sports 2026-27 - Alavés x Elche | Assiste ao jogo da LALIGA entre Alavés x Elche. |
@@ -1737,43 +1650,52 @@
 | 2027-01-01 22:00 UTC | 2027-01-01 22:50 UTC | Top Or Not For That 2026/27 | Watch the Top or not for that. |
 | 2027-01-01 22:50 UTC | 2027-01-02 00:40 UTC | UEFA Champions League 26/27 - Betis x FC Porto | Watch the UEFA Champions League game between Real Betis x FC Porto. |
 | 2027-01-02 00:40 UTC | 2027-01-02 01:00 UTC | NFL Extra | Whether on or off the field, the NFL is full of great stories. Watch this special program about the best American football league. |
-| 2027-01-02 01:00 UTC | 2027-01-02 04:35 UTC | NCAA Division I 2026/2027 - Wake Forest x Texas (Live) | Watch the NCAA Division I game between Wake Forest and Texas. |
-| 2027-01-02 04:35 UTC | 2027-01-02 05:00 UTC | NFL Extra | Whether on or off the field, the NFL is full of great stories. Watch this special program about the best American football league. |
+| 2027-01-02 01:00 UTC | 2027-01-02 04:40 UTC | NCAA Division I 2026/2027 - Wake Forest x Texas (Live) | Watch the NCAA Division I game between Wake Forest and Texas. |
+| 2027-01-02 04:40 UTC | 2027-01-02 05:00 UTC | NFL Extra | Whether on or off the field, the NFL is full of great stories. Watch this special program about the best American football league. |
 | 2027-01-02 05:00 UTC | 2027-01-02 06:00 UTC | Bundesliga Summaries 2026/27 - Midseason Review | Watch Bundesliga highlights. |
 | 2027-01-02 06:00 UTC | 2027-01-02 08:00 UTC | UEFA Europa League 26/27 - Ol. Marseille x Celta Vigo | Watch the UEFA Europa League game between Olympique Marseille and Celta Vigo. |
-| 2027-01-02 08:00 UTC | 2027-01-02 10:00 UTC | La Liga EA Sports 2026-27 - Rayo Vallecano x Malaga | Watch the LALIGA game between Rayo Vallecano x Málaga. |
-| 2027-01-02 10:00 UTC | 2027-01-02 12:00 UTC | Premier League 26/27 – Leeds United x Everton | Assiste ao jogo da Premier League entre Leeds United x Everton. |
-| 2027-01-02 12:00 UTC | 2027-01-02 12:20 UTC | Premier League The Big Interview 26/27 - Ep19 | The best interviews from the Premier League. |
-| 2027-01-02 12:20 UTC | 2027-01-02 14:50 UTC | Premier League 26/27 - Brighton And Hove Albion x Man. United (Live) | Watch the Premier League game between Brighton And Hove Albion x Manchester United. |
-| 2027-01-02 14:50 UTC | 2027-01-02 17:05 UTC | Premier League 26/27 – Arsenal x Ipswich Town (Live) | Watch the Premier League game between Arsenal and Ipswich Town. |
-| 2027-01-02 17:05 UTC | 2027-01-02 17:20 UTC | Rich Moment | The most ridiculous moments from the main DAZN leagues with Paulo Rico. |
-| 2027-01-02 17:20 UTC | 2027-01-02 19:40 UTC | Premier League 26/27 – Bournemouth x Aston Villa (Live) | Watch the Premier League game between AFC Bournemouth and Aston Villa. |
-| 2027-01-02 19:40 UTC | 2027-01-02 19:50 UTC | Freetour La Liga 2026/2027 | Watch Freetour Laliga. |
+| 2027-01-02 08:00 UTC | 2027-01-02 09:55 UTC | La Liga EA Sports 2026-27 - Rayo Vallecano x Malaga | Watch the LALIGA game between Rayo Vallecano x Málaga. |
+| 2027-01-02 09:55 UTC | 2027-01-02 11:55 UTC | Premier League 26/27 – Leeds United x Everton | Assiste ao jogo da Premier League entre Leeds United x Everton. |
+| 2027-01-02 11:55 UTC | 2027-01-02 12:20 UTC | Premier League The Big Interview 26/27 - Ep19 | The best interviews from the Premier League. |
+| 2027-01-02 12:20 UTC | 2027-01-02 14:30 UTC | Premier League 26/27 - Brighton And Hove Albion x Man. United (Live) | Watch the Premier League game between Brighton And Hove Albion x Manchester United. |
+| 2027-01-02 14:30 UTC | 2027-01-02 14:50 UTC | Rich Moment | The most ridiculous moments from the main DAZN leagues with Paulo Rico. |
+| 2027-01-02 14:50 UTC | 2027-01-02 17:00 UTC | Premier League 26/27 – Arsenal x Ipswich Town (Live) | Watch the Premier League game between Arsenal and Ipswich Town. |
+| 2027-01-02 17:00 UTC | 2027-01-02 17:20 UTC | Rich Moment | The most ridiculous moments from the main DAZN leagues with Paulo Rico. |
+| 2027-01-02 17:20 UTC | 2027-01-02 19:30 UTC | Premier League 26/27 – Bournemouth x Aston Villa (Live) | Watch the Premier League game between AFC Bournemouth and Aston Villa. |
+| 2027-01-02 19:30 UTC | 2027-01-02 19:50 UTC | Freetour La Liga 2026/2027 | Watch Freetour Laliga. |
 | 2027-01-02 19:50 UTC | 2027-01-02 22:00 UTC | La Liga EA Sports 2026-27 - Espanyol x Barcelona (Live) | Watch the LALIGA game between Espanyol x Barcelona. |
 | 2027-01-02 22:00 UTC | 2027-01-02 23:00 UTC | Jupiler Pro League Summaries 2026/27 - Matchday 16 | Watch the best moments of this Jupiler Pro League journey. |
 | 2027-01-02 23:00 UTC | 2027-01-03 01:00 UTC | Premier League 26/27 – Liverpool x Coventry City | Watch the Premier League game between Liverpool and Coventry City. |
-| 2027-01-03 01:00 UTC | 2027-01-03 03:00 UTC | La Liga EA Sports 2026-27 - Rayo Vallecano x At. Madrid | Watch the LALIGA game between Rayo Vallecano x Atl. Madrid. |
-| 2027-01-03 03:00 UTC | 2027-01-03 03:30 UTC | La Liga Rookies | Watch LALIGA Rookies. |
-| 2027-01-03 03:30 UTC | 2027-01-03 04:00 UTC | Premier League Stories - Aston Villa 1992-93 | Watch Premier League Stories. |
-| 2027-01-03 04:00 UTC | 2027-01-03 06:00 UTC | UEFA Champions League 26/27 - Aston Villa x PSG | Watch the UEFA Champions League game between Aston Villa x PSG. |
+| 2027-01-03 01:00 UTC | 2027-01-03 03:05 UTC | La Liga EA Sports 2026-27 - Rayo Vallecano x At. Madrid | Watch the LALIGA game between Rayo Vallecano x Atl. Madrid. |
+| 2027-01-03 03:05 UTC | 2027-01-03 03:30 UTC | La Liga Rookies | Watch LALIGA Rookies. |
+| 2027-01-03 03:30 UTC | 2027-01-03 04:05 UTC | Premier League Stories - Aston Villa 1992-93 | Watch Premier League Stories. |
+| 2027-01-03 04:05 UTC | 2027-01-03 06:00 UTC | UEFA Champions League 26/27 - Aston Villa x PSG | Watch the UEFA Champions League game between Aston Villa x PSG. |
 | 2027-01-03 06:00 UTC | 2027-01-03 08:00 UTC | La Liga EA Sports 2026-27 - Levante x Valencia | Watch the LALIGA game between Levante x Valencia. |
+| 2027-01-03 08:00 UTC | 2027-01-03 10:00 UTC | Premier League 26/27 - Brighton And Hove Albion x Man. United | Watch the Premier League game between Brighton And Hove Albion x Manchester United. |
+| 2027-01-03 10:00 UTC | 2027-01-03 11:50 UTC | Premier League 26/27 - Arsenal x Ipswich Town | Watch the Premier League game between Arsenal and Ipswich Town. |
+| 2027-01-03 11:50 UTC | 2027-01-03 12:35 UTC | Top Or Not For That 2026/27 | Watch the Top or not for that. |
+| 2027-01-03 12:35 UTC | 2027-01-03 13:30 UTC | Premier Pub 26/27 - Premier Pub | Watch Premier Pub. |
+| 2027-01-03 13:30 UTC | 2027-01-03 13:50 UTC | No Emission | Information temporarily unavailable. We will update soon. |
+| 2027-01-03 13:50 UTC | 2027-01-03 16:00 UTC | Premier League 26/27 – Chelsea x Newcastle United (Live) | Watch the Premier League game between Chelsea and Newcastle United. |
+| 2027-01-03 16:00 UTC | 2027-01-03 18:50 UTC | Premier League 26/27 - Man City x Tottenham Hotspur (Live) | Watch the Premier League game between Manchester City x Tottenham Hotspur. |
+| 2027-01-03 18:50 UTC | 2027-01-03 19:20 UTC | Premier League The Big Interview 26/27 - Ep19 | The best interviews from the Premier League. |
+| 2027-01-03 19:20 UTC | 2027-01-03 19:35 UTC | La Liga Rookies | Watch LALIGA Rookies. |
+| 2027-01-03 19:35 UTC | 2027-01-03 19:50 UTC | Rich Moment | The most ridiculous moments from the main DAZN leagues with Paulo Rico. |
+| 2027-01-03 19:50 UTC | 2027-01-03 22:00 UTC | La Liga EA Sports 2026-27 - Celta de Vigo x D. Coruña (Live) | Watch the LALIGA game between Celta de Vigo x Deportivo de La Coruña. |
+| 2027-01-03 22:00 UTC | 2027-01-03 22:20 UTC | No Emission | Information temporarily unavailable. We will update soon. |
+| 2027-01-03 22:20 UTC | 2027-01-03 22:30 UTC | UEFA Europa League 26/27 - Benfica x Ofi Crete | Watch the UEFA Europa League match between SL Benfica x OFI Crete. |
+| 2027-01-03 22:30 UTC | 2027-01-03 22:45 UTC | Freetour La Liga 2026/2027 | Watch Freetour Laliga. |
+| 2027-01-03 22:45 UTC | 2027-01-04 00:45 UTC | La Liga EA Sports 2026-27 - Real Madrid x Getafe | Watch the LALIGA game between Real Madrid x Getafe. |
+| 2027-01-04 00:45 UTC | 2027-01-04 00:55 UTC | UEFA Champions League 26/27 - Liverpool x FC Porto | Watch the UEFA Champions League match between Liverpool and FC Porto. |
+| 2027-01-04 00:55 UTC | 2027-01-04 01:15 UTC | NFL Extra | Whether on or off the field, the NFL is full of great stories. Watch this special program about the best American football league. |
+| 2027-01-04 01:15 UTC | 2027-01-04 05:00 UTC | NFL Domestic 2026/2027 - Patriots x Broncos (Live) | Watch the NFL game between Patriots x Broncos. |
+| 2027-01-04 05:00 UTC | 2027-01-04 06:00 UTC | Bundesliga Summaries 2026/27 - Midseason Review | Watch Bundesliga highlights. |
+| 2027-01-04 06:00 UTC | 2027-01-04 08:00 UTC | UEFA Conference League 26/27 - Atalanta x Mjällby | Watch the UEFA Conference League game between Atalanta and Mjällby. |
 
-## DAZN2.pt (43 programmes)
+## DAZN2.pt (51 programmes)
 
 | Start (UTC) | Stop (UTC) | Title | Sub-title / Description |
 |---|---|---|---|
-| 2026-12-31 04:10 UTC | 2026-12-31 06:00 UTC | Bundesliga 26/27 - Freiburg x Stuttgart | Watch the Bundesliga game between Freiburg and Stuttgart. |
-| 2026-12-31 06:00 UTC | 2026-12-31 08:00 UTC | UEFA Conference League 26/27 - Red Star x Trabzonspor | Watch the Uefa Conference League game between Crvena zvezda x Trabzonspor. |
-| 2026-12-31 08:00 UTC | 2026-12-31 10:00 UTC | La Liga EA Sports 2026-27 - Valencia x Espanyol | Watch the LALIGA game between Valencia x Espanyol. |
-| 2026-12-31 10:00 UTC | 2026-12-31 12:00 UTC | Premier League 26/27 - Crystal Palace x Bournemouth | Watch the Premier League game between Crystal Palace x AFC Bournemouth. |
-| 2026-12-31 12:00 UTC | 2026-12-31 14:00 UTC | UEFA Champions League 26/27 - PSG x Roma | Watch the UEFA Champions League match between PSG and Roma. |
-| 2026-12-31 14:00 UTC | 2026-12-31 16:00 UTC | La Liga EA Sports 2026-27 - At. Madrid x Real Madrid | Watch the LALIGA game between Atl. Madrid x Real Madrid. |
-| 2026-12-31 16:00 UTC | 2026-12-31 18:00 UTC | UEFA Europa League 26/27 - Lillestroem Sk x Torreense | Watch the Uefa Europa League game between Lillestroem SK x Torreense. |
-| 2026-12-31 18:00 UTC | 2026-12-31 20:00 UTC | UEFA Champions League 26/27 - PSG x Barcelona | Watch the UEFA Champions League game between PSG and Barcelona. |
-| 2026-12-31 20:00 UTC | 2026-12-31 22:00 UTC | UEFA Europa League 26/27 - Torreense x Celtic | Watch the UEFA Europa League game between Torreense x Celtic. |
-| 2026-12-31 22:00 UTC | 2027-01-01 00:00 UTC | UEFA Champions League 26/27 - Betis x FC Porto | Watch the UEFA Champions League game between Real Betis x FC Porto. |
-| 2027-01-01 00:00 UTC | 2027-01-01 02:00 UTC | Premier League 26/27 – Fulham x Arsenal | Watch the Premier League game between Fulham and Arsenal. |
-| 2027-01-01 02:00 UTC | 2027-01-01 04:00 UTC | UEFA Youth League 26/27 - B. Munich x Slavia Prague | Watch the UEFA Youth League game between Bayern Munchen and Slavia Praha. |
 | 2027-01-01 04:00 UTC | 2027-01-01 06:00 UTC | UEFA Conference League 26/27 - Atalanta x Mjällby | Watch the UEFA Conference League game between Atalanta and Mjällby. |
 | 2027-01-01 06:00 UTC | 2027-01-01 08:00 UTC | Premier League 26/27 - Crystal Palace x Bournemouth | Watch the Premier League game between Crystal Palace x AFC Bournemouth. |
 | 2027-01-01 08:00 UTC | 2027-01-01 10:00 UTC | UEFA Champions League 26/27 - Lask x Fenerbahçe | Watch the UEFA Champions League match between LASK and Fenerbahçe. |
@@ -1805,21 +1727,31 @@
 | 2027-01-03 03:45 UTC | 2027-01-03 04:00 UTC | UEFA Champions League 26/27 - Roma x Sporting | Watch the UEFA Champions League match between Roma and Sporting CP. |
 | 2027-01-03 04:00 UTC | 2027-01-03 06:00 UTC | UEFA Youth League 26/27 - Arsenal x Real Madrid | Watch the UEFA Youth League match between Arsenal and Real Madrid. |
 | 2027-01-03 06:00 UTC | 2027-01-03 08:00 UTC | Premier League 26/27 – Bournemouth x Aston Villa | Watch the Premier League game between AFC Bournemouth and Aston Villa. |
+| 2027-01-03 08:00 UTC | 2027-01-03 10:00 UTC | La Liga EA Sports 2026-27 - Rayo Vallecano x At. Madrid | Watch the LALIGA game between Rayo Vallecano x Atl. Madrid. |
+| 2027-01-03 10:00 UTC | 2027-01-03 11:00 UTC | UEFA Champions League 2026/27 Highlights - Matchday 6 | Watch the best moments of this UCL journey. |
+| 2027-01-03 11:00 UTC | 2027-01-03 12:50 UTC | La Liga EA Sports 2026-27 - Espanyol x Barcelona | Watch the LALIGA game between Espanyol x Barcelona. |
+| 2027-01-03 12:50 UTC | 2027-01-03 15:05 UTC | La Liga EA Sports 2026-27 - Villarreal x Sevilla (Live) | Watch the LALIGA game between Villarreal x Sevilla. |
+| 2027-01-03 15:05 UTC | 2027-01-03 17:20 UTC | La Liga EA Sports 2026-27 - Real Madrid x Getafe (Live) | Watch the LALIGA game between Real Madrid x Getafe. |
+| 2027-01-03 17:20 UTC | 2027-01-03 19:30 UTC | La Liga EA Sports 2026-27 - Racing de Santander x Ath. Bilbao (Live) | Watch the LALIGA game between Racing de Santander x Athletic Club. |
+| 2027-01-03 19:30 UTC | 2027-01-03 19:50 UTC | Freetour La Liga 2026/2027 | Watch Freetour Laliga. |
+| 2027-01-03 19:50 UTC | 2027-01-03 20:00 UTC | UEFA Champions League 26/27 - Liverpool x FC Porto | Watch the UEFA Champions League match between Liverpool and FC Porto. |
+| 2027-01-03 20:00 UTC | 2027-01-03 21:00 UTC | Top Or Not For That 2026/27 | Watch the Top or not for that. |
+| 2027-01-03 21:00 UTC | 2027-01-03 21:20 UTC | NFL Extra | Whether on or off the field, the NFL is full of great stories. Watch this special program about the best American football league. |
+| 2027-01-03 21:20 UTC | 2027-01-04 00:55 UTC | NFL Domestic 2026/2027 - Bears x Lions (Live) | Watch the NFL game between Bears x Lions. |
+| 2027-01-04 00:55 UTC | 2027-01-04 01:15 UTC | NFL Extra | Information temporarily unavailable. We will update soon. |
+| 2027-01-04 01:15 UTC | 2027-01-04 01:45 UTC | NFL Extra | Information temporarily unavailable. We will update soon. |
+| 2027-01-04 01:45 UTC | 2027-01-04 02:00 UTC | La Liga Rookies | Information temporarily unavailable. We will update soon. |
+| 2027-01-04 02:00 UTC | 2027-01-04 03:50 UTC | La Liga EA Sports 2026-27 - Celta de Vigo x D. Coruña | Watch the LALIGA game between Celta de Vigo x Deportivo de La Coruña. |
+| 2027-01-04 03:50 UTC | 2027-01-04 04:05 UTC | La Liga Rookies | Information temporarily unavailable. We will update soon. |
+| 2027-01-04 04:05 UTC | 2027-01-04 04:30 UTC | Premier League The Big Interview 26/27 - Ep17 | The best interviews from the Premier League. |
+| 2027-01-04 04:30 UTC | 2027-01-04 05:00 UTC | Premier League Netbusters 2026/2027 - Ep18 | Watch the Premier League Netbusters. |
+| 2027-01-04 05:00 UTC | 2027-01-04 06:00 UTC | UEFA Champions League 2026/27 Highlights - Matchday 6 | Watch the best moments of this UCL journey. |
+| 2027-01-04 06:00 UTC | 2027-01-04 08:00 UTC | UEFA Champions League 26/27 - Naples x Club Brugge | Watch the UEFA Champions league game between Napoli x Club Brugge. |
 
-## DAZN3.pt (33 programmes)
+## DAZN3.pt (35 programmes)
 
 | Start (UTC) | Stop (UTC) | Title | Sub-title / Description |
 |---|---|---|---|
-| 2026-12-31 01:00 UTC | 2026-12-31 07:00 UTC | No Emission | NO EMISSION. |
-| 2026-12-31 07:00 UTC | 2026-12-31 10:00 UTC | No Emission | NO EMISSION. |
-| 2026-12-31 10:00 UTC | 2026-12-31 12:00 UTC | Betclic Men's Basketball League 26/27 - Sporting x Benfica | Watch the Betclic Basketball Men's League game between Sporting CP x SL Benfica. |
-| 2026-12-31 12:00 UTC | 2026-12-31 14:00 UTC | Betclic Women's Basketball League 26/27 - Sporting x Gdrar | Watch the Betclic Basketball Women's League game between Sporting CP x Gdrar. |
-| 2026-12-31 14:00 UTC | 2026-12-31 16:00 UTC | La Liga Hypermotion 2026-27 - Celta de Vigo Ii x Eldense | Watch the LALIGA Hypermotion game between Celta de Vigo II x Eldense. |
-| 2026-12-31 16:00 UTC | 2026-12-31 18:00 UTC | Betclic Women's Basketball League 26/27 - Sanjoanense x Benfica | Watch the Betclic Basketball Women's League game between Sanjoanense x SL Benfica. |
-| 2026-12-31 18:00 UTC | 2026-12-31 19:00 UTC | Top Or Not For That 2026/27 | Watch the Top or not for that. |
-| 2026-12-31 19:00 UTC | 2026-12-31 21:00 UTC | Bundesliga 26/27 - Schalke 04 x BoRussia M'Gladbach | Watch the Bundesliga game between Schalke 04 x Borussia M'gladbach. |
-| 2026-12-31 21:00 UTC | 2026-12-31 23:05 UTC | Betclic Basketball Men's League 26/27 - Oliveirense x Portimonense | Watch the Betclic Basquetebol Men's League game between Oliveirense x Portimonense. |
-| 2026-12-31 23:05 UTC | 2027-01-01 01:05 UTC | UEFA Champions League 26/27 - Roma x Sporting | Watch the UEFA Champions League match between Roma and Sporting CP. |
 | 2027-01-01 01:05 UTC | 2027-01-01 07:00 UTC | No Emission | NO EMISSION. |
 | 2027-01-01 07:00 UTC | 2027-01-01 10:00 UTC | No Emission | NO EMISSION. |
 | 2027-01-01 10:00 UTC | 2027-01-01 13:00 UTC | NFL Domestic 2026/2027 - Bengals x Ravens | Watch the NFL game between Bengals x Ravens. |
@@ -1837,32 +1769,48 @@
 | 2027-01-02 12:50 UTC | 2027-01-02 15:05 UTC | La Liga EA Sports 2026-27 - Rayo Vallecano x At. Madrid (Live) | Watch the LALIGA game between Rayo Vallecano x Atl. Madrid. |
 | 2027-01-02 15:05 UTC | 2027-01-02 17:20 UTC | La Liga EA Sports 2026-27 - Levante x Valencia (Live) | Watch the LALIGA game between Levante x Valencia. |
 | 2027-01-02 17:20 UTC | 2027-01-02 17:30 UTC | La Liga Rookies | Watch LALIGA Rookies. |
-| 2027-01-02 17:30 UTC | 2027-01-02 18:05 UTC | Premier League The Big Interview 26/27 - Ep19 | The best interviews from the Premier League. |
-| 2027-01-02 18:05 UTC | 2027-01-02 19:55 UTC | Premier League 26/27 – Leeds United x Everton | Assiste ao jogo da Premier League entre Leeds United x Everton. |
+| 2027-01-02 17:30 UTC | 2027-01-02 18:00 UTC | Premier League The Big Interview 26/27 - Ep19 | The best interviews from the Premier League. |
+| 2027-01-02 18:00 UTC | 2027-01-02 19:55 UTC | Premier League 26/27 – Leeds United x Everton | Assiste ao jogo da Premier League entre Leeds United x Everton. |
 | 2027-01-02 19:55 UTC | 2027-01-02 22:00 UTC | Liga Acb 26/27 – Real Madrid x Tenerife (Live) | Watch the Liga ACB game between Real Madrid x Tenerife. |
 | 2027-01-02 22:00 UTC | 2027-01-02 23:55 UTC | Premier League 26/27 - Brentford x Crystal Palace | Watch the Premier League game between Brentford and Crystal Palace. |
-| 2027-01-02 23:55 UTC | 2027-01-03 07:00 UTC | No Emission | NO EMISSION. |
+| 2027-01-02 23:55 UTC | 2027-01-03 00:20 UTC | Premier League Stories 2025-26 - Ep. 30 - Hall Of Fame - Sol Campbell | Watch Premier League Stories. |
+| 2027-01-03 00:20 UTC | 2027-01-03 01:05 UTC | Top Or Not For That 2026/27 | Watch the Top or not for that. |
+| 2027-01-03 01:05 UTC | 2027-01-03 07:00 UTC | No Emission | NO EMISSION. |
 | 2027-01-03 07:00 UTC | 2027-01-03 10:00 UTC | No Emission | NO EMISSION. |
+| 2027-01-03 10:00 UTC | 2027-01-03 13:00 UTC | NCAA Division I 2026/2027 - Iowa x Notre Dame | Watch the NCAA Division I game between Iowa and Notre Dame. |
+| 2027-01-03 13:00 UTC | 2027-01-03 15:00 UTC | Liga Acb 26/27 - Real Madrid x Tenerife | Watch the Liga ACB game between Real Madrid x Tenerife. |
+| 2027-01-03 15:00 UTC | 2027-01-03 17:05 UTC | La Liga EA Sports 2026-27 - Real Sociedad x Osasuna | Watch the LALIGA game between Real Sociedad x Osasuna. |
+| 2027-01-03 17:05 UTC | 2027-01-03 17:20 UTC | La Liga Rookies | Watch LALIGA Rookies. |
+| 2027-01-03 17:20 UTC | 2027-01-03 19:35 UTC | La Liga EA Sports 2026-27 - Malaga x Elche (Live) | Watch the LALIGA game between Malaga x Elche. |
+| 2027-01-03 19:35 UTC | 2027-01-03 21:25 UTC | Premier League 26/27 – Chelsea x Newcastle United | Watch the Premier League game between Chelsea and Newcastle United. |
+| 2027-01-03 21:25 UTC | 2027-01-03 23:20 UTC | La Liga EA Sports 2026-27 - Villarreal x Sevilla | Watch the LALIGA game between Villarreal x Sevilla. |
+| 2027-01-03 23:20 UTC | 2027-01-04 01:15 UTC | Betclic Women's Basketball League 26/27 - Coimbrões x Sporting | Watch the Betclic Basketball Women's League game between Coimbrões x Sporting CP. |
+| 2027-01-04 01:15 UTC | 2027-01-04 07:00 UTC | No Emission | NO EMISSION. |
+| 2027-01-04 07:00 UTC | 2027-01-04 10:00 UTC | No Emission | NO EMISSION. |
 
-## DAZN4.pt (15 programmes)
+## DAZN4.pt (19 programmes)
 
 | Start (UTC) | Stop (UTC) | Title | Sub-title / Description |
 |---|---|---|---|
-| 2026-12-30 23:30 UTC | 2026-12-31 07:00 UTC | No Emission | NO EMISSION. |
-| 2026-12-31 07:00 UTC | 2026-12-31 13:00 UTC | No Emission | NO EMISSION. |
-| 2026-12-31 13:00 UTC | 2026-12-31 19:00 UTC | No Emission | NO EMISSION. |
-| 2026-12-31 19:00 UTC | 2027-01-01 01:00 UTC | No Emission | NO EMISSION. |
 | 2027-01-01 01:00 UTC | 2027-01-01 07:00 UTC | No Emission | NO EMISSION. |
 | 2027-01-01 07:00 UTC | 2027-01-01 13:00 UTC | No Emission | NO EMISSION. |
 | 2027-01-01 13:00 UTC | 2027-01-01 19:00 UTC | No Emission | NO EMISSION. |
 | 2027-01-01 19:00 UTC | 2027-01-02 01:00 UTC | No Emission | NO EMISSION. |
 | 2027-01-02 01:00 UTC | 2027-01-02 07:00 UTC | No Emission | NO EMISSION. |
-| 2027-01-02 07:00 UTC | 2027-01-02 13:10 UTC | No Emission | NO EMISSION. |
-| 2027-01-02 13:10 UTC | 2027-01-02 14:50 UTC | UEFA Europa League 26/27 - Benfica x Ofi Crete | Watch the UEFA Europa League match between SL Benfica x OFI Crete. |
+| 2027-01-02 07:00 UTC | 2027-01-02 13:00 UTC | No Emission | NO EMISSION. |
+| 2027-01-02 13:00 UTC | 2027-01-02 14:50 UTC | UEFA Europa League 26/27 - Benfica x Ofi Crete | Watch the UEFA Europa League match between SL Benfica x OFI Crete. |
 | 2027-01-02 14:50 UTC | 2027-01-02 17:00 UTC | Premier League 26/27 – Nottingham Forest x Fulham (Live) | Watch the Premier League game between Nottingham Forest and Fulham. |
-| 2027-01-02 17:00 UTC | 2027-01-02 19:00 UTC | Premier League 26/27 - Brighton And Hove Albion x Man. United | Watch the Premier League game between Brighton And Hove Albion x Manchester United. |
-| 2027-01-02 19:00 UTC | 2027-01-03 07:00 UTC | No Emission | NO EMISSION. |
-| 2027-01-03 07:00 UTC | 2027-01-03 07:35 UTC | No Emission | Information temporarily unavailable. We will update soon. |
+| 2027-01-02 17:00 UTC | 2027-01-02 18:55 UTC | Premier League 26/27 - Brighton And Hove Albion x Man. United | Watch the Premier League game between Brighton And Hove Albion x Manchester United. |
+| 2027-01-02 18:55 UTC | 2027-01-03 00:55 UTC | No Emission | NO EMISSION. |
+| 2027-01-03 00:55 UTC | 2027-01-03 06:55 UTC | No Emission | NO EMISSION. |
+| 2027-01-03 06:55 UTC | 2027-01-03 07:00 UTC | No Emission | NO EMISSION. |
+| 2027-01-03 07:00 UTC | 2027-01-03 13:55 UTC | No Emission | NO EMISSION. |
+| 2027-01-03 13:55 UTC | 2027-01-03 15:50 UTC | Premier League 26/27 – Nottingham Forest x Fulham | Watch the Premier League game between Nottingham Forest and Fulham. |
+| 2027-01-03 15:50 UTC | 2027-01-03 18:00 UTC | Betclic Women's Basketball League 26/27 - Gdrar x Francisco Franco (Live) | Watch the Betclic Women's Basketball League game between Gdrar x Francisco Franco. |
+| 2027-01-03 18:00 UTC | 2027-01-03 20:00 UTC | Liga Acb 26/27 – Barcelona x Baskonia (Live) | Watch the Liga ACB game. |
+| 2027-01-03 20:00 UTC | 2027-01-03 21:55 UTC | Liga Acb 26/27 - Real Madrid x Tenerife | Watch the Liga ACB game between Real Madrid x Tenerife. |
+| 2027-01-03 21:55 UTC | 2027-01-04 07:00 UTC | No Emission | NO EMISSION. |
+| 2027-01-04 07:00 UTC | 2027-01-04 13:00 UTC | No Emission | NO EMISSION. |
 
 ## KompasTV.id@SD (53 programmes)
 
